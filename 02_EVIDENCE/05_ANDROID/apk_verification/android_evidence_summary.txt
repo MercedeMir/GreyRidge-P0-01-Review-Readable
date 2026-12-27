@@ -1,0 +1,39 @@
+# Android 构建、包核验与签名证据摘要（GR-P0-01-REVIEW-HANDOFF）
+
+## 1. Release 配置构建（attempt1）
+
+| 项目 | 值 |
+|---|---|
+| 构建结果 | `Succeeded`；totalErrors=0；totalWarnings=13；C# build totalTime `00:06:30.3150380` |
+| 配置 | `BuildOptions.None`（ReleaseConfiguration）；ARM64；IL2CPP；OpenGLES3 + Vulkan；minSdk=29；targetSdk=36；自动 Debug 签名（NOT production-signed） |
+| 任务执行 | 2026-12-27 11:24:55 → 11:35:18（duration 622.63 s）；exitCode=0；timedOut=false；killedProcessTree=false；postUnityFamilyProcessCount=0 |
+| 构建日志（副本） | `05_ANDROID/build_logs/BuildAndroid_unity.log`（原始路径 `P0_01_EVIDENCE\jobs\BuildAndroid\attempt1\unity.log`；186,644 B；SHA-256 `B42B361FA03CFEFDA0140ECCC7360E487215FDFB21959A29DA67FC03D70F9D4B`）；含 L1583 Worker 0 连接超时警告、L1630 `Build Finished, Result: Success.`、L1667 `[GRP0] ANDROID_BUILD_OK`、L1698 `Exiting batchmode successfully now!` |
+| 构建记录（副本） | `05_ANDROID/build_logs/android-build-record.json`；`result=Succeeded`；bundleVersion `0.40`；versionCode 40；applicationIdentifier `com.greyridge.frontline`；gitHead `c5ff493b99dd882b4b13234d3d3be43db062576b`；totalSize 933,680,995 B |
+| APK（副本） | `05_ANDROID/GreyRidgeFrontline_P0_01_Android.apk`；121,889,456 B；SHA-256 `93CE93E2648627185970FE7253277266665E256F19F3FF38106BBB250E57D3B5` |
+| APK 原始路径 | `E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\builds\Android\attempt1\GreyRidgeFrontline_P0_01_Android.apk` |
+
+## 2. APK 身份与包核验（只读原始工具输出）
+
+| 核验项 | 结果 | 原始输出（交接副本） |
+|---|---|---|
+| 包名 | `com.greyridge.frontline` | `05_ANDROID/apk_verification/aapt2_badging.txt`、`aapt2_manifest_xmltree.txt` |
+| versionCode / versionName | `40` / `0.40` | 同上 |
+| minSdk / targetSdk | `29` / `36` | 同上 |
+| application-label | `灰脊战线` | `aapt2_badging.txt` |
+| launchable-activity | `com.unity3d.player.UnityPlayerActivity` | `aapt2_badging.txt` |
+| ABI / native-code | `arm64-v8a`；`lib/` 仅 `lib/arm64-v8a`，3 个 `.so`（`lib_burst_generated.so`、`libil2cpp.so`、`libunity.so`），`ARM64_ONLY=True` | `aapt2_badging.txt`、`apk_zip_verify.txt` |
+| manifest debuggable | 未出现 `debuggable` 属性 | `aapt2_manifest_xmltree.txt` |
+| ZIP 完整性 | `entries=537 crc_test=OK` | `apk_zip_verify.txt` |
+| zipalign | `zipalign.exe -c -P 16 -v 4` exit 0；末行 `Verification successful` | `05_ANDROID/apk_verification/zipalign_check.txt` |
+| v2 签名 | `Verified using v2 scheme (APK Signature Scheme v2): true`；`Number of signers: 1` | `05_ANDROID/signing_verification/apksigner_verify.txt` |
+| v1 / v3 / v3.1 / v4 | 均为 false | 同上 |
+| 签名证书类型 | **Android Debug certificate; NOT production signing.** DN `C=US, O=Android, CN=Android Debug`；证书 SHA-256 `d86e7406e84a1ee44ae5c77c3f3033c3e6a31f2532dc02dbb6b9c5d26cb8a570`；RSA 2048；`apksigner` 结论 `Verifies` | 同上 |
+
+## 3. 设备运行状态
+
+- **NOT TESTED / BLOCKED**。
+- 原始检测记录：`05_ANDROID/apk_verification/device_check.txt`（原始路径 `P0_01_EVIDENCE\builds\Android\attempt1\verification\device_check.txt`）：
+  - `adb.exe exists=True`；`adb devices -l` 输出 `List of devices attached` 为空；
+  - `emulator.exe exists=False`（仅存在占位 AVD 目录）；
+  - `DEVICE_RUN_STATUS=NOT TESTED / BLOCKED (no adb device; emulator.exe absent)`。
+- **不得将 APK 构建成功、包核验通过或 Debug 证书签名成功写成 Android 真机/模拟器运行成功。** 本轮未执行安装、启动或对局测试。

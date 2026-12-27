@@ -1,0 +1,65 @@
+{
+  "attempt": "attempt1",
+  "timeoutSeconds": 300,
+  "command": "\"E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\builds\\PC\\attempt1\\GreyRidgeFrontline_P0_01_Win64.exe\" -grv15bVerifyOut E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\jobs\\PCPlayer\\attempt1 -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\jobs\\PCPlayer\\attempt1\\player_runtime.log",
+  "startTime": "2026-12-27T11:23:47.3191473+08:00",
+  "endTime": "2026-12-27T11:24:06.7783863+08:00",
+  "durationSeconds": 19.46,
+  "pid": 21036,
+  "timedOut": false,
+  "exitCode": 0,
+  "pcVerifyJsonExists": true,
+  "pcVerifyOk": true,
+  "files": [
+    {
+      "name": "command.txt",
+      "bytes": 272,
+      "sha256": "D85C9CD846E738BD743D1A737A557ECC86809DC467ABD537B64575A28501BB04"
+    },
+    {
+      "name": "pc_player_battle.png",
+      "bytes": 853631,
+      "sha256": "909F76791D0EFF63F214D495F8C08F806421470D2A013340AF680C361F320443"
+    },
+    {
+      "name": "pc_player_blue_hero.png",
+      "bytes": 558023,
+      "sha256": "D3C67584E4A27A5BB7643C93F3525665B86CC59FAA21D90CDB6360BEC0AC8BB2"
+    },
+    {
+      "name": "pc_player_blue_red_hero.png",
+      "bytes": 357849,
+      "sha256": "2257407828F0F5610759975F7277AEA857BA27ECC2DADBE8A20072628AD9D64C"
+    },
+    {
+      "name": "pc_player_blue_red_rts.png",
+      "bytes": 62067,
+      "sha256": "60D6295F9F629303EF85E43E691BEB530376BB580ABEA4AD0F986451B8C36B6B"
+    },
+    {
+      "name": "pc_player_mainmenu.png",
+      "bytes": 39168,
+      "sha256": "49011E209E0F3AEE3150E9676709ABB43EA1EB1AD81BC5D76AC9B4D5090B4939"
+    },
+    {
+      "name": "pc_player_red_hero.png",
+      "bytes": 555974,
+      "sha256": "ED75CE121896A11E47C92AAAD442D1E62F6613BC77D6EA1DBDD9F4F0F428A3D4"
+    },
+    {
+      "name": "pc_verify.json",
+      "bytes": 6231,
+      "sha256": "C020661A2996C539F349B25D452694A14224E6F2F0C7C4D0A4D209D831FEC81C"
+    },
+    {
+      "name": "pc_verify.log",
+      "bytes": 3356,
+      "sha256": "67B390589B578E244AE743CEBFEFD18056C5CF5B97761BCBBCE12C744D9D9205"
+    },
+    {
+      "name": "player_runtime.log",
+      "bytes": 420857,
+      "sha256": "976B82170F1EC5EF361FDD2B43124EE282F658D0A5075D9FAADB91F64C66B261"
+    }
+  ]
+}

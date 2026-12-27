@@ -1,0 +1,1700 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 20224)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 19260)
+VBCSCompiler prewarm took 3077.15 ms
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'zh' Physical Memory: 24481 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-27T03:25:01Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-kenan doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 3308)
+
+COMMAND LINE ARGUMENTS:
+E:\Unity\Editors\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-projectPath
+E:\Game_AI_Agent\GreyRidgeGame
+-buildTarget
+Android
+-executeMethod
+GreyRidge.Editor.GreyRidgeP0Build.BuildAndroidReleaseConfig
+-grp0Attempt
+attempt1
+-quit
+-logFile
+E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\jobs\BuildAndroid\attempt1\unity.log
+Successfully changed project path to: E:\Game_AI_Agent\GreyRidgeGame
+E:/Game_AI_Agent/GreyRidgeGame
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [9504]  Target information:
+
+Player connection [9504]  * "[IP] 192.168.3.2 [Port] 55504 [Flags] 2 [Guid] 2163589995 [EditorId] 2163589995 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-700NITO) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [9504] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [9504] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kenan" at "2026-12-27T03:25:07.292Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 3308, path: "E:/Unity/Editors/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Package Manager] Connected to IPC stream "Upm-20248" after 6.7 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              1a2e22029fc142c6913ccf63ef0dae9c
+  Correlation Id:          acad6b442c9783e25112a214a1ea66a7
+  External correlation Id: 7209587754179857739
+  Machine Id:              Qa6na6OoOtji1cVFQgb3nyZCOI8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kenan" (connect: 5.29s, validation: 0.35s, handshake: 2.72s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kenan-notifications" at "2026-12-27T03:25:10.3844011Z"
+[Licensing::Module] Connected to LicensingClient (PId: 3308, launch time: 0.42, total connection time: 8.38s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:17:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.34
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:17:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 11.28s
+[Licensing::Module] Licensing is initialized (took 2.56s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:17:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Launching Unity Data Store - E:/Unity/Editors/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = E:/Game_AI_Agent/GreyRidgeGameUnity Data Store initialise timeout, continuing as client processing.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Targeting platform: Android
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path E:/Unity/Editors/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path E:/Game_AI_Agent/GreyRidgeGame/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 11.0]
+    Renderer:        NVIDIA Quadro K4100M (ID=0x11b7)
+    Vendor:          NVIDIA
+    VRAM:            4063 MB
+    App VRAM Budget: 3454 MB
+    Driver:          23.21.13.8908
+Initialize mono
+Mono path[0] = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56248
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: E:/Unity/Editors/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: E:/Unity/Editors/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.008391 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-灰脊战线
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.906 seconds
+Domain Reload Profiling: 9887ms
+	BeginReloadAssembly (751ms)
+		CreateAndSetChildDomain (12ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (71ms)
+	initialDomainReloadingComplete (305ms)
+	LoadAllAssembliesAndSetupDomain (2826ms)
+		LoadAssemblies (741ms)
+		TypeCache.Refresh (2099ms)
+			TypeCache.ScanAssembly (2008ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (5907ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (60ms)
+			BeforeProcessingInitializeOnLoad (1077ms)
+			ProcessInitializeOnLoadAttributes (139ms)
+			ProcessInitializeOnLoadMethodAttributes (3122ms)
+	Serialization: 1075ms
+		Read: 1075ms, 3650436 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 28 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.searcher@4.9.5 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.modules.androidjni@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.audio@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.audio)
+    com.unity.inputsystem@6.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.inputsystem@c9ac0c56aede)
+    com.unity.render-pipelines.universal@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.render-pipelines.universal@713cdbd875f7)
+    com.unity.ugui@2.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.ugui@3dbfbfebfadf)
+    com.unity.test-framework@1.9.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.textmeshpro@5.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.modules.vectorgraphics@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.uielements@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.imageconversion@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.ext.nunit@2.1.1 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+    com.unity.modules.jsonserialize@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.ui@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.imgui@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.render-pipelines.core@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.render-pipelines.core@a40cd0677441)
+    com.unity.shadergraph@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.shadergraph@96fdeecf71e5)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.modules.hierarchycore@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.physics@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.animation@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.accessibility@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.graph-authoring@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.profiling.core@1.0.3 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework.performance@6.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.11 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+[ScriptCompilation] Requested script compilation because: InitialRefresh: Force Refresh Recompile flag enabled
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+DisplayProgressbar: Compiling Scripts
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\DotNetSdk\dotnet.exe "E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+ExitCode: 4 Duration: 11s
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+[BUSY       6s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[560/711    7s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (8.69 seconds), 1 items updated, 559 evaluated
+ExitCode: 0 Duration: 5s837ms
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+ExitCode: 0 Duration: 21s
+Finished compiling graph: 714 nodes, 11873 flattened edges (10021 ToBuild, 100 ToUse), maximum node priority 768
+[419/711    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp
+[559/711    1s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[605/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[606/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Runtime.dll
+[609/711    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.dll
+[610/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[611/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.dll
+[612/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.dll
+[614/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.dll
+[615/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[616/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll
+[617/711    0s] CopyFiles Library/ScriptAssemblies/Unity.UnifiedRayTracing.Runtime.dll
+[618/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[619/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[620/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.dll
+[621/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.TestFramework.dll
+[623/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Profiling.Core.dll
+[624/711    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.dll
+[625/711    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.dll
+[626/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.dll
+[627/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.dll
+[628/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[629/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.dll
+[630/711    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[631/711    0s] CopyFiles Library/ScriptAssemblies/Unity.SurfaceCache.Runtime.dll
+[632/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.dll
+[633/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Tests.PlayMode.dll
+[634/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Runtime.dll
+[635/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.pdb
+[636/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Editor.pdb
+[637/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.dll
+[638/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[639/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Searcher.Editor.pdb
+[640/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.pdb
+[641/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.pdb
+[642/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.dll
+[643/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Editor.dll
+[644/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.dll
+[645/711    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.dll
+[646/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Shared.pdb
+[647/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Shared.dll
+[648/711    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.pdb
+[649/711    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.pdb
+[650/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Searcher.Editor.dll
+[651/711    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll
+[652/711    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.dll
+[653/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.dll
+[654/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Editor.dll
+[655/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Rendering.LightTransport.Editor.pdb
+[656/711    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.pdb
+[657/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.pdb
+[658/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.Editor.pdb
+[659/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.Editor.dll
+[660/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Rendering.LightTransport.Editor.dll
+[661/711    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.dll
+[662/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.Editor.pdb
+[663/711    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.pdb
+[664/711    0s] CopyFiles Library/ScriptAssemblies/Unity.GraphAuthoring.Editor.pdb
+[665/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.dll
+[666/711    0s] CopyFiles Library/ScriptAssemblies/Unity.GraphAuthoring.Editor.dll
+[667/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEditorBridge.ShaderGraph.Editor.dll
+[668/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEditorBridge.ShaderGraph.Editor.pdb
+[669/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Editor.Overrides.pdb
+[670/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.Editor.dll
+[671/711    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Utilities.pdb
+[672/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll
+[673/711    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Utilities.dll
+[674/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Tests.EditMode.pdb
+[675/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[676/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[677/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.TestFramework.pdb
+[678/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Tests.EditMode.dll
+[679/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Runtime.pdb
+[680/711    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.pdb
+[681/711    0s] CopyFiles Library/ScriptAssemblies/Unity.SurfaceCache.Runtime.pdb
+[682/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Editor.pdb
+[683/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[684/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[685/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.pdb
+[686/711    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Editor.dll
+[687/711    0s] CopyFiles Library/ScriptAssemblies/GreyRidge.P1.Tests.PlayMode.pdb
+[688/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.pdb
+[689/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Runtime.pdb
+[690/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.pdb
+[691/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.pdb
+[692/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.pdb
+[693/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[694/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.pdb
+[695/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.pdb
+[696/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[697/711    0s] CopyFiles Library/ScriptAssemblies/Unity.UnifiedRayTracing.Runtime.pdb
+[698/711    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.pdb
+[699/711    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.pdb
+[700/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Profiling.Core.pdb
+[701/711    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.pdb
+[702/711    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[703/711    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.pdb
+[704/711    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Editor.pdb
+[705/711    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.pdb
+[706/711    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[BUSY       6s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[707/711   12s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\_Project\Scripts\Editor\Art\P1GroundPbrBaker.cs(106,20): warning CS0219: The variable 'acc' is assigned but its value is never used
+
+Assets\_Project\Scripts\Editor\Art\P1InfantryAnimMetrics.cs(54,23): warning CS0219: The variable 'rootMinY' is assigned but its value is never used
+
+Assets\_Project\Scripts\Editor\Art\P1InfantryAnimMetrics.cs(38,18): warning CS0219: The variable 'first' is assigned but its value is never used
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(531,45): warning CS0618: 'MaterialGlobalIlluminationFlags.RealtimeEmissive' is obsolete: 'Renamed to: RealtimeIndirectEmission, please use that instead'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(364,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(364,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(985,19): warning CS0219: The variable 'S' is assigned but its value is never used
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(553,78): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(553,33): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(654,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(654,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(661,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(661,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(668,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(668,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(669,110): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(669,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(684,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(684,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(685,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(685,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(686,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(686,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(744,116): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(744,38): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(1936,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(1936,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2006,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2006,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2015,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2015,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2018,74): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2018,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2019,73): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2019,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2127,89): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2127,36): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(24,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _projectRoot, _shotDir, _docDir, _envRoot, _propsRoot, _unitsRoot, _vfxRoot, _lightsRoot, _camsRoot, Mats, Tex, AllPs, MuzzlePoints, _coneMesh, _tierMesh, _terrainMesh.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(33,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(34,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(35,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(36,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(37,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(38,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(39,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(40,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(41,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(43,62): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(44,63): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(45,54): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(46,47): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(47,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(48,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(49,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(33,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: auditBuild, hooked, mode, sceneArg, outDir, runName, quality, preset, cameraArg, teamArg, shadowsArg, width, height, playMode, playDelay, warmupTicks, hasPoseArg, camTargetArg, camPitchArg, camYawArg, camOrthoArg, camDistArg, phase, tickCount, runStartUtc, warmupStartRealtime, cam, activeScenePath, activeSceneAbs, poses, poseIdx, runLog, meta, metaPath, failed, failReason, targetRootName.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(44,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(51,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(52,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(53,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(54,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(55,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(56,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(57,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(58,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(59,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(60,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(61,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(61,42): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(62,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(63,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(64,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(65,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(66,32): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,43): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,54): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,72): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(69,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(70,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(71,33): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(72,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(73,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(74,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(75,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(76,35): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(77,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(78,37): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(79,39): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(80,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(81,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(82,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(83,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilder.cs(703,23): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: PathToBone.
+
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilder.cs(782,61): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilderV7.cs(879,23): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: PathToBone.
+
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilderV7.cs(958,61): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+[708/711    4s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 161 defines and 351 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[709/711    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[710/711    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+*** Tundra build success (19.43 seconds), 104 items updated, 711 evaluated
+Assets\_Project\Scripts\Editor\Art\P1GroundPbrBaker.cs(106,20): warning CS0219: The variable 'acc' is assigned but its value is never used
+Assets\_Project\Scripts\Editor\Art\P1InfantryAnimMetrics.cs(54,23): warning CS0219: The variable 'rootMinY' is assigned but its value is never used
+Assets\_Project\Scripts\Editor\Art\P1InfantryAnimMetrics.cs(38,18): warning CS0219: The variable 'first' is assigned but its value is never used
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(531,45): warning CS0618: 'MaterialGlobalIlluminationFlags.RealtimeEmissive' is obsolete: 'Renamed to: RealtimeIndirectEmission, please use that instead'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(364,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(364,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(985,19): warning CS0219: The variable 'S' is assigned but its value is never used
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(553,78): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(553,33): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(654,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(654,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(661,99): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(661,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(668,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(668,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(669,110): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(669,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(684,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(684,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(685,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(685,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(686,103): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(686,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(744,116): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(744,38): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(1936,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(1936,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2006,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2006,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2015,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2015,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2018,74): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2018,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2019,73): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2019,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2127,89): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(2127,36): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(24,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _projectRoot, _shotDir, _docDir, _envRoot, _propsRoot, _unitsRoot, _vfxRoot, _lightsRoot, _camsRoot, Mats, Tex, AllPs, MuzzlePoints, _coneMesh, _tierMesh, _terrainMesh.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(33,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(34,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(35,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(36,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(37,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(38,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(39,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(40,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(41,34): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(43,62): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(44,63): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(45,54): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(46,47): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(47,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(48,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Art_LookDev\Editor\ArtLookDevBuilder.cs(49,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(33,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: auditBuild, hooked, mode, sceneArg, outDir, runName, quality, preset, cameraArg, teamArg, shadowsArg, width, height, playMode, playDelay, warmupTicks, hasPoseArg, camTargetArg, camPitchArg, camYawArg, camOrthoArg, camDistArg, phase, tickCount, runStartUtc, warmupStartRealtime, cam, activeScenePath, activeSceneAbs, poses, poseIdx, runLog, meta, metaPath, failed, failReason, targetRootName.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(44,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(51,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(52,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(53,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(54,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(55,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(56,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(57,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(58,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(59,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(60,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(61,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(61,42): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(62,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(63,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(64,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(65,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(66,32): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,43): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,54): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(67,72): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(69,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(70,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(71,33): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(72,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(73,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(74,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(75,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(76,35): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(77,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(78,37): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(79,39): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(80,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(81,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(82,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Editor\VisualProduction\GreyRidgeVisualRender.cs(83,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilder.cs(703,23): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: PathToBone.
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilder.cs(782,61): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilderV7.cs(879,23): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: PathToBone.
+Assets\_Project\Scripts\Editor\Art\P1InfantryArtBuilderV7.cs(958,61): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+AssetDatabase: script compilation time: 51.424538s
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '1bdae5cc3d17e4d1815be31e775d2880') in 1.215 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=574dc2dbab020ad86e602b8a0e639ed9 StaticDependenciesID=f3147d68d7aaca7616a3ba1eac45dda2 
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in 10.063 seconds
+Domain Reload Profiling: 24852ms
+	BeginReloadAssembly (6297ms)
+		DisableScriptedObjects (97ms)
+		CreateAndSetChildDomain (3982ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (173ms)
+	initialDomainReloadingComplete (911ms)
+	LoadAllAssembliesAndSetupDomain (7368ms)
+		LoadAssemblies (4335ms)
+		TypeCache.Refresh (1309ms)
+			TypeCache.ScanAssembly (1253ms)
+		AnalyzeDomain (229ms)
+			BuildScriptInfoCaches (220ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (10066ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (251ms)
+			InitializePlatformSupportModulesInManaged (96ms)
+			BeforeProcessingInitializeOnLoad (1111ms)
+			ProcessInitializeOnLoadAttributes (1584ms)
+			ProcessInitializeOnLoadMethodAttributes (919ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (555ms)
+	Serialization: 1844ms
+		Read: 1729ms, 8492090 bytes
+		Write: 114ms, 161566 bytes
+Starting new worker id: 0 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW0.log
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Importing 'GUID: 1062c701058745940ae5dca6219c64c8 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Black.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: 1062c701058745940ae5dca6219c64c8' -> (Import Result ID: '742113e1a622580dea1794ab62f87ad4') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=72f138c1aec4e4ebb026624d8889ad6e DependenciesID=098089d286d8c86d590d1832f225c0bd StaticDependenciesID=e2ee45bc9bda40848d894b5d925d8fb9 
+Importing 'GUID: 30dc370b164eefc43b95744fc796dad0 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Regular.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: 30dc370b164eefc43b95744fc796dad0' -> (Import Result ID: '05bbcd9fc83726f313d069ef18e563aa') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61479eae6e94d7e3f4a80fc484e20709 DependenciesID=3ecbfa4f3370b1e45e9d541d9b13132f StaticDependenciesID=0fd19dd781a863feb1d43c38a03c03b7 
+Importing 'GUID: b2ea3b3f1765e544b9eb5bd1a93a91ce - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-ThinItalic.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: b2ea3b3f1765e544b9eb5bd1a93a91ce' -> (Import Result ID: '151cff3749ebaa20ba071d1dab45749c') in 1.377 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9599b2fa02462adf434bf2507f667241 DependenciesID=62fa6db029efcfa0f0caad288ff7caae StaticDependenciesID=6ac72b2ae289ee9d0cc264d84a9b476e 
+Importing 'GUID: a51a3aebb43ac044989270407476b208 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Medium.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: a51a3aebb43ac044989270407476b208' -> (Import Result ID: '43a83f226071448613a17e2f56f37273') in 0.110 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5187c92e16cbba6e06e3a39ee75b0a0b DependenciesID=a87629d6bc90311bc52b27e5ffed24c2 StaticDependenciesID=6957315c8c97bb873c907db8e06905d2 
+Importing 'GUID: 3750c318f40cab44a97d3a81beaefeb3 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Bold.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: 3750c318f40cab44a97d3a81beaefeb3' -> (Import Result ID: '63fa1d63a2c66ac9dde820f359a96321') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b432c4d5cd70c08d6fb57c3f868fbf57 DependenciesID=abbcc720d780a9d4028f0ae8fd67ce1d StaticDependenciesID=9bb3d539eef24e8b0dd3cbf283efc462 
+Importing 'GUID: c839255fc8f6b4b4d90bf8c1af9f9bd1 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Italic.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: c839255fc8f6b4b4d90bf8c1af9f9bd1' -> (Import Result ID: '647338561ce7ada979410f25a200fd83') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fee28a61d1e570b7a7e490100850fc56 DependenciesID=2dfc17b96ca050eb5e079128a05fcda0 StaticDependenciesID=7d0701264bdfa847d1c516a465d5e94b 
+Importing 'GUID: 19a9abb883540be48b75b951a927ae03 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Thin.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: 19a9abb883540be48b75b951a927ae03' -> (Import Result ID: '8b43c20baa2a0e1cfb031c5dff301e31') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b9dad0eecbc63dfd716fa1f2e2af480 DependenciesID=7053ff28b42c213655908c0868dde721 StaticDependenciesID=120c69c735606fd062d8aabd1d87c7b1 
+Importing 'GUID: d93c1bc57fdf1ac4dad1bf04fac05464 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-MediumItalic.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: d93c1bc57fdf1ac4dad1bf04fac05464' -> (Import Result ID: '8e78a11b0c5d482636eeed73a85ba31c') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a35d9e65f3d1ede813da81d6b442a43f DependenciesID=da7690ac1e46d218521bc47bbb821e83 StaticDependenciesID=420044756eb173f6c2b4c23a6fefdeb5 
+Importing 'GUID: f95147a9bab9fe649b8070170fa7ebd2 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BlackItalic.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: f95147a9bab9fe649b8070170fa7ebd2' -> (Import Result ID: 'a57cab12b630a474c41621789735e6bd') in 0.090 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2e79493243a98c270c49ccd06129313 DependenciesID=92efdaccd7ff06acef2ae284df4c35ce StaticDependenciesID=ee088453025ff54ae6b73b4b49c3df68 
+Importing 'GUID: 2a29e27936eb547458f646f71125b264 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Light.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: 2a29e27936eb547458f646f71125b264' -> (Import Result ID: '426292c196b2625a32983f3ba2d87bf6') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b94ec1395874b5fcaf7053026a87c05 DependenciesID=1cf936ca8ef78ecc27a718889839c6af StaticDependenciesID=8161905d774a5baf9244ac79bcd2f861 
+Importing 'GUID: 5e63515167650a541b309ba3bfd4db3d - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-LightItalic.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: 5e63515167650a541b309ba3bfd4db3d' -> (Import Result ID: '75e3ce4b5b7f7541ddbdd82b296ed9fb') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8303736462135281de6940b7cb0a799 DependenciesID=5122b7d6130c5d348731bcc075848a0b StaticDependenciesID=0be1cea8d712457d76d80cde6276d8f1 
+Importing 'GUID: dfb97a9307a577a41bcacba34b9a7e32 - Path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BoldItalic.ttf' with importer (TrueTypeFontImporter)
+Imported 'GUID: dfb97a9307a577a41bcacba34b9a7e32' -> (Import Result ID: 'a233215c3b645c58e6f706680ac32d64') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3e8f00f71265c7f75a0a23b7e04f1e6 DependenciesID=4a33369a013d2ae23ca3b68e384a3307 StaticDependenciesID=d222af8e5c5ca40e47a66fd9819b7ba0 
+Importing 'GUID: 2019d78ad3d1c5c4a8d309a857ca449f - Path: Packages/com.unity.shadergraph/GraphTemplates/BuiltIn/BuiltIn Lit Basic.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Imported 'GUID: 2019d78ad3d1c5c4a8d309a857ca449f' -> (Import Result ID: '675cdcba9343cd178b45ae98a2e46e7f') in 7.558 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83ed441df9c33270d1a79694c62e6a35 DependenciesID=0abbb9a3524b7563bd980d1cba738913 StaticDependenciesID=a4c7ebbe7e1902b82375d03023904544 
+Importing 'GUID: 30fa68ce467463643a86b839ca0eb195 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/ArnoldStandardSurface/ArnoldStandardSurfaceTransparent.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 30fa68ce467463643a86b839ca0eb195' -> (Import Result ID: 'd001f24433825af20791b29ffc388a72') in 2.321 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f5d3b3458e0e06743949796f83a9db6 DependenciesID=039ae53487b9cdc75849495340d67fc5 StaticDependenciesID=481be01ec8ea3b259a3067f221ec040a 
+Importing 'GUID: 80aa867ac363ac043847b06ad71604cd - Path: Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveMasked.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 80aa867ac363ac043847b06ad71604cd' -> (Import Result ID: '98bd520a58607f5216fd7c7cd381a8a3') in 2.939 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=edddda71053a7c0e416f6868f924e508 DependenciesID=b3713531f84e74691b51f0fd9f94d00c StaticDependenciesID=841eaa75a1d2faeb55fc6711f7bd503f 
+Importing 'GUID: a2407126e3372f64cacb75ed466a5621 - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Lit Basic.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: a2407126e3372f64cacb75ed466a5621' -> (Import Result ID: '7657d5ddb21fc38d93c11517cef7f7d6') in 4.079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1018e006ce84eb84923e46acb0db638e DependenciesID=98563918957ab83818e7fd8bc0c1a968 StaticDependenciesID=516606145e03fdca613487b38263fabf 
+Importing 'GUID: 2476a2d151e824143af40dce1fc93a12 - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/Unlit Simple.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 2476a2d151e824143af40dce1fc93a12' -> (Import Result ID: '73d0b5a43bbff7b79de81aec6f3a3ee5') in 2.199 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8025c082c292d8a419e90f5243f0bea8 DependenciesID=b08c966bcdc6c8c470ff48ded31da9fc StaticDependenciesID=f6a0b41aa6731c76397e76e4b886590b 
+Importing 'GUID: 24a73dccd7b6fad4798be282f96a21f4 - Path: Packages/com.unity.render-pipelines.universal/Shaders/2D/VFXSpriteLit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 24a73dccd7b6fad4798be282f96a21f4' -> (Import Result ID: '6198f3f382d3419bbf8dbcbc6bafadb3') in 2.253 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa4d9cae8f8bc50d43ada966b377a61c DependenciesID=44791912b0dd521a475c45bbdf59612f StaticDependenciesID=a8470ebfaa5c3d064bb0b62efd81d1a3 
+Importing 'GUID: 44245ab89240f51459a5077d7145c452 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMax.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 44245ab89240f51459a5077d7145c452' -> (Import Result ID: '8eb4acf5c020ec54eee99027b6b514fd') in 4.464 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7eb563c1f11778f508ad36c2626892d7 DependenciesID=35554b824ba6ded7fb8f6a807c1985be StaticDependenciesID=c08d1e69ba14544aa2db4d1292e65378 
+Importing 'GUID: 25a0ebb4827f3cc47a1af2c79005f65b - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/2D/1_2D Sprite Unlit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 25a0ebb4827f3cc47a1af2c79005f65b' -> (Import Result ID: 'c524772eaeed75edf4d99787be41987d') in 1.781 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=106e555b5bdc9d6e207a4fd48ac2af74 DependenciesID=aa5fa6f26bc1c6174678f60a396303c6 StaticDependenciesID=30d521c9f8369d0a0b64199492d0759b 
+Importing 'GUID: 9618d41bb71f74048bb6cace8785b93d - Path: Packages/com.unity.shadergraph/GraphTemplates/BuiltIn/BuiltIn Unlit Basic.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 9618d41bb71f74048bb6cace8785b93d' -> (Import Result ID: '68cc63951afa50e14bdd58783d9d9aaa') in 0.915 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc66ea4538cc5a59bf66188b5dd06360 DependenciesID=4f3fc24c5e1ef18a5ce52ae93f0e9738 StaticDependenciesID=e81826061dee306cdd815f938f266d83 
+Importing 'GUID: a680d9a9f8b66514abbfd3ae1c8f77f7 - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/2_Particle Lit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: a680d9a9f8b66514abbfd3ae1c8f77f7' -> (Import Result ID: '860fa904349447c294be7fe7d098fee0') in 5.542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f0a84ec91cd649a2c43d56fda121dd8 DependenciesID=d1ef52b1985182b5a6ec3f4d672268f2 StaticDependenciesID=d4860369d20bb6ecdd3ebd263c0c3849 
+Importing 'GUID: 0738648e2f2f84b489a2f0076b69e30a - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/UITKBasicTemplate.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 0738648e2f2f84b489a2f0076b69e30a' -> (Import Result ID: '6aac96819d361b634a2ada1509c566fd') in 3.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=febc30230d66adb1e07456d731dbf3c8 DependenciesID=2fb1d48e74b17702c3a5673008f50bb6 StaticDependenciesID=bb8db02f25007104f85b45cf87cb267a 
+Importing 'GUID: 1716ff8c1e51af14280cc97fbcba3b11 - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/1_Decal Material Volume.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 1716ff8c1e51af14280cc97fbcba3b11' -> (Import Result ID: '34c454e819af9df381f285748380a19d') in 1.345 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9040b607255603b1cf715033a66fc74e DependenciesID=2686d2b1af4976659d8c367416aff05e StaticDependenciesID=930d87122a0df8142b806142e0ee0ff6 
+Importing 'GUID: 3739e562a03fc0b4982d8aa66cc50865 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/ArnoldStandardSurface/ArnoldStandardSurface.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 3739e562a03fc0b4982d8aa66cc50865' -> (Import Result ID: 'aff4bbd49620fb57939bf0602c14c7d6') in 1.126 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ba226082fc35e61ab4c91d2c2f6caa02 DependenciesID=5f46d7c5abc851e5230a7bd98d3d770c StaticDependenciesID=65acf951a4c12d3f5686a527724351f5 
+Importing 'GUID: d7288f66e4fb0634c9afef98c31b722a - Path: Packages/com.unity.render-pipelines.universal/Shaders/2D/VFXSpriteUnlit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: d7288f66e4fb0634c9afef98c31b722a' -> (Import Result ID: '484663181836742917e3b2daa355f733') in 0.428 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d37ee255ecf9a77872d7cc7dba097e2b DependenciesID=35baf71c7c0f2d9654ad51a67067eebd StaticDependenciesID=250b74bf3e49b563582b98a11fdbe2ce 
+Importing 'GUID: 39144937a5efe954dac51acbbe54157e - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Decal Simple.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 39144937a5efe954dac51acbbe54157e' -> (Import Result ID: '69a7dc354cf88e757451ddfefcb15e78') in 1.119 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a7f68e93824c43fd40d86fec1172e7f DependenciesID=f7b31ca705ea4eb8f5e717f07a30049a StaticDependenciesID=c96b39f9a3ba478b9af1953daa9aa6a4 
+Importing 'GUID: 9920c1f1781549a46ba081a2a15a16ec - Path: Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree8_PBRLit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 9920c1f1781549a46ba081a2a15a16ec' -> (Import Result ID: '4aeddc716590efd998c1ae80c536658f') in 1.802 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb56526d83948836d0aa03cf82c791f0 DependenciesID=0e4a744b44fa09d3dbd85b45423d207b StaticDependenciesID=32b5fc1a54d32262a49140266a38712a 
+Importing 'GUID: 1a207e3bee00db44b940e6f362a8e148 - Path: Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMaxTransparent.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 1a207e3bee00db44b940e6f362a8e148' -> (Import Result ID: '78fa82e28e267e763dc72c8e4d5c77d9') in 0.617 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec191c07ea54d1b4c17ef6d677b22b07 DependenciesID=c86fbd2012a20405ec051f4a58590157 StaticDependenciesID=f9778047c11077126083d64fb91ddcaf 
+Importing 'GUID: 5a4a765e921b8554eb959f7cf697b3be - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/UGUI Canvas Basic.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 5a4a765e921b8554eb959f7cf697b3be' -> (Import Result ID: 'a22090f3a3d3b33e9a8bcf57586db018') in 0.320 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a90c97a712e799b81fd1c93144f7e70 DependenciesID=89560dc6b83c9e51b05818769fc7c9d0 StaticDependenciesID=2bef18172597557993cb9bde2b923a0f 
+Importing 'GUID: 9b4e681081e2b4c469111bb649e2f7ee - Path: Packages/com.unity.render-pipelines.universal/Shaders/Decal.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 9b4e681081e2b4c469111bb649e2f7ee' -> (Import Result ID: '521f8696cfade4aa6663453bbc20ede5') in 0.706 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=995d972bfe9e1b825f21b4ecc1eb3b77 DependenciesID=86731978962031d6b0873479757fab7b StaticDependenciesID=ea96496fa3327d982be1c63a97686a0c 
+Importing 'GUID: cbd3e1cc4ae141c42a30e33b4d666a61 - Path: Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree9_URP.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: cbd3e1cc4ae141c42a30e33b4d666a61' -> (Import Result ID: 'b43c3ced822abb9275789a3bc947199e') in 0.606 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=044daa511c43f1fac90ebe069fc9a6a8 DependenciesID=f95e5fe81a30f8950b080f69a6d76807 StaticDependenciesID=8f467e3579b749b3c1f09f7dfd9f77cf 
+Importing 'GUID: fb6390f650ca44a5ba3246d8dda47927 - Path: Packages/com.unity.render-pipelines.universal/Shaders/FullscreenInvertColors.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: fb6390f650ca44a5ba3246d8dda47927' -> (Import Result ID: '9ec2022ad2ae0035314e7dd853e8ff69') in 0.213 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4d55829d495f3f8d44a08aa4c0859c7 DependenciesID=9c4b25293e1068d923f1ac595ac9cfc2 StaticDependenciesID=788583c1aa4c3aee8542c1c255f1e099 
+Importing 'GUID: 5c81372d981403744adbdda4433c9c11 - Path: Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveTransparent.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 5c81372d981403744adbdda4433c9c11' -> (Import Result ID: 'a7119e32ae18c4040651705ec6aa4da2') in 0.632 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22479bce3c1c93fc196a7481063f407a DependenciesID=25d30d5dafbbcab30f592be68d426f76 StaticDependenciesID=7b9028c81930d8d4931079a0a7af0cf6 
+Importing 'GUID: bc3def193b270c649b041063a70a1a1f - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/Terrain Standard 4 Layers URP.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: bc3def193b270c649b041063a70a1a1f' -> (Import Result ID: '406adbfdea13fb58fd558be9d6db611a') in 1.842 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=256564971114faa54b60ea5fb3035a24 DependenciesID=cd37cd48b75af168cdfc1b2729738e34 StaticDependenciesID=5168ad2d3be23f6c39b2bfe831147686 
+Importing 'GUID: 9d4e8ca8c5046914c87ca6ccef140dac - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/UGUI Canvas Meter.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 9d4e8ca8c5046914c87ca6ccef140dac' -> (Import Result ID: '7d1b03cb2ac16951049326d0f2709d8b') in 0.282 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54fbbd02390dfdb359179431b8b660cb DependenciesID=3325ea2795a40f796b5087f7c1570e64 StaticDependenciesID=af455799dd18c0079d4bbb9fb1631202 
+Importing 'GUID: bde135b320597544b9ac325092409f8b - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/2D/0_2D Sprite Lit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: bde135b320597544b9ac325092409f8b' -> (Import Result ID: '9c615f9c7143ba303eb7963fec60ffa6') in 0.435 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=beafbe279d0cc8aaa31321de4a4d09f4 DependenciesID=4efe7a9318ef9ef39d86cbbba95dc081 StaticDependenciesID=c81487825d128297c1d113414c96cd99 
+Importing 'GUID: 0e9d5a909a1f7e84882a534d0d11e49f - Path: Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractive.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 0e9d5a909a1f7e84882a534d0d11e49f' -> (Import Result ID: '876eacf03ba9b194b0cf37c86d02fa2f') in 1.272 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46d543b7b34d0a782507f7f12b933187 DependenciesID=00f3501881d7a2f33ba2f3ecf67f261d StaticDependenciesID=a071603ca11623da4fff74ee5503f696 
+Importing 'GUID: 3e01bbae25716b24ea9da11102b44902 - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/UITKFullTemplate.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 3e01bbae25716b24ea9da11102b44902' -> (Import Result ID: '24ac0560bf2b07e5f3454ea00a62b324') in 0.420 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86a2336579f7d8f87094d931e9a70427 DependenciesID=87a1f33a2610d7dbd6c707e2ae13c9e5 StaticDependenciesID=4dfe4d4dbf20aa6362626c771aee0c88 
+Importing 'GUID: 7ef2cf71ad164fe479662ae612dff99e - Path: Packages/com.unity.shadergraph/GraphTemplates/Custom Render Texture.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: 7ef2cf71ad164fe479662ae612dff99e' -> (Import Result ID: 'b5871157ecc66815414bbe540fc77e4f') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4fb55f1eaaf1b16ba5657aec839069d DependenciesID=2313e3ad4a8302d2e9831e36417766e4 StaticDependenciesID=1a860760728f72e49766a22ec5b28513 
+Importing 'GUID: aee84ce0dab81b049bb88017d78a63cd - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/1_Lit Full.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: aee84ce0dab81b049bb88017d78a63cd' -> (Import Result ID: 'e9454ee5a6710c1d80e143a41e3f671d') in 0.760 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0738d8e3e984d41fe3d4ebb1493023dd DependenciesID=863eb665ed6de8e2ad504748352e69a2 StaticDependenciesID=9a2f1842066965c533593cd3e05364cc 
+Importing 'GUID: def488a52add6574d9f295a507032cb8 - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/Terrain Simple.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: def488a52add6574d9f295a507032cb8' -> (Import Result ID: '4667b2f59ee09053c2d38661e5090834') in 1.192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ddad6215ebba395203f32c8191ea9a8 DependenciesID=19e9f824f0a5b037db309b5fcd4ec92e StaticDependenciesID=8110f8121a01853263b8f02ea64cfcc8 
+Importing 'GUID: af66091e0eca0c04a9c3584ae867418a - Path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Particle Unlit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: af66091e0eca0c04a9c3584ae867418a' -> (Import Result ID: '529c44b59afd0aa76352b12de4c0044d') in 0.625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79499dfe43b6ef43ce5c67e209a007d5 DependenciesID=f629af1b7f69bfc0838cb347fefddaf5 StaticDependenciesID=1cf343532ff173a34ba261098f282da7 
+Importing 'GUID: bfad0aba0faa90547b68abd10bb6be86 - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/2D/2_2D Sprite Custom Lit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: bfad0aba0faa90547b68abd10bb6be86' -> (Import Result ID: '10a00373242e77290b17279d569f5d73') in 0.505 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d41fb4b4b3b94bdf48fcbdde92cc4a8 DependenciesID=0c7468c5793117bb12d8c91397635f65 StaticDependenciesID=b0710dbeeb2d3e2ace578c555dbd61bc 
+Importing 'GUID: df41eefe8c13d444ca890dddbbc61f8d - Path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/Fullscreen Basic URP.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Imported 'GUID: df41eefe8c13d444ca890dddbbc61f8d' -> (Import Result ID: '2c9574b3ae0c199fb2038f2e96787c3e') in 0.257 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f16adf108c4d595b9749dceb525244c1 DependenciesID=fb6aebe8c5ce46b6db57e9723d55372f StaticDependenciesID=3c6937ca2c4a298f1c667e7a74bcf90f 
+Importing 'GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 18dc0cd2c080841dea60987a38ce93fa' -> (Import Result ID: '507ef77e206ab49544fce9badffba847') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=ba1ae658fa44856dc2434a4e7c9507c2 DependenciesID=4988f2e43485982b86bedde8b3149413 StaticDependenciesID=49f768e7f2f40b2fa3df1a8c1167b5c5 
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: '255bc1e5a64fdeacc18bb8a35439e1a9') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=51f9d91c61a34e67033bb901358733cd DependenciesID=0e57bfd27fc1e0ef759ef4a461e0cae2 StaticDependenciesID=82469939d4a958f76b02cd20b6bfe0e0 
+Refreshing native plugins compatible for Editor in 7.69 ms, found 0 plugins.
+
+Asset Pipeline Refresh (id=e72d4c18c01e21e4db033d949b7b756e): Total: 148.289 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2372 (actual=48, local cache=2324, cache server=0)
+		Asset DB Process Time: managed=136 ms, native=78714 ms
+		Asset DB Callback time: managed=493 ms, native=2296 ms
+		Scripting: domain reloads=1, domain reload time=15178 ms, compile time=51437 ms, other=32 ms
+		Serialization: total=2164.115 ms / 46058.5 KB (read=1937.045 ms / 35134.4 KB, write=227.070 ms / 10924.1 KB)
+		Project Asset Count: scripts=868, non-scripts=2312
+		Asset File Changes: new=0, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.064ms
+	InvokePackagesCallback: 132.255ms
+	ApplyChangesToAssetFolders: 2.207ms
+	Scan: 3392.948ms
+	Collect global state as custom dependencies: 261.858ms
+	OnSourceAssetsModified: 2.000ms
+	CategorizeScriptCompilationAssets: 82.321ms
+	ProcessAssetsWithTransientArtifactChanges: 501.704ms
+	CategorizeAssets: 926.838ms
+	CompileScripts: 51436.846ms
+	ImportOutOfDateAssets: 72140.008ms (10197.788ms without children)
+		ImportManagerImport: 59820.616ms (2977.370ms without children)
+			UpdateCategorizedAssets: 16.141ms
+		ReloadNativeAssets: 56.269ms
+		UnloadImportedAssets: 34.999ms
+		ReloadImportedAssets: 1898.958ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 5.247ms
+		ImportSchedulerStart: 188.004ms
+	PostProcessAllAssets: 3108.358ms
+		ShaderAssetModifiedCallback 1611.306ms
+		VCAutoAddAssetPostprocess 2.532ms
+		ComputeShaderImportPostprocess 2.192ms
+		RaytracingShaderImportPostprocess 1.432ms
+		SpeedTreeImporter.PostprocessAllAssets 0.272ms
+		PostProcessCallbackCreateDeferredMaterials 0.231ms
+		XRBuildSystem.XRAssetImported 0.182ms
+		AssemblyValidation.PostprocessAllAssets 0.179ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.100ms
+		MonoPostProcessAllAssets: 490.591ms
+			AssetPostprocessor.OnPostprocessAllAssets 234.957ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 97.913ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 34.428ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 29.510ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 23.689ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.728ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 7.593ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.927ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.994ms
+			AssetChangedListener.OnPostprocessAllAssets 2.754ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.077ms
+			SyncVS.PostprocessSyncProject 1.968ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 1.826ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.275ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.220ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.169ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.071ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.910ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.853ms
+			PostProcessor.OnPostprocessAllAssets 0.848ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.706ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.630ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.589ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.575ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.572ms
+			AssetEvents.OnPostprocessAllAssets 0.507ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.490ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.399ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.396ms
+			Postprocessor.OnPostprocessAllAssets 0.380ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.350ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.305ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.245ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.198ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.193ms
+	PostAssetChangesProfiler: 218.606ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.220ms
+	UnloadStreamsBegin: 11.352ms
+	PersistCurrentRevisions: 7.157ms
+	GenerateScriptTypeHashes: 55.618ms
+	GenerateScriptTypeSerializationHashes: 59.188ms
+	Untracked: 16239.262ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 274.943ms
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Unloading 53 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3795 unused Assets / (14.2 MB). Loaded Objects now: 4847.
+Memory consumption went from 432.9 MB to 418.8 MB.
+Total: 129.571100 ms (FindLiveObjects: 0.630200 ms CreateObjectMapping: 0.541600 ms MarkObjects: 99.153600 ms  DeleteObjects: 28.892000 ms)
+
+Serialization during EditorStartup: 3449.85 ms / 60696.9 KB (read 3222.78 ms / 49772.8 KB, write 227.07 ms / 10924.1 KB)
+	DomainReload: 2919.19 ms / 12015.7 KB (read 2804.72 ms / 11857.9 KB, write 114.47 ms / 157.8 KB)
+
+Asset Pipeline Refresh (id=f50173e2a8a09344ab428c85d98a1c93): Total: 0.405 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=404 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.748 ms / 84.0 KB (read=0.000 ms / 0.0 KB, write=1.748 ms / 84.0 KB)
+		Project Asset Count: scripts=868, non-scripts=2312
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.265ms
+	Collect global state as custom dependencies: 0.643ms
+	ProcessAssetsWithTransientArtifactChanges: 0.355ms
+	CategorizeAssets: 183.245ms
+	ImportOutOfDateAssets: 5.113ms (0.485ms without children)
+		ReloadNativeAssets: 0.050ms
+		UnloadImportedAssets: 0.602ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.374ms
+		ImportSchedulerStart: 1.595ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.707ms
+	PersistCurrentRevisions: 0.291ms
+	Untracked: 155.995ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[GRP0] ANDROID_BUILD_START attempt=attempt1 apk=E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\builds\Android\attempt1\GreyRidgeFrontline_P0_01_Android.apk scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=IL2CPP arm=ARM64 minSdk=29 targetSdk=36 configuration=Release(None)+debug-auto-sign
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfigInternal () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:247)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfig () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:75)
+
+(Filename: Assets/Editor/P0Verification/GreyRidgeP0Build.cs Line: 247)
+
+Importing 'GUID: 5e6cbd92db86f4b18aec3ed561671858 - Path: Assets/Settings/Mobile_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5e6cbd92db86f4b18aec3ed561671858' -> (Import Result ID: '726855d1847f5fcd48cecb99d3e2046f') in 0.026 seconds [static dependencies only]. Details - ImportResultOutputID=5f491373d0559e3e46b2e81e7f4132ef DependenciesID=d773a7f140724378ca28626bf6f6968e StaticDependenciesID=d0f0b7cc350214a4e008e756757b64c9 
+Asset Pipeline Refresh (id=c5acac83cfe198f40b2db9f89d5e0737): Total: 0.140 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+1 URP assets included in build
+- Mobile_RPAsset - Assets/Settings/Mobile_RPAsset.asset
+	 - Mobile_Renderer - Assets/Settings/Mobile_Renderer.asset - UnityEngine.Rendering.Universal.UniversalRendererData
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.Rendering.Universal.URPPreprocessBuild:LogIncludedAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@713cdbd875f7/Editor/BuildProcessors/URPPreprocessBuild.cs:71)
+UnityEditor.Rendering.Universal.URPPreprocessBuild:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.render-pipelines.universal@713cdbd875f7/Editor/BuildProcessors/URPPreprocessBuild.cs:30)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass18_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool,bool&)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayer (UnityEditor.BuildPlayerOptions)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfigInternal () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:250)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfig () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:75)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@713cdbd875f7/Editor/BuildProcessors/URPPreprocessBuild.cs Line: 71)
+
+Importing 'GUID: 5e6cbd92db86f4b18aec3ed561671858 - Path: Assets/Settings/Mobile_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5e6cbd92db86f4b18aec3ed561671858' -> (Import Result ID: '726855d1847f5fcd48cecb99d3e2046f') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=5f491373d0559e3e46b2e81e7f4132ef DependenciesID=d773a7f140724378ca28626bf6f6968e StaticDependenciesID=d0f0b7cc350214a4e008e756757b64c9 
+Asset Pipeline Refresh (id=d4ff47fcae8d0854ba50f8eb06edb8de): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Player settings modified
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'bbc0b3bd0a1eda9093a2b73565cfe3bb') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=bf8908e0066970206ac2241fa68628b0 StaticDependenciesID=9e8a3369faca6d2553852f1cfa1243c7 
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: '5fcd47c7d5e658ad83b4df3a06a83992') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5d7cf85b925bc143a7d68fe61a4c63a6 DependenciesID=0fed65362dcbb9f8c3b961cab98334f1 StaticDependenciesID=24d877c969c6e86a1843d97d6f6fec18 
+Importing 'GUID: 00000000000000000200000000000000 - Path: ProjectSettings/MultiplayerManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000000200000000000000' -> (Import Result ID: 'ca7348027c74d1764efaa4a1aa7fac68') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=6ffa5c384ffdd197e9bacd07d8e8a61a DependenciesID=08055235730fb5950430eb296ba19712 StaticDependenciesID=2a0cd8c90455587b946a0d1f8ad5bbab 
+Importing 'GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 18dc0cd2c080841dea60987a38ce93fa' -> (Import Result ID: 'cba90e5607633cfcee145dc6eb18826c') in 0.022 seconds [static dependencies only]. Details - ImportResultOutputID=ba1ae658fa44856dc2434a4e7c9507c2 DependenciesID=3db3bbd64491f0666024dfb6f55e7ae5 StaticDependenciesID=8a88441293ea8aee6ebf7b261500a47c 
+
+Asset Pipeline Refresh (id=fa702d3a2d8812843a37ec9c26f4fb12): Total: 1.170 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=4 (actual=4, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1056 ms
+		Asset DB Callback time: managed=110 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=30.346 ms / 122.9 KB (read=15.494 ms / 59.8 KB, write=14.852 ms / 63.1 KB)
+		Project Asset Count: scripts=868, non-scripts=2312
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 6
+	InvokeCustomDependenciesCallbacks: 0.095ms
+	ApplyChangesToAssetFolders: 0.187ms
+	Scan: 325.151ms
+	Collect global state as custom dependencies: 0.425ms
+	OnSourceAssetsModified: 2.208ms
+	CategorizeScriptCompilationAssets: 0.079ms
+	ProcessAssetsWithTransientArtifactChanges: 0.111ms
+	CategorizeAssets: 330.276ms
+	ImportOutOfDateAssets: 134.808ms (95.751ms without children)
+		ImportManagerImport: 33.105ms (1.387ms without children)
+			UpdateCategorizedAssets: 0.187ms
+		ReloadNativeAssets: 0.369ms
+		UnloadImportedAssets: 0.454ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.377ms
+		ImportSchedulerStart: 3.736ms
+	PostProcessAllAssets: 109.847ms
+		XRBuildSystem.XRAssetImported 0.341ms
+		SpeedTreeImporter.PostprocessAllAssets 0.054ms
+		MonoPostProcessAllAssets: 108.552ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 106.633ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.383ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.275ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.189ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.133ms
+			AssetChangedListener.OnPostprocessAllAssets 0.088ms
+			SyncVS.PostprocessSyncProject 0.071ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.067ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.064ms
+			PostProcessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 0.853ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.859ms
+	PersistCurrentRevisions: 0.593ms
+	Untracked: 111.035ms
+
+DisplayProgressbar: Checking prerequisites
+Reporting tool paths:
+ JDK: 'E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK'
+ Android SDK: 'E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK'
+ Android NDK: 'E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\NDK'
+ Gradle: 'E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle' (Gradle Version: '9.3.1' Android Plugin Version: '9.1.1')
+Active Input Handling is set to "Both" in Player Settings.
+
+This is not supported on Android and might cause input and performance issues.
+
+To resolve this, select a single active input handling method under Project Settings > Player > Active Input Handling.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+UnityEditor.Android.PostProcessor.Tasks.CheckPrerequisites:ValidateInputHandling () (at /home/bokken/build/output/unity/unity/PlatformDependent/AndroidPlayer/Editor/Managed/PostProcessor/Tasks/CheckPrerequisites.cs:151)
+UnityEditor.Android.PostProcessor.Tasks.CheckPrerequisites:Execute (UnityEditor.Android.PostProcessor.PostProcessorContext) (at /home/bokken/build/output/unity/unity/PlatformDependent/AndroidPlayer/Editor/Managed/PostProcessor/Tasks/CheckPrerequisites.cs:69)
+UnityEditor.Android.PostProcessor.PostProcessRunner:RunAllTasks (UnityEditor.Android.PostProcessor.PostProcessorContext) (at /home/bokken/build/output/unity/unity/PlatformDependent/AndroidPlayer/Editor/Managed/PostProcessor/AndroidPostProcessor.cs:112)
+UnityEditor.Android.PostProcessAndroidPlayer:PrepareForBuild (UnityEditor.BuildOptions,UnityEditor.BuildTarget) (at /home/bokken/build/output/unity/unity/PlatformDependent/AndroidPlayer/Editor/Managed/PostProcessAndroidPlayer.cs:60)
+UnityEditor.Android.AndroidBuildPostprocessor:PrepareForBuild (UnityEditor.BuildPlayerOptions) (at /home/bokken/build/output/unity/unity/PlatformDependent/AndroidPlayer/Editor/Managed/AndroidBuildPostprocessor.cs:1176)
+UnityEditor.PostprocessBuildPlayer:PrepareForBuild (intptr)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayer (UnityEditor.BuildPlayerOptions)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfigInternal () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:250)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfig () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:75)
+
+(Filename: /home/bokken/build/output/unity/unity/PlatformDependent/AndroidPlayer/Editor/Managed/PostProcessor/Tasks/CheckPrerequisites.cs Line: 151)
+
+Android PostProcess task "Checking prerequisites" took 76.826 ms
+DisplayProgressbar: Detect Java Development Kit (JDK)
+Android PostProcess task "Detect Java Development Kit (JDK)" took 10.8565 ms
+DisplayProgressbar: Detecting Android SDK
+Running E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\21.0\bin\sdkmanager.bat --list.
+E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\21.0\bin\sdkmanager.bat --list finished with exit code 0.
+AndroidSDKTools:
+
+	root          : E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK
+	cmdline-tools : E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\21.0
+	platform-tools: E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools
+	build-tools   : E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\build-tools\36.0.0
+
+	adb           : E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe
+
+Android PostProcess task "Detecting Android SDK" took 23002.3841 ms
+DisplayProgressbar: Detect Android NDK
+Android PostProcess task "Detect Android NDK" took 3.1627 ms
+Android PostProcess task "Trying to find a suitable Android device" took 0.5696 ms
+DisplayProgressbar: Check resources
+Android PostProcess task "Check resources" took 0.3027 ms
+DisplayProgressbar: Check Android Player Settings
+Android PostProcess task "Check Android Player Settings" took 2.4007 ms
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 3s360ms
+[2/3        2s] BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json
+*** Tundra build success (3.08 seconds), 1 items updated, 3 evaluated
+Asset Pipeline Refresh (id=e00c0885edf8ac94392e2a78f64a51b9): Total: 0.218 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 13
+Total cache size 267736885
+Total cache size after purge 267736885, took 00:00:01.6073688
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aP.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+Assets\_Project\Scripts\Runtime\P1\P1QualityExperiment.cs(24,24): warning CS0108: 'P1QualityExperiment.tag' hides inherited member 'Component.tag'. Use the new keyword if hiding was intended.
+Assets\_Project\Scripts\Runtime\P1\P1QualityExperiment.cs(114,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Scripts\Runtime\P1\P1QualityExperiment.cs(114,37): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\Runtime\P1\P1LightingV13.cs(49,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\_Project\Scripts\Runtime\P1\P1LightingV13.cs(49,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\_Project\Scripts\Runtime\P1\P1CombatVfx.cs(183,32): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\_Project\Scripts\Runtime\P1\P1BaseArt.cs(742,175): warning CS0219: The variable 'D' is assigned but its value is never used
+Assets\_Project\Scripts\Runtime\P1\P1BaseArt.cs(837,23): warning CS0219: The variable 'C' is assigned but its value is never used
+Assets\_Project\Scripts\Runtime\P1\P1BattleManager.cs(143,22): warning CS0414: The field 'P1BattleManager.logStartDone' is assigned but its value is never used
+Assets\_Project\Scripts\Runtime\P1\P1Unit.cs(159,23): warning CS0414: The field 'P1Unit.repathTimer' is assigned but its value is never used
+Assets\_Project\Scripts\Runtime\P1\P1PerfMonitor.cs(14,86): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\_Project\Scripts\Runtime\P1\P1Unit.cs(45,24): warning UAC1001: Field 'cover' type 'GreyRidge.P1.P1Cover' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.7/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+ExitCode: 0 Duration: 17s
+[253/333    2s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[277/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.dll
+[278/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll
+[279/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[280/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Profiling.Core.dll
+[281/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.dll
+[282/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[283/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll
+[284/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.PathTracing.Runtime.dll
+[285/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.dll
+[286/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[287/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[288/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.UnifiedRayTracing.Runtime.dll
+[289/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.SurfaceCache.Runtime.dll
+[290/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Burst.dll
+[291/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[292/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[293/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.004.dll
+[294/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.dll
+[295/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.ForUI.dll
+[296/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[297/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.dll
+[298/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll
+[299/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.pdb
+[300/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.pdb
+[301/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.pdb
+[302/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.pdb
+[303/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[304/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.dll
+[305/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Burst.pdb
+[306/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[307/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.ForUI.pdb
+[308/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.PathTracing.Runtime.pdb
+[309/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.pdb
+[310/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.SurfaceCache.Runtime.pdb
+[311/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[312/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.pdb
+[313/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[314/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.004.pdb
+[315/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.UnifiedRayTracing.Runtime.pdb
+[316/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Profiling.Core.pdb
+[317/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.pdb
+[318/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[319/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[320/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.pdb
+[321/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[322/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.pdb
+[BUSY       7s] Csc Library/Bee/artifacts/1300b0aP.dag/GreyRidge.P1.Runtime.dll (+2 others)
+[323/333    8s] Csc Library/Bee/artifacts/1300b0aP.dag/GreyRidge.P1.Runtime.dll (+2 others)
+Assets\_Project\Scripts\Runtime\P1\P1QualityExperiment.cs(24,24): warning CS0108: 'P1QualityExperiment.tag' hides inherited member 'Component.tag'. Use the new keyword if hiding was intended.
+
+Assets\_Project\Scripts\Runtime\P1\P1QualityExperiment.cs(114,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Scripts\Runtime\P1\P1QualityExperiment.cs(114,37): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\Runtime\P1\P1LightingV13.cs(49,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\_Project\Scripts\Runtime\P1\P1LightingV13.cs(49,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\_Project\Scripts\Runtime\P1\P1CombatVfx.cs(183,32): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\_Project\Scripts\Runtime\P1\P1BaseArt.cs(742,175): warning CS0219: The variable 'D' is assigned but its value is never used
+
+Assets\_Project\Scripts\Runtime\P1\P1BaseArt.cs(837,23): warning CS0219: The variable 'C' is assigned but its value is never used
+
+Assets\_Project\Scripts\Runtime\P1\P1BattleManager.cs(143,22): warning CS0414: The field 'P1BattleManager.logStartDone' is assigned but its value is never used
+
+Assets\_Project\Scripts\Runtime\P1\P1Unit.cs(159,23): warning CS0414: The field 'P1Unit.repathTimer' is assigned but its value is never used
+
+Assets\_Project\Scripts\Runtime\P1\P1PerfMonitor.cs(14,86): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\_Project\Scripts\Runtime\P1\P1Unit.cs(45,24): warning UAC1001: Field 'cover' type 'GreyRidge.P1.P1Cover' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.7/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+[325/333    1s] ILPostProcess Library/Bee/artifacts/1300b0aP.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aP.dag/Assembly-CSharp.dll, with 149 defines and 216 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[326/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.pdb
+[327/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.dll
+[328/333    3s] ILPostProcess Library/Bee/artifacts/1300b0aP.dag/post-processed/GreyRidge.P1.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aP.dag/GreyRidge.P1.Runtime.dll, with 149 defines and 195 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[329/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/GreyRidge.P1.Runtime.pdb
+[330/333    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/GreyRidge.P1.Runtime.dll
+[332/333    4s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (17.24 seconds), 55 items updated, 333 evaluated
+Total cache size 267736885
+Total cache size after purge 267736885, took 00:00:01.8234447
+Not rebuilding Data files -- no changes
+
+
+Mono dependencies included in the build
+Dependency assembly - System.Net.WebSockets.dll
+Dependency assembly - Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.Data.OracleClient.dll
+Dependency assembly - System.Resources.ReaderWriter.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDsa.dll
+Dependency assembly - System.IO.Pipes.dll
+Dependency assembly - System.Diagnostics.TraceSource.dll
+Dependency assembly - System.Reflection.Emit.Lightweight.dll
+Dependency assembly - System.Xml.XPath.dll
+Dependency assembly - Microsoft.CSharp.dll
+Dependency assembly - System.Web.Extensions.dll
+Dependency assembly - System.Configuration.ConfigurationManager.dll
+Dependency assembly - System.ComponentModel.TypeConverter.dll
+Dependency assembly - System.Xml.XPath.XmlDocument.dll
+Dependency assembly - Unity.InternalAPIEngineBridge.004.dll
+Dependency assembly - Unity.RenderPipelines.Core.ShaderLibrary.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.Xml.Serialization.dll
+Dependency assembly - System.Reflection.dll
+Dependency assembly - System.Web.dll
+Dependency assembly - Unity.RenderPipeline.Universal.ShaderLibrary.dll
+Dependency assembly - System.Xml.XPath.XDocument.dll
+Dependency assembly - System.Collections.Immutable.dll
+Dependency assembly - System.Linq.Parallel.dll
+Dependency assembly - System.ValueTuple.dll
+Dependency assembly - System.Windows.Forms.dll
+Dependency assembly - System.Drawing.Primitives.dll
+Dependency assembly - Unity.RenderPipelines.GPUDriven.Runtime.dll
+Dependency assembly - System.Linq.Queryable.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - System.Security.Cryptography.Primitives.dll
+Dependency assembly - System.Net.Primitives.dll
+Dependency assembly - I18N.MidEast.dll
+Dependency assembly - System.IO.Hashing.dll
+Dependency assembly - System.Net.WebSockets.Client.dll
+Dependency assembly - System.IO.Pipelines.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - System.Net.Cache.dll
+Dependency assembly - System.Web.DynamicData.dll
+Dependency assembly - System.Reflection.Emit.dll
+Dependency assembly - System.Dynamic.Runtime.dll
+Dependency assembly - System.Security.Cryptography.Algorithms.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.Soap.dll
+Dependency assembly - System.Net.AuthenticationManager.dll
+Dependency assembly - Assembly-CSharp.dll
+Dependency assembly - System.DirectoryServices.Protocols.dll
+Dependency assembly - System.Windows.Forms.DataVisualization.dll
+Dependency assembly - System.DirectoryServices.dll
+Dependency assembly - System.Data.Entity.dll
+Dependency assembly - System.Collections.Concurrent.dll
+Dependency assembly - System.Data.Common.dll
+Dependency assembly - System.Text.Encoding.CodePages.dll
+Dependency assembly - System.Runtime.CompilerServices.VisualC.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - System.Runtime.Loader.dll
+Dependency assembly - System.ServiceModel.Duplex.dll
+Dependency assembly - System.Threading.dll
+Dependency assembly - System.Security.Cryptography.Cng.dll
+Dependency assembly - System.Threading.Overlapped.dll
+Dependency assembly - System.Net.Sockets.dll
+Dependency assembly - System.Numerics.Vectors.dll
+Dependency assembly - System.Console.dll
+Dependency assembly - System.Runtime.dll
+Dependency assembly - System.Reflection.Context.dll
+Dependency assembly - Accessibility.dll
+Dependency assembly - System.Net.Ping.dll
+Dependency assembly - System.IO.dll
+Dependency assembly - System.AppContext.dll
+Dependency assembly - System.Xml.XmlSerializer.dll
+Dependency assembly - System.Reflection.Emit.ILGeneration.dll
+Dependency assembly - System.Threading.AccessControl.dll
+Dependency assembly - System.Security.AccessControl.dll
+Dependency assembly - System.Net.Security.dll
+Dependency assembly - System.Configuration.Install.dll
+Dependency assembly - System.Reflection.DispatchProxy.dll
+Dependency assembly - I18N.Rare.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.Linq.Expressions.dll
+Dependency assembly - I18N.CJK.dll
+Dependency assembly - System.Security.Principal.Windows.dll
+Dependency assembly - System.Security.Cryptography.Encryption.Aes.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - System.Security.Cryptography.OpenSsl.dll
+Dependency assembly - Unity.UnifiedRayTracing.Runtime.dll
+Dependency assembly - System.Threading.Tasks.Parallel.dll
+Dependency assembly - I18N.West.dll
+Dependency assembly - System.Runtime.CompilerServices.Unsafe.dll
+Dependency assembly - System.ServiceModel.dll
+Dependency assembly - System.Threading.Thread.dll
+Dependency assembly - Unity.RenderPipelines.Universal.Runtime.dll
+Dependency assembly - Unity.RenderPipelines.Core.Runtime.Shared.dll
+Dependency assembly - System.ComponentModel.DataAnnotations.dll
+Dependency assembly - System.Threading.ThreadPool.dll
+Dependency assembly - System.Security.dll
+Dependency assembly - System.Runtime.Handles.dll
+Dependency assembly - Unity.RenderPipelines.Universal.Shaders.dll
+Dependency assembly - System.Reflection.Metadata.dll
+Dependency assembly - System.Resources.Writer.dll
+Dependency assembly - System.Threading.Tasks.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - System.Web.Services.dll
+Dependency assembly - Microsoft.Win32.Registry.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - System.IO.Compression.ZipFile.dll
+Dependency assembly - System.Security.Cryptography.RandomNumberGenerator.dll
+Dependency assembly - System.Diagnostics.Debug.dll
+Dependency assembly - System.IdentityModel.Selectors.dll
+Dependency assembly - System.IO.MemoryMappedFiles.dll
+Dependency assembly - System.ComponentModel.Annotations.dll
+Dependency assembly - System.Net.Requests.dll
+Dependency assembly - Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+Dependency assembly - System.Messaging.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Data.Linq.dll
+Dependency assembly - System.Text.RegularExpressions.dll
+Dependency assembly - Microsoft.Extensions.Logging.Abstractions.dll
+Dependency assembly - System.Text.Encodings.Web.dll
+Dependency assembly - System.Net.dll
+Dependency assembly - System.Runtime.InteropServices.WindowsRuntime.dll
+Dependency assembly - Unity.Profiling.Core.dll
+Dependency assembly - System.Text.Encoding.dll
+Dependency assembly - System.Runtime.DurableInstancing.dll
+Dependency assembly - System.Text.Json.dll
+Dependency assembly - System.Web.RegularExpressions.dll
+Dependency assembly - System.Security.Cryptography.Hashing.dll
+Dependency assembly - System.Xml.XmlDocument.dll
+Dependency assembly - System.Diagnostics.Tools.dll
+Dependency assembly - System.Resources.ResourceManager.dll
+Dependency assembly - System.Threading.Tasks.Extensions.dll
+Dependency assembly - System.Reflection.Extensions.dll
+Dependency assembly - System.Runtime.Remoting.dll
+Dependency assembly - System.Security.Cryptography.ProtectedData.dll
+Dependency assembly - System.Security.Cryptography.RSA.dll
+Dependency assembly - System.Text.Encoding.Extensions.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - System.ServiceProcess.dll
+Dependency assembly - System.Diagnostics.Tracing.dll
+Dependency assembly - System.IO.FileSystem.dll
+Dependency assembly - Unity.SurfaceCache.Runtime.dll
+Dependency assembly - Unity.PathTracing.Runtime.dll
+Dependency assembly - Mono.Data.Sqlite.dll
+Dependency assembly - I18N.Other.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - System.ComponentModel.Primitives.dll
+Dependency assembly - System.IO.UnmanagedMemoryStream.dll
+Dependency assembly - System.ServiceModel.Activation.dll
+Dependency assembly - System.Threading.Timer.dll
+Dependency assembly - System.Net.WebHeaderCollection.dll
+Dependency assembly - System.Globalization.dll
+Dependency assembly - System.Runtime.Serialization.Xml.dll
+Dependency assembly - System.IO.IsolatedStorage.dll
+Dependency assembly - System.Diagnostics.FileVersionInfo.dll
+Dependency assembly - System.ServiceModel.Security.dll
+Dependency assembly - System.Reflection.TypeExtensions.dll
+Dependency assembly - UnityEngine.UI.dll
+Dependency assembly - System.Security.Cryptography.Encryption.dll
+Dependency assembly - System.IdentityModel.dll
+Dependency assembly - System.Resources.Reader.dll
+Dependency assembly - Unity.Collections.dll
+Dependency assembly - Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.dll
+Dependency assembly - System.ServiceModel.NetTcp.dll
+Dependency assembly - System.Web.ApplicationServices.dll
+Dependency assembly - System.Data.Services.dll
+Dependency assembly - GreyRidge.P1.Runtime.dll
+Dependency assembly - System.Net.Mail.dll
+Dependency assembly - System.Collections.dll
+Dependency assembly - System.Globalization.Extensions.dll
+Dependency assembly - Unity.RenderPipelines.Universal.Config.Runtime.dll
+Dependency assembly - System.Security.Cryptography.DeriveBytes.dll
+Dependency assembly - System.Diagnostics.StackTrace.dll
+Dependency assembly - System.Diagnostics.Process.dll
+Dependency assembly - System.Runtime.Numerics.dll
+Dependency assembly - System.Diagnostics.TextWriterTraceListener.dll
+Dependency assembly - System.Runtime.Serialization.Json.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - System.Security.Cryptography.Hashing.Algorithms.dll
+Dependency assembly - System.Linq.dll
+Dependency assembly - Unity.TextMeshPro.dll
+Dependency assembly - System.Diagnostics.Contracts.dll
+Dependency assembly - System.Xml.ReaderWriter.dll
+Dependency assembly - System.Security.Claims.dll
+Dependency assembly - System.Json.dll
+Dependency assembly - System.ComponentModel.EventBasedAsync.dll
+Dependency assembly - Unity.InputSystem.ForUI.dll
+Dependency assembly - System.Management.dll
+Dependency assembly - System.Runtime.Extensions.dll
+Dependency assembly - System.Design.dll
+Dependency assembly - System.Globalization.Calendars.dll
+Dependency assembly - System.ObjectModel.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Dependency assembly - System.Drawing.Design.dll
+Dependency assembly - System.Xml.Xsl.Primitives.dll
+Dependency assembly - System.Collections.Specialized.dll
+Dependency assembly - System.Security.Cryptography.Pkcs.dll
+Dependency assembly - Microsoft.Win32.Primitives.dll
+Dependency assembly - Unity.Burst.dll
+Dependency assembly - System.Runtime.InteropServices.RuntimeInformation.dll
+Dependency assembly - System.IO.FileSystem.Watcher.dll
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - System.Collections.NonGeneric.dll
+Dependency assembly - Unity.RenderPipelines.Universal.2D.Runtime.dll
+Dependency assembly - System.Net.HttpListener.dll
+Dependency assembly - System.ServiceProcess.ServiceController.dll
+Dependency assembly - System.Xaml.dll
+Dependency assembly - System.IO.FileSystem.Primitives.dll
+Dependency assembly - System.Net.NameResolution.dll
+Dependency assembly - System.IO.FileSystem.DriveInfo.dll
+Dependency assembly - System.ServiceModel.Http.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.dll
+Dependency assembly - System.Buffers.dll
+Dependency assembly - System.Runtime.Caching.dll
+Dependency assembly - System.Net.NetworkInformation.dll
+Dependency assembly - Unity.Collections.LowLevel.ILSupport.dll
+Dependency assembly - System.Security.SecureString.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.Web.Extensions.Design.dll
+Dependency assembly - System.ComponentModel.dll
+Dependency assembly - System.Runtime.Serialization.Primitives.dll
+Dependency assembly - Microsoft.Win32.Registry.AccessControl.dll
+Dependency assembly - System.ServiceModel.Discovery.dll
+Dependency assembly - System.ServiceModel.Web.dll
+Dependency assembly - Mono.Data.Tds.dll
+Dependency assembly - System.IO.FileSystem.AccessControl.dll
+Dependency assembly - Microsoft.Bcl.AsyncInterfaces.dll
+Dependency assembly - Unity.RenderPipelines.Core.Runtime.dll
+Dependency assembly - System.Security.Cryptography.Csp.dll
+Dependency assembly - System.Windows.dll
+Dependency assembly - System.Data.Services.Client.dll
+Dependency assembly - System.ServiceModel.Routing.dll
+Dependency assembly - System.Net.Http.WebRequest.dll
+Dependency assembly - System.Diagnostics.TraceEvent.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDiffieHellman.dll
+Dependency assembly - System.ServiceModel.Primitives.dll
+Dependency assembly - System.Reflection.Primitives.dll
+Dependency assembly - System.Net.Utilities.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - System.Net.ServicePoint.dll
+Dependency assembly - System.Data.dll
+Dependency assembly - System.Runtime.InteropServices.dll
+Dependency assembly - System.Security.Cryptography.Encoding.dll
+Dependency assembly - System.Security.Principal.dll
+Dependency assembly - System.Diagnostics.DiagnosticSource.dll
+Dependency assembly - System.Memory.dll
+Dependency assembly - Unity.InputSystem.dll
+Dependency assembly - System.Security.Cryptography.X509Certificates.dll
+Dependency assembly - I18N.dll
+Dependency assembly - System.Xml.XDocument.dll
+Dependency assembly - System.Data.SqlClient.dll
+
+DisplayProgressbar: Initializing
+Android PostProcess task "Initializing" took 7.5904 ms
+DisplayProgressbar: Check gradle project collisions
+Android PostProcess task "Check gradle project collisions" took 0.6143 ms
+DisplayProgressbar: Preparing banner
+Android PostProcess task "Preparing banner" took 0.3848 ms
+    Call "UnityEditor.Android.AndroidHardwareProfilesManager.Setup" from assembly 'UnityEditor.Android.Extensions'
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playereb464dc1.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+DisplayProgressbar: Incremental Player Build
+E:/Unity/Editors/6000.7.0f1/Editor/Data\Tools\Burst\Client\bcl\bcl.dll exited after 12579 ms.
+stdout:
+Starting 1 library requests
+Completed library E:\Game_AI_Agent\GreyRidgeGame\Library\BurstCache\Android-Arm\352e77924e1b716e3690704ccfd43153.so with result FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch
+Total end-to-end time      :     10158ms
+Peak physical memory usage :   195.125MB
+Peak virtual memory usage  : 2,101.531GB
+Peak paged memory usage    :   203.055MB
+Done
+stderr:
+
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\DotNetSdk\dotnet.exe "E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\AndroidPlayerBuildProgram.exe" "E:/Unity/Editors/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/Bee;E:/Unity/Editors/6000.7.0f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Playereb464dc1.dag.json" "Library/Bee/Playereb464dc1-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+ExitCode: 4 Duration: 2m:33s
+ExitCode: 0 Duration: 3s660ms
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playereb464dc1.dag" --dagfilejson="Library\Bee\Playereb464dc1.dag.json" --profile="Library/Bee/backend2.traceevents" Player
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+[OnDemand] Worker 0: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 0 at /Logs.
+ExitCode: 0 Duration: 1s471ms
+Total cache size 267736885
+Total cache size after purge 267736885, took 00:00:01.2470379
+DisplayProgressbar: Calling IPostGenerateGradleAndroidProject callbacks
+Calling IPostGenerateGradleAndroidProject callbacks on 'E:\Game_AI_Agent\GreyRidgeGame\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary':
+Android PostProcess task "Calling IPostGenerateGradleAndroidProject callbacks" took 4.9219 ms
+DisplayProgressbar: Validate Gradle Project
+Android PostProcess task "Validate Gradle Project" took 19.3778 ms
+Android PostProcess task "Unity Services Symbol Upload" took 1.5277 ms
+DisplayProgressbar: Building Gradle project
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe -classpath "E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle\lib\gradle-launcher-9.3.1.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "assembleRelease" 
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame/Library/Bee/Android/Prj/IL2CPP/Gradle\launcher
+Build log was saved at 'E:\Game_AI_Agent\GreyRidgeGame\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\outputs\logs\unity-assembleRelease-build.log'
+Android PostProcess task "Building Gradle project" took 168953.9196 ms
+DisplayProgressbar: Building Gradle Symbols
+Android PostProcess task "Building Gradle Symbols" took 0.3092 ms
+DisplayProgressbar: Processing Mapping File
+Android PostProcess task "Processing Mapping File" took 0.4456 ms
+DisplayProgressbar: Moving output package(s)
+Copy 'E:/Game_AI_Agent/GreyRidgeGame/Library/Bee/Android/Prj/IL2CPP/Gradle\launcher\build\outputs\apk\release\launcher-release.apk' -> 
+ 'E:/Game_AI_Agent/GreyRidge/P0_01_EVIDENCE/builds/Android/attempt1/GreyRidgeFrontline_P0_01_Android.apk'
+Android PostProcess task "Moving output package(s)" took 245.2338 ms
+Android PostProcess task "Checking Symbols size" took 2.9029 ms
+
+-------------------------------------------------------------------------------
+Build Report
+Information on used Assets is not available, since player data was not rebuilt.
+Do a clean build to view the Asset build report information.
+-------------------------------------------------------------------------------
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (0.8 MB). Loaded Objects now: 4875.
+Memory consumption went from 440.5 MB to 439.8 MB.
+Total: 74.636700 ms (FindLiveObjects: 0.939600 ms CreateObjectMapping: 0.535000 ms MarkObjects: 71.647900 ms  DeleteObjects: 1.084400 ms)
+
+DisplayProgressNotification: Build Successful
+Build Finished, Result: Success.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.839 ms
+	Integration:            38.383 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.609 ms
+	Total Operation Time:   40.835 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 4874.
+Memory consumption went from 438.5 MB to 438.5 MB.
+Total: 32.650400 ms (FindLiveObjects: 0.470500 ms CreateObjectMapping: 0.242000 ms MarkObjects: 31.654300 ms  DeleteObjects: 0.021600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T04:25:13Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1798342492735,"processId":20248,"steps":[{"description":"Call PrepareForBuild callbacks","duration":7},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":1722},{"description":"Save scenes before build","duration":1},{"description":"Prepare For Build","duration":23393},{"description":"ProducePlayerScriptAssemblies","duration":23871},{"description":"Verify Build setup","duration":1607},{"description":"Prepare assets for target platform","duration":8},{"description":"Prepare splash screen","duration":4},{"description":"Run script only build","duration":1307},{"description":"Build scripts DLLs","duration":105},{"description":"Postprocess built player","duration":335121},{"description":"Call Post-Process callbacks","duration":522}],"duration":387668}
+Serialization during BuildPlayer: 542.71 ms / 2589.6 KB (read 40.25 ms / 2063.4 KB, write 502.46 ms / 526.1 KB)
+[GRP0] ANDROID_BUILD_REPORT result=Succeeded errors=0 warnings=13 time=00:06:30.3150380 bytes=933680995
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfigInternal () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:252)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfig () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:75)
+
+(Filename: Assets/Editor/P0Verification/GreyRidgeP0Build.cs Line: 252)
+
+[GRP0] ANDROID_BUILD_OK apk=E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\builds\Android\attempt1\GreyRidgeFrontline_P0_01_Android.apk bytes=121889456 sha256=93ce93e2648627185970fe7253277266665e256f19f3ff38106bbb250e57d3b5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfigInternal () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:287)
+GreyRidge.Editor.GreyRidgeP0Build:BuildAndroidReleaseConfig () (at Assets/Editor/P0Verification/GreyRidgeP0Build.cs:75)
+
+(Filename: Assets/Editor/P0Verification/GreyRidgeP0Build.cs Line: 287)
+
+Batchmode quit successfully invoked - shutting down!
+Curl error 23: Failure writing output to destination, passed 13 returned 0
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe -classpath "E:\Unity\Editors\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\Tools\gradle\lib\gradle-launcher-9.3.1.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "--stop" 
+WorkingDir: 
+Build log was saved at 'E:\Game_AI_Agent\GreyRidgeGame\build\outputs\logs\unity---stop-build.log'
+Killing ADB server in 2.9312703 seconds.
+Starting new worker id: 1 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW1.log
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-kenan-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-kenan channel disconnected successfully.
+Closing Unity without connected service process id. Process id for service is expected.
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

@@ -1,0 +1,50 @@
+[
+  {
+    "rel": "Assets\\Settings\\PC_RPAsset.asset",
+    "sha256": "4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA",
+    "bytes": 4909,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__PC_RPAsset.asset"
+  },
+  {
+    "rel": "Assets\\Settings\\Mobile_RPAsset.asset",
+    "sha256": "78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6",
+    "bytes": 4889,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__Mobile_RPAsset.asset"
+  },
+  {
+    "rel": "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset",
+    "sha256": "72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5",
+    "bytes": 35035,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset"
+  },
+  {
+    "rel": "ProjectSettings\\ProjectSettings.asset",
+    "sha256": "6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541",
+    "bytes": 27854,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\ProjectSettings__ProjectSettings.asset"
+  },
+  {
+    "rel": "ProjectSettings\\EditorBuildSettings.asset",
+    "sha256": "47F29A1ADAB4671A84572EC231F4CA842DC486647187AF466DA779CBE648C5C6",
+    "bytes": 494,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\ProjectSettings__EditorBuildSettings.asset"
+  },
+  {
+    "rel": "BuildConfig\\version-counter.json",
+    "sha256": "397FC0986C024DFE713AFF91F1B982AF660BA0744DB3C4F0101E0DADFB4C8709",
+    "bytes": 31,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\BuildConfig__version-counter.json"
+  },
+  {
+    "rel": "Assets\\_Project\\Scenes\\00_MainMenu.unity",
+    "sha256": "61000FD4E26206D3B5769A8596C4540FE00AB1A2FA6BB0866C82DCF6CFF34270",
+    "bytes": 4821,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets___Project__Scenes__00_MainMenu.unity"
+  },
+  {
+    "rel": "Assets\\_Project\\Scenes\\01_GreyboxBattle.unity",
+    "sha256": "368C53C5CCC9129BCB9BF8B96286503283F7EDDA480B9CAC01D05D1D4B74EEB7",
+    "bytes": 4834,
+    "backup": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets___Project__Scenes__01_GreyboxBattle.unity"
+  }
+]

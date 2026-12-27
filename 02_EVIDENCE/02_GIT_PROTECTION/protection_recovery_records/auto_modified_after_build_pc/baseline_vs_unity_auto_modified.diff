@@ -1,0 +1,160 @@
+===== Assets\Settings\PC_RPAsset.asset =====
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__PC_RPAsset.asset" "b/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\auto_modified_after_build_pc\\Assets__Settings__PC_RPAsset.asset"
+index c17151a..b620ee2 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__PC_RPAsset.asset"
++++ "b/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\auto_modified_after_build_pc\\Assets__Settings__PC_RPAsset.asset"
+@@ -108,38 +108,38 @@ MonoBehaviour:
+       m_Keys: []
+       m_Values: 
+   m_PrefilteringModeMainLightShadows: 3
+-  m_PrefilteringModeAdditionalLight: 4
+-  m_PrefilteringModeAdditionalLightShadows: 0
++  m_PrefilteringModeAdditionalLight: 0
++  m_PrefilteringModeAdditionalLightShadows: 2
+   m_PrefilterXRKeywords: 1
+-  m_PrefilteringModeForwardPlus: 1
++  m_PrefilteringModeForwardPlus: 2
+   m_PrefilteringModeDeferredRendering: 0
+   m_PrefilteringModeScreenSpaceOcclusion: 1
+-  m_PrefilteringModeScreenSpaceReflection: 1
++  m_PrefilteringModeScreenSpaceReflection: 0
+   m_PrefilterWriteSmoothness: 1
+   m_PrefilterDebugKeywords: 1
+-  m_PrefilterWriteRenderingLayers: 0
++  m_PrefilterWriteRenderingLayers: 1
+   m_PrefilterHDROutput: 1
+-  m_PrefilterAlphaOutput: 0
++  m_PrefilterAlphaOutput: 1
+   m_PrefilterSSAOKeywords: 0
+   m_PrefilterDBufferMRT1: 1
+   m_PrefilterDBufferMRT2: 1
+-  m_PrefilterDBufferMRT3: 0
+-  m_PrefilterSoftShadowsQualityLow: 0
+-  m_PrefilterSoftShadowsQualityMedium: 0
+-  m_PrefilterSoftShadowsQualityHigh: 0
++  m_PrefilterDBufferMRT3: 1
++  m_PrefilterSoftShadowsQualityLow: 1
++  m_PrefilterSoftShadowsQualityMedium: 1
++  m_PrefilterSoftShadowsQualityHigh: 1
+   m_PrefilterSoftShadows: 0
+   m_PrefilterScreenCoord: 1
+-  m_PrefilterScreenSpaceIrradiance: 0
++  m_PrefilterScreenSpaceIrradiance: 1
+   m_PrefilterNativeRenderPass: 1
+   m_PrefilterUseLegacyLightmaps: 0
+-  m_PrefilterBicubicLightmapSampling: 0
++  m_PrefilterBicubicLightmapSampling: 1
+   m_PrefilterReflectionProbeRotation: 0
+   m_PrefilterReflectionProbeBlending: 0
+   m_PrefilterReflectionProbeBoxProjection: 0
+   m_PrefilterReflectionProbeAtlas: 0
+-  m_PrefilterPointSamplingUpsampling: 0
+-  m_PrefilterExposure: 0
+-  m_PrefilterVolumetricFog: 0
++  m_PrefilterPointSamplingUpsampling: 1
++  m_PrefilterExposure: 1
++  m_PrefilterVolumetricFog: 1
+   m_PrefilterLightFalloffQuadratic: 1
+   m_Light2DPrefilteringMode: 0
+   m_Light2DKeptVariantCombos: []
+===== Assets\Settings\UniversalRenderPipelineGlobalSettings.asset =====
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset" "b/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\auto_modified_after_build_pc\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset"
+index 43f9db3..ee177d7 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset"
++++ "b/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\auto_modified_after_build_pc\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset"
+@@ -90,6 +90,8 @@ MonoBehaviour:
+       - rid: 6852985685364965394
+       - rid: 8712630790384254976
+       - rid: 4284062438471237637
++      - rid: 5747374308340793346
++      - rid: 5747374308340793347
+       - rid: 5747374308340793348
+       - rid: 6588237625532874753
+       - rid: 6588237625532874759
+===== ProjectSettings\ProjectSettings.asset =====
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\ProjectSettings__ProjectSettings.asset" "b/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\auto_modified_after_build_pc\\ProjectSettings__ProjectSettings.asset"
+index 26221b2..0665e30 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\ProjectSettings__ProjectSettings.asset"
++++ "b/E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\auto_modified_after_build_pc\\ProjectSettings__ProjectSettings.asset"
+@@ -42,8 +42,8 @@ PlayerSettings:
+     height: 1
+   m_SplashScreenLogos: []
+   m_VirtualRealitySplashScreen: {fileID: 0}
+-  defaultScreenWidth: 1024
+-  defaultScreenHeight: 768
++  defaultScreenWidth: 1280
++  defaultScreenHeight: 720
+   defaultScreenWidthWeb: 960
+   defaultScreenHeightWeb: 600
+   webProgressiveAssetLoading: 0
+@@ -97,7 +97,7 @@ PlayerSettings:
+   androidApplicationEntry: 1
+   defaultIsNativeResolution: 1
+   macRetinaSupport: 1
+-  runInBackground: 0
++  runInBackground: 1
+   callOnDisableOnAssetBundleUnload: 1
+   muteOtherAudioSources: 0
+   Prepare IOS For Recording: 0
+@@ -111,7 +111,7 @@ PlayerSettings:
+   bakeCollisionMeshes: 0
+   forceSingleInstance: 0
+   useFlipModelSwapchain: 1
+-  resizableWindow: 0
++  resizableWindow: 1
+   useMacAppStoreValidation: 0
+   macAppStoreCategory: public.app-category.games
+   gpuSkinning: 1
+@@ -123,7 +123,7 @@ PlayerSettings:
+   xboxEnableFitness: 0
+   visibleInBackground: 1
+   allowFullscreenSwitch: 1
+-  fullscreenMode: 1
++  fullscreenMode: 3
+   xboxSpeechDB: 0
+   xboxEnableHeadOrientation: 0
+   xboxEnableGuest: 0
+@@ -159,7 +159,7 @@ PlayerSettings:
+   loadStoreDebugModeEnabled: 0
+   visionOSBundleVersion: 1.0
+   tvOSBundleVersion: 1.0
+-  bundleVersion: 0.39
++  bundleVersion: 0.40-p0-01-pc-verify
+   preloadedAssets:
+   - {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+   metroInputSource: 0
+@@ -182,7 +182,7 @@ PlayerSettings:
+   androidMinAspectRatio: 1
+   applicationIdentifier:
+     Android: com.greyridge.frontline
+-    Standalone: com.Unity-Technologies.URP-Blank
++    Standalone: com.greyridge.frontline
+     iPhone: com.Unity-Technologies.URP-Blank
+   buildNumber:
+     Standalone: 0
+@@ -584,6 +584,10 @@ PlayerSettings:
+     m_APIs: 0b00000015000000i
+     m_UGKFlags: 0000000000000000i
+     m_Automatic: 0
++  - m_BuildTarget: WindowsStandaloneSupport
++    m_APIs: 02000000i
++    m_UGKFlags: 00000000i
++    m_Automatic: 0
+   m_DefaultShaderChunkSizeInMB: 16
+   m_DefaultShaderChunkCount: 0
+   openGLRequireES31: 0
+@@ -879,11 +883,13 @@ PlayerSettings:
+   webGLCloseOnQuit: 0
+   webWasm2023: 1
+   webEnableSubmoduleStrippingCompatibility: 0
+-  scriptingDefineSymbols: {}
++  scriptingDefineSymbols:
++    Standalone: GR_CLOSEOUT_VERIFY;GR_CLOSEOUT_15B_VERIFY
+   additionalCompilerArguments: {}
+   platformArchitecture: {}
+   scriptingBackend:
+     Android: 1
++    Standalone: 0
+   il2cppCompilerConfiguration: {}
+   il2cppCodeGeneration: {}
+   il2cppLTOMode: {}

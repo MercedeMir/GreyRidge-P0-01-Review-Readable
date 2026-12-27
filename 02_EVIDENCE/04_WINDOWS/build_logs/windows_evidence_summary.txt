@@ -1,0 +1,36 @@
+# Windows 构建与播放器证据摘要（GR-P0-01-REVIEW-HANDOFF）
+
+## 1. Windows Development 构建（attempt1）
+
+| 项目 | 值 |
+|---|---|
+| 目标 / 配置 | StandaloneWindows64；Development；Mono2x；Direct3D11；Standalone 内存 define `GR_CLOSEOUT_VERIFY;GR_CLOSEOUT_15B_VERIFY` |
+| 构建结果 | `Succeeded`；totalErrors=0；totalWarnings=0；C# build totalTime `00:01:55.7572899` |
+| 任务执行 | 2026-12-27 11:16:58 → 11:22:26（duration 328.54 s）；exitCode=0；timedOut=false；killedProcessTree=false；postUnityFamilyProcessCount=0 |
+| 构建日志（副本） | `04_WINDOWS/build_logs/BuildPc_unity.log`（原始路径 `P0_01_EVIDENCE\jobs\BuildPc\attempt1\unity.log`；516,528 B；SHA-256 `593BF452BDB5FE0BAFCFC7DB1DD5B7D757FDBF2CB5DA5DFD3A82E3CBADC56129`）；含 `[GRP0] PC_BUILD_REPORT result=Succeeded` 与 `Exiting batchmode successfully now!` |
+| 构建记录（副本） | `04_WINDOWS/build_logs/pc-build-record.json`；`result=Succeeded`；bundleVersion `0.40-p0-01-pc-verify`；applicationIdentifier `com.greyridge.frontline`；versionCode 0；gitHead `c5ff493b99dd882b4b13234d3d3be43db062576b`；totalSize 428,962,515 B |
+| EXE（副本） | `04_WINDOWS/build_artifact/GreyRidgeFrontline_P0_01_Win64.exe`；575,488 B；SHA-256 `729E4487C655A72B64E6C69E5BBACC3B61FC2B672497017D4F0B624D585EB3AB` |
+| EXE 原始路径 | `E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\builds\PC\attempt1\GreyRidgeFrontline_P0_01_Win64.exe` |
+
+### 未纳入 ZIP 的 PC 运行时大文件说明
+
+- 完整 PC 构建输出目录原始路径：`E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\builds\PC\attempt1\`（316 个文件，总计 428,963,524 B，其中包含 `pc-build-record.json`；构建记录 totalSize 428,962,515 B）。
+- 本交接包已复制构建日志、构建记录和 EXE 本体（575,488 B）；未把约 428 MB 的 `GreyRidgeFrontline_P0_01_Win64_Data\`、`MonoBleedingEdge\`、`D3D12\`、BackUp 等运行时目录放入 ZIP。完整原始目录仍可在上述本机路径只读访问；其逐文件大小与 SHA-256 记录在 `01_INVENTORY/p0_evidence_inventory.csv`（379 项清单已逐项核验通过）。未静默省略。
+
+## 2. 实际播放器运行验证（attempt1）
+
+| 项目 | 值 |
+|---|---|
+| 启动命令 | `04_WINDOWS/player_logs/command.txt`：`GreyRidgeFrontline_P0_01_Win64.exe -grv15bVerifyOut ...\jobs\PCPlayer\attempt1 -logFile ...\player_runtime.log` |
+| 执行记录 | 2026-12-27 11:23:47 → 11:24:06；duration 19.46 s；exitCode=0；timedOut=false；残留进程未记录/无；`pcVerifyOk=true` |
+| 校验 JSON（副本） | `04_WINDOWS/pc_verify.json`（6,231 B，SHA-256 `C020661A2996C539F349B25D452694A14224E6F2F0C7C4D0A4D209D831FEC81C`） |
+| 环境字段 | unityVersion `6000.7.0f1`；platform `WindowsPlayer`；graphicsDevice `NVIDIA Quadro K4100M`；graphicsApi `Direct3D11`；qualityLevel `PC`；renderPipeline `PC_RPAsset`；startScene `00_MainMenu`；buildSceneCount 2；battleScene `01_GreyboxBattle` loaded=true |
+| 资源检测原始字段 | `expectedSlots=8`；blue: slots 8 / pbrHits 8 / textured3ch 8 / fallbacks 0；red: slots 8 / pbrHits 8 / textured3ch 8 / fallbacks 0；`SUMMARY slots blue/red=8/8 pbr=8/8 tex3ch=8/8 fallback=0/0`；`DONE ok=True` |
+| 图像标志 | images：mainmenu=true；battleSceneLoaded=true；blueHero=true；redHero=true；bothHero=true；bothRts=true |
+| 播放器日志（副本） | `04_WINDOWS/player_logs/player_runtime.log`（原始路径 `P0_01_EVIDENCE\jobs\PCPlayer\attempt1\player_runtime.log`；420,857 B；SHA-256 `976B82170F1EC5EF361FDD2B43124EE282F658D0A5075D9FAADB91F64C66B261`）、`pc_verify.log`（3,356 B，`67B390589B578E244AE743CEBFEFD18056C5CF5B97761BCBBCE12C744D9D9205`）、`png_verify.txt` |
+| 截图目录 | `04_WINDOWS/screenshots/`：6 张原样复制的 1280×720 PNG（`pc_player_mainmenu.png`、`pc_player_battle.png`、`pc_player_blue_hero.png`、`pc_player_red_hero.png`、`pc_player_blue_red_hero.png`、`pc_player_blue_red_rts.png`），哈希见 `07_HASHES/handoff_sha256.txt` |
+
+## 3. 结论边界
+
+- 自动启动与退出成功、`pc_verify ok=true`、6 张截图有效，仅证明本轮构建可启动、场景可加载、检测逻辑与截图输出有效；**不等于完整人工游戏体验验收**，不构成商业品质或美术验收结论。
+- 未重新运行播放器或构建；以上均为 P0 证据的只读复制与核对结果。

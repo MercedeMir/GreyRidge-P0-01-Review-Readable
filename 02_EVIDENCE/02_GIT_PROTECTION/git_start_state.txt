@@ -1,0 +1,39 @@
+GR-P0-01 Git start state (P0 snapshot)
+Source JSON: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\protection_before.json (SHA-256 23B1380083F8E2D60BA4D43B1F0FC0951997796B491C483CE8F8F2ECFD18CE9A)
+Snapshot timestamp: 12/27/2026 11:00:57
+Formal dir: E:\Game_AI_Agent\GreyRidgeGame
+Formal branch: wp/integrate-v035 (expected wp/integrate-v035, ok=True)
+Formal HEAD: c5ff493b99dd882b4b13234d3d3be43db062576b (expected c5ff493b99dd882b4b13234d3d3be43db062576b, ok=True)
+Formal Unity version: 6000.7.0f1 (ea2b73bb28cf) (expected 6000.7.0f1 (ea2b73bb28cf), ok=True)
+Formal status count: 25 (baselineStatusCount=25, statusDiffCount=0, added=0, removed=0)
+Formal rpAssetsOk=True; Unity processes=0
+Governance branch: main
+Governance HEAD: 3545409ba6cdbe14f61dd7b82451e3116c9cf401
+Governance status count: 4
+
+--- Formal status (raw, 25 entries) ---
+ M Assets/Settings/Mobile_RPAsset.asset
+ M Assets/Settings/PC_RPAsset.asset
+?? Docs/Evidence/VISUAL14E/
+?? Tools/Blender/V14_ArmorFactory/AR_ArmorFactory_master.bak18_r14.blend
+?? Tools/Blender/V14_ArmorFactory/NOTES_VISUAL14E_R14.md
+?? Tools/Blender/V14_ArmorFactory/exports/occlusion8_r14.txt
+?? Tools/Blender/V14_ArmorFactory/review/07_rework/clay15_r14/
+?? Tools/Blender/V14_ArmorFactory/review/07_rework/lookdev16_r14/
+?? Tools/Blender/V14_ArmorFactory/scripts_local/diag_count.py
+?? Tools/Blender/V14_ArmorFactory/scripts_local/probe_bbox_y.py
+?? Tools/Blender/V14_ArmorFactory/scripts_local/probe_occlusion8.py
+?? Tools/Blender/V14_ArmorFactory/scripts_local/probe_sky_diag.py
+?? Tools/Blender/V14_ArmorTex/build_log_r14.txt
+?? Tools/Blender/V14_ArmorTex/build_log_r14b.txt
+?? Tools/Blender/V14_ArmorTex/build_manifest_r14.py
+?? Tools/Blender/V14_ArmorTex/make_before_after_r14.py
+?? Tools/Blender/V14_ArmorTex/out_14c_backup/
+?? Tools/Blender/V14_ArmorTex/out_14d_r13_backup/
+?? Tools/Blender/V14_ArmorTex/out_14d_r1_backup/
+?? Tools/Blender/V14_ArmorTex/preview/14e_r14/
+?? Tools/Blender/V15A_ArtilleryTex/out/unity/
+?? Tools/Blender/V15B_ResearchCenter/AR_ResearchCenter_final.blend1
+?? Tools/Blender/V15B_ResearchCenter/AR_ResearchCenter_master.blend1
+?? Tools/Blender/V15B_ResearchCenter/build/__pycache__/
+?? Tools/Blender/V15B_ResearchCenterTex/out/unity/

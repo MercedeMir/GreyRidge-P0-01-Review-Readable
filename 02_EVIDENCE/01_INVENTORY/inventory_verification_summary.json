@@ -1,0 +1,13 @@
+{
+  "verified_at": "2026-12-27T11:50:15.4417887+08:00",
+  "source_inventory": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\manifests\\p0_evidence_inventory.csv",
+  "source_inventory_sha256": "50826537249947BAB604FA94424738F2C0BDA0C9B41AE8622B598609885F6B79",
+  "rows_total": 379,
+  "verified": 379,
+  "missing": 0,
+  "mismatched": 0,
+  "unreadable": 0,
+  "duplicate_paths": 0,
+  "duplicate_sha256_groups": 4,
+  "total_expected_bytes": 598446760.0
+}

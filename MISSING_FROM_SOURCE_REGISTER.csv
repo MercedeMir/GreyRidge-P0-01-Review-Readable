@@ -1,0 +1,4 @@
+item_id,item,status,detail
+MISS-001,V14 ArmorFactory raw visual acceptance screenshots and independent review record,NOT_FOUND_IN_SOURCE,Not present in the 112 files of GR_P0_01_REVIEW_HANDOFF.zip. Status references in the P0 reports are preserved; nothing was fabricated.
+MISS-002,V15A ArtilleryFactory raw visual acceptance screenshots and independent review record,NOT_FOUND_IN_SOURCE,Not present in the 112 files of GR_P0_01_REVIEW_HANDOFF.zip. Status references in the P0 reports are preserved; nothing was fabricated.
+MISS-003,V15B ResearchCenter 52 raw 1280x720 PNGs / 6 comparison composites / CLOSEOUT record,NOT_FOUND_IN_SOURCE,Not present in the 112 files of GR_P0_01_REVIEW_HANDOFF.zip. Only historical_V15B_UDS_ROOT_CAUSE_REPORT.md exists in the source package and it concerns UDS root-cause investigation rather than visual acceptance; nothing was fabricated.

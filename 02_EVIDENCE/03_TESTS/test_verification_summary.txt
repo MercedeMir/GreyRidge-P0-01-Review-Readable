@@ -1,0 +1,33 @@
+# EditMode / PlayMode 原始测试证据核对摘要（GR-P0-01-REVIEW-HANDOFF）
+
+- 生成方式：只读解析交接副本中的原始 NUnit XML 与原始 `job_result.json`；本次交接未运行 Unity。
+- 测试均通过 `run_unity_job.ps1 -TimeoutSeconds 900` 串行执行，attempt 均为 attempt1；`attempt2` 不存在，无重试、无超时、无强制终止。
+
+## EditMode 全量（attempt1）
+
+| 项目 | 值 |
+|---|---|
+| XML 文件（交接副本） | `03_TESTS/editmode/editmode.xml` |
+| XML 原始路径 | `E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\jobs\EditMode\attempt1\editmode.xml` |
+| XML 字节 / SHA-256 | 292,627 B / `A1FADD7F1077192DAABADE599D1E2C6C3D9CA5CE9BA681A8FA3625935A4B7315` |
+| `test-run` 属性 | `total=362 passed=362 failed=0 skipped=0 inconclusive=0 result=Passed duration=4.3372427` |
+| 原始 Unity 日志 | `03_TESTS/editmode/unity.log`（297,737 B，SHA-256 `890E50CFF61E9E3B42CD652BF256B573B93E34441D2D2FC1581EC18B2B33DBB3`） |
+| 退出日志行 | `Test run completed. Exiting with code 0 (Ok). Run completed.` |
+| 执行记录 | `03_TESTS/editmode/job_result.json`：start=2026-12-27T11:08:30.1432870+08:00，end=11:11:52，duration=202.36 s，exitCode=0，timedOut=false，killedProcessTree=false，postUnityFamilyProcessCount=0 |
+
+## PlayMode 全量（attempt1）
+
+| 项目 | 值 |
+|---|---|
+| XML 文件（交接副本） | `03_TESTS/playmode/playmode.xml` |
+| XML 原始路径 | `E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\jobs\PlayMode\attempt1\playmode.xml` |
+| XML 字节 / SHA-256 | 3,697,173 B / `E82C235F143D72C10C6BB2432D67CC582C9F509DECD0C61556A7534F83248C44` |
+| `test-run` 属性 | `total=51 passed=51 failed=0 skipped=0 inconclusive=0 result=Passed duration=126.0068197` |
+| 原始 Unity 日志 | `03_TESTS/playmode/unity.log`（39,432,533 B，SHA-256 `D87D2F2544CA7CCE1F7EF7F1E41A57D10ABC92DFA1DE4154FB6DB3206191A919`） |
+| 退出日志行 | `Test run completed. Exiting with code 0 (Ok). Run completed.` |
+| 执行记录 | `03_TESTS/playmode/job_result.json`：start=2026-12-27T11:12:10.6245797+08:00，end=11:16:17，duration=247.88 s，exitCode=0，timedOut=false，killedProcessTree=false，postUnityFamilyProcessCount=0 |
+
+## 结论边界
+
+- 未发现失败、跳过、忽略或异常测试（`failed=0 skipped=0 inconclusive=0`）；XML 属性及 SHA-256 与 `GR_P0_BASELINE_VERIFICATION.md` 报告一致。
+- 上述是自动化测试证据，不代表完整游戏逻辑或商业美术验收通过。

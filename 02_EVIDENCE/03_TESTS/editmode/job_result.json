@@ -1,0 +1,22 @@
+{
+  "job": "EditMode",
+  "attempt": "attempt1",
+  "timeoutSeconds": 900,
+  "command": "\"E:\\Unity\\Editors\\6000.7.0f1\\Editor\\Unity.exe\" -batchmode -projectPath E:\\Game_AI_Agent\\GreyRidgeGame -runTests -testPlatform EditMode -testResults E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\jobs\\EditMode\\attempt1\\editmode.xml -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\jobs\\EditMode\\attempt1\\unity.log",
+  "startTime": "2026-12-27T11:08:30.1432870+08:00",
+  "endTime": "2026-12-27T11:11:52.5061826+08:00",
+  "durationSeconds": 202.36,
+  "pid": 22248,
+  "timedOut": false,
+  "killedProcessTree": false,
+  "exitCode": 0,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\jobs\\EditMode\\attempt1\\unity.log",
+  "logExists": true,
+  "logBytes": 297737,
+  "xmlPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\jobs\\EditMode\\attempt1\\editmode.xml",
+  "xmlExists": true,
+  "xmlBytes": 292627,
+  "leftoverOursKilled": [],
+  "postUnityFamilyProcessCount": 0,
+  "postUnityFamilyProcesses": []
+}

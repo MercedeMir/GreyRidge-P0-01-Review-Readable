@@ -1,0 +1,7 @@
+entries=537 crc_test=OK
+SO=lib/arm64-v8a/lib_burst_generated.so
+SO=lib/arm64-v8a/libil2cpp.so
+SO=lib/arm64-v8a/libunity.so
+LIB_DIR=lib/arm64-v8a
+ARM64_ONLY=True
+ARM64_SO_COUNT=3

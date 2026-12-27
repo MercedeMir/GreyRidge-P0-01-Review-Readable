@@ -1,0 +1,19 @@
+PC / Mobile RPAsset SHA-256 before vs after (and handoff-time current)
+Source before: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\rp_hashes_before.txt
+Source after:  E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\rp_hashes_after.txt
+
+--- rp_hashes_before.txt (verbatim) ---
+4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA  Assets/Settings/PC_RPAsset.asset
+78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6  Assets/Settings/Mobile_RPAsset.asset
+UNITY_VERSION  6000.7.0f1 (ea2b73bb28cf)
+
+--- rp_hashes_after.txt (verbatim) ---
+4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA  Assets/Settings/PC_RPAsset.asset
+78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6  Assets/Settings/Mobile_RPAsset.asset
+UNITY_VERSION  6000.7.0f1 (ea2b73bb28cf)
+
+--- Current read-only check (2026-12-27T11:50:58.6426026+08:00) ---
+4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA  Assets/Settings/PC_RPAsset.asset  bytes=4909
+78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6  Assets/Settings/Mobile_RPAsset.asset  bytes=4889
+
+Result: PC_RPAsset SHA-256 identical before/after/current; Mobile_RPAsset SHA-256 identical before/after/current; Unity version identical 6000.7.0f1 (ea2b73bb28cf).

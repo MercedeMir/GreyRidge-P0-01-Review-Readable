@@ -1,0 +1,53 @@
+Unity auto-modification and byte-for-byte restoration record
+Source artifacts: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_pc\ and E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_android\
+Baseline backups: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\baseline_files\
+Note: The live command stdout during PC/Android restoration was not separately captured; the restoration is evidenced by (a) archived Unity-modified files, (b) baseline backup files, (c) baseline-vs-auto-modified diffs, and (d) final read-only hashes below. This file is a derived handoff record, not a substitute for the archived raw files.
+
+===== PC build attempt1 (auto-modified 11:20:12/11:20:48; restored before Android build) =====
+File: Assets\Settings\PC_RPAsset.asset
+  Baseline backup: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\baseline_files\Assets__Settings__PC_RPAsset.asset
+  Baseline SHA-256: 4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA
+  Auto-modified archive: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_pc\Assets__Settings__PC_RPAsset.asset
+  Auto-modified SHA-256: A02F9085416C285DBC313B92F93E83F9CC00D8B6872AA2AF4A3DA97FE2A79A4B
+  Restored (current) SHA-256: 4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA
+  RestoredMatchesBaseline: True
+  Diff file exists: True
+
+File: Assets\Settings\UniversalRenderPipelineGlobalSettings.asset
+  Baseline backup: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\baseline_files\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset
+  Baseline SHA-256: 72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5
+  Auto-modified archive: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_pc\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset
+  Auto-modified SHA-256: C650008D42E7E259C4AB03AB5EBBB56DD46BD2EE5B874D4D8E62A434AB598787
+  Restored (current) SHA-256: 72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5
+  RestoredMatchesBaseline: True
+  Diff file exists: True
+
+File: ProjectSettings\ProjectSettings.asset
+  Baseline backup: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\baseline_files\ProjectSettings__ProjectSettings.asset
+  Baseline SHA-256: 6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541
+  Auto-modified archive: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_pc\ProjectSettings__ProjectSettings.asset
+  Auto-modified SHA-256: 773FB8E9924C6A7DF958892C46CD7E8F5F030E2F5108AA3C57E53A5A3E51F9BE
+  Restored (current) SHA-256: 6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541
+  RestoredMatchesBaseline: True
+  Diff file exists: True
+
+===== Android build attempt1 (auto-modified 11:28:24; restored after build) =====
+File: Assets\Settings\UniversalRenderPipelineGlobalSettings.asset
+  Baseline backup: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\baseline_files\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset
+  Baseline SHA-256: 72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5
+  Auto-modified archive: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_android\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset
+  Auto-modified SHA-256: 82675B6167A4BB8F3EE46E9FE7A6FFC9751E6EE864848C68B0DF2E8C57A7D8DA
+  Restored (current) SHA-256: 72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5
+  RestoredMatchesBaseline: True
+  Diff file exists: True
+
+File: ProjectSettings\ProjectSettings.asset
+  Baseline backup: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\baseline_files\ProjectSettings__ProjectSettings.asset
+  Baseline SHA-256: 6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541
+  Auto-modified archive: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\auto_modified_after_build_android\ProjectSettings__ProjectSettings.asset
+  Auto-modified SHA-256: 31AC73BCE36A0AF3794921D78B56B2D93EDA88B29EC035A6F2352846B75860CD
+  Restored (current) SHA-256: 6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541
+  RestoredMatchesBaseline: True
+  Diff file exists: True
+
+Summary: PC build auto-modified 3 files (PC_RPAsset, UniversalRenderPipelineGlobalSettings, ProjectSettings); Android build auto-modified 2 files (UniversalRenderPipelineGlobalSettings, ProjectSettings). All 5 events archived; formal files restored byte-for-byte to baseline (verified by SHA-256).

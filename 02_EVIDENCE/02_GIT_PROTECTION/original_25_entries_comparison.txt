@@ -1,0 +1,43 @@
+Original 25 workspace status entries vs P0 end state (protection_after.json, 12/27/2026 11:37:25)
+Source before: E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\protection_before.json
+Source after:  E:\Game_AI_Agent\GreyRidge\P0_01_EVIDENCE\protection\protection_after.json
+Legend: PRESENT = identical entry still present in P0 end status; MISSING/CHANGED = not identical
+#    Entry
+1    [PRESENT]  M Assets/Settings/Mobile_RPAsset.asset
+2    [PRESENT]  M Assets/Settings/PC_RPAsset.asset
+3    [PRESENT] ?? Docs/Evidence/VISUAL14E/
+4    [PRESENT] ?? Tools/Blender/V14_ArmorFactory/AR_ArmorFactory_master.bak18_r14.blend
+5    [PRESENT] ?? Tools/Blender/V14_ArmorFactory/NOTES_VISUAL14E_R14.md
+6    [PRESENT] ?? Tools/Blender/V14_ArmorFactory/exports/occlusion8_r14.txt
+7    [PRESENT] ?? Tools/Blender/V14_ArmorFactory/review/07_rework/clay15_r14/
+8    [PRESENT] ?? Tools/Blender/V14_ArmorFactory/review/07_rework/lookdev16_r14/
+9    [PRESENT] ?? Tools/Blender/V14_ArmorFactory/scripts_local/diag_count.py
+10   [PRESENT] ?? Tools/Blender/V14_ArmorFactory/scripts_local/probe_bbox_y.py
+11   [PRESENT] ?? Tools/Blender/V14_ArmorFactory/scripts_local/probe_occlusion8.py
+12   [PRESENT] ?? Tools/Blender/V14_ArmorFactory/scripts_local/probe_sky_diag.py
+13   [PRESENT] ?? Tools/Blender/V14_ArmorTex/build_log_r14.txt
+14   [PRESENT] ?? Tools/Blender/V14_ArmorTex/build_log_r14b.txt
+15   [PRESENT] ?? Tools/Blender/V14_ArmorTex/build_manifest_r14.py
+16   [PRESENT] ?? Tools/Blender/V14_ArmorTex/make_before_after_r14.py
+17   [PRESENT] ?? Tools/Blender/V14_ArmorTex/out_14c_backup/
+18   [PRESENT] ?? Tools/Blender/V14_ArmorTex/out_14d_r13_backup/
+19   [PRESENT] ?? Tools/Blender/V14_ArmorTex/out_14d_r1_backup/
+20   [PRESENT] ?? Tools/Blender/V14_ArmorTex/preview/14e_r14/
+21   [PRESENT] ?? Tools/Blender/V15A_ArtilleryTex/out/unity/
+22   [PRESENT] ?? Tools/Blender/V15B_ResearchCenter/AR_ResearchCenter_final.blend1
+23   [PRESENT] ?? Tools/Blender/V15B_ResearchCenter/AR_ResearchCenter_master.blend1
+24   [PRESENT] ?? Tools/Blender/V15B_ResearchCenter/build/__pycache__/
+25   [PRESENT] ?? Tools/Blender/V15B_ResearchCenterTex/out/unity/
+
+Original entries: 25; present identical: 25; missing/changed: 0
+
+--- Authorized additions present in end state (diff added vs baseline status) ---
+  [AUTHORIZED_ADDED]  M README.md (present=True)
+  [AUTHORIZED_ADDED] ?? Assets/Editor/P0Verification.meta (present=True)
+  [AUTHORIZED_ADDED] ?? Assets/Editor/P0Verification/ (present=True)
+--- Unauthorized additional entries not listed in statusDiffAdded: 0 ---
+
+--- Commit/Push/Merge/Branch-switch check ---
+formal branch before=wp/integrate-v035 after=wp/integrate-v035 equal=True
+formal HEAD before=c5ff493b99dd882b4b13234d3d3be43db062576b after=c5ff493b99dd882b4b13234d3d3be43db062576b equal=True
+No commit/push/merge/branch switch recorded in P0 evidence; HEAD and branch are identical before/after.
