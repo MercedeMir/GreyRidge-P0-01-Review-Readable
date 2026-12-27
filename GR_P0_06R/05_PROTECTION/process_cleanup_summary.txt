@@ -1,0 +1,1 @@
+unity_family_processes_final=0 postPlayerProcessCount_attempt1=0 postPlayerProcessCount_attempt2=0 postUnityProcs_compilecheck=0 postUnityProcs_editmode=0 postUnityProcs_playmode_targeted=0 postUnityProcs_playmode_full=0 postUnityProcs_buildpc=0 serial rule: all Unity batch jobs launched through WMI Win32_Process.Create; no concurrent Unity builds

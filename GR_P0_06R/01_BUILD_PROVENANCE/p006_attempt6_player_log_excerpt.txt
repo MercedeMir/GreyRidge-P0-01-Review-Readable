@@ -1,0 +1,10 @@
+L225: [GRP0_05-VERIFY] R4_BUILDING id=V14 title=ArmorFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=14960 redTris=14960 singleBounds=(9.22, 6.38, 6.40) pairBounds=(19.22, 6.38, 6.40) images=True/True/True/True/True/True/True
+L351: [GRP0_05-VERIFY] R4_BUILDING id=V15A title=ArtilleryFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=16368 redTris=16368 singleBounds=(9.35, 8.22, 6.83) pairBounds=(19.35, 8.22, 6.83) images=True/True/True/True/True/True/True
+L488: [GRP0_05-VERIFY] R4_BUILDING id=V15B title=ResearchCenter ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=18004 redTris=18004 singleBounds=(9.11, 5.95, 5.86) pairBounds=(19.11, 5.95, 5.86) images=True/True/True/True/True/True/True
+L637: [P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V5
+L991: [P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=6 tris=83310
+L1032: [P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+L1046: [P1Map] BATTLEFIELD_MAP renderers=35 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+L6461: [GRP0_05-VERIFY] FALLBACK_ASSETS [battlefield-1280x720] R4=3/3 R3=3/3 R2=3/3 legacy=3/3 ok=True
+L6489: [GRP0_05-VERIFY] R4_SCENE_BUILDINGS [battlefield-1280x720] loadedR4=6/6
+L73374: [GRP0_05-VERIFY] DONE ok=True

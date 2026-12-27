@@ -1,0 +1,1 @@
+"E:\Game_AI_Agent\GreyRidgeGame\Docs\Evidence\GR_P0_06R\build\PC\attempt1\GreyRidgeFrontline_P0_06R_Win64.exe" -screen-width 1280 -screen-height 720 -screen-fullscreen 0 -grvP005VerifyOut E:\Game_AI_Agent\GreyRidge\P0_06R_EVIDENCE\pc_run\p006r_attempt1\captures -logFile E:\Game_AI_Agent\GreyRidge\P0_06R_EVIDENCE\pc_run\p006r_attempt1\player.log

@@ -1,0 +1,233 @@
+# GR-P0-06R 本地提交记录（正式工程 · 最终证据提交）
+
+- 工程：E:\Game_AI_Agent\GreyRidgeGame
+- 正式分支：wp/integrate-v035
+- 本文件所在提交为补提交（记录主提交信息、主提交文件清单、8 保护哈希与 HEAD 状态）。
+
+## 提交链
+
+1. GR-P0-06R 预检/脚本/来源调查/首次纠错提交：`ef325f4f96324cf44b27c1f89d58fcb84f4e1760`（22 files，父 `82fcdb76fe2c72fe5705d3192e1d03003b8cc01e`，message: `GR-P0-06R: fix GR-P0-06 commit info placeholder, add independent RC build script and preflight provenance evidence`）。
+2. GR-P0-06R 主证据提交：`44f7a527ed86f6a2fdd0459815e573fdf5ec1eba`（196 files，父 `ef325f4f96324cf44b27c1f89d58fcb84f4e1760`，commit date `2026-12-28T02:23:47+08:00`，message: `GR-P0-06R: publish provenance reconciliation, test regression, independent RC runtime evidence and GR-P0-06 commit-info correction`）。
+- 3. 补提交：本文件等保护/提交清单文件（父为上一条 44f7a527ed86f6a2fdd0459815e573fdf5ec1eba）。
+- 4. 匿名回读提交：后续加入 06_GITHUB_READBACK/readback_verification.json 及回读文件清单。
+
+## 主提交 44f7a527ed86f6a2fdd0459815e573fdf5ec1eba 文件清单（196）
+
+- `Docs/Evidence/GR_P0_06/12_GIT_PROTECTION/commit_info.md`
+- `Docs/Evidence/GR_P0_06/13_HASHES/GR_P0_06_SHA256SUMS.txt`
+- `Docs/Evidence/GR_P0_06R/01_BUILD_PROVENANCE/gr_p0_06_commit_info_correction.json`
+- `Docs/Evidence/GR_P0_06R/01_BUILD_PROVENANCE/gr_p0_06_commit_info_correction.md`
+- `Docs/Evidence/GR_P0_06R/01_BUILD_PROVENANCE/rc_build_provenance_summary.json`
+- `Docs/Evidence/GR_P0_06R/01_BUILD_PROVENANCE/rc_vs_attempt18_comparison.md`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/compilecheck/job_result.json`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/compilecheck/unity.log.gz`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/editmode/editmode.xml`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/editmode/job_result.json`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/editmode/unity.log.gz`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/playmode_full/job_result.json`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/playmode_full/playmode.xml`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/playmode_full/unity.log.gz`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/playmode_targeted/job_result.json`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/playmode_targeted/playmode_targeted.xml`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/playmode_targeted/unity.log.gz`
+- `Docs/Evidence/GR_P0_06R/02_TESTS/test_summary.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build_exe_sha256.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build_git_state.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build_payload_sha256.csv`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build_record.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build_worktree_dirty_hashes.csv`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build_worktree_status_porcelain.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/build.log.gz`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/job_result.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/pc-build-record.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/source_manifest.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/build_attempt1/source_sha256.csv`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/command.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/pc_run_result.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/perf_metrics.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/player.log.gz`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/REPEAT_CHECK_NOTE.md`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/runtime_exe_sha256.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/runtime_key_log_excerpt.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/verify.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt1_repeat_check/verify.log.gz`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/command.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/pc_run_result.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/perf_metrics.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/player.log.gz`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/runtime_checks_summary.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/runtime_exe_sha256.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/runtime_key_log_excerpt.txt`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/verify.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/pc_run_p006r_attempt2/verify.log.gz`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/perf_comparison.json`
+- `Docs/Evidence/GR_P0_06R/03_BUILD_AND_RUN/perf_comparison.md`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_building_closeup_Legacy_P0_04.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_building_closeup_P0_05.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_overview_Legacy_P0_04.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_overview_P0_05.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_road_Legacy_P0_04.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_road_P0_05.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_ruins_Legacy_P0_04.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_ruins_P0_05.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_vegetation_Legacy_P0_04.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_vegetation_P0_05.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1600x900_overview_Legacy_P0_04.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1600x900_overview_P0_05.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_AllThree_Blue_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_AllThree_Red_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_BlueRed_battlefield_sameframe.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_road_connection.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_terrain_fusion.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Red_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Red_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Red_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Red_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Blue_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Blue_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Blue_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Blue_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Red_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Red_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Red_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15A_Red_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Blue_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Blue_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Blue_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Blue_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Blue_terrain_fusion.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Red_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Red_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Red_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Red_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/capture_manifest.csv`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/CAPTURE_SOURCE.md`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_blue_red_battlefield_wide.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_crater_46_33_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_crater_46_33_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_crater_90_62_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_crater_90_62_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NC_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NC_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NC_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NW_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NW_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NW_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_A_Farmhouse_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_A_Farmhouse_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_A_Farmhouse_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_A_Farmhouse_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_B_BrickWorkshop_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_B_BrickWorkshop_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_B_BrickWorkshop_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_B_BrickWorkshop_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_C_StoneTownhouse_elevated.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_C_StoneTownhouse_front.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_C_StoneTownhouse_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_house_C_StoneTownhouse_side.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_houses_north_row.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_houses_south_row.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_concrete_pad.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_grass.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_mud_crater_soil.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_plaza.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_road_loop_mid.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_road_mid.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_road_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_road_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_East_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_North_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_North_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_South_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_West_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_north_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_north_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_northbelt_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_west_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_west_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_crater_low_angle.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_highland_NC_loose_shadowcheck.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_highland_NC_slope_close.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_highland_NW_loose_shadowcheck.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_highland_NW_slope_close.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_A_settlement_oblique.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_A_settlement.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_B_settlement_oblique.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_B_settlement.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_C_settlement_oblique.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_C_settlement.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_settlement_row.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_meadow_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_meadow_rts.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/P006_road_edge_near.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_battle_R4_scene.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_battle.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_settlement.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_tech_expanded.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1600x900_battle.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1600x900_tech_expanded.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PERF_combat_effects.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PERF_multi_units.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/PERF_static_battlefield.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_BlueRed_same_frame.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_elevated_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_elevated_Red.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_front_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_front_Red.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_game_rts_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_side_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_BlueRed_same_frame.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_elevated_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_elevated_Red.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_front_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_front_Red.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_game_rts_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_side_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_BlueRed_same_frame.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_elevated_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_elevated_Red.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_front_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_front_Red.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_game_rts_Blue.png`
+- `Docs/Evidence/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_side_Blue.png`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/git_branch.txt`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/git_commit_relationship_check.md`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/git_commit_relationships.json`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/git_head_before_commit.txt`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/git_status_before_commit_porcelain_uall.txt`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/git_status_before_commit_short.txt`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/process_cleanup_summary.txt`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/processes_final.csv`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/protected_hashes_final_summary.txt`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/protected_hashes_final.csv`
+- `Docs/Evidence/GR_P0_06R/05_PROTECTION/user_snapshot_preservation_check.json`
+- `Docs/Evidence/GR_P0_06R/07_HASHES/GR_P0_06R_SHA256SUMS.txt`
+- `Docs/Evidence/GR_P0_06R/07_HASHES/source_asset_sha256.csv`
+- `Docs/Evidence/GR_P0_06R/GR_P0_06R_CLOSEOUT_REPORT.md`
+- `Docs/Evidence/GR_P0_06R/REVIEW_ACCESS_INDEX.md`
+
+## 主提交内容摘要
+
+- 修正 Docs/Evidence/GR_P0_06/12_GIT_PROTECTION/commit_info.md（清除字面占位符，写入 00e8267 / 0852206 / 82fcdb7 真实父链和全路径）与 Docs/Evidence/GR_P0_06/13_HASHES/GR_P0_06_SHA256SUMS.txt。
+- 写入 Docs/Evidence/GR_P0_06R/ 的 Closeout 报告、Review Access Index、来源对账、任务与性能证据、130 张新 RC 实拍 PNG、保护/快照/进程记录与总 SHA-256 清单。
+- 未包含 build/ 下 546 MB 构建二进制；未包含用户既有修改 README.md / PC_RPAsset / Mobile_RPAsset 及历史未跟踪文件。
+
+## 8 个保护文件最终哈希（主提交后复验 8/8 MATCH）
+
+- `Assets/Settings/PC_RPAsset.asset` : `4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA` — MATCH
+- `Assets/Settings/Mobile_RPAsset.asset` : `78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6` — MATCH
+- `Assets/Settings/UniversalRenderPipelineGlobalSettings.asset` : `72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5` — MATCH
+- `ProjectSettings/ProjectSettings.asset` : `6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541` — MATCH
+- `ProjectSettings/EditorBuildSettings.asset` : `47F29A1ADAB4671A84572EC231F4CA842DC486647187AF466DA779CBE648C5C6` — MATCH
+- `BuildConfig/version-counter.json` : `397FC0986C024DFE713AFF91F1B982AF660BA0744DB3C4F0101E0DADFB4C8709` — MATCH
+- `Assets/_Project/Scenes/00_MainMenu.unity` : `61000FD4E26206D3B5769A8596C4540FE00AB1A2FA6BB0866C82DCF6CFF34270` — MATCH
+- `Assets/_Project/Scenes/01_GreyboxBattle.unity` : `368C53C5CCC9129BCB9BF8B96286503283F7EDDA480B9CAC01D05D1D4B74EEB7` — MATCH
+
+## 未 Push / Merge / Rebase 声明
+
+- 正式工程分支 wp/integrate-v035 未 Push、未 Merge、未 Rebase；未启动 P1；未创建子智能体；未删除或覆盖旧版建筑/R2/R3/R4 回退资产；未修改运行时代码或美术资产；未自行签署任何美术 PASS 或 GR-P0 最终 PASS。
+- 本阶段所有改动均在本地提交中，后续匿名回读与公开审查证据发布仅在公开仓库副本 MercedeMir/GreyRidge-P0-01-Review-Readable 进行；正式工程保持本地状态。

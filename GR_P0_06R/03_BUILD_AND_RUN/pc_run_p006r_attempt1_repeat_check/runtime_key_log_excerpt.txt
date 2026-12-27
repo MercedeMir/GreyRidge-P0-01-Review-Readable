@@ -1,0 +1,52 @@
+[GRP0_05-VERIFY] BOOT unity=6000.7.0f1 version=0.44-p0-06r-pc-verify platform=WindowsPlayer gfx=NVIDIA Quadro K4100M api=Direct3D11 quality=PC rp=PC_RPAsset startScene=00_MainMenu screen=1280x720
+[GRP0_05-VERIFY] R4_BUILDING id=V14 title=ArmorFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=14960 redTris=14960 singleBounds=(9.22, 6.38, 6.40) pairBounds=(19.22, 6.38, 6.40) images=True/True/True/True/True/True/True
+[GRP0_05-VERIFY] R4_BUILDING id=V15A title=ArtilleryFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=16368 redTris=16368 singleBounds=(9.35, 8.22, 6.83) pairBounds=(19.35, 8.22, 6.83) images=True/True/True/True/True/True/True
+[GRP0_05-VERIFY] R4_BUILDING id=V15B title=ResearchCenter ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=18004 redTris=18004 singleBounds=(9.11, 5.95, 5.86) pairBounds=(19.11, 5.95, 5.86) images=True/True/True/True/True/True/True
+[GRP0_05-VERIFY] RESOLUTION request=1280x720 actual=1280x720 dimsOk=True
+[P1] VFX_INIT atlas=True smokeFrames=16 fireFrames=16 flash=True ring=True scorch=True crater=True
+[P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V5
+[P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=6 tris=83310
+[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+[P1Map] BATTLEFIELD_MAP renderers=35 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+[GRP0_05-VERIFY] HUD_LAYOUT 1280x720 logicalW=1920.0 top=(x:0.00, y:0.00, width:1920.00, height:72.00) dock=(x:1466.00, y:84.00, width:440.00, height:982.00) bottom=(x:346.00, y:972.00, width:1108.00, height:92.00) card0=(x:14.00, y:86.00, width:320.00, height:70.00) card5=(x:14.00, y:466.00, width:320.00, height:70.00) overlaps=0 outOfBounds=0 rightWide=True cardsLeft=True
+[GRP0_05-VERIFY] BF_SYNTH_SPAWN team=0 kind=3 at=(22.0, 0.0, 50.0) via=hq_grid ok=True variant=R4
+[GRP0_05-VERIFY] BF_SYNTH_SPAWN team=0 kind=4 at=(42.0, 0.0, 50.0) via=hq_grid ok=True variant=R4
+[GRP0_05-VERIFY] BF_SYNTH_SPAWN team=0 kind=5 at=(22.0, 0.0, 60.0) via=hq_grid ok=True variant=R4
+[GRP0_05-VERIFY] BF_SYNTH_SPAWN team=1 kind=3 at=(86.0, 0.0, 66.0) via=ai_preset ok=True variant=R4
+[GRP0_05-VERIFY] BF_SYNTH_SPAWN team=1 kind=4 at=(93.0, 0.0, 67.0) via=ai_preset ok=True variant=R4
+[GRP0_05-VERIFY] BF_SYNTH_SPAWN team=1 kind=5 at=(96.0, 0.0, 58.0) via=ai_preset ok=True variant=R4
+[GRP0_05-VERIFY] LIGHT_PARAMS_P005 [battlefield-1280x720] profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.38 fillCol=0.74,0.82,0.93 amb=0.55/0.59/0.62 shadowDist=60 qShadows=All sunShadows=Soft shadowStrength=0.62 shadowExp=0
+[GRP0_05-VERIFY] POSTFX_PARAMS_P005 [battlefield-1280x720] postfx=1 legacyAB=0 installed=1 weight=1 prior=100 rpp=1 runtime=P1PostFx_Profile_P005Runtime status=installed
+[GRP0_05-VERIFY] TERRAIN_CHECK [battlefield-1280x720] plateau=0 center=2.600 inside=2.600 slopeMid=1.300 outside=0.000 expectedTop=2.6 ok=True
+[GRP0_05-VERIFY] TERRAIN_CHECK [battlefield-1280x720] plateau=1 center=2.600 inside=2.600 slopeMid=1.300 outside=0.000 expectedTop=2.6 ok=True
+[GRP0_05-VERIFY] TERRAIN_REGRESSION [battlefield-1280x720] plateaus=2 heightAtPureFunctionUnchanged=true ok=True
+[GRP0_05-VERIFY] FALLBACK_ASSETS [battlefield-1280x720] R4=3/3 R3=3/3 R2=3/3 legacy=3/3 ok=True
+[GRP0_05-VERIFY] TEXTURE_CHECK [battlefield-1280x720] ok=7/7 Tex_P1GroundPBR_Base_V4=2048x1536;Tex_RoadDirt_V2=1024x1024;Tex_PlazaSlabs_V2=1024x1024;Tex_HouseBrick_V2=512x512;Tex_HouseBrick_Normal_V2=512x512;Tex_RoofTiles_V2=512x512;Tex_RoofTiles_Normal_V2=512x512;
+[GRP0_05-VERIFY] R4_SCENE_BUILDINGS [battlefield-1280x720] loadedR4=6/6
+[GRP0_05-VERIFY] RUNTIME_CHECKS [battlefield-1280x720] ok=True
+[GRP0_05-VERIFY] BF_BUILDING id=V14 kind=3 team=0 variant=R4 model=True slots=8 r4Slots=8 fallbackOrMissingTex=0 tris=14960 pos=(22.0, 0.0, 50.0) ok=True
+[GRP0_05-VERIFY] BF_BUILDING id=V14 kind=3 team=1 variant=R4 model=True slots=8 r4Slots=8 fallbackOrMissingTex=0 tris=14960 pos=(86.0, 0.0, 66.0) ok=True
+[GRP0_05-VERIFY] BF_BUILDING id=V15A kind=4 team=0 variant=R4 model=True slots=8 r4Slots=8 fallbackOrMissingTex=0 tris=16368 pos=(42.0, 0.0, 50.0) ok=True
+[GRP0_05-VERIFY] BF_BUILDING id=V15A kind=4 team=1 variant=R4 model=True slots=8 r4Slots=8 fallbackOrMissingTex=0 tris=16368 pos=(93.0, 0.0, 67.0) ok=True
+[GRP0_05-VERIFY] BF_BUILDING id=V15B kind=5 team=0 variant=R4 model=True slots=8 r4Slots=8 fallbackOrMissingTex=0 tris=18004 pos=(22.0, 1.0, 60.0) ok=True
+[GRP0_05-VERIFY] BF_BUILDING id=V15B kind=5 team=1 variant=R4 model=True slots=8 r4Slots=8 fallbackOrMissingTex=0 tris=18004 pos=(96.0, 0.0, 58.0) ok=True
+[GRP0_05-VERIFY] LIGHT_PARAMS_P005_ACTIVE profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.38 fillCol=0.74,0.82,0.93 amb=0.55/0.59/0.62 shadowDist=60 qShadows=All sunShadows=Soft shadowStrength=0.62 shadowExp=0
+[GRP0_05-VERIFY] POSTFX_PARAMS_P005_ACTIVE postfx=1 legacyAB=0 installed=1 weight=1 prior=100 rpp=1 runtime=P1PostFx_Profile_P005Runtime status=installed
+[GRP0_05-VERIFY] POSTFX_VALUES_P005 postExposure=0.7 contrast=8 saturation=16 bloomThreshold=1.04 bloomIntensity=0.22 vignette=0.1 smhShadows=(1.14, 1.15, 1.18, 0.01) smhHighlights=(0.96, 0.96, 0.98, 0.00)
+[GRP0_05-VERIFY] PERF_CONFIG_P005 shadows=All shadowCascades=2 shadowDistance=60 shadowResolution=High sunShadows=True
+[GRP0_05-VERIFY] ENV_SUMMARY ok=True envCaptures=55 abPairs=6
+[GRP0_05-VERIFY] PERF_UNITS spawnedSquads=6 totalUnits=40
+[GRP0_05-VERIFY] PERF scenario=static_battlefield_panoramic frames=180 avgFps=97.52 1%low=63.85 avgMs=10.25 p99Ms=15.12 cpuMtMs=8.08 gpuMs=8.55 draw=1449 batches=NA setPass=286 tris=1822063 texMemMB=138.5
+[GRP0_05-VERIFY] PERF scenario=multi_units_same_screen frames=160 avgFps=106.41 1%low=57.08 avgMs=9.40 p99Ms=16.68 cpuMtMs=7.43 gpuMs=7.81 draw=1123 batches=NA setPass=289 tris=1913725 texMemMB=140.5
+[GRP0_05-VERIFY] PERF scenario=combat_effects frames=160 avgFps=78.92 1%low=11.57 avgMs=12.67 p99Ms=67.84 cpuMtMs=10.70 gpuMs=8.43 draw=1161 batches=NA setPass=430 tris=1844481 texMemMB=140.5
+[GRP0_05-VERIFY] PERF scenario=static_shadows_disabled frames=80 avgFps=93.40 1%low=50.19 avgMs=10.71 p99Ms=19.92 cpuMtMs=9.06 gpuMs=8.85 draw=1508 batches=NA setPass=382 tris=1799880 texMemMB=140.5
+[GRP0_05-VERIFY] PERF scenario=static_terrain_shadow_off frames=80 avgFps=104.18 1%low=71.42 avgMs=9.60 p99Ms=14.00 cpuMtMs=7.26 gpuMs=8.19 draw=1408 batches=NA setPass=288 tris=1442555 texMemMB=140.5
+[GRP0_05-VERIFY] BF_SUMMARY coreBuildings=6 ok=True
+[GRP0_05-VERIFY] TECH_PANEL expanded=True via=header_click
+[GRP0_05-VERIFY] HUD_TECH_LAYOUT 1280x720 tech0=(x:1478.00, y:726.00, width:134.67, height:40.00) tech4=(x:1618.67, y:772.00, width:134.67, height:40.00) cancel=(x:1478.00, y:820.00, width:416.00, height:38.00) legend=(x:1478.00, y:934.00, width:416.00, height:124.00) overlaps=0 outsideOrLegend=0 insideDock=True
+[GRP0_05-VERIFY] RESOLUTION_HI request=1600x900 actual=1600x900 dimsOk=True
+[GRP0_05-VERIFY] HUD_LAYOUT 1600x900 logicalW=1920.0 top=(x:0.00, y:0.00, width:1920.00, height:72.00) dock=(x:1466.00, y:84.00, width:440.00, height:982.00) bottom=(x:346.00, y:972.00, width:1108.00, height:92.00) card0=(x:14.00, y:86.00, width:320.00, height:70.00) card5=(x:14.00, y:466.00, width:320.00, height:70.00) overlaps=0 outOfBounds=0 rightWide=True cardsLeft=True
+[GRP0_05-VERIFY] TECH_PANEL_HI 1600x900 expanded=True tech0=(x:1478.00, y:726.00, width:134.67, height:40.00) tech4=(x:1618.67, y:772.00, width:134.67, height:40.00) cancel=(x:1478.00, y:820.00, width:416.00, height:38.00) legend=(x:1478.00, y:934.00, width:416.00, height:124.00) overlaps=0 outsideOrLegend=0 insideDock=True
+[GRP0_05-VERIFY] RESOLUTION_RESTORE actual=1280x720 (resolved=True)
+[GRP0_05-VERIFY] SETTLEMENT gameOver=True reason=tickets result=DEFEAT - RED WINS
+[GRP0_05-VERIFY] DONE ok=True

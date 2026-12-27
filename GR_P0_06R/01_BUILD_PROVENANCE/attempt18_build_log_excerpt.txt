@@ -1,0 +1,7 @@
+L542: [ScriptCompilation] Requested script compilation because: Define symbols changed
+L543: [GRP005] PC_BUILD_START attempt=attempt18 exe=E:\Game_AI_Agent\GreyRidge\P0_05_EVIDENCE\builds\PC\attempt18\GreyRidgeFrontline_P0_05_Win64.exe scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=Mono2x gfx=D3D11 configuration=Development defines=GR_P0_05_VERIFY
+L599: [ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+L1141: [GRP005] PC_BUILD_REPORT result=Succeeded errors=0 warnings=24 time=00:01:04.0734977 bytes=546629638
+L1153: [GRP005] PC_BUILD_OK exe=E:\Game_AI_Agent\GreyRidge\P0_05_EVIDENCE\builds\PC\attempt18\GreyRidgeFrontline_P0_05_Win64.exe bytes=575488 sha256=729e4487c655a72b64e6c69e5bbacc3b61fc2b672497017d4f0b624d585eb3ab
+L1165: [ScriptCompilation] Requested script compilation because: Define symbols changed
+L1324: Exiting batchmode successfully now!

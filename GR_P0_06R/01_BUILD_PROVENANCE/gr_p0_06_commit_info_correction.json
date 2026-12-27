@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-28T02:21:12.8362260+08:00",
+  "formal_repo_commit": "ef325f4f96324cf44b27c1f89d58fcb84f4e1760",
+  "formal_repo_followup_commit_note": "Corrected commit_info literal placeholder mention cleanup and SHA256SUMS refresh are included in GR-P0-06R main evidence commit",
+  "old_commit_info_sha256": "9c0bbb61c221a0efd03f34cb396562d32dd979a0ee015433ef02eefbb2320d4d",
+  "corrected_commit_info_sha256": "feab8f0cc815dfce51852b3b6ac93f1bb44a4f450d947eba8d646d3585b3b563",
+  "old_sums_sha256": "f93eb479a8d88242876d2d8fcb7df8b83146cabf1bd0c613320c11275dc77c3c",
+  "corrected_sums_sha256": "e4bd818a3e4a0958002efc09c7e53fc42ea83912d7c369777f9930351c4aa437",
+  "old_placeholder_present_in_old_public": true,
+  "placeholder_present_in_corrected": false,
+  "corrected_main_commit": "00e826737cfec46dcc0f3338a44d0db4d67182f1",
+  "note": "Old GR_P0_06/14_GITHUB_READBACK/readback_verification.json is a pre-correction historical snapshot and is intentionally not rewritten; GR_P0_06R publishes corrected commit_info.md + SHA sums and full anonymous readback in 06_GITHUB_READBACK."
+}

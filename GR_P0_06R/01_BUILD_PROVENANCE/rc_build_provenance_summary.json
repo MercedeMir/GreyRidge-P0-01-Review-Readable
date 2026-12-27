@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-12-28T02:18:52.7575899+08:00",
+  "old_attempt18": {
+    "build_record_path": "E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\builds\\PC\\attempt18\\pc-build-record.json",
+    "task": "GR-P0-05",
+    "bundleVersion": "0.44-p0-05-pc-verify",
+    "gitHead": "ce35eaa613d85ef019d8a85305966d6777031cde",
+    "exe_path": "E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\builds\\PC\\attempt18\\GreyRidgeFrontline_P0_05_Win64.exe",
+    "exe_bytes": 575488,
+    "exe_sha256": "729e4487c655a72b64e6c69e5bbacc3b61fc2b672497017d4f0b624d585eb3ab",
+    "globalgamemanagers_contains_old_bundle": true,
+    "globalgamemanagers_contains_new_bundle": false,
+    "provenance_status": "PROVENANCE_UNVERIFIED"
+  },
+  "new_rc": {
+    "task": "GR-P0-06R",
+    "attempt": "attempt1",
+    "build_record_path": "E:\\Game_AI_Agent\\GreyRidgeGame\\Docs\\Evidence\\GR_P0_06R\\build\\PC\\attempt1\\pc-build-record.json",
+    "builtAtUtc": "2026-12-27T17:29:42.8167663Z",
+    "unityVersion": "6000.7.0f1",
+    "bundleVersion": "0.44-p0-06r-pc-verify",
+    "gitBranch": "wp/integrate-v035",
+    "gitHead": "ef325f4f96324cf44b27c1f89d58fcb84f4e1760",
+    "worktreeDirty": true,
+    "worktreeStatusEntries": 712,
+    "worktreeStatusPorcelainSha256": "f325f7693a2bd834f96c13113e3152d768d789a208e434b53a1b8d0ed8c3a618",
+    "exe_path": "E:\\Game_AI_Agent\\GreyRidgeGame\\Docs\\Evidence\\GR_P0_06R\\build\\PC\\attempt1\\GreyRidgeFrontline_P0_06R_Win64.exe",
+    "exe_bytes": 575488,
+    "exe_sha256": "729e4487c655a72b64e6c69e5bbacc3b61fc2b672497017d4f0b624d585eb3ab",
+    "totalSize": 546629447,
+    "result": "Succeeded",
+    "totalErrors": 0,
+    "totalWarnings": 0,
+    "totalTime": "00:08:05.4445729",
+    "globalgamemanagers_contains_new_bundle": true,
+    "globalgamemanagers_contains_old_bundle": false,
+    "source_manifest_entries": 171,
+    "worktree_dirty_hash_entries": 712
+  },
+  "exe_stub_sha256_identical_to_attempt18": true,
+  "exe_stub_explanation": "Unity standalone launcher stub is byte-identical to the old P0-05 build (575488 bytes). RC identity is carried by build record, bundleVersion/globalgamemanagers, output paths, boot.config and data payload; identical EXE stub hash alone does not mean identical build.",
+  "data_payload_comparison": [
+    {
+      "relative_path": "globalgamemanagers",
+      "old_sha256": "a27b4cadc82900e23fb5365796d6de60759546d871e3ed5b818cf53546827640",
+      "new_sha256": "d863ee73d81f1f2060695c92af73fa24db632dbc424658433b39f2f448526c3c",
+      "identical": false
+    },
+    {
+      "relative_path": "globalgamemanagers.assets",
+      "old_sha256": "fd69e4409e50b2a8bfb8be6363a951521184afd6e29db95ba8f1ed268223b6d3",
+      "new_sha256": "7c808690ec7896d942aa6605280497265728138855800e2fc1ba73ef4f915ef7",
+      "identical": false
+    },
+    {
+      "relative_path": "resources.assets",
+      "old_sha256": "7b9c59329a7afe570c0b0ad1372c34483086b17c61aae9df432813dd504ea039",
+      "new_sha256": "160c6a13850d1b0585a932bed6e9ca423c51496b2f973192690cb58bf8a4b1ed",
+      "identical": false
+    },
+    {
+      "relative_path": "resources.assets.resS",
+      "old_sha256": "7be8f2f6830c3206ab57bfdf536cffea326227ac65a972806f40b609c79dc409",
+      "new_sha256": "7be8f2f6830c3206ab57bfdf536cffea326227ac65a972806f40b609c79dc409",
+      "identical": true
+    },
+    {
+      "relative_path": "Managed/GreyRidge.P1.Runtime.dll",
+      "old_sha256": "ff6a225e62e7372af74949ce3f3306c67930ac3f85e23d372a797e43c9a5013a",
+      "new_sha256": "ff6a225e62e7372af74949ce3f3306c67930ac3f85e23d372a797e43c9a5013a",
+      "identical": true
+    },
+    {
+      "relative_path": "Managed/GreyRidge.P1.Runtime.pdb",
+      "old_sha256": "c4b775434604cfd9364c08b79a25d787140036af388a869cd74a74bdec5009b2",
+      "new_sha256": "c4b775434604cfd9364c08b79a25d787140036af388a869cd74a74bdec5009b2",
+      "identical": true
+    },
+    {
+      "relative_path": "boot.config",
+      "old_sha256": "e85f623de1e183667caa1497f57c25e25ad8eefdc127686730c0a78d9a3fc722",
+      "new_sha256": "1fdfb5a3e85a275a8a716eb0069f5e72fcd78e74ab3b0cbb3cd6ad3041175700",
+      "identical": false
+    }
+  ]
+}

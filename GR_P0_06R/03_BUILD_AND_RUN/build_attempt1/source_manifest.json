@@ -1,0 +1,1047 @@
+{
+    "task": "GR-P0-06R",
+    "capturedAtUtc": "2026-12-27T17:21:19.0387472Z",
+    "unityVersion": "6000.7.0f1",
+    "gitBranch": "wp/integrate-v035",
+    "gitHead": "ef325f4f96324cf44b27c1f89d58fcb84f4e1760",
+    "gitStatusDirty": true,
+    "gitStatusEntries": 712,
+    "gitStatusPorcelainSha256": "f325f7693a2bd834f96c13113e3152d768d789a208e434b53a1b8d0ed8c3a618",
+    "buildBundleVersion": "0.44-p0-06r-pc-verify",
+    "verificationDefine": "GR_P0_05_VERIFY",
+    "buildScriptPath": "Assets/Editor/P0Verification/GreyRidgeP006RBuild.cs",
+    "buildScriptSha256": "7d78bd1ac1d8a6b8dec8375892f03b7cae576ce7473d1b6fe1099b3e8cf38134",
+    "v5GroundPath": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V5.png",
+    "v5GroundSha256": "04e376a9ea23910ed6a6e842594c2f17825b3aa746ad431c0a5fcf4a2cff02af",
+    "protectedHashesStartReference": "Docs/Evidence/GR_P0_06R/00_PREFLIGHT/protected_hashes_start.csv",
+    "userUncommittedSnapshotReference": "Docs/Evidence/GR_P0_06R/00_PREFLIGHT/user_uncommitted_snapshot.csv",
+    "entryCount": 171,
+    "entries": [
+        {
+            "path": "Assets/Art_LookDev/Editor/ArtLookDevBuilder.cs",
+            "role": "asset-code",
+            "bytes": 128563,
+            "sha256": "a35bc7813c6c7258341c6bcb39c1f99da5ad31ddea424d9fadb379678b52eba0"
+        },
+        {
+            "path": "Assets/Editor/P0Verification/GreyRidgeP003Build.cs",
+            "role": "asset-code",
+            "bytes": 14035,
+            "sha256": "1f8aeb6ed4eb900a55e7cd58cf605d43d41a3e589f6022ad9ab7dfaa25b2b0d7"
+        },
+        {
+            "path": "Assets/Editor/P0Verification/GreyRidgeP004Build.cs",
+            "role": "asset-code",
+            "bytes": 14035,
+            "sha256": "f206ddd27685b80995300d6c077a45328850d382e366a1adb8031efc187a5cbd"
+        },
+        {
+            "path": "Assets/Editor/P0Verification/GreyRidgeP005Build.cs",
+            "role": "asset-code",
+            "bytes": 11202,
+            "sha256": "c316f73f7a2c9c2ec5e2153c192637401c787e55e4c7c5531d5e459cec477a5d"
+        },
+        {
+            "path": "Assets/Editor/P0Verification/GreyRidgeP006RBuild.cs",
+            "role": "asset-code",
+            "bytes": 28596,
+            "sha256": "7d78bd1ac1d8a6b8dec8375892f03b7cae576ce7473d1b6fe1099b3e8cf38134"
+        },
+        {
+            "path": "Assets/Editor/P0Verification/GreyRidgeP0Build.cs",
+            "role": "asset-code",
+            "bytes": 14385,
+            "sha256": "29b78a2a8425b4ae9974cacfbbdc26e57d8a85c85804f19b5530da8e3113931b"
+        },
+        {
+            "path": "Assets/Editor/P0Verification/GreyRidgeP0_02Build.cs",
+            "role": "asset-code",
+            "bytes": 14286,
+            "sha256": "4974522680b4ccb76124f8c4620c0e106f7fd6bcc4449bccf9531f8e1c8ffa17"
+        },
+        {
+            "path": "Assets/Editor/VisualCloseout/GreyRidgeCloseout15BBuild.cs",
+            "role": "asset-code",
+            "bytes": 8999,
+            "sha256": "901776f6c668f822298445c2fb23847d052980a061f18b8b6b59963346404c2b"
+        },
+        {
+            "path": "Assets/Editor/VisualCloseout/GreyRidgeCloseoutBuild.cs",
+            "role": "asset-code",
+            "bytes": 8356,
+            "sha256": "a9f1ffede7f210b257955386e33332558074eadcd3106b2585b3930d71b6f7f5"
+        },
+        {
+            "path": "Assets/Editor/VisualProduction/GreyRidgeVisualRender.cs",
+            "role": "asset-code",
+            "bytes": 55799,
+            "sha256": "5a75c2287d833dfa289eef63b75da514f743b82f06ce76c98a1e79744008fa3a"
+        },
+        {
+            "path": "Assets/GreyRidge/Art/Shaders/GR_FlameCore.shader",
+            "role": "asset-code",
+            "bytes": 2991,
+            "sha256": "cd7649eed046d6716017cd03361335819f46a1f5bd58be6469985be359fdb6b6"
+        },
+        {
+            "path": "Assets/GreyRidge/Art/Shaders/GR_SoftSmoke.shader",
+            "role": "asset-code",
+            "bytes": 3743,
+            "sha256": "cee297072bc7654f7f31d73cb8319d87c8b39ad6669d404d4a10989b1865204b"
+        },
+        {
+            "path": "Assets/Tests/EditMode/GreyRidge.P1.Tests.EditMode.asmdef",
+            "role": "asset-code",
+            "bytes": 563,
+            "sha256": "cd373e567cabeb469e7954230cb23f0173afcc1707f0e397081419fc515ff57c"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1AntiArmorRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 5037,
+            "sha256": "fa264891afbc7e9fee60b3070c552386957d63424ba7e7d5810b74bbc2ed7479"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1ArtDirectionEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 3387,
+            "sha256": "6b47ee00463703d7864c4290db4d362d6490442159fd16c80b9c0709358febb5"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1ArtilleryFactoryV15AEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 13732,
+            "sha256": "2a4726823335845b07609e1def96a391c9b09da4292f8da82ba9be312189ec63"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1ArtilleryRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 5657,
+            "sha256": "a7deddbfe886f54be9b83c3589cbe1b7be4656fefa1b2fbe96431ed87fc3d525"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1AudioModelEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 3883,
+            "sha256": "f28098a5ce3c296a362c106b6261fe81bf8a826da7ad4803bbde833645034fb1"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1BalanceFormulaEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 5702,
+            "sha256": "a27c6d4720e294c36b40f99710fc07e4ae985731a73b11cd79c6b3577d423c52"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1BaseArtRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 9522,
+            "sha256": "15a9e5cd2798390d6c4db310d8bf5304271b570babb463e09c4bd2ca9112f025"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1BaseRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 5812,
+            "sha256": "e619770ac292e70a81b54a5e6a2890f58ab3cfd564332d599914ea3c6c8617e7"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1ConquestAccessorEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 4572,
+            "sha256": "569c064572e01197ae1eb5adc9d71df83dfe9891c25b2743f82e2369af03e7db"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1CoverArcEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 3685,
+            "sha256": "2005cd9eebb94af0fc6ff29e0c7a4f3894c2b6f3d3efba3d4ca09857a04bcfe2"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1CoverDecisionLoggerSupplementEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 5573,
+            "sha256": "78b091d9aa4da69cb2cf44174243419877ef92c346f56ee1375ee16635a84495"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1CoverMathEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 3537,
+            "sha256": "1b28365c3f6289923d256f017630ed1f5ad4f7a2d250806c197a909d3c35f376"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1CoverPlannerEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 30513,
+            "sha256": "18083824a3dfa839cf3abac3ada3ec43cf7186ea566159a2f94a0169ba5cf982"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1D21BudgetAdversarialEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 59778,
+            "sha256": "f2487b336e5209f14c220ef3e0c301af8c7a80bb28656e3e54d044f11f8eb36f"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1DecisionHardCapEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 11924,
+            "sha256": "abe781d76b4ebb5949d2cd5e9710c32a953d7a90b16b31bacb8158a649de2824"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1EconomyLogisticsEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 6055,
+            "sha256": "e9ba8cd2bfbb11b5d9cb833d09445844b9e9ff58f6d308accce9887971f84502"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1EnvArtRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 17071,
+            "sha256": "5f4795fa540936f449c391d2c308ffb73f0dda565c3cd7307b2f70fe73ec049a"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1GridEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 6125,
+            "sha256": "35e6cdef4f884360b9a272e6d33a4685683570057599e8d91b573979f1039554"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1MenuSettingsEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 11735,
+            "sha256": "099872d79fec6f1eeca6cdd087db00ce163f998bc14c52ae3ad717b47f00afed"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1OrderRecorderSupplementEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 6862,
+            "sha256": "90840b409671d4d14e39cd820fb3811b53736143df05f53fdf5b4d8140e34812"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1OrderSourceStackEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 4586,
+            "sha256": "576253e05d3e307e7f01d1bc8ec7b3f046b7b85e650edb6aabbaf21547dc4f2d"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1PerceptionBudgetEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 9370,
+            "sha256": "6ec813d6dcdc2f32b4a0b8e8147d5254f98c6dce65c8828e2120151e229ead9f"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1PlannerPureLogicEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 13808,
+            "sha256": "ef05cec236574bb330b8ce9dc15e0feedfe99662da6bc213320f99ffb5141b88"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1RedAiTechRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 6491,
+            "sha256": "6f6e513000cc73adca0aaad8a9d7ea3c890d3e1ce3e41c26077eb0f5791d5bf8"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1ResearchCenterV15BEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 14236,
+            "sha256": "d1b3e630b2672500d0f02b53d8bfcd9a8616fd607073dff8ab8a675934362a9a"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1RulesConfigEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 11309,
+            "sha256": "c354b229e9a112b1676527f0f942ef9bdb5fd48c77c2d7a68482224169d04294"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1SchedulerAgingOrdinaryEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 8071,
+            "sha256": "f56f1300366d2e13634dd2dbba13cd6a73f5516c3bc91e9f5063f1082881ef18"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1SchedulerEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 6905,
+            "sha256": "71916e6b08d82994555458a947f65c0eaa4dc27b0f7e3522577a1d303cfe39a4"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1SchedulerFairnessCharacterizationEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 6795,
+            "sha256": "c472b7e03a2ac2c67a46b13ba90ae8c81a8e6a30b5072d505e0bd2fef08495f5"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1SchedulerLogCapEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 10028,
+            "sha256": "3cd1231d7d3c283a3fc15779f7641e6f0820d7f2c62e964ef1ce4e204b24453c"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1SchedulerR24EditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 14263,
+            "sha256": "a04b0d17e850c9ce3d1cda4ee79f004c6bd43a561a150de1d18c3a1afcb34ceb"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1StateClassifyCauseEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 8744,
+            "sha256": "818ff1328c44567c9e27856e88a6719a60bc3b3fb1803a380edc29f2d0c7884e"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1StuckDetectorEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 18827,
+            "sha256": "ad91da9faa91f197a8f021dd0b2aa24e8235c15f0d04fbd8538178e0655c12d7"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1StuckDetectorRecoveryStageEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 15713,
+            "sha256": "24c44166a0f79064006619ec83b309f2bffcb394ff5dae21ae7e802fb5e90adf"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1StuckDetectorReleaseCoreEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 14904,
+            "sha256": "feb30757b0d6cae8a75f170211c05d2cf0b301e392e637db63ea93ae22f16243"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1StuckRepathFormatEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 4407,
+            "sha256": "042aeadf516816fd7c4ffab78eaf1d83e55b3d2c2a8ae4ee4cfc56d1ffd2e364"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TankRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 7426,
+            "sha256": "f9280d089dd10a7df75db163372a89dd5ed43c37ac6567bbb71bf07e0f666f86"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TechAndFactoryRulesEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 19181,
+            "sha256": "1f0c0e0a327a3575a79393831ff2107f6dcd0b10dec242199419307221d3e557"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TelemetryCsvBoundaryEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 7533,
+            "sha256": "251712f83fcbd3e25bb59630084564be9e7c63ebea470e08601ecf301703cc1b"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TelemetryCsvEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 4991,
+            "sha256": "8c535487ab1444becb8ea099f64b8d0150c4202aa27107853ddfbe77e04a8fd1"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TelemetryRecorderEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 9018,
+            "sha256": "c724cbde775b8fbf58d9fd6466cd6855dae618ceb96bf69cb37935c84a317ec6"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TelemetryStateMachineEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 9553,
+            "sha256": "e343f663f5a8a590198ce51fa15c645c371818bd2404f2c0fe2a29c6a0e4d643"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1TerrainEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 4920,
+            "sha256": "a322b0947d79a2cc35f72d4e04de80905db36bbde581532347ffa0c076d4158c"
+        },
+        {
+            "path": "Assets/Tests/EditMode/P1UnitVisualsRateEditModeTests.cs",
+            "role": "asset-code",
+            "bytes": 4536,
+            "sha256": "7efbfae57609def8d3b5eab8e6f1a57950ee53c82d13bc9aa9cf19706129b29b"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/ConquestPlayModeHarness.cs",
+            "role": "asset-code",
+            "bytes": 8733,
+            "sha256": "be751131b319d6e0c74d98acf936a131d6890c1d060b61ed7515fff073f9d7b4"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/GreyRidge.P1.Tests.PlayMode.asmdef",
+            "role": "asset-code",
+            "bytes": 509,
+            "sha256": "a70f8a27604a3852a2af61a1c7ed368cd47ba2a6c425536ceb683abc36b3ba62"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1ArtilleryFactoryV15APlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 14928,
+            "sha256": "c4ef05ca477aabc23cb6db25e80b7d15f6f6901e1122b03bd3ad70ea74d4cbff"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1ConquestPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 20595,
+            "sha256": "bea3bb22ecfc7c58a56ce5527a6f454330b8320649eb66b1d77fc58745516ae0"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1CoreDefectClosurePlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 34842,
+            "sha256": "628e637d52c1893c5e3ff834c20b510c71af24c744688851dc91666ca6aac0d5"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1MenuPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 30654,
+            "sha256": "a96383a817285baea10515fdd51548519709d3adb7bcb93c4439d87a5c8513b9"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1ProductionTechPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 13517,
+            "sha256": "8951345a6b1fad5583b63edd62fbbde61878feb7dc368dd8bc3a7f65d3324522"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1RedAiTechPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 5782,
+            "sha256": "8cd67bbd0b307d5fb2c587f48645cb62bdb43a86931d21ef2076c8645583bbe7"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1ResearchCenterV15BPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 15264,
+            "sha256": "ec324a35140537f6f0ca1730660ff0bb14a1b5daa2a0d92afbfd179b0b3863ab"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1RuntimePlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 7365,
+            "sha256": "1b1377a50a84936848a37d433f8305be45a420ca0e076da71ff74aa7fdc482ce"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1TankBarrelElevationPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 9551,
+            "sha256": "d59ddb16b4d1b2cb18ed47c1687f7079ed2b7c5e763e28b02f80e3b973973c2d"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/P1TouchUiPlayModeTests.cs",
+            "role": "asset-code",
+            "bytes": 14660,
+            "sha256": "7f526b6fbd4ac28b83712df94de777625c80038d96dbe732af70c94d426239bc"
+        },
+        {
+            "path": "Assets/Tests/PlayMode/PlayModeReadOnlyState.cs",
+            "role": "asset-code",
+            "bytes": 3120,
+            "sha256": "1df97ca5727ed2caaafdf21c672f5a5e8a13ff9ab6cfea09a9b943bd4e34dc2b"
+        },
+        {
+            "path": "Assets/TutorialInfo/Editor/ReadmeEditor.cs",
+            "role": "asset-code",
+            "bytes": 6256,
+            "sha256": "e6f267a909f9effbe6f5e0d068480519e25aab6d53aee13bc330296f34cf8139"
+        },
+        {
+            "path": "Assets/TutorialInfo/Readme.cs",
+            "role": "asset-code",
+            "bytes": 404,
+            "sha256": "bb2e692ebfab803e97f21693be8010d3c6a1a3dccf16f573935dc7438410cc2c"
+        },
+        {
+            "path": "Assets/_Project/Resources/P1Battlefield/EnvWater.shader",
+            "role": "asset-code",
+            "bytes": 6228,
+            "sha256": "259368c629a6f364c103eebf1864a1a366ffb9a0f4e7056c6c2e616695a1697f"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Art/P1BattlefieldArtBaker.cs",
+            "role": "asset-code",
+            "bytes": 30412,
+            "sha256": "70d91a609225213128a0a97427fe4a4d8dd94855153b3d6ce6fcf3e6f4b5b598"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Art/P1GroundPbrBaker.cs",
+            "role": "asset-code",
+            "bytes": 12762,
+            "sha256": "906e80c300f84c83f5160249df57cbac37e298d1af5a31b41ab2916b01a252b4"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Art/P1InfantryAnimMetrics.cs",
+            "role": "asset-code",
+            "bytes": 6007,
+            "sha256": "d7cb92d0c2cee78893fe3e9eed15302b75a815c5635a79c5949c6f092ab81f16"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Art/P1InfantryArtBuilder.cs",
+            "role": "asset-code",
+            "bytes": 69536,
+            "sha256": "03b33ab3b509b0b44f17d86ba27d11c4a5057b16c9cb9c14d7462c16730abc04"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Art/P1InfantryArtBuilderV7.cs",
+            "role": "asset-code",
+            "bytes": 82299,
+            "sha256": "2f4461dfd379ff1cdcd527763850514ba786253c91e02c84b997d3374c28e508"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/ArtPipelineProbe.cs",
+            "role": "asset-code",
+            "bytes": 16087,
+            "sha256": "479da4e6f61802fbe76c9c8cd01b06797c2339ee340a0f73fdb32da4d3aa38fb"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/G0Build.cs",
+            "role": "asset-code",
+            "bytes": 8700,
+            "sha256": "a7ff46408228f720d5fc2028873d271535237940d3b58dadcd196982fcdcc6d2"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/GreyRidge.P1.Editor.asmdef",
+            "role": "asset-code",
+            "bytes": 483,
+            "sha256": "1801e420c3fb62599e8d67edead329e5a2a2753c64ba89b27db602e9584f2c01"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1AnimSeqCapture.cs",
+            "role": "asset-code",
+            "bytes": 25675,
+            "sha256": "46f0fb7959aa540f5150ce7498501848884546217a77075523c47d74317504db"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1AnimTransitionCapture.cs",
+            "role": "asset-code",
+            "bytes": 10112,
+            "sha256": "09eb9183e7ee88a062f8cbecf5558e47a50f58cb75939ec0d324836da03486b3"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1ArtModelsBuild.cs",
+            "role": "asset-code",
+            "bytes": 4453,
+            "sha256": "07cddf3429f488a3717b40f08ca88bf2ec03abfce7184e2554b2ac6c77454a7f"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1BaseArtCapture.cs",
+            "role": "asset-code",
+            "bytes": 14698,
+            "sha256": "5c8d41b63b87614e3cfbbb3077c6c7badc6c9d3bf6f33bd2da044e5997ff6ac3"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1BattleCapture.cs",
+            "role": "asset-code",
+            "bytes": 19855,
+            "sha256": "076ee28f2b0bc19061698d02b42b13762c699c4ff0b12c8754ed5017a0aa9d57"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1Build.cs",
+            "role": "asset-code",
+            "bytes": 8844,
+            "sha256": "f793f308f2872d69469848052159685ad1f3b45db0c079538e620f73af17033d"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1CandidateProbeBuild.cs",
+            "role": "asset-code",
+            "bytes": 9580,
+            "sha256": "9fcff1fb7f3b6d3e918617e44cc6f7a0354117021a6c9d3da94f7ea68bc064b2"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1CrouchClipBuild.cs",
+            "role": "asset-code",
+            "bytes": 10970,
+            "sha256": "34b45896c8420cfc6eba9e6098d9bcc8e278245c057bbf16142e2a95ed1b4538"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1DeviceQaBuild.cs",
+            "role": "asset-code",
+            "bytes": 9942,
+            "sha256": "c44e39755c0b46f634993be16c5f527d4cede0918bbb843191351b415dce5054"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1EnvCapture.cs",
+            "role": "asset-code",
+            "bytes": 13347,
+            "sha256": "061676c02b3c28080884cce21dd23d20f03f9303e2421397a062487a0cdffb4d"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1FieldPropsBuild.cs",
+            "role": "asset-code",
+            "bytes": 6988,
+            "sha256": "78ba7d90b46a5423ed50878e64beb080cd0ab7890d65f3caa521624a75abc64e"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1InfantryAnimCapture.cs",
+            "role": "asset-code",
+            "bytes": 12634,
+            "sha256": "72d91b1385f29faaf2cedeb608dea9f1491a0573a52a94e5df10a0673edd141a"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1InfantryPoseCapture.cs",
+            "role": "asset-code",
+            "bytes": 15023,
+            "sha256": "1f7069508732e94e658bbb2e6a49c6381df8808e20e228a0fd2f22ae9753679f"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1PostFxProfileBuilder.cs",
+            "role": "asset-code",
+            "bytes": 5386,
+            "sha256": "c1c58983eabbce4e7a58e81d63719380c8e1a781bb9ed8e1ec0cd77267fe4586"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1ProdCapture.cs",
+            "role": "asset-code",
+            "bytes": 18237,
+            "sha256": "d5f7cfe9119a23c45d754d5b8085f6bd6c1fef0bcf5ddd92bb273626985e777f"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1SoldierSampleBuild.cs",
+            "role": "asset-code",
+            "bytes": 11185,
+            "sha256": "51f3dc256c8583302275817df8779fa8d849bf99cab8056e99cedbad1f464e6b"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1TankPbrBuild.cs",
+            "role": "asset-code",
+            "bytes": 6326,
+            "sha256": "7c7d95175b6baebfd0c74e94ffdf2eb2d9e836f8f979f5a8f380beb2e215ae5d"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1Visual03Sample.cs",
+            "role": "asset-code",
+            "bytes": 19242,
+            "sha256": "47db2411282ee0a8490d1c152dfb0227148d84187c025ed85618349695a09293"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1VisualCapture.cs",
+            "role": "asset-code",
+            "bytes": 155716,
+            "sha256": "f531db3e0a23eada963f0f297d2bf73bcde28ef6ad471bceac698b06ab0c6512"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1WorldPbrBuild.cs",
+            "role": "asset-code",
+            "bytes": 13758,
+            "sha256": "04fe3552b0804f6f2198667f05dca2fe1b3680eba3271af7604b9b45e1a29d66"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/P1WorldPbrV14Build.cs",
+            "role": "asset-code",
+            "bytes": 19765,
+            "sha256": "201827aa98af420b61fb922087c9df5ca2aaaaf2d60251b4eb325b9362233a52"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Editor/Build/TestAccessors/P1ConquestReadOnlyAccessors.cs",
+            "role": "asset-code",
+            "bytes": 4845,
+            "sha256": "15ff85a3becde7cef34574ad0df321a17a3ea5d5c5c868b9b037463dbd97cc15"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/BootProbe.cs",
+            "role": "asset-code",
+            "bytes": 515,
+            "sha256": "e9e515548b7b8ea457f97cde3c0ba2feba84bc318d8184b31ebef1d3aadaf5cf"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/GreyRidge.P1.Runtime.asmdef",
+            "role": "asset-code",
+            "bytes": 408,
+            "sha256": "ad4c9d8a783a2366c78e0405eb930297af514d90b2945919742c9f2851546604"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1AntiArmor.cs",
+            "role": "asset-code",
+            "bytes": 18903,
+            "sha256": "9b61a60e1347ff61fd4218acf09b62e68be2870507bc50bd404217a1a2da4e5c"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1ArtDirection.cs",
+            "role": "asset-code",
+            "bytes": 3084,
+            "sha256": "d04bb6118aa86176b913d5782ef16515fb56baeaa73a5a8a12f079a642ea86aa"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Artillery.cs",
+            "role": "asset-code",
+            "bytes": 30529,
+            "sha256": "22bcbccedfda73b1a77ed56e508328599f8d72a52e525034f8cfbf8b1928418a"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Audio.cs",
+            "role": "asset-code",
+            "bytes": 3541,
+            "sha256": "8b5d608b3830b533e299b668d4cb299942dc76b8b0476737356d459087082fa3"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1AudioTap.cs",
+            "role": "asset-code",
+            "bytes": 5026,
+            "sha256": "d0144ae63d5c59f045cafd890ae0d780023ad4c49756aa98bab793da923b4da7"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1BalanceConfig.cs",
+            "role": "asset-code",
+            "bytes": 3774,
+            "sha256": "e028834e8c2608b4403764845495ad4483beb9a1248c36cf2f46514f1b998065"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Base.cs",
+            "role": "asset-code",
+            "bytes": 118370,
+            "sha256": "f6488d676da1895e24f0a0299bb5469a0eaf844e1cc61435d995b80c4db09d40"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs",
+            "role": "asset-code",
+            "bytes": 56986,
+            "sha256": "6ec8c360c5dd050bce3daed46050f3afed4c672d284d03b7ee8342952c02e4ab"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs",
+            "role": "asset-code",
+            "bytes": 726853,
+            "sha256": "8934a2626a613082332fb0b37fa978b496a763bf4c0ed05dd10d8a91ab9812d2"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs",
+            "role": "asset-code",
+            "bytes": 126371,
+            "sha256": "5638ac3c950b30788ae9107840380c73f291f24d7ca1137083e6141c90aa90da"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs",
+            "role": "asset-code",
+            "bytes": 70652,
+            "sha256": "838b6bf3a9652310984a9449b125504859e4b49e5a789797eb3a78115427c5ff"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CameraRig.cs",
+            "role": "asset-code",
+            "bytes": 7161,
+            "sha256": "67647c8f87c86e5a5f61bfa4994f87f5fbb107bb907f76be0d72adedf649a164"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatFeedback.cs",
+            "role": "asset-code",
+            "bytes": 48240,
+            "sha256": "eb24a7be4821e6231bd5f8454e7ad7a886a84e26108964d6f447e877ae5a9675"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatUnit.cs",
+            "role": "asset-code",
+            "bytes": 1398,
+            "sha256": "f31601f376cf1acbb53a550cade5431bf061eeb2d4ac1bcbd7bb91fd328c1c60"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs",
+            "role": "asset-code",
+            "bytes": 52921,
+            "sha256": "ac674f5c6f087325093d67920c6bbe20ddfff1feac6e06984af0218c77b93c12"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatVfxV09.cs",
+            "role": "asset-code",
+            "bytes": 12937,
+            "sha256": "b3c71bad56e3d0719c146d31cdcc29a15a1a43e2778733bfd4c982e2e6b63411"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatVfxV12.cs",
+            "role": "asset-code",
+            "bytes": 16480,
+            "sha256": "438b1066b1d3e92df6d7a63606345e7462a4c1b342aca0fd3edc5c6abb64f56d"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Cover.cs",
+            "role": "asset-code",
+            "bytes": 2023,
+            "sha256": "311b31183d112ab1d04477792b5d7ea3921abee7661d6520ed86e52b93df5952"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CoverDecor.cs",
+            "role": "asset-code",
+            "bytes": 21070,
+            "sha256": "ff1fca5109935b5ef7366d0730448108cbf94940fb63163ff6c9b3f28dd060e2"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1CoverPlanner.cs",
+            "role": "asset-code",
+            "bytes": 31352,
+            "sha256": "3c52ab2a3e9497f51d5e96fd788ea54dfae8c3b18e840aaad2343d153db43630"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1EnemyAI.cs",
+            "role": "asset-code",
+            "bytes": 40286,
+            "sha256": "4843f0543df1bc72220b50b1806dd299cbb0a49e3eb3411749eb899686e708f0"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs",
+            "role": "asset-code",
+            "bytes": 63425,
+            "sha256": "36ea2d2fa07ee5ab2738a0b95a50261820283b49d262958c65a1417ffdedcc15"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Grid.cs",
+            "role": "asset-code",
+            "bytes": 7889,
+            "sha256": "08061afc03f905f16fb7f5fd465b01fad4559d4cdd59337c0cc091e5b9d9668d"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs",
+            "role": "asset-code",
+            "bytes": 9687,
+            "sha256": "8a429d6fb62f2e51f5abeb2af64ae63c074e7d8867e7978c7dc4436351ad8cd8"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1MainMenu.cs",
+            "role": "asset-code",
+            "bytes": 13706,
+            "sha256": "9fc83042fd1215cd643165d2ae5437f2481ff0678a9c53ac7f81a35f4567cd7e"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1MenuModel.cs",
+            "role": "asset-code",
+            "bytes": 4849,
+            "sha256": "28aa40c61c81b3e08a13feb49e35d418b6ca63885ee07d1a542c9fd3dbf363fb"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1ObjectiveDecor.cs",
+            "role": "asset-code",
+            "bytes": 12885,
+            "sha256": "ae4fba343886db1bd45d9fe35ee09bd80bdc6131e45e95ba1776f15e351f7ad0"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Perception.cs",
+            "role": "asset-code",
+            "bytes": 23088,
+            "sha256": "f04fb799e47df1bf7e9a186c12fb88548e681c506b9d8f9e46b154d757996179"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1PerfMonitor.cs",
+            "role": "asset-code",
+            "bytes": 12117,
+            "sha256": "420ccb209bd9b56b77151d1fafd3fd41faae5cbbadc20f51566ee9e48efb0df2"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1PerfSampler.cs",
+            "role": "asset-code",
+            "bytes": 3421,
+            "sha256": "ebf5e9f8070eef16836aca04a008c35f930fdd91bb73c6c3053b81f8b4f03c20"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1PostFx.cs",
+            "role": "asset-code",
+            "bytes": 11024,
+            "sha256": "76bdcc8a7d5083fc9e77502a0380f191213c0fe0e8074ccf5d2c766d1feec664"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1QualityExperiment.cs",
+            "role": "asset-code",
+            "bytes": 9033,
+            "sha256": "82079299155dc697bb1d7d252c311522993a8db9d5bdfa5edddb0eda89fb62dc"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Rules.cs",
+            "role": "asset-code",
+            "bytes": 2580,
+            "sha256": "fcd4ee77da8a8eb7cea6567c170f2d73864415bab476e1bc3c94d07f2cf279fd"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs",
+            "role": "asset-code",
+            "bytes": 31885,
+            "sha256": "1a499c0463da21bd60642e9b8a6e237d2c076887ce3d906374c395598901d4e3"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Settings.cs",
+            "role": "asset-code",
+            "bytes": 3592,
+            "sha256": "4e8aeb7d4e73e1f74ab58c52cbb6a14bb85cafcd8db9c0c99b7fd6594fbfeaf9"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1StuckDetector.cs",
+            "role": "asset-code",
+            "bytes": 19753,
+            "sha256": "41bfd5d1b8106a21504d8e4410d2972194762c137795ad44d435e5aa1d3b5fb1"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Tank.cs",
+            "role": "asset-code",
+            "bytes": 70470,
+            "sha256": "7b44f9c55bb997bf8740095ef9f7800f6bb3709be0f7ae0169b4bedefe9f773e"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Tech.cs",
+            "role": "asset-code",
+            "bytes": 8123,
+            "sha256": "c4e41ec894040b6f75ee0734189dfd3eda8789f1c861c655711088b74b739fdb"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Terrain.cs",
+            "role": "asset-code",
+            "bytes": 2551,
+            "sha256": "11422ca3dde3d1afdaf59d29ac0cf0b06b3130ff38f8c89d6c3b8ee982627a57"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1TreeWind.cs",
+            "role": "asset-code",
+            "bytes": 1654,
+            "sha256": "1813fc1aa63f950cf8093c03ba8ef61d2719c2f723f4837253753c63a2bce2db"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1Unit.cs",
+            "role": "asset-code",
+            "bytes": 89053,
+            "sha256": "d3b23def150dfce9ab97d7b78a2f232d9f4d310758d1baede7bddca2bc81df05"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1UnitVisuals.cs",
+            "role": "asset-code",
+            "bytes": 20539,
+            "sha256": "813ed008892db461a0f9d203b4571655e60786ee33139b18321aa8f103583062"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/P1WeaponSystem.cs",
+            "role": "asset-code",
+            "bytes": 16412,
+            "sha256": "fbf2f5dc797a24b53de8df12ca2ab4110f70f1d363ab2f34423aacc418fa37af"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/SelfTest/P1SelfTestLogExport.cs",
+            "role": "asset-code",
+            "bytes": 19744,
+            "sha256": "f776c8f654a66aa8a34e91f41981203295c26a08c521ae51ccc0e9442f312d74"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/Telemetry/P1CoverDecisionLogger.cs",
+            "role": "asset-code",
+            "bytes": 8226,
+            "sha256": "ae6bed13442c144f130b79a4b343d9a0964b085a9a856738efb0e3ba5c024b99"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/Telemetry/P1OrderRecorder.cs",
+            "role": "asset-code",
+            "bytes": 9358,
+            "sha256": "b94ad0a96fabc07780ba927f97e828c26bc848747da7cd86807c7300000bf901"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/Telemetry/P1StateTransitionLogger.cs",
+            "role": "asset-code",
+            "bytes": 11358,
+            "sha256": "e096d26dad7967bbeacf42a435f6e7c64d8df9a8d39064d2dde40ec3f791c5c2"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/Telemetry/P1Telemetry.cs",
+            "role": "asset-code",
+            "bytes": 3677,
+            "sha256": "02e2bb9992e9194d8e47982d2eda15b4de79cd9c3d0453c62deb3dbfbaf1c53b"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/P1/Telemetry/P1TelemetryCsv.cs",
+            "role": "asset-code",
+            "bytes": 10381,
+            "sha256": "51d0dab92af08b9756b1343d209250657842ad78671b212dca5a73a9f3538db8"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/QA/GRP0_02Verify.cs",
+            "role": "asset-code",
+            "bytes": 37048,
+            "sha256": "2c9dce1f45aae22c6139c01fc71360896ae16a981473721cf98bd1518e79eb7f"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/QA/GRP0_03Verify.cs",
+            "role": "asset-code",
+            "bytes": 34407,
+            "sha256": "a64749e70bc84c0534e10e42d95f150f729fc3e2eb5da401973f4fdfea60b917"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/QA/GRP0_04Verify.cs",
+            "role": "asset-code",
+            "bytes": 51616,
+            "sha256": "d53a49dc20c3410e81f6fe611f93606248160cd7758adaf95a8afa5e67f070d5"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/QA/GRP0_05Verify.cs",
+            "role": "asset-code",
+            "bytes": 101959,
+            "sha256": "50811976658dc568befa283efed2fafc34139e0bc9e2d30128af7c5ffb563e7c"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/QA/GreyRidgeCloseout15BVerify.cs",
+            "role": "asset-code",
+            "bytes": 26666,
+            "sha256": "8bcda75be17f8bb1d9168f26c5b2c17143cb75ec6b79131c041f5b20a7c5b9a7"
+        },
+        {
+            "path": "Assets/_Project/Scripts/Runtime/QA/GreyRidgeCloseoutVerify.cs",
+            "role": "asset-code",
+            "bytes": 22844,
+            "sha256": "46cad3bfa925e8252126a2e641da343560a797408dec1decce34703690c63a20"
+        },
+        {
+            "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V5.png",
+            "role": "p0_06_v5_ground",
+            "bytes": 4222780,
+            "sha256": "04e376a9ea23910ed6a6e842594c2f17825b3aa746ad431c0a5fcf4a2cff02af"
+        },
+        {
+            "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V5.png.meta",
+            "role": "p0_06_v5_ground",
+            "bytes": 3146,
+            "sha256": "7fe716104befe1068be63280d132f75a1531958ed7627e369a949220b030de27"
+        },
+        {
+            "path": "Tools/Blender/P0_06/gen_p006_ground.py",
+            "role": "p0_06_generator",
+            "bytes": 5814,
+            "sha256": "4d5c2a059f84294686f66f9ad4ce6d486b105cc7d2967d9b5a7bbec3c39f96b9"
+        },
+        {
+            "path": "Assets/Settings/PC_RPAsset.asset",
+            "role": "protected",
+            "bytes": 4909,
+            "sha256": "4c1324be5167758af153cf60eddc155d717f0befcaeaa019f178665d37758bfa"
+        },
+        {
+            "path": "Assets/Settings/Mobile_RPAsset.asset",
+            "role": "protected",
+            "bytes": 4889,
+            "sha256": "78c6ee31dba885fa0558c28a4b27e5b91928054e0a474c1679b79c7a6decfdf6"
+        },
+        {
+            "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+            "role": "protected",
+            "bytes": 35035,
+            "sha256": "72b6d571b2971780ba8e3b035b35bd5deed303afd569ca1ec990c1c5578945d5"
+        },
+        {
+            "path": "ProjectSettings/ProjectSettings.asset",
+            "role": "protected",
+            "bytes": 27854,
+            "sha256": "6093151177c6e94aa997d4f3e60072599af50f94e9f378dffd9ddf6e92d2c541"
+        },
+        {
+            "path": "ProjectSettings/EditorBuildSettings.asset",
+            "role": "protected",
+            "bytes": 494,
+            "sha256": "47f29a1adab4671a84572ec231f4ca842dc486647187af466da779cbe648c5c6"
+        },
+        {
+            "path": "BuildConfig/version-counter.json",
+            "role": "protected",
+            "bytes": 31,
+            "sha256": "397fc0986c024dfe713aff91f1b982af660ba0744db3c4f0101e0dadfb4c8709"
+        },
+        {
+            "path": "Assets/_Project/Scenes/00_MainMenu.unity",
+            "role": "protected",
+            "bytes": 4821,
+            "sha256": "61000fd4e26206d3b5769a8596c4540fe00ab1a2fa6bb0866c82dcf6cff34270"
+        },
+        {
+            "path": "Assets/_Project/Scenes/01_GreyboxBattle.unity",
+            "role": "protected",
+            "bytes": 4834,
+            "sha256": "368c53c5ccc9129bcb9bf8b96286503283f7edda480b9cac01d05d1d4b74eeb7"
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-28T02:18:11.6067010+08:00",
+  "unityVersion": "6000.7.0f1",
+  "compilecheck": {
+    "exitCode": 0,
+    "timedOut": false,
+    "durationSeconds": 59.99,
+    "postUnityFamilyProcessCount": 0
+  },
+  "editmode": {
+    "xml": {
+      "result": "Passed",
+      "total": 362,
+      "passed": 362,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 20.9703432
+    },
+    "job": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationSeconds": 48.09,
+      "postUnityFamilyProcessCount": 0
+    }
+  },
+  "playmode_targeted": {
+    "filter": "P1CoreDefectClosurePlayModeTests",
+    "xml": {
+      "result": "Passed",
+      "total": 20,
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 27.7898238
+    },
+    "job": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationSeconds": 57.16,
+      "postUnityFamilyProcessCount": 0
+    }
+  },
+  "playmode_full": {
+    "xml": {
+      "result": "Passed",
+      "total": 71,
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 106.2488061
+    },
+    "job": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationSeconds": 134.93,
+      "postUnityFamilyProcessCount": 0
+    }
+  }
+}

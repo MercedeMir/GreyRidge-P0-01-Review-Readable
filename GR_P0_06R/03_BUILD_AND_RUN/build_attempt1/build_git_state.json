@@ -1,0 +1,10 @@
+{
+    "task": "GR-P0-06R",
+    "capturedAtUtc": "2026-12-27T17:21:17.9530277Z",
+    "gitBranch": "wp/integrate-v035",
+    "gitHead": "ef325f4f96324cf44b27c1f89d58fcb84f4e1760",
+    "statusEntryCount": 712,
+    "statusPorcelainSha256": "f325f7693a2bd834f96c13113e3152d768d789a208e434b53a1b8d0ed8c3a618",
+    "statusPorcelainFile": "E:\\Game_AI_Agent\\GreyRidgeGame\\Docs\\Evidence\\GR_P0_06R\\build\\PC\\attempt1\\build_worktree_status_porcelain.txt",
+    "dirtyHashesFile": "E:\\Game_AI_Agent\\GreyRidgeGame\\Docs\\Evidence\\GR_P0_06R\\build\\PC\\attempt1\\build_worktree_dirty_hashes.csv"
+}

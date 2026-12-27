@@ -1,0 +1,5 @@
+Docs/Evidence/GR_P0_06/12_GIT_PROTECTION/commit_files.txt
+Docs/Evidence/GR_P0_06/12_GIT_PROTECTION/commit_info.md
+Docs/Evidence/GR_P0_06/12_GIT_PROTECTION/git_head_after_commit.txt
+Docs/Evidence/GR_P0_06/12_GIT_PROTECTION/git_status_after_commit.txt
+Docs/Evidence/GR_P0_06/13_HASHES/GR_P0_06_SHA256SUMS.txt

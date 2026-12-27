@@ -1,0 +1,20 @@
+{
+  "task": "GR-P0-06",
+  "unityVersion": "6000.7.0f1",
+  "platform": "WindowsPlayer",
+  "graphicsDevice": "NVIDIA Quadro K4100M",
+  "graphicsApi": "Direct3D11",
+  "qualityLevel": "PC",
+  "renderPipeline": "PC_RPAsset",
+  "renderLabOkCount": 3,
+  "liveGameplayOk": true,
+  "screenCaptureOk": 9,
+  "screenCaptureFail": 0,
+  "renderCaptureOk": 121,
+  "renderCaptureFail": 0,
+  "environmentCaptureCount": 55,
+  "lightingABPairCount": 6,
+  "runtimeChecksOk": true,
+  "performanceMetricsFile": "perf_metrics.json",
+  "ok": true
+}

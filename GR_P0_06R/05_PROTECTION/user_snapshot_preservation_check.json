@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-28T02:19:17.6816600+08:00",
+  "snapshot_file_count": 718,
+  "matched": 718,
+  "mismatched": 0,
+  "missing": 0,
+  "mismatched_files": [],
+  "missing_files": [],
+  "note": "All pre-existing user uncommitted files from 00_PREFLIGHT snapshot are re-hashed; our new GR_P0_06R evidence/build directory is not in the preflight snapshot."
+}

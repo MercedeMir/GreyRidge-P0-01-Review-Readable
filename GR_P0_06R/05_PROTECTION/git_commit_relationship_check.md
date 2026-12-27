@@ -1,0 +1,9 @@
+# GR-P0-06 → GR-P0-06R local commit chain verification
+
+- **GR-P0-06 baseline (P0-05 supplement)**: `ce35eaa613d85ef019d8a85305966d6777031cde`, parent `d03bca111277d2a3c37cb433e54bc9cfa3133e8f`, time 2026-12-27 23:39:04 +0800, files=9 — GR-P0-05: add commit info, process snapshot, review access index and anonymous readback verification
+- **GR-P0-06 main**: `00e826737cfec46dcc0f3338a44d0db4d67182f1`, parent `ce35eaa613d85ef019d8a85305966d6777031cde`, time 2026-12-28 00:57:29 +0800, files=225 — GR-P0-06: final battlefield visual polish, terrain shadow, V5 ground, settlement dressing, VFX decal fix and verification evidence
+- **GR-P0-06 supplement**: `0852206b40fb1290e94feaac8a93d19c9c6753ef`, parent `00e826737cfec46dcc0f3338a44d0db4d67182f1`, time 2026-12-28 00:58:05 +0800, files=5 — GR-P0-06: add local commit protection records and refresh evidence hash manifest
+- **GR-P0-06 readback**: `82fcdb76fe2c72fe5705d3192e1d03003b8cc01e`, parent `0852206b40fb1290e94feaac8a93d19c9c6753ef`, time 2026-12-28 01:03:08 +0800, files=1 — GR-P0-06: record anonymous GitHub readback verification result
+- **GR-P0-06R preflight/build-script/commit-info-fix**: `ef325f4f96324cf44b27c1f89d58fcb84f4e1760`, parent `82fcdb76fe2c72fe5705d3192e1d03003b8cc01e`, time 2026-12-28 01:14:01 +0800, files=22 — GR-P0-06R: fix GR-P0-06 commit info placeholder, add independent RC build script and preflight provenance evidence
+
+Chain: `ce35eaa -> 00e8267 -> 0852206 -> 82fcdb7 -> ef325f4`; existing commits were verified with git rev-parse/diff-tree, not rewritten. GR-P0-06 main/supplement/readback path lists are in `commit_main_files.txt`, `commit_supplement_files.txt`, `commit_readback_files.txt`; ef325f4 path list is in `git_commit_relationships.json`.
