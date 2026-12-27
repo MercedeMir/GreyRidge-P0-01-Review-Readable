@@ -1,0 +1,5 @@
+Docs/Evidence/GR_P0_06R/05_PROTECTION/git_commit_relationships.json
+Docs/Evidence/GR_P0_06R/05_PROTECTION/git_commit_relationship_check.md
+Docs/Evidence/GR_P0_06R/05_PROTECTION/gr_p0_06r_commit_readback_files.txt
+Docs/Evidence/GR_P0_06R/06_GITHUB_READBACK/readback_verification.json
+Docs/Evidence/GR_P0_06R/07_HASHES/GR_P0_06R_SHA256SUMS.txt
