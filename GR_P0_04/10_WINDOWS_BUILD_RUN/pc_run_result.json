@@ -1,0 +1,307 @@
+{
+  "attempt": "attempt5",
+  "exe": "E:\\Game_AI_Agent\\GreyRidge\\P0_04_EVIDENCE\\builds\\PC\\attempt8\\GreyRidgeFrontline_P0_04_Win64.exe",
+  "command": "\"E:\\Game_AI_Agent\\GreyRidge\\P0_04_EVIDENCE\\builds\\PC\\attempt8\\GreyRidgeFrontline_P0_04_Win64.exe\" -screen-width 1280 -screen-height 720 -screen-fullscreen 0 -grvP004VerifyOut E:\\Game_AI_Agent\\GreyRidge\\P0_04_EVIDENCE\\pc_run\\attempt5\\captures -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_04_EVIDENCE\\pc_run\\attempt5\\player.log",
+  "startTime": "2026-12-27T19:12:52.1131228+08:00",
+  "endTime": "2026-12-27T19:13:44.8082011+08:00",
+  "durationSeconds": 52.7,
+  "timeoutSeconds": 600,
+  "timedOut": false,
+  "exitCode": 0,
+  "verifyOk": true,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_04_EVIDENCE\\pc_run\\attempt5\\player.log",
+  "logExists": true,
+  "logBytes": 1344276,
+  "verifyJsonExists": true,
+  "captureDir": "E:\\Game_AI_Agent\\GreyRidge\\P0_04_EVIDENCE\\pc_run\\attempt5\\captures",
+  "captureCount": 57,
+  "captures": [
+    {
+      "name": "BF_AllThree_Blue_rts.png",
+      "bytes": 1187273,
+      "sha256": "212cb08be7fa16df1a4c9d374531316508957b963c12b06b86f9d9783e5dbd6b"
+    },
+    {
+      "name": "BF_BlueRed_battlefield_sameframe.png",
+      "bytes": 1250687,
+      "sha256": "a7d4f615ed5458ca758bed98fc7e53828acee345ec02b24182716e915312508a"
+    },
+    {
+      "name": "BF_V14_Blue_elevated.png",
+      "bytes": 1254446,
+      "sha256": "ec45341728dc8592b69f5eb06007fc10abe89b228cf29985901de8ee3ab60a9c"
+    },
+    {
+      "name": "BF_V14_Blue_front.png",
+      "bytes": 1073300,
+      "sha256": "3541241b205306e55e3a860861f29ac7ef6a068f50382772bef8b109f74aef57"
+    },
+    {
+      "name": "BF_V14_Blue_road_connection.png",
+      "bytes": 1017989,
+      "sha256": "d3d357154462e4662b7137aac3f69123c6622e88eacdaa58ba6feeef513dc46d"
+    },
+    {
+      "name": "BF_V14_Blue_rts.png",
+      "bytes": 1209627,
+      "sha256": "797091bd807241fdcbdc334825de12dd2ab365bb0321339d807a505b637163c0"
+    },
+    {
+      "name": "BF_V14_Blue_side.png",
+      "bytes": 1072232,
+      "sha256": "a701da13992fdcc9cf07faf86bd2f8bbd0ac9a4320d61167f95e08b8b72a2fee"
+    },
+    {
+      "name": "BF_V14_Blue_terrain_fusion.png",
+      "bytes": 1219113,
+      "sha256": "943e76e2b723877f8230349743eb75186a12d92d10ad5d9380bf0ee39ccfedf1"
+    },
+    {
+      "name": "BF_V14_Red_elevated.png",
+      "bytes": 1171553,
+      "sha256": "4f22fdc78db90cf7c40b9a1e8f014d8718f7b7b339871bcf0b6d1383400b9894"
+    },
+    {
+      "name": "BF_V14_Red_front.png",
+      "bytes": 969481,
+      "sha256": "f9dbc327b071ae95ab5e9de8825f95f04d0f02b6d53bbdbc35eee2f2a1590455"
+    },
+    {
+      "name": "BF_V14_Red_rts.png",
+      "bytes": 1130066,
+      "sha256": "8f71e291a948b56187f56737eade7af0b278a2330fe58b6fb94d020e57070916"
+    },
+    {
+      "name": "BF_V14_Red_side.png",
+      "bytes": 885580,
+      "sha256": "56bd0ae058d0e4361d82be249ebb2054b1e8bc168521e1c8a7927c0e17d05035"
+    },
+    {
+      "name": "BF_V15A_Blue_elevated.png",
+      "bytes": 1120913,
+      "sha256": "9c2fd174c251e9ecc4cfebf042f4e13c4282ec972b713a56769a86b3de6511ce"
+    },
+    {
+      "name": "BF_V15A_Blue_front.png",
+      "bytes": 945859,
+      "sha256": "e9b181b1b6fcef25f36c19d296a4648ec75e936a9e2b154d42b5d44cd54c55ec"
+    },
+    {
+      "name": "BF_V15A_Blue_rts.png",
+      "bytes": 1032827,
+      "sha256": "87f49a81d002d84ce4e03835e356023ee0bf29a3e69c3b61bf48ab8a35048f92"
+    },
+    {
+      "name": "BF_V15A_Blue_side.png",
+      "bytes": 1085577,
+      "sha256": "0661652f803a4d339ca84858f62d97b46fb25e341eaf7eab04e938ffffacf2fe"
+    },
+    {
+      "name": "BF_V15A_Red_elevated.png",
+      "bytes": 1179185,
+      "sha256": "53dac422e80b5b37b3bbfaf23297c9c2b1c2e17f7984ef28ab2d5b3667899193"
+    },
+    {
+      "name": "BF_V15A_Red_front.png",
+      "bytes": 966238,
+      "sha256": "46c74a20f87bd108c71ad4650813b5fc26b5337ef7665aaf81c8377dd9c2954e"
+    },
+    {
+      "name": "BF_V15A_Red_rts.png",
+      "bytes": 1005824,
+      "sha256": "ebde2ed92c1ba5f85e52f70a82b515fc56e8784c05c8243c61365303322dcd58"
+    },
+    {
+      "name": "BF_V15A_Red_side.png",
+      "bytes": 838847,
+      "sha256": "a54fb5ea3cc0f08d0043ea8f0092deaf19effdb55046436404b004df53ac044b"
+    },
+    {
+      "name": "BF_V15B_Blue_elevated.png",
+      "bytes": 1318630,
+      "sha256": "6d635c6ac11fe808487b66d808725d51741451b9ead767ea40423c7fa6016563"
+    },
+    {
+      "name": "BF_V15B_Blue_front.png",
+      "bytes": 1014210,
+      "sha256": "47c33bcfcf672346d0b6c75836bbc8a99bf429b7963135fec0ecf38ea79e7d5a"
+    },
+    {
+      "name": "BF_V15B_Blue_rts.png",
+      "bytes": 1338951,
+      "sha256": "df176b921f0387512abfc5a966bfc8ab09db2efa35d05d60f153856381bbdf7d"
+    },
+    {
+      "name": "BF_V15B_Blue_side.png",
+      "bytes": 1165362,
+      "sha256": "01cda6e6536df67c7fbededb9b02a44439f2729da009afb2daaff4fcc658f757"
+    },
+    {
+      "name": "BF_V15B_Blue_terrain_fusion.png",
+      "bytes": 1199321,
+      "sha256": "7099769b88ec81e30616e6e1a6d73e158f68ed04bf9fb7db984dc82512d132a1"
+    },
+    {
+      "name": "BF_V15B_Red_elevated.png",
+      "bytes": 1198523,
+      "sha256": "5225b8dd616a53f64ec3e47234b420e8c0cd6c611329a5c5097d159f4526cf15"
+    },
+    {
+      "name": "BF_V15B_Red_front.png",
+      "bytes": 1012367,
+      "sha256": "1dd713f83276778da8a15cd7fb2cbf1b8817d3630228d6a79ad0a7010de2d158"
+    },
+    {
+      "name": "BF_V15B_Red_rts.png",
+      "bytes": 1139942,
+      "sha256": "51bf43c798399469d5c28bff649358728468a3c7c46d595b603678e6b63469cd"
+    },
+    {
+      "name": "BF_V15B_Red_side.png",
+      "bytes": 861767,
+      "sha256": "b3e3b5853b86763c304d2d4124606e7b53e710a4741e3746d58a75fcd686b1c0"
+    },
+    {
+      "name": "PC_run_1280x720_battle.png",
+      "bytes": 990594,
+      "sha256": "7d14eaf47660f7af8f8e7dcb9c4a09a84d5c69fe92c623d7b1a066c64ae51ce7"
+    },
+    {
+      "name": "PC_run_1280x720_settlement.png",
+      "bytes": 974221,
+      "sha256": "c1ed5731f050fba8fc8c606d84a615b18c95aa879e4c464b03f92d4b8e138e7b"
+    },
+    {
+      "name": "PC_run_1280x720_tech_expanded.png",
+      "bytes": 1028406,
+      "sha256": "35627eb0130b24b5eb4a2c007f6fa103657e99fb3204fadafec1f37c92c4f89a"
+    },
+    {
+      "name": "PC_run_1600x900_battle.png",
+      "bytes": 1525460,
+      "sha256": "4e3831c3c953c234decd4dbfc356f93c117589a9508a27cb0ae780fc28a370df"
+    },
+    {
+      "name": "PC_run_1600x900_tech_expanded.png",
+      "bytes": 1528105,
+      "sha256": "107dcd17210ec6bddc1039d9a00c6e30616779dbd0c5ec50f6a07c8e74fc2a06"
+    },
+    {
+      "name": "V14_R3_BlueRed_same_frame.png",
+      "bytes": 422466,
+      "sha256": "b00f7a0a09b8163cdde23102bebc4ddcc55040734f79ec2e05c4520c1c927241"
+    },
+    {
+      "name": "V14_R3_elevated_Blue.png",
+      "bytes": 364788,
+      "sha256": "26c37275338d022aa2002d42107396734b0d97ec97b1f14bf6eb8104dc332cc1"
+    },
+    {
+      "name": "V14_R3_elevated_Red.png",
+      "bytes": 365250,
+      "sha256": "45579f5fd13bccfe0dd6243aa4e4b03d14f427ec03b380b1b603bd177ebc5b58"
+    },
+    {
+      "name": "V14_R3_front_Blue.png",
+      "bytes": 301276,
+      "sha256": "27004d5820658f0d5cda4cd3e6c5b0f33807a7ca30e66b02cacb4b2439cfa08c"
+    },
+    {
+      "name": "V14_R3_front_Red.png",
+      "bytes": 302052,
+      "sha256": "d782443532d5fbea5b97a59efee4a6ffdfc8972752a2c9ca6c2f8a6db9d1581a"
+    },
+    {
+      "name": "V14_R3_game_rts_Blue.png",
+      "bytes": 366701,
+      "sha256": "1ef8d72a4f65a732d252dcbe0d12d5d82e2552c9b2c2299798ea5a790af71deb"
+    },
+    {
+      "name": "V14_R3_side_Blue.png",
+      "bytes": 200134,
+      "sha256": "39d0469b911779efdc284a5dd12039adddfad4603ac738def168e09f01087249"
+    },
+    {
+      "name": "V15A_R3_BlueRed_same_frame.png",
+      "bytes": 423488,
+      "sha256": "fdd02684d13b377982e6bd6026a49b22c03f37b48914608440715e6c2c169268"
+    },
+    {
+      "name": "V15A_R3_elevated_Blue.png",
+      "bytes": 346236,
+      "sha256": "eee0e2f0f87aaf6f3589cd80642212906beb7db4cd4db0b3519ab655d019ceb9"
+    },
+    {
+      "name": "V15A_R3_elevated_Red.png",
+      "bytes": 346271,
+      "sha256": "7b6947df1dd4959de1352accf6c09a5d12089f6ec477011bc2c2d2d4d2cf9854"
+    },
+    {
+      "name": "V15A_R3_front_Blue.png",
+      "bytes": 292849,
+      "sha256": "850c091b1b34fafa711fcca9644c57bd71ade25c39ff88e8e6e38bfbb61fd0e5"
+    },
+    {
+      "name": "V15A_R3_front_Red.png",
+      "bytes": 294107,
+      "sha256": "7a97807e937b60f5e93321b3cc991a2c1068e6877d10686b785e0255af6801c6"
+    },
+    {
+      "name": "V15A_R3_game_rts_Blue.png",
+      "bytes": 370931,
+      "sha256": "89fad34977292b0796cd24654d5e637769cd4d8e9b8acead8dcdaab0f41114ad"
+    },
+    {
+      "name": "V15A_R3_side_Blue.png",
+      "bytes": 219321,
+      "sha256": "8cbd7437ad69f484b9b4bd195e1664f2f075fabcd95d1ba0bb37e3b30bdf19f1"
+    },
+    {
+      "name": "V15B_R3_BlueRed_same_frame.png",
+      "bytes": 355241,
+      "sha256": "eba125c726346a1c0c8d4a6126f3298f6450b839fd1e29b9dd41091dcc3ceee7"
+    },
+    {
+      "name": "V15B_R3_elevated_Blue.png",
+      "bytes": 284966,
+      "sha256": "4e5849c4499ea9ebf0b84a58fe7332c2a236e22b2d2d3c579e3a339dccc05e5f"
+    },
+    {
+      "name": "V15B_R3_elevated_Red.png",
+      "bytes": 284134,
+      "sha256": "9423941bdf07a5e82d6ed09f076cfd6b56176d6e6c730edd181c4ae3747bca91"
+    },
+    {
+      "name": "V15B_R3_front_Blue.png",
+      "bytes": 245058,
+      "sha256": "21510512ec296669c6c80251802376a83fb0f0b0cc18230ce3f83b0cb50ec6cf"
+    },
+    {
+      "name": "V15B_R3_front_Red.png",
+      "bytes": 244012,
+      "sha256": "2bd45283d240f20ab7ed85813bad5eef16e149df7acf59350724c9e60ac60d5b"
+    },
+    {
+      "name": "V15B_R3_game_rts_Blue.png",
+      "bytes": 311296,
+      "sha256": "0b2aa4955bb1aeb3c6b6a03e94a23f946475f86a5431b9ffca0ed62834f4b41f"
+    },
+    {
+      "name": "V15B_R3_side_Blue.png",
+      "bytes": 144629,
+      "sha256": "ca391c7ba41dfc7d079c15663fd1fbb0e2bed56e1d3e6d540da68db417c53059"
+    },
+    {
+      "name": "verify.json",
+      "bytes": 17465,
+      "sha256": "87b53c703feb6686358fb3c0223448db8b9d33bb3f37c44b3ee77d6f23e6c1a7"
+    },
+    {
+      "name": "verify.log",
+      "bytes": 9283,
+      "sha256": "f1d565dcb64a04ecefe7a11f62cd60440e90f905c5fd567ccbc0aa2513b60f1e"
+    }
+  ],
+  "leftoverProcessesKilled": [],
+  "postPlayerProcessCount": 0
+}
