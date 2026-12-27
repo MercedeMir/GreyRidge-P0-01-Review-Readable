@@ -1,0 +1,8 @@
+RENDER file=V15A_R2_front_Blue.png dims=1280x720 bytes=315860 lumStd=42.79 nonSolid=True
+RENDER file=V15A_R2_side_Blue.png dims=1280x720 bytes=255457 lumStd=43.05 nonSolid=True
+RENDER file=V15A_R2_elevated_Blue.png dims=1280x720 bytes=377512 lumStd=17.48 nonSolid=True
+RENDER file=V15A_R2_game_rts_Blue.png dims=1280x720 bytes=405853 lumStd=17.57 nonSolid=True
+RENDER file=V15A_R2_front_Red.png dims=1280x720 bytes=316516 lumStd=42.81 nonSolid=True
+RENDER file=V15A_R2_elevated_Red.png dims=1280x720 bytes=377410 lumStd=17.67 nonSolid=True
+RENDER file=V15A_R2_BlueRed_same_frame.png dims=1280x720 bytes=463879 lumStd=19.07 nonSolid=True
+R2_BUILDING id=V15A title=ArtilleryFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=0 redTris=0 singleBounds=(9.35, 8.50, 6.81) pairBounds=(19.35, 8.50, 6.81) images=True/True/True/True/True/True/True

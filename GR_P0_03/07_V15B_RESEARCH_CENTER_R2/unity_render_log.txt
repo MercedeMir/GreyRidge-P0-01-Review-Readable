@@ -1,0 +1,8 @@
+RENDER file=V15B_R2_front_Blue.png dims=1280x720 bytes=249831 lumStd=39.96 nonSolid=True
+RENDER file=V15B_R2_side_Blue.png dims=1280x720 bytes=152102 lumStd=35.56 nonSolid=True
+RENDER file=V15B_R2_elevated_Blue.png dims=1280x720 bytes=285969 lumStd=23.30 nonSolid=True
+RENDER file=V15B_R2_game_rts_Blue.png dims=1280x720 bytes=318142 lumStd=24.34 nonSolid=True
+RENDER file=V15B_R2_front_Red.png dims=1280x720 bytes=249066 lumStd=39.69 nonSolid=True
+RENDER file=V15B_R2_elevated_Red.png dims=1280x720 bytes=284420 lumStd=22.60 nonSolid=True
+RENDER file=V15B_R2_BlueRed_same_frame.png dims=1280x720 bytes=361720 lumStd=26.79 nonSolid=True
+R2_BUILDING id=V15B title=ResearchCenter ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=0 redTris=0 singleBounds=(9.10, 5.95, 5.91) pairBounds=(19.10, 5.95, 5.91) images=True/True/True/True/True/True/True

@@ -1,0 +1,73 @@
+{
+  "id": "V14",
+  "title": "ArmorFactory",
+  "resource": "P1Buildings/R2/ArmorFactory_R2",
+  "materialDir": "P1Buildings/Materials/R2/V14/",
+  "ok": true,
+  "singleBoundsSize": "(9.11, 6.38, 6.40)",
+  "blue": {
+    "slots": 8,
+    "pbr": 8,
+    "tex3": 8,
+    "fallback": 0,
+    "renderers": 1,
+    "tris": 0,
+    "materials": [
+      "M_BldConcrete|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldBody_Blue|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldStripe_Blue|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldMetal|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldRoof_Blue|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldGlass|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=False|lit=True",
+      "M_BldDark|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldWood|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True"
+    ],
+    "rawSlots": [
+      "M_BldConcrete",
+      "M_BldBody",
+      "M_BldStripe",
+      "M_BldMetal",
+      "M_BldRoof",
+      "M_BldGlass",
+      "M_BldDark",
+      "M_BldWood"
+    ]
+  },
+  "red": {
+    "slots": 8,
+    "pbr": 8,
+    "tex3": 8,
+    "fallback": 0,
+    "renderers": 1,
+    "tris": 0,
+    "materials": [
+      "M_BldConcrete_Red|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldBody_Red|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldStripe_Red|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldMetal|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldRoof_Red|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldGlass|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=False|lit=True",
+      "M_BldDark|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True",
+      "M_BldWood|shader=Universal Render Pipeline/Lit|base=True|normal=True|metalSmooth=True|occl=True|lit=True"
+    ],
+    "rawSlots": [
+      "M_BldConcrete",
+      "M_BldBody",
+      "M_BldStripe",
+      "M_BldMetal",
+      "M_BldRoof",
+      "M_BldGlass",
+      "M_BldDark",
+      "M_BldWood"
+    ]
+  },
+  "images": {
+    "frontBlue": true,
+    "sideBlue": true,
+    "elevatedBlue": true,
+    "gameRtsBlue": true,
+    "frontRed": true,
+    "elevatedRed": true,
+    "blueRedSameFrame": true
+  }
+}

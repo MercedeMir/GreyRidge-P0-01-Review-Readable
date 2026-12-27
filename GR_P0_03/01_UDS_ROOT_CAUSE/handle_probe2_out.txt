@@ -1,0 +1,5 @@
+  3.283 UNITY pid=21176 ds=[] HANDLES=
+  7.966 UNITY pid=21176 ds=[21680] HANDLES=ArtifactDB[h=2192,ga=0x12019f] | ArtifactDB[h=2212,ga=0x120196] | ArtifactDB-lock[h=2200,ga=0x12019f] | uds.db[h=2156,ga=0x12019f] | uds.db[h=2160,ga=0x120196] | uds.db-lock[h=2128,ga=0x12019f] | uds.lock[h=2136,ga=0x120089] | SourceAssetDB[h=2180,ga=0x12019f] | SourceAssetDB[h=2196,ga=0x120196] | SourceAssetDB-lock[h=2184,ga=0x12019f] | Editor-UDS.log[h=1216,ga=0x120196]
+  8.235 DS pid=21680 HANDLES=sbox_core_Unity.DataStore.exe_21680_5b1b017_0.log[h=168,ga=0x120116] | uds.lock[h=252,ga=0x120089]
+  9.853 DS pid=21680 HANDLES=
+ 13.030 UNITY pid=21176 ds=[] HANDLES=ArtifactDB[h=2192,ga=0x12019f] | ArtifactDB[h=2212,ga=0x120196] | ArtifactDB-lock[h=2200,ga=0x12019f] | UDSData_0.bin[h=3452,ga=0x12019f] | uds.db[h=2156,ga=0x12019f] | uds.db[h=2160,ga=0x120196] | uds.db-lock[h=2128,ga=0x12019f] | uds.lock[h=2136,ga=0x120089] | SourceAssetDB[h=2180,ga=0x12019f] | SourceAssetDB[h=2196,ga=0x120196] | SourceAssetDB-lock[h=2184,ga=0x12019f] | Editor-UDS.log[h=1216,ga=0x120196]

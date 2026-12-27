@@ -1,0 +1,62 @@
+[
+  {
+    "path": "Assets\\Settings\\PC_RPAsset.asset",
+    "preRestoreSha256": "A02F9085416C285DBC313B92F93E83F9CC00D8B6872AA2AF4A3DA97FE2A79A4B",
+    "preRestoreBytes": 4909,
+    "restoredFrom": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__PC_RPAsset.asset",
+    "postRestoreSha256": "4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA",
+    "postRestoreBytes": 4909,
+    "restoredAt": "2026-12-27T17:20:42.2387819+08:00",
+    "pass": 1
+  },
+  {
+    "path": "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset",
+    "preRestoreSha256": "C650008D42E7E259C4AB03AB5EBBB56DD46BD2EE5B874D4D8E62A434AB598787",
+    "preRestoreBytes": 34520,
+    "restoredFrom": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset",
+    "postRestoreSha256": "72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5",
+    "postRestoreBytes": 35035,
+    "restoredAt": "2026-12-27T17:20:42.4712771+08:00",
+    "pass": 1
+  },
+  {
+    "path": "ProjectSettings\\ProjectSettings.asset",
+    "preRestoreSha256": "2CF816E46DBB5A90C03D593FD30457B1738E68588193E1AF8D6D8F33796129C2",
+    "preRestoreBytes": 27019,
+    "restoredFrom": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\ProjectSettings__ProjectSettings.asset",
+    "postRestoreSha256": "6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541",
+    "postRestoreBytes": 27854,
+    "restoredAt": "2026-12-27T17:20:42.6347135+08:00",
+    "pass": 1
+  },
+  {
+    "path": "Assets\\Settings\\PC_RPAsset.asset",
+    "preRestoreSha256": "A02F9085416C285DBC313B92F93E83F9CC00D8B6872AA2AF4A3DA97FE2A79A4B",
+    "preRestoreBytes": 4909,
+    "restoredFrom": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__PC_RPAsset.asset",
+    "postRestoreSha256": "4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA",
+    "postRestoreBytes": 4909,
+    "restoredAt": "2026-12-27T17:30:10+08:00",
+    "pass": 2
+  },
+  {
+    "path": "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset",
+    "preRestoreSha256": "C650008D42E7E259C4AB03AB5EBBB56DD46BD2EE5B874D4D8E62A434AB598787",
+    "preRestoreBytes": 34520,
+    "restoredFrom": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\Assets__Settings__UniversalRenderPipelineGlobalSettings.asset",
+    "postRestoreSha256": "72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5",
+    "postRestoreBytes": 35035,
+    "restoredAt": "2026-12-27T17:30:10+08:00",
+    "pass": 2
+  },
+  {
+    "path": "ProjectSettings\\ProjectSettings.asset",
+    "preRestoreSha256": "2CF816E46DBB5A90C03D593FD30457B1738E68588193E1AF8D6D8F33796129C2",
+    "preRestoreBytes": 27019,
+    "restoredFrom": "E:\\Game_AI_Agent\\GreyRidge\\P0_01_EVIDENCE\\protection\\baseline_files\\ProjectSettings__ProjectSettings.asset",
+    "postRestoreSha256": "6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541",
+    "postRestoreBytes": 27854,
+    "restoredAt": "2026-12-27T17:30:10+08:00",
+    "pass": 2
+  }
+]

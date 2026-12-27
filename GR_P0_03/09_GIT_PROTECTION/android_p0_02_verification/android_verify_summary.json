@@ -1,0 +1,45 @@
+{
+  "apk": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\builds\\Android\\attempt2\\GreyRidgeFrontline_P0_02_Android.apk",
+  "apkBytes": 121896022,
+  "apkSha256": "7c76ada1af19ff800c6eef942fe18934c80a52861d3bc1bc2c353dbf241b84fc",
+  "aapt2Exit": 0,
+  "apksignerExit": 0,
+  "zipalignExit": 0,
+  "zipVerifyExit": 0,
+  "signedV2": true,
+  "zipalignVerified": true,
+  "debugAutoSignLikely": true,
+  "productionSigned": false,
+  "files": [
+    {
+      "name": "aapt2_badging.txt",
+      "bytes": 1126,
+      "sha256": "3e5bbe145e2c2b9991437ec451db3d654fcab7800b56d3af6188d705baafdd96"
+    },
+    {
+      "name": "aapt2_manifest_xmltree.txt",
+      "bytes": 9197,
+      "sha256": "be2fc5405582daeab1283804346799035a9fe2dd004955007c272cc3acf0af38"
+    },
+    {
+      "name": "apk_zip_verify.txt",
+      "bytes": 185,
+      "sha256": "747b84e485ecca926f26aafbd2126cb24ee2501c2ae0ca685e13b90d0faa672e"
+    },
+    {
+      "name": "apksigner_verify.txt",
+      "bytes": 972,
+      "sha256": "9b926fbcfe356ea3131423f5d084266409e3cf1b696d97607aed99eab289d40a"
+    },
+    {
+      "name": "device_check.txt",
+      "bytes": 527,
+      "sha256": "e2ea4be2f7adea10de86cd62752e4b33e85a48209fe0f44281e5ff11f70adb54"
+    },
+    {
+      "name": "zipalign_check.txt",
+      "bytes": 41203,
+      "sha256": "3c7ffb87189b0e4fb0cb006859d62cc1dbd5f918225569f3cb1a4dd464c61a49"
+    }
+  ]
+}

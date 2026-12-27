@@ -1,0 +1,37 @@
+MAIN: Launching Unity Data Store - E:/Unity/Editors/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+MAIN: Unity Data Store artifact dir = Library/DataStore, working dir = E:/Game_AI_Agent/GreyRidgeGameUnity Data Store running and initialised
+MAIN: Starting new worker id: 0 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW0.log
+MAIN: Asset Pipeline Refresh (id=35719e28dba53cf47a7f3161eeb5a7e3): Total: 7.240 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+MAIN: Test run completed. Exiting with code 0 (Ok). Run completed.
+MAIN: Unity Data Store service shutdown timeout
+MAIN: Unity Data Store service was successfully shut down
+MAIN: UDS shutting down local client system
+MAIN: ##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798362040100,"processId":19216,"allocatedMemory":16689982,"memoryLabels":[{"Default":188589},{"Permanent":15524},{"NewDelete":73351},{"Thread":4205560},{"Manager":32189},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":89086},{"Material":132},{"GfxDevice":58432},{"Animation":984},{"Audio":824},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":464203},{"Input":47064},{"JobScheduler":264},{"TextLib":400},{"Mono":48},{"MonoCode":192},{"ScriptingNativeRuntime":1274792},{"BaseObject":57872},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":7661},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":901031},{"StaticString":3808},{"Utility":2673814},{"Curl":3096},{"PoolAlloc":2248},{"AI":80},{"TypeTree":475923},{"ScriptManager":12384},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8280},{"CloudService":288},{"WebRequest":584},{"VR":53746},{"SceneManager":640},{"Video":208},{"LazyScriptCache":32},{"Tilemap":16},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":464},{"Hierarchy":1188},{"UIElements":72},{"CoreStats":15784},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":119754},{"VersionControl":8},{"Undo":939},{"AssetDatabase":5403678},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":42919},{"Upm":1912},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":784},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3077},{"Windowing":456},{"Licensing":1408},{"AssetReference":32},{"IPCStream":32}]}
+AssetImportWorkerHW0-prev.log: [Licensing::Module] LicensingClient has failed validation; ignoring
+AssetImportWorkerHW0-prev.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0-prev.log: 	initialDomainReloadingComplete (796ms)
+AssetImportWorkerHW0-prev.log: 			LogAssemblyErrors (4ms)
+AssetImportWorkerHW0-prev.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0-prev.log: 	initialDomainReloadingComplete (170ms)
+AssetImportWorkerHW0-prev.log: 			LogAssemblyErrors (5ms)
+AssetImportWorkerHW0-UDS-prev.log: Initialising UDS system complete:
+AssetImportWorkerHW0-UDS-prev.log:   - Service connected: true
+AssetImportWorkerHW0-UDS.log: Initialising UDS system complete:
+AssetImportWorkerHW0-UDS.log:   - Service connected: true
+AssetImportWorkerHW0.log: [Licensing::Module] LicensingClient has failed validation; ignoring
+AssetImportWorkerHW0.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0.log: 	initialDomainReloadingComplete (252ms)
+AssetImportWorkerHW0.log: 			LogAssemblyErrors (4ms)
+AssetImportWorkerHW0.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0.log: 	initialDomainReloadingComplete (181ms)
+AssetImportWorkerHW0.log: 			LogAssemblyErrors (5ms)
+Editor-UDS-prev.log: Initialising UDS system complete:
+Editor-UDS-prev.log:   - Service connected: false
+Editor-UDS-prev.log: Shut down UDS service system complete
+Editor-UDS.log: Initialising UDS system complete:
+Editor-UDS.log:   - Service connected: false
+Editor-UDS.log: Shut down UDS service system complete
+UDS-Service-prev.log: Initialising UDS system complete:
+UDS-Service-prev.log: Starting Unity Data Store Application
+UDS-Service.log: Initialising UDS system complete:
+UDS-Service.log: Starting Unity Data Store Application

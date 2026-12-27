@@ -1,0 +1,35 @@
+{
+  "name": "ArmorFactory_R2",
+  "tris": 13180,
+  "verts": 7304,
+  "materials": [
+    "M_BldConcrete",
+    "M_BldBody",
+    "M_BldStripe",
+    "M_BldMetal",
+    "M_BldRoof",
+    "M_BldGlass",
+    "M_BldDark",
+    "M_BldWood"
+  ],
+  "boundsBlender": {
+    "min": [
+      -4.705,
+      -2.9,
+      -0.028
+    ],
+    "max": [
+      4.405,
+      3.5,
+      6.35
+    ],
+    "size": [
+      9.11,
+      6.4,
+      6.378
+    ]
+  },
+  "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R2\\ArmorFactory_R2.fbx",
+  "fbxBytes": 258924,
+  "key": "V14"
+}

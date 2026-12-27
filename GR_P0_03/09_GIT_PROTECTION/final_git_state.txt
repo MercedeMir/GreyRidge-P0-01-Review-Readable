@@ -1,0 +1,15 @@
+GR-P0-03 final local git state
+capturedAt: 12/27/2026 17:47:05.ToString('o')
+branch: wp/integrate-v035
+baseCommit: ab5d96d60985b494edba6d1c298407dad7fd90f6
+stageCommit: 3f256f79c62c3b725c33a1432c3abc8578ef1674
+stageCommitMessage: GR-P0-03: R2 building rework, UDS recovery evidence and final test closure
+stageCommitFiles: 520
+note: a follow-up docs-only local commit records closeout report, SHA-256 lists, and final preflight snapshots (see git log -n 3).
+notPushed: true
+notMerged: true
+notRebased: true
+p1Started: false
+protectedFilesFinal: 8/8 MATCH
+preexistingWorkspaceRows: 481 (before) / 481 (after), diff=0
+excludedPreExistingWorkingTreeChanges: README.md, Assets/Settings/PC_RPAsset.asset, Assets/Settings/Mobile_RPAsset.asset

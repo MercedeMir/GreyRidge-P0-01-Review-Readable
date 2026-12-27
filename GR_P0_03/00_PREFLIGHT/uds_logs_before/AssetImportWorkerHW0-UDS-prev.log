@@ -1,0 +1,76 @@
+[Error] Failed to open database: 6 : ¾ä±úÎÞÐ§¡£
+
+0x00007ffef8de2fb5 (Unity) Stacktrace::GetStacktrace
+0x00007ffef5c1f36d (Unity) print_call_stack
+0x00007ffef5c2823d (Unity) udsdb_open
+0x00007ffef5c1e340 (Unity) initialise_database
+0x00007ffef5c1c6ee (Unity) connect_shared_system_data
+0x00007ffef5c1d616 (Unity) initialise
+0x00007ffef5c25389 (Unity) uds_internal_system_init_as_client
+0x00007ffef5c36f77 (Unity) UDSInterface::UDSInterface
+0x00007ffef5da923d (Unity) InitializeAssetDatabaseV2
+0x00007ffef5de81e2 (Unity) AssetDatabase::InitializeAssetDatabase
+0x00007ffef6a79d80 (Unity) Application::InitializeProject
+0x00007ffef6ce0bde (Unity) UnityMain
+0x00007ff6fb112889 (Unity) __scrt_common_main_seh
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to open database
+0x00007ffef8de2fb5 (Unity) Stacktrace::GetStacktrace
+0x00007ffef5c1f36d (Unity) print_call_stack
+0x00007ffef5c1e3e3 (Unity) initialise_database
+0x00007ffef5c1c6ee (Unity) connect_shared_system_data
+0x00007ffef5c1d616 (Unity) initialise
+0x00007ffef5c25389 (Unity) uds_internal_system_init_as_client
+0x00007ffef5c36f77 (Unity) UDSInterface::UDSInterface
+0x00007ffef5da923d (Unity) InitializeAssetDatabaseV2
+0x00007ffef5de81e2 (Unity) AssetDatabase::InitializeAssetDatabase
+0x00007ffef6a79d80 (Unity) Application::InitializeProject
+0x00007ffef6ce0bde (Unity) UnityMain
+0x00007ff6fb112889 (Unity) __scrt_common_main_seh
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to initialise database
+0x00007ffef8de2fb5 (Unity) Stacktrace::GetStacktrace
+0x00007ffef5c1f36d (Unity) print_call_stack
+0x00007ffef5c1c6a9 (Unity) connect_shared_system_data
+0x00007ffef5c1d616 (Unity) initialise
+0x00007ffef5c25389 (Unity) uds_internal_system_init_as_client
+0x00007ffef5c36f77 (Unity) UDSInterface::UDSInterface
+0x00007ffef5da923d (Unity) InitializeAssetDatabaseV2
+0x00007ffef5de81e2 (Unity) AssetDatabase::InitializeAssetDatabase
+0x00007ffef6a79d80 (Unity) Application::InitializeProject
+0x00007ffef6ce0bde (Unity) UnityMain
+0x00007ff6fb112889 (Unity) __scrt_common_main_seh
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Shared system data exists but is unusable, refusing to rebuild it while others may be mapped to it
+0x00007ffef8de2fb5 (Unity) Stacktrace::GetStacktrace
+0x00007ffef5c1f36d (Unity) print_call_stack
+0x00007ffef5c1d737 (Unity) initialise
+0x00007ffef5c25389 (Unity) uds_internal_system_init_as_client
+0x00007ffef5c36f77 (Unity) UDSInterface::UDSInterface
+0x00007ffef5da923d (Unity) InitializeAssetDatabaseV2
+0x00007ffef5de81e2 (Unity) AssetDatabase::InitializeAssetDatabase
+0x00007ffef6a79d80 (Unity) Application::InitializeProject
+0x00007ffef6ce0bde (Unity) UnityMain
+0x00007ff6fb112889 (Unity) __scrt_common_main_seh
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to initialise client system
+0x00007ffef8de2fb5 (Unity) Stacktrace::GetStacktrace
+0x00007ffef5c1f36d (Unity) print_call_stack
+0x00007ffef5c25444 (Unity) uds_internal_system_init_as_client
+0x00007ffef5c36f77 (Unity) UDSInterface::UDSInterface
+0x00007ffef5da923d (Unity) InitializeAssetDatabaseV2
+0x00007ffef5de81e2 (Unity) AssetDatabase::InitializeAssetDatabase
+0x00007ffef6a79d80 (Unity) Application::InitializeProject
+0x00007ffef6ce0bde (Unity) UnityMain
+0x00007ff6fb112889 (Unity) __scrt_common_main_seh
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+

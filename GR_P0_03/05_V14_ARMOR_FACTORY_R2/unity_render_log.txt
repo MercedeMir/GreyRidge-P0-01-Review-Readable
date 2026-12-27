@@ -1,0 +1,8 @@
+RENDER file=V14_R2_front_Blue.png dims=1280x720 bytes=316149 lumStd=38.48 nonSolid=True
+RENDER file=V14_R2_side_Blue.png dims=1280x720 bytes=209904 lumStd=38.28 nonSolid=True
+RENDER file=V14_R2_elevated_Blue.png dims=1280x720 bytes=388069 lumStd=19.87 nonSolid=True
+RENDER file=V14_R2_game_rts_Blue.png dims=1280x720 bytes=393896 lumStd=20.98 nonSolid=True
+RENDER file=V14_R2_front_Red.png dims=1280x720 bytes=315545 lumStd=38.47 nonSolid=True
+RENDER file=V14_R2_elevated_Red.png dims=1280x720 bytes=388512 lumStd=19.24 nonSolid=True
+RENDER file=V14_R2_BlueRed_same_frame.png dims=1280x720 bytes=455666 lumStd=22.51 nonSolid=True
+R2_BUILDING id=V14 title=ArmorFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=0 redTris=0 singleBounds=(9.11, 6.38, 6.40) pairBounds=(19.11, 6.38, 6.40) images=True/True/True/True/True/True/True

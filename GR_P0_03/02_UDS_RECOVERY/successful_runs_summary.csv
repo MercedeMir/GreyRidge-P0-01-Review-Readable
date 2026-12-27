@@ -1,0 +1,6 @@
+"job","attempt","launchMode","exitCode","exitCodeSource","logExitCode","timedOut","durationSeconds","postUnityFamilyProcessCount","xmlExists","testResult","passed","total"
+"CompileCheck","attempt10","Wmi","0","log","0","False","88.82","0","False",,,
+"EditMode","attempt2","Wmi","0","log","0","False","50.33","0","True","Passed","362","362"
+"PlayModeTargeted","attempt2","Wmi","0","log","0","False","78.4","0","True","Passed","20","20"
+"PlayMode","attempt2","Wmi","0","log","0","False","147.39","0","True","Passed","71","71"
+"BuildPc","attempt3","Wmi","0","log","0","False","227.8","0","False",,,

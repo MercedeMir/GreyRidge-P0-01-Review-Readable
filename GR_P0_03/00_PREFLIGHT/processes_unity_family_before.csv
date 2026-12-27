@@ -1,0 +1,2 @@
+"pid","name","creation","cmd"
+"17704","adb.exe","2026/12/27 15:07:44","adb -L tcp:5037 fork-server server --reply-fd 760"

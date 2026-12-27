@@ -1,0 +1,441 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 15204)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 19572)
+VBCSCompiler prewarm took 577.94 ms
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'zh' Physical Memory: 24481 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-27T07:36:14Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-kenan doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 15700)
+
+COMMAND LINE ARGUMENTS:
+E:\Unity\Editors\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-projectPath
+E:\Game_AI_Agent\GreyRidgeGame
+-quit
+-logFile
+E:\Game_AI_Agent\GreyRidge\P0_03_EVIDENCE\jobs\CompileCheck\attempt1\unity.log
+Successfully changed project path to: E:\Game_AI_Agent\GreyRidgeGame
+E:/Game_AI_Agent/GreyRidgeGame
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [13972]  Target information:
+
+Player connection [13972]  * "[IP] 192.168.3.2 [Port] 55504 [Flags] 2 [Guid] 3467502164 [EditorId] 3467502164 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-700NITO) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13972] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13972] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kenan" at "2026-12-27T07:36:16.9414568Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15700, path: "E:/Unity/Editors/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              e5ee88107d97494b8d5d2af4e36ce3c9
+  Correlation Id:          00e291c00fcbdb242726fb0bb2a8ccbb
+  External correlation Id: 564680077194669683
+  Machine Id:              Qa6na6OoOtji1cVFQgb3nyZCOI8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kenan" (connect: 2.38s, validation: 0.62s, handshake: 1.17s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kenan-notifications" at "2026-12-27T07:36:18.7235298Z"
+[Licensing::Module] Connected to LicensingClient (PId: 15700, launch time: 0.27, total connection time: 4.16s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T08:00:39Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.32
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T08:00:39Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 5.20s
+[Package Manager] Connected to IPC stream "Upm-20040" after 4.4 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T08:00:39Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Launching Unity Data Store - E:/Unity/Editors/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = E:/Game_AI_Agent/GreyRidgeGameUnity Data Store service process exited unexpectedly while waiting for connection. Processing artifact files in process.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T08:36:20Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path E:/Unity/Editors/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path E:/Game_AI_Agent/GreyRidgeGame/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 11.0]
+    Renderer:        NVIDIA Quadro K4100M (ID=0x11b7)
+    Vendor:          NVIDIA
+    VRAM:            4063 MB
+    App VRAM Budget: 3454 MB
+    Driver:          23.21.13.8908
+Initialize mono
+Mono path[0] = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'E:/Unity/Editors/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56040
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: E:/Unity/Editors/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: E:/Unity/Editors/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.008121 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-灰脊战线
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.255 seconds
+Domain Reload Profiling: 6198ms
+	BeginReloadAssembly (486ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (48ms)
+	initialDomainReloadingComplete (250ms)
+	LoadAllAssembliesAndSetupDomain (1141ms)
+		LoadAssemblies (474ms)
+		TypeCache.Refresh (678ms)
+			TypeCache.ScanAssembly (646ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (4262ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (37ms)
+			BeforeProcessingInitializeOnLoad (721ms)
+			ProcessInitializeOnLoadAttributes (250ms)
+			ProcessInitializeOnLoadMethodAttributes (1610ms)
+			EditorAssembliesLoaded (7ms)
+	Serialization: 189ms
+		Read: 189ms, 3650436 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T08:36:20Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9YPK-PGSZ-VR6E-RFTA-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-06T08:36:20Z
+[Licensing::Module] License group:
+  Id: ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX
+  Product: Unity Personal Version
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 28 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.searcher@4.9.5 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.modules.androidjni@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.audio@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.audio)
+    com.unity.inputsystem@6.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.inputsystem@c9ac0c56aede)
+    com.unity.render-pipelines.universal@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.render-pipelines.universal@713cdbd875f7)
+    com.unity.ugui@2.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.ugui@3dbfbfebfadf)
+    com.unity.test-framework@1.9.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.textmeshpro@5.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.textmeshpro@5861d0377263)
+    com.unity.modules.vectorgraphics@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.uielements@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.imageconversion@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.ext.nunit@2.1.1 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+    com.unity.modules.jsonserialize@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.ui@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.imgui@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.render-pipelines.core@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.render-pipelines.core@a40cd0677441)
+    com.unity.shadergraph@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.shadergraph@96fdeecf71e5)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.modules.hierarchycore@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.physics@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.animation@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.accessibility@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.graph-authoring@1.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.profiling.core@1.0.3 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework.performance@6.7.0 (location: E:\Game_AI_Agent\GreyRidgeGame\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+[Package Manager] com.unity.textmeshpro is deprecated: This package is no longer supported. TextMeshPro functionalities are now included in the com.unity.ugui package. To continue using them, consider adding it to your project dependencies.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.13 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+Starting: E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: E:/Game_AI_Agent/GreyRidgeGame
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s502ms
+[560/711    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (1.12 seconds), 1 items updated, 711 evaluated
+AssetDatabase: script compilation time: 5.436475s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '1bdae5cc3d17e4d1815be31e775d2880') in 1.100 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=574dc2dbab020ad86e602b8a0e639ed9 StaticDependenciesID=f3147d68d7aaca7616a3ba1eac45dda2 
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in 20.559 seconds
+Domain Reload Profiling: 24487ms
+	BeginReloadAssembly (1354ms)
+		DisableScriptedObjects (147ms)
+		CreateAndSetChildDomain (307ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (60ms)
+	initialDomainReloadingComplete (362ms)
+	LoadAllAssembliesAndSetupDomain (2122ms)
+		LoadAssemblies (1562ms)
+		TypeCache.Refresh (232ms)
+			TypeCache.ScanAssembly (214ms)
+		AnalyzeDomain (88ms)
+			BuildScriptInfoCaches (80ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (20561ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (16ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			BeforeProcessingInitializeOnLoad (203ms)
+			ProcessInitializeOnLoadAttributes (346ms)
+			ProcessInitializeOnLoadMethodAttributes (87ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (47ms)
+	Serialization: 17875ms
+		Read: 17770ms, 8621802 bytes
+		Write: 105ms, 161566 bytes
+Starting new worker id: 0 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 18dc0cd2c080841dea60987a38ce93fa' -> (Import Result ID: '507ef77e206ab49544fce9badffba847') in 0.027 seconds [static dependencies only]. Details - ImportResultOutputID=ba1ae658fa44856dc2434a4e7c9507c2 DependenciesID=4988f2e43485982b86bedde8b3149413 StaticDependenciesID=49f768e7f2f40b2fa3df1a8c1167b5c5 
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: '255bc1e5a64fdeacc18bb8a35439e1a9') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=51f9d91c61a34e67033bb901358733cd DependenciesID=0e57bfd27fc1e0ef759ef4a461e0cae2 StaticDependenciesID=82469939d4a958f76b02cd20b6bfe0e0 
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+
+Asset Pipeline Refresh (id=03ee1354ea3472746b0a6797103f278f): Total: 35.789 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=41 (actual=3, local cache=38, cache server=0)
+		Asset DB Process Time: managed=26 ms, native=24595 ms
+		Asset DB Callback time: managed=499 ms, native=762 ms
+		Scripting: domain reloads=1, domain reload time=4463 ms, compile time=5443 ms, other=0 ms
+		Serialization: total=17919.697 ms / 8857.9 KB (read=17790.511 ms / 8604.8 KB, write=129.187 ms / 253.1 KB)
+		Project Asset Count: scripts=868, non-scripts=2312
+		Asset File Changes: new=0, changed=3, moved=0, deleted=3
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.054ms
+	InvokePackagesCallback: 189.079ms
+	ApplyChangesToAssetFolders: 1.429ms
+	Scan: 1286.884ms
+	Collect global state as custom dependencies: 55.588ms
+	OnSourceAssetsModified: 1.356ms
+	CategorizeScriptCompilationAssets: 169.639ms
+	ProcessAssetsWithTransientArtifactChanges: 105.252ms
+	CategorizeAssets: 241.930ms
+	CompileScripts: 5442.896ms
+	ImportOutOfDateAssets: 21897.087ms (20575.235ms without children)
+		ImportManagerImport: 1140.866ms (7.603ms without children)
+			UpdateCategorizedAssets: 0.125ms
+		ReloadNativeAssets: 17.668ms
+		UnloadImportedAssets: 5.537ms
+		ReloadImportedAssets: 48.219ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.437ms
+		ImportSchedulerStart: 107.107ms
+	PostProcessAllAssets: 1386.125ms
+		VCAutoAddAssetPostprocess 2.309ms
+		XRBuildSystem.XRAssetImported 0.240ms
+		MonoPostProcessAllAssets: 496.461ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 148.872ms
+			AssetPostprocessor.OnPostprocessAllAssets 147.814ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 49.275ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 23.006ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 18.721ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 6.964ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 4.959ms
+			AssetChangedListener.OnPostprocessAllAssets 3.549ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.092ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.454ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 2.204ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.761ms
+			SyncVS.PostprocessSyncProject 1.689ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 1.672ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.426ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 1.406ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.395ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.370ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.037ms
+			AssetEvents.OnPostprocessAllAssets 0.992ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.971ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.916ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.915ms
+			Postprocessor.OnPostprocessAllAssets 0.886ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.782ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.721ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.620ms
+			PostProcessor.OnPostprocessAllAssets 0.556ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.478ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.443ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.411ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.352ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.301ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.244ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.236ms
+	PostAssetChangesProfiler: 3.659ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.310ms
+	UnloadStreamsBegin: 4.237ms
+	PersistCurrentRevisions: 0.971ms
+	GenerateScriptTypeHashes: 2.159ms
+	GenerateScriptTypeSerializationHashes: 4.005ms
+	Untracked: 5114.527ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 309.293ms
+Initializing Unity extensions:
+Unloading 20 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3735 unused Assets / (5.5 MB). Loaded Objects now: 4848.
+Memory consumption went from 362.8 MB to 357.3 MB.
+Total: 18.481300 ms (FindLiveObjects: 0.578900 ms CreateObjectMapping: 0.271400 ms MarkObjects: 13.903800 ms  DeleteObjects: 3.516400 ms)
+
+Serialization during EditorStartup: 18195.77 ms / 23495.9 KB (read 18066.59 ms / 23242.8 KB, write 129.19 ms / 253.1 KB)
+	DomainReload: 18064.52 ms / 12142.4 KB (read 17959.50 ms / 11984.6 KB, write 105.01 ms / 157.8 KB)
+Batchmode quit successfully invoked - shutting down!
+Curl error 42: Callback aborted
+Killing ADB server in 0.3648741 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-kenan-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-kenan channel disconnected successfully.
+Closing Unity without connected service process id. Process id for service is expected.
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

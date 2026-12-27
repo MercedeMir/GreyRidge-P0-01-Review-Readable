@@ -1,0 +1,7 @@
+119: Launching Unity Data Store - E:/Unity/Editors/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+120: Unity Data Store artifact dir = Library/DataStore, working dir = E:/Game_AI_Agent/GreyRidgeGameUnity Data Store service process exited unexpectedly while waiting for connection. Processing artifact files in process.
+326: Starting new worker id: 0 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW0.log
+353953: [OnDemand] Worker 0: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 0 at /Logs.
+353954: Starting new worker id: 1 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW1.log
+353955: [OnDemand] Worker 1: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 1 at /Logs.
+353956: Starting new worker id: 2 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW2.log

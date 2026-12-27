@@ -1,0 +1,33 @@
+{
+  "job": "EditMode",
+  "attempt": "attempt1",
+  "timeoutSeconds": 900,
+  "testFilter": "",
+  "command": "\"E:\\Unity\\Editors\\6000.7.0f1\\Editor\\Unity.exe\" -batchmode -projectPath E:\\Game_AI_Agent\\GreyRidgeGame -runTests -testPlatform EditMode -testResults E:\\Game_AI_Agent\\GreyRidge\\P0_03_EVIDENCE\\jobs\\EditMode\\attempt1\\editmode.xml -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_03_EVIDENCE\\jobs\\EditMode\\attempt1\\unity.log",
+  "startTime": "2026-12-27T16:09:33.7230938+08:00",
+  "endTime": "2026-12-27T16:10:56.2264886+08:00",
+  "durationSeconds": 82.5,
+  "pid": 19944,
+  "timedOut": false,
+  "killedProcessTree": false,
+  "exitCode": 0,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_03_EVIDENCE\\jobs\\EditMode\\attempt1\\unity.log",
+  "logExists": true,
+  "logBytes": 190025,
+  "xmlPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_03_EVIDENCE\\jobs\\EditMode\\attempt1\\editmode.xml",
+  "xmlExists": true,
+  "xmlBytes": 292629,
+  "leftoverOursKilled": [],
+  "postUnityFamilyProcessCount": 0,
+  "postUnityFamilyProcesses": [],
+  "udsLogsCopied": [
+    "UDS-Service.log",
+    "UDS-Service-prev.log",
+    "Editor-UDS.log",
+    "Editor-UDS-prev.log",
+    "AssetImportWorkerHW0.log",
+    "AssetImportWorkerHW0-UDS.log",
+    "AssetImportWorkerHW0-prev.log",
+    "AssetImportWorkerHW0-UDS-prev.log"
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "textureDir": "Assets/GreyRidge/Art/Textures/Buildings/R2/V15A",
+  "materialDir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A",
+  "textureCount": 44,
+  "materialCount": 12,
+  "textures": [
+    {
+      "file": "M_BldBody_Blue_Base.png",
+      "bytes": 339115,
+      "guid": "91ba12d6e6922373adfbc3fb8ad32cb6"
+    },
+    {
+      "file": "M_BldBody_Blue_Normal.png",
+      "bytes": 306582,
+      "guid": "960d407f1cf6839a7fdee2fcc9cb8375"
+    },
+    {
+      "file": "M_BldBody_Blue_MetalSmooth.png",
+      "bytes": 452324,
+      "guid": "a0a4354e8e0ccc09d909b71d62cd6f02"
+    },
+    {
+      "file": "M_BldBody_Blue_AO.png",
+      "bytes": 75655,
+      "guid": "0a91b1de0e3f40f50f389f843a951e60"
+    },
+    {
+      "file": "M_BldBody_Red_Base.png",
+      "bytes": 337699,
+      "guid": "ee4b16ab5a5af53cfa5bb48a46118676"
+    },
+    {
+      "file": "M_BldBody_Red_Normal.png",
+      "bytes": 306582,
+      "guid": "3afe323a5d13735f59489d44628774dd"
+    },
+    {
+      "file": "M_BldBody_Red_MetalSmooth.png",
+      "bytes": 452324,
+      "guid": "2834a12b9090dd67ebcca09fd2d97da0"
+    },
+    {
+      "file": "M_BldBody_Red_AO.png",
+      "bytes": 75655,
+      "guid": "6f98b92c09fe4ef7041871931e8170b3"
+    },
+    {
+      "file": "M_BldRoof_Blue_Base.png",
+      "bytes": 408140,
+      "guid": "1239351113af44b709597154a8e7f04f"
+    },
+    {
+      "file": "M_BldRoof_Blue_Normal.png",
+      "bytes": 338967,
+      "guid": "db0b81e7a1edc19cfd0aafa0af3d2803"
+    },
+    {
+      "file": "M_BldRoof_Blue_MetalSmooth.png",
+      "bytes": 509037,
+      "guid": "1656e38167563daba668ce924851bea7"
+    },
+    {
+      "file": "M_BldRoof_Blue_AO.png",
+      "bytes": 96195,
+      "guid": "72bfb94ad263ecc1b610c3fce71ef6c5"
+    },
+    {
+      "file": "M_BldRoof_Red_Base.png",
+      "bytes": 391335,
+      "guid": "be2987b2082c984b7038fcb682d43f58"
+    },
+    {
+      "file": "M_BldRoof_Red_Normal.png",
+      "bytes": 338967,
+      "guid": "ffc3bb53e1ca2a2a5fadd6b600427cba"
+    },
+    {
+      "file": "M_BldRoof_Red_MetalSmooth.png",
+      "bytes": 509037,
+      "guid": "81bb99c9e645b3abed14a9fa20abfd4b"
+    },
+    {
+      "file": "M_BldRoof_Red_AO.png",
+      "bytes": 96195,
+      "guid": "8c9c12472615ac6470096100355c422e"
+    },
+    {
+      "file": "M_BldStripe_Blue_Base.png",
+      "bytes": 157856,
+      "guid": "c2e3ec0cae832940e0d141e65be109a8"
+    },
+    {
+      "file": "M_BldStripe_Blue_Normal.png",
+      "bytes": 258888,
+      "guid": "2cb252fdcc434d68fe0f5dc944c4752a"
+    },
+    {
+      "file": "M_BldStripe_Blue_MetalSmooth.png",
+      "bytes": 354139,
+      "guid": "5f92ce0cf47407f33cdfe5d046d1cb41"
+    },
+    {
+      "file": "M_BldStripe_Blue_AO.png",
+      "bytes": 94830,
+      "guid": "cec5f58e41835f99120fd0405bf3720f"
+    },
+    {
+      "file": "M_BldStripe_Red_Base.png",
+      "bytes": 223709,
+      "guid": "eaaf0d00a82b7f0f966fc08abf353121"
+    },
+    {
+      "file": "M_BldStripe_Red_Normal.png",
+      "bytes": 258888,
+      "guid": "838f02484a24241e3897267a1efdb40e"
+    },
+    {
+      "file": "M_BldStripe_Red_MetalSmooth.png",
+      "bytes": 354139,
+      "guid": "0561913efd77ba262d288c553720f429"
+    },
+    {
+      "file": "M_BldStripe_Red_AO.png",
+      "bytes": 94830,
+      "guid": "d46de439b6589a4a1085f1561539066d"
+    },
+    {
+      "file": "M_BldConcrete_Base.png",
+      "bytes": 214417,
+      "guid": "7aa192285466a7769042c4fe562b8877"
+    },
+    {
+      "file": "M_BldConcrete_Normal.png",
+      "bytes": 128434,
+      "guid": "6a6c2b6584ae5c98e524f7f95fc6697a"
+    },
+    {
+      "file": "M_BldConcrete_MetalSmooth.png",
+      "bytes": 216121,
+      "guid": "170f00334c6ad87f69539ff56393473b"
+    },
+    {
+      "file": "M_BldConcrete_AO.png",
+      "bytes": 40290,
+      "guid": "ca8f244c6520aff08681598494cb08f6"
+    },
+    {
+      "file": "M_BldMetal_Base.png",
+      "bytes": 367839,
+      "guid": "487c1793c91a41b06c2c8bfad4f8ae04"
+    },
+    {
+      "file": "M_BldMetal_Normal.png",
+      "bytes": 363138,
+      "guid": "5198ec822d20d4afdf6963f18db14e38"
+    },
+    {
+      "file": "M_BldMetal_MetalSmooth.png",
+      "bytes": 540301,
+      "guid": "192bdfb97a81c9e36272f16a3de9e54b"
+    },
+    {
+      "file": "M_BldMetal_AO.png",
+      "bytes": 152228,
+      "guid": "64f4cda498c0abb75303178cf918aca9"
+    },
+    {
+      "file": "M_BldDark_Base.png",
+      "bytes": 179993,
+      "guid": "88ae67dde302b3780d49320cdb5745ae"
+    },
+    {
+      "file": "M_BldDark_Normal.png",
+      "bytes": 283709,
+      "guid": "db8b090285465f3c0a203f4da9185028"
+    },
+    {
+      "file": "M_BldDark_MetalSmooth.png",
+      "bytes": 371400,
+      "guid": "c12e94aa3a78675fac323805224e705e"
+    },
+    {
+      "file": "M_BldDark_AO.png",
+      "bytes": 121639,
+      "guid": "e8c5c895794cc2b02625882517b38aee"
+    },
+    {
+      "file": "M_BldGlass_Base.png",
+      "bytes": 127418,
+      "guid": "9cf44cbce78e6d79e85922f2e9f4231b"
+    },
+    {
+      "file": "M_BldGlass_Normal.png",
+      "bytes": 87243,
+      "guid": "ed65404a114bc6d84c7bc862071b02ba"
+    },
+    {
+      "file": "M_BldGlass_MetalSmooth.png",
+      "bytes": 199020,
+      "guid": "1885aaf6240846cc669281711768251a"
+    },
+    {
+      "file": "M_BldGlass_AO.png",
+      "bytes": 44783,
+      "guid": "93f0de85a98d55da6a9b41bdbd3e7012"
+    },
+    {
+      "file": "M_BldWood_Base.png",
+      "bytes": 378388,
+      "guid": "cd6a1936733abad4662cb162fd721a7d"
+    },
+    {
+      "file": "M_BldWood_Normal.png",
+      "bytes": 516104,
+      "guid": "61b8ac88dee0ef8bf07913bf7a324c4d"
+    },
+    {
+      "file": "M_BldWood_MetalSmooth.png",
+      "bytes": 351718,
+      "guid": "a1e817ec27f4385c742a43a41aa8f59b"
+    },
+    {
+      "file": "M_BldWood_AO.png",
+      "bytes": 167576,
+      "guid": "333f8e908f21ce928573a9d17c3b9287"
+    }
+  ],
+  "materials": [
+    {
+      "material": "M_BldBody_Blue",
+      "textureSet": "M_BldBody_Blue",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 1.15,
+      "guid": "b44be7bf1913bfc292797a72934bcd24",
+      "glass": false,
+      "textures": {
+        "base": "91ba12d6e6922373adfbc3fb8ad32cb6",
+        "normal": "960d407f1cf6839a7fdee2fcc9cb8375",
+        "metalSmooth": "a0a4354e8e0ccc09d909b71d62cd6f02",
+        "ao": "0a91b1de0e3f40f50f389f843a951e60"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldBody_Red",
+      "textureSet": "M_BldBody_Red",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 1.15,
+      "guid": "95cdb8d6dc6a03925e1d9f6b817e6dc6",
+      "glass": false,
+      "textures": {
+        "base": "ee4b16ab5a5af53cfa5bb48a46118676",
+        "normal": "3afe323a5d13735f59489d44628774dd",
+        "metalSmooth": "2834a12b9090dd67ebcca09fd2d97da0",
+        "ao": "6f98b92c09fe4ef7041871931e8170b3"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldRoof_Blue",
+      "textureSet": "M_BldRoof_Blue",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 1.25,
+      "guid": "124376346ed204b097bb9d8699b78aa5",
+      "glass": false,
+      "textures": {
+        "base": "1239351113af44b709597154a8e7f04f",
+        "normal": "db0b81e7a1edc19cfd0aafa0af3d2803",
+        "metalSmooth": "1656e38167563daba668ce924851bea7",
+        "ao": "72bfb94ad263ecc1b610c3fce71ef6c5"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldRoof_Red",
+      "textureSet": "M_BldRoof_Red",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 1.25,
+      "guid": "32731fd04a6660c7178490103fc14d68",
+      "glass": false,
+      "textures": {
+        "base": "be2987b2082c984b7038fcb682d43f58",
+        "normal": "ffc3bb53e1ca2a2a5fadd6b600427cba",
+        "metalSmooth": "81bb99c9e645b3abed14a9fa20abfd4b",
+        "ao": "8c9c12472615ac6470096100355c422e"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldStripe_Blue",
+      "textureSet": "M_BldStripe_Blue",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 0.9,
+      "guid": "9dc8685f9072132d415e333cd0bb9b83",
+      "glass": false,
+      "textures": {
+        "base": "c2e3ec0cae832940e0d141e65be109a8",
+        "normal": "2cb252fdcc434d68fe0f5dc944c4752a",
+        "metalSmooth": "5f92ce0cf47407f33cdfe5d046d1cb41",
+        "ao": "cec5f58e41835f99120fd0405bf3720f"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldStripe_Red",
+      "textureSet": "M_BldStripe_Red",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 0.9,
+      "guid": "3082456d7f7243673907dd01013255b3",
+      "glass": false,
+      "textures": {
+        "base": "eaaf0d00a82b7f0f966fc08abf353121",
+        "normal": "838f02484a24241e3897267a1efdb40e",
+        "metalSmooth": "0561913efd77ba262d288c553720f429",
+        "ao": "d46de439b6589a4a1085f1561539066d"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldConcrete",
+      "textureSet": "M_BldConcrete",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 1.05,
+      "guid": "b87c6aac551e93d5c5647ab0a9a5385a",
+      "glass": false,
+      "textures": {
+        "base": "7aa192285466a7769042c4fe562b8877",
+        "normal": "6a6c2b6584ae5c98e524f7f95fc6697a",
+        "metalSmooth": "170f00334c6ad87f69539ff56393473b",
+        "ao": "ca8f244c6520aff08681598494cb08f6"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldConcrete_Red",
+      "textureSet": "M_BldConcrete",
+      "baseColor": [
+        1.02,
+        0.98,
+        0.93
+      ],
+      "bumpScale": 1.05,
+      "guid": "e6d3cd123d2f3540816f9f3bf010c94a",
+      "glass": false,
+      "textures": {
+        "base": "7aa192285466a7769042c4fe562b8877",
+        "normal": "6a6c2b6584ae5c98e524f7f95fc6697a",
+        "metalSmooth": "170f00334c6ad87f69539ff56393473b",
+        "ao": "ca8f244c6520aff08681598494cb08f6"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldMetal",
+      "textureSet": "M_BldMetal",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 1.0,
+      "guid": "a8e10f49db58d1fcbe98d91bb7a08901",
+      "glass": false,
+      "textures": {
+        "base": "487c1793c91a41b06c2c8bfad4f8ae04",
+        "normal": "5198ec822d20d4afdf6963f18db14e38",
+        "metalSmooth": "192bdfb97a81c9e36272f16a3de9e54b",
+        "ao": "64f4cda498c0abb75303178cf918aca9"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldDark",
+      "textureSet": "M_BldDark",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bumpScale": 0.8,
+      "guid": "c3721f327f27691c1721e3a6763073de",
+      "glass": false,
+      "textures": {
+        "base": "88ae67dde302b3780d49320cdb5745ae",
+        "normal": "db8b090285465f3c0a203f4da9185028",
+        "metalSmooth": "c12e94aa3a78675fac323805224e705e",
+        "ao": "e8c5c895794cc2b02625882517b38aee"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldGlass",
+      "textureSet": "M_BldGlass",
+      "baseColor": [
+        0.82,
+        0.92,
+        1.0
+      ],
+      "bumpScale": 0.65,
+      "guid": "d9520fc099f71f87f4766075cb8fa833",
+      "glass": true,
+      "textures": {
+        "base": "9cf44cbce78e6d79e85922f2e9f4231b",
+        "normal": "ed65404a114bc6d84c7bc862071b02ba",
+        "metalSmooth": "1885aaf6240846cc669281711768251a",
+        "ao": "93f0de85a98d55da6a9b41bdbd3e7012"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    },
+    {
+      "material": "M_BldWood",
+      "textureSet": "M_BldWood",
+      "baseColor": [
+        1.0,
+        0.98,
+        0.95
+      ],
+      "bumpScale": 1.1,
+      "guid": "73753c373ffb7198e8f84d1261b6ba70",
+      "glass": false,
+      "textures": {
+        "base": "cd6a1936733abad4662cb162fd721a7d",
+        "normal": "61b8ac88dee0ef8bf07913bf7a324c4d",
+        "metalSmooth": "a1e817ec27f4385c742a43a41aa8f59b",
+        "ao": "333f8e908f21ce928573a9d17c3b9287"
+      },
+      "dir": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R2/V15A"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix 192b080433e74f66465a285e1d303c79
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file E:/Game_AI_Agent/GreyRidgeGame/Logs/UDS-Service.log
+  --debug-log 2
+  -name
+  Unity.DataStore
+
+[Error] Failed to open database: 6 : ¾ä±úÎÞÐ§¡£
+
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b8cade7 (Unity.DataStore) uds_cleanup
+0x00007ff69b8bf440 (Unity.DataStore) uds_cleanup
+0x00007ff69b8bc55b (Unity.DataStore) uds_cleanup
+0x00007ff69b8be710 (Unity.DataStore) uds_cleanup
+0x00007ff69b8c78ca (Unity.DataStore) uds_cleanup
+0x00007ff69b876bdc (Unity.DataStore) 
+0x00007ff69b874887 (Unity.DataStore) 
+0x00007ff69b872f33 (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to open database
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b8bf4ea (Unity.DataStore) uds_cleanup
+0x00007ff69b8bc55b (Unity.DataStore) uds_cleanup
+0x00007ff69b8be710 (Unity.DataStore) uds_cleanup
+0x00007ff69b8c78ca (Unity.DataStore) uds_cleanup
+0x00007ff69b876bdc (Unity.DataStore) 
+0x00007ff69b874887 (Unity.DataStore) 
+0x00007ff69b872f33 (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to initialise database
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b8bc516 (Unity.DataStore) uds_cleanup
+0x00007ff69b8be710 (Unity.DataStore) uds_cleanup
+0x00007ff69b8c78ca (Unity.DataStore) uds_cleanup
+0x00007ff69b876bdc (Unity.DataStore) 
+0x00007ff69b874887 (Unity.DataStore) 
+0x00007ff69b872f33 (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Shared system data exists but is unusable, refusing to rebuild it while others may be mapped to it
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b8be82e (Unity.DataStore) uds_cleanup
+0x00007ff69b8c78ca (Unity.DataStore) uds_cleanup
+0x00007ff69b876bdc (Unity.DataStore) 
+0x00007ff69b874887 (Unity.DataStore) 
+0x00007ff69b872f33 (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to initialise service system
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b8c7984 (Unity.DataStore) uds_cleanup
+0x00007ff69b876bdc (Unity.DataStore) 
+0x00007ff69b874887 (Unity.DataStore) 
+0x00007ff69b872f33 (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+[Error] Failed to initialise UDS system as service with shared memory size 1073741824 and postfix '192b080433e74f66465a285e1d303c79'
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b876c8a (Unity.DataStore) 
+0x00007ff69b874887 (Unity.DataStore) 
+0x00007ff69b872f33 (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+
+Starting Unity Data Store Application
+[Error] Failed to listen for request, invalid system passed to arguments
+0x00007ff69b8a6c65 (Unity.DataStore) 
+0x00007ff69b8c100d (Unity.DataStore) uds_cleanup
+0x00007ff69b876597 (Unity.DataStore) 
+0x00007ff69b8769e0 (Unity.DataStore) 
+0x00007ff69b872f3c (Unity.DataStore) 
+0x00007ff69b8fa69f (Unity.DataStore) uds_wait_handle_complete
+0x00007fff80ef7374 (KERNEL32) BaseThreadInitThunk
+0x00007fff8171cc91 (ntdll) RtlUserThreadStart
+

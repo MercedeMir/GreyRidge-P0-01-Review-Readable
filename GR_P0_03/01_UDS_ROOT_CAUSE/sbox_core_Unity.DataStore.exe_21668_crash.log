@@ -1,0 +1,20 @@
+[2026-12-27T15:52:27.196+08:00](21668|1160)[N][dll_main.cpp:183] InitBaseLib success!
+[2026-12-27T15:52:27.197+08:00](21668|1160)[N][dll_main.cpp:53] SetAIEPPathW success
+[2026-12-27T15:52:27.197+08:00](21668|1160)[N][dll_main.cpp:199] InitLowLevel success!
+[2026-12-27T15:52:27.199+08:00](21668|1160)[N][file_helper.cpp:771] InitTempPath 1 C:\Users\kenan\AppData\Local\Temp
+[2026-12-27T15:52:27.199+08:00](21668|1160)[N][file_helper.cpp:787] InitTempPath 2 \Device\HarddiskVolume6\Users\kenan\AppData\Local\Temp
+[2026-12-27T15:52:27.201+08:00](21668|1160)[N][channel.cpp:195] Init gs_rqClientToHost: 00007FFF7ABC4488
+[2026-12-27T15:52:27.206+08:00](21668|1160)[N][channel.cpp:203] Init gs_rqHostToClient: 00007FFF7ABC44A0
+[2026-12-27T15:52:27.206+08:00](21668|1160)[N][channel.cpp:228] channel initialized, kill_on_host_exit:1
+[2026-12-27T15:52:27.206+08:00](21668|1160)[N][dll_main.cpp:253] InitBiz success!
+[2026-12-27T15:52:27.206+08:00](21668|1160)[N][dll_main.cpp:86] Process Start:1, path:E:\Unity\Editors\6000.7.0f1\Editor\Data\Tools\Unity.DataStore.exe, IL:0x2000 ver:2.2.14.0
+[2026-12-27T15:52:27.207+08:00](21668|1160)[N][debug_mgr.cpp:30] [UEF], pTopLevelExceptionFilter:9B8FAA80
+[2026-12-27T15:52:27.322+08:00](21668|13752)[N][channel.cpp:397] IPCRecvThreadProc thread start
+[2026-12-27T15:52:27.344+08:00](21668|20452)[N][channel.cpp:407] IPCSendThreadProc thread start
+[2026-12-27T15:52:27.344+08:00](21668|20452)[W][channel.cpp:273] [Norm][alpc_implv2.cpp:268] need AlpcConnectToServer
+[2026-12-27T15:52:27.344+08:00](21668|20452)[W][channel.cpp:273] [Norm][alpc_implv2.cpp:293] At [1798357947344550] send connect requset to server[port name:\RPC Control\Host_Ipc_agent_infra_shell_2e526196-87f5-40e6-ae60-32dbeb630f53], client exe name:Unity.DataStore.exe, PID:21668 TID:20452
+[2026-12-27T15:52:27.344+08:00](21668|20452)[W][channel.cpp:273] [Norm][alpc_implv2.cpp:304] [Connect to server success] At [1798357947344693] recv reply from server, server exe name:Doubao.exe, PID:5320 TID:5784
+[2026-12-27T15:52:27.344+08:00](21668|17604)[N][channel.cpp:452] DispatchMsg thread start
+[2026-12-27T15:52:27.344+08:00](21668|13752)[N][channel.cpp:282] connect auth, it's pid:5320, tid:15768, port name:\RPC Control\Host_Ipc_agent_infra_shell_2e526196-87f5-40e6-ae60-32dbeb630f53
+[2026-12-27T15:52:27.344+08:00](21668|13752)[W][channel.cpp:273] [Info][alpc_implv2.cpp:485] At [1798357947345067] recv connect req, client exe name:Doubao.exe, it's server port name:\RPC Control\Host_Ipc_agent_infra_shell_2e526196-87f5-40e6-ae60-32dbeb630f53, PID:5320, TID:15768, AuthResult:1
+[2026-12-27T15:52:29.854+08:00](21668|21812)[E][dump_helper.cpp:51] [Crash] ExceptionCode:0xC0000005, ExceptionAddress:0x00007FF69B8D09D5 Flag:0x0 path:C:\Users\kenan\AppData\Local\Doubao\User Data\Crashpad\sdk_dumps\sbox\000054a4-00005534-05b01a73.box.dmp

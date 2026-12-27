@@ -1,0 +1,33 @@
+BOOT unity=6000.7.0f1 version=0.42-p0-03-pc-verify platform=WindowsPlayer gfx=NVIDIA Quadro K4100M api=Direct3D11 quality=PC rp=PC_RPAsset startScene=00_MainMenu screen=1280x720
+RENDER file=V14_R2_front_Blue.png dims=1280x720 bytes=316149 lumStd=38.48 nonSolid=True
+RENDER file=V14_R2_side_Blue.png dims=1280x720 bytes=209904 lumStd=38.28 nonSolid=True
+RENDER file=V14_R2_elevated_Blue.png dims=1280x720 bytes=388069 lumStd=19.87 nonSolid=True
+RENDER file=V14_R2_game_rts_Blue.png dims=1280x720 bytes=393896 lumStd=20.98 nonSolid=True
+RENDER file=V14_R2_front_Red.png dims=1280x720 bytes=315545 lumStd=38.47 nonSolid=True
+RENDER file=V14_R2_elevated_Red.png dims=1280x720 bytes=388512 lumStd=19.24 nonSolid=True
+RENDER file=V14_R2_BlueRed_same_frame.png dims=1280x720 bytes=455666 lumStd=22.51 nonSolid=True
+R2_BUILDING id=V14 title=ArmorFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=0 redTris=0 singleBounds=(9.11, 6.38, 6.40) pairBounds=(19.11, 6.38, 6.40) images=True/True/True/True/True/True/True
+RENDER file=V15A_R2_front_Blue.png dims=1280x720 bytes=315860 lumStd=42.79 nonSolid=True
+RENDER file=V15A_R2_side_Blue.png dims=1280x720 bytes=255457 lumStd=43.05 nonSolid=True
+RENDER file=V15A_R2_elevated_Blue.png dims=1280x720 bytes=377512 lumStd=17.48 nonSolid=True
+RENDER file=V15A_R2_game_rts_Blue.png dims=1280x720 bytes=405853 lumStd=17.57 nonSolid=True
+RENDER file=V15A_R2_front_Red.png dims=1280x720 bytes=316516 lumStd=42.81 nonSolid=True
+RENDER file=V15A_R2_elevated_Red.png dims=1280x720 bytes=377410 lumStd=17.67 nonSolid=True
+RENDER file=V15A_R2_BlueRed_same_frame.png dims=1280x720 bytes=463879 lumStd=19.07 nonSolid=True
+R2_BUILDING id=V15A title=ArtilleryFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=0 redTris=0 singleBounds=(9.35, 8.50, 6.81) pairBounds=(19.35, 8.50, 6.81) images=True/True/True/True/True/True/True
+RENDER file=V15B_R2_front_Blue.png dims=1280x720 bytes=249831 lumStd=39.96 nonSolid=True
+RENDER file=V15B_R2_side_Blue.png dims=1280x720 bytes=152102 lumStd=35.56 nonSolid=True
+RENDER file=V15B_R2_elevated_Blue.png dims=1280x720 bytes=285969 lumStd=23.30 nonSolid=True
+RENDER file=V15B_R2_game_rts_Blue.png dims=1280x720 bytes=318142 lumStd=24.34 nonSolid=True
+RENDER file=V15B_R2_front_Red.png dims=1280x720 bytes=249066 lumStd=39.69 nonSolid=True
+RENDER file=V15B_R2_elevated_Red.png dims=1280x720 bytes=284420 lumStd=22.60 nonSolid=True
+RENDER file=V15B_R2_BlueRed_same_frame.png dims=1280x720 bytes=361720 lumStd=26.79 nonSolid=True
+R2_BUILDING id=V15B title=ResearchCenter ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=0 redTris=0 singleBounds=(9.10, 5.95, 5.91) pairBounds=(19.10, 5.95, 5.91) images=True/True/True/True/True/True/True
+RESOLUTION request=1280x720 actual=1280x720 dimsOk=True
+SCREEN file=PC_run_1280x720_battle.png dims=1280x720 bytes=802031 lum=1..255 ok=True
+HUD_LAYOUT 1280x720 logicalW=1920.0 top=(x:0.00, y:0.00, width:1920.00, height:72.00) dock=(x:1466.00, y:84.00, width:440.00, height:982.00) bottom=(x:346.00, y:972.00, width:1108.00, height:92.00) card0=(x:14.00, y:86.00, width:320.00, height:70.00) card5=(x:14.00, y:466.00, width:320.00, height:70.00) overlaps=0 outOfBounds=0 rightWide=True cardsLeft=True
+TECH_PANEL expanded=True via=header_click
+HUD_TECH_LAYOUT 1280x720 tech0=(x:1478.00, y:726.00, width:134.67, height:40.00) tech4=(x:1618.67, y:772.00, width:134.67, height:40.00) cancel=(x:1478.00, y:820.00, width:416.00, height:38.00) legend=(x:1478.00, y:934.00, width:416.00, height:124.00) overlaps=0 outsideOrLegend=0 insideDock=True
+SCREEN file=PC_run_1280x720_tech_expanded.png dims=1280x720 bytes=807738 lum=1..255 ok=True
+SETTLEMENT gameOver=True reason=tickets result=DEFEAT - RED WINS
+SCREEN file=PC_run_1280x720_settlement.png dims=1280x720 bytes=791422 lum=1..255 ok=True
