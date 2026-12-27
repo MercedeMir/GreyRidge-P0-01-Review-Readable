@@ -24,7 +24,7 @@ Other evidence files:
 - Gallery validation report: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GALLERY_VALIDATION_REPORT.md
 - Gallery validation JSON: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GALLERY_VALIDATION/browser_validation.json
 - Fixed final-main 750a46a readback JSON (GR_P0_06V): https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GITHUB_READBACK/final_main_readback_verification.json
-- GR_P0_06W publish readback JSON: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json
+- GR_P0_06W fixed-commit publish readback JSON (stored on auxiliary public branch `gr-p0-06w-readback` so `main` remains pinned at the verified commit): https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-p0-06w-readback/GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json
 - Gallery image index CSV: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GALLERY_IMAGE_INDEX.csv
 - Execution report: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GR_P0_06W_EXECUTION_REPORT.md
 - SHA-256 sums: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/SHA256SUMS.txt
@@ -35,6 +35,7 @@ Other evidence files:
 - `83ff409` is an ancestor of `750a46a`; diff `83ff409..750a46a` changes only `GR_P0_06V/GITHUB_READBACK/visual_readback_verification.json` (self-generated readback JSON); all 82 non-self GR_P0_06V files are byte-identical.
 - Fresh commit-pinned anonymous readback at `750a46a`: 83 files in `GR_P0_06V/` tree, self readback JSON present and excluded, **82/82 non-self files HTTP OK, SHA-256 match and Git blob match; failed 0**; independent JPEG 60, contact sheets 4, CSV 6, Markdown 4, other 8.
 - Target repo `MercedeMir/GreyRidge-P0-01-Review-Handoff` exists (public, legacy encrypted ZIP handoff, main `2dd8d7c5ac961b5da04e8b57f672153e3598b627`, no Pages, only README/SHA256SUMS); it is unsuitable for a static gallery, so per execution order the static gallery continues in `MercedeMir/GreyRidge-P0-01-Review-Readable/GR_P0_06W/`.
+- GR-P0-06W final-main consistency: `main` is pinned at the fixed verification commit containing this index/report (no self-referential follow-up commit is added to `main` after verification). The GR-P0-06W publish readback JSON is stored on auxiliary public branch `gr-p0-06w-readback`; its `verified_commit` equals the final `main` SHA, its GR_P0_06W non-self files all match (HTTP 200 / SHA-256 / Git blob), and GR_P0_06V remains 82/82 non-self unchanged at final `main`.
 
 ## 3. 60 individual JPEG entries (all required links)
 

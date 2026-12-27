@@ -74,7 +74,7 @@ Published at `GR_P0_06W/GITHUB_READBACK/final_main_readback_verification.json` (
 | GR_P0_06V stage tree files at `750a46a` | **83** (incl. 1 self readback JSON) |
 | GR_P0_06V non-self verified files at `750a46a` | **82 / 82** (HTTP + SHA-256 + Git blob all match) |
 | GR_P0_06V self readback JSON excluded count | **1** |
-| GR_P0_06W new files added by this stage | Recorded separately in `GITHUB_READBACK/final_publish_readback_verification.json` (stage tree count vs non-self verified count vs self JSON excluded count) |
+| GR_P0_06W new files added by this stage | Recorded separately in `GITHUB_READBACK/final_publish_readback_verification.json` on public auxiliary branch `gr-p0-06w-readback` (stage tree count vs non-self verified count vs failed list), leaving `main` pinned at the verified commit |
 
 ---
 
@@ -122,16 +122,16 @@ GitHub Blob pages display HTML source rather than rendering it, so GR-P0-06W add
 | `GALLERY_VALIDATION/browser_validation.json` | Real Chrome validation result (detailed per-page/per-image checks, network/console status, screenshot hashes) |
 | `GALLERY_VALIDATION/screenshots/` | 11 browser screenshots (gallery views at 1600×900/1280×720, 4 contact pages, 1 raw full-size contact view) |
 | `GITHUB_READBACK/final_main_readback_verification.json` | Fresh anonymous readback of GR-P0-06V at final main `750a46a` (82/82 non-self match) |
-| `GITHUB_READBACK/final_publish_readback_verification.json` | Anonymous readback of GR-P0-06W publish content (added in final follow-up commit; self-generated JSON excluded from its own verification) |
+| `GITHUB_READBACK/final_publish_readback_verification.json` **(auxiliary public branch `gr-p0-06w-readback`, NOT in `main`)** | Anonymous readback of the GR-P0-06W final `main` publish content; stored on an auxiliary public branch so `main` is NOT advanced by a self-referential follow-up commit and `verified_commit == final main SHA`; 33 non-self GR_P0_06W files all match and GR_P0_06V remains 82/82 non-self unchanged |
 | `GIT_PROTECTION/` | Preflight snapshots, commit graph analysis, protected hash check (8/8), user snapshot check (718/718), source immutability check (130/130) |
-| `SHA256SUMS.txt` | SHA-256 of all published non-self GR-P0-06W files (excludes `SHA256SUMS.txt` itself and the self-generated `final_publish_readback_verification.json`) |
+| `SHA256SUMS.txt` | SHA-256 of all published non-self GR-P0-06W files in `main` (excludes `SHA256SUMS.txt` itself and the self-generated auxiliary-branch `final_publish_readback_verification.json`) |
 | `GR_P0_06W_EXECUTION_REPORT.md` | This report |
 
 Public commit chain for this stage:
-- `750a46aa4da00c6a97a8f61b5bb1b2b3c8c5ab53` (GR-P0-06V final main before GR-P0-06W)
+- `750a46aa4da00c6a97a8f61b5bb1b2b3c8c5ab53` — GR-P0-06V final main before GR-P0-06W
 - `7bbe3a917f95ac3d818ca84fa2281479769e40a8` — GR-P0-06W base publication (18 files: gallery, contact pages, index, CSV, protection records, final-main readback JSON, initial SHA256SUMS)
-- Fixed verification commit for GR-P0-06W publish content = the commit containing this report + browser validation artifacts + refreshed SHA256SUMS; its exact SHA is recorded inside `GITHUB_READBACK/final_publish_readback_verification.json` along with the final `main` SHA that appends only that self-generated readback JSON.
-- Follow-up final main commit changes ONLY `GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json`; all verified non-self GR-P0-06W files remain byte-identical.
+- `2d7f2e5f85beb144dd4ca76efa607466d10b4842` — adds browser validation evidence, validation/execution reports, final protection check and refreshed SHA256SUMS (33 files under `GR_P0_06W/` in tree at this commit)
+- **Final main = fixed verification commit** = the final commit of `main` containing this report/index/SHA256SUMS alignment; no follow-up commit is added to `main` after verification. Its exact SHA is recorded as `verified_commit` inside `GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json` published on auxiliary public branch `gr-p0-06w-readback` (so publishing the readback JSON does not advance `main`). The readback JSON verifies ALL 33 non-self files under `GR_P0_06W/` in final main (HTTP 200 + SHA-256 + Git blob match, 0 failed) and re-confirms all 82 non-self files under `GR_P0_06V/` unchanged (82/82 match, 0 failed); self readback JSON for GR-P0-06W is not present in `main` and is excluded from its own SHA/blob statistics.
 
 ---
 
@@ -201,5 +201,5 @@ Full report: `GALLERY_VALIDATION_REPORT.md`; machine JSON: `GALLERY_VALIDATION/b
 - Review access index: `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/REVIEW_ACCESS_INDEX.md`
 - Validation report: `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GALLERY_VALIDATION_REPORT.md`
 - Fixed-main GR-P0-06V readback JSON (commit 750a46a): `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GITHUB_READBACK/final_main_readback_verification.json`
-- GR-P0-06W publish readback JSON: `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json`
+- GR-P0-06W publish readback JSON (auxiliary public branch `gr-p0-06w-readback`, verified commit equals final `main` SHA): `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-p0-06w-readback/GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json` (blob: `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-p0-06w-readback/GR_P0_06W/GITHUB_READBACK/final_publish_readback_verification.json`)
 - Stage status: **`VISUAL_REVIEW_RENDER_ACCESS_READY`** (browser pass; `BROWSER_RENDER_PASS_CHATGPT_IMAGE_ACCESS_BLOCKED`; not an art/P0 final PASS).
