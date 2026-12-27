@@ -1,0 +1,1055 @@
+diff --git a/Assets/Editor/P0Verification/GreyRidgeP005Build.cs b/Assets/Editor/P0Verification/GreyRidgeP005Build.cs
+index f94e7cf..45c752c 100644
+--- a/Assets/Editor/P0Verification/GreyRidgeP005Build.cs
++++ b/Assets/Editor/P0Verification/GreyRidgeP005Build.cs
+@@ -125,6 +125,7 @@ namespace GreyRidge.Editor
+             string ovDefines = PlayerSettings.GetScriptingDefineSymbols(NamedBuildTarget.Standalone);
+             ScriptingImplementation ovBackend = PlayerSettings.GetScriptingBackend(NamedBuildTarget.Standalone);
+             GraphicsDeviceType[] ovApis = PlayerSettings.GetGraphicsAPIs(BuildTarget.StandaloneWindows64);
++            bool buildFailed = false;
+             try
+             {
+             PlayerSettings.companyName = "GreyRidge";
+@@ -158,9 +159,10 @@ namespace GreyRidge.Editor
+             if (summary.result != BuildResult.Succeeded || !File.Exists(exePath))
+             {
+                 Debug.LogError("[GRP005] PC_BUILD_FAILED result=" + summary.result + " exeExists=" + File.Exists(exePath));
+-                EditorApplication.Exit(1);
+-                return;
++                buildFailed = true; // GR-P0-06：失败也先走 finally 恢复 PlayerSettings，再在 try/finally 之外退出，避免污染受保护 ProjectSettings.asset
+             }
++            else
++            {
+             FileInfo fi = new FileInfo(exePath);
+             BuildRecord rec = new BuildRecord
+             {
+@@ -187,6 +189,7 @@ namespace GreyRidge.Editor
+             File.WriteAllText(Path.Combine(outDir, "pc-build-record.json"), JsonUtility.ToJson(rec, true), new UTF8Encoding(false));
+             Debug.Log("[GRP005] PC_BUILD_OK exe=" + exePath + " bytes=" + fi.Length + " sha256=" + rec.sha256);
+             }
++            }
+             finally
+             {
+                 PlayerSettings.companyName = ovCompany;
+@@ -202,6 +205,7 @@ namespace GreyRidge.Editor
+                 PlayerSettings.SetScriptingBackend(NamedBuildTarget.Standalone, ovBackend);
+                 if (ovApis != null && ovApis.Length > 0) PlayerSettings.SetGraphicsAPIs(BuildTarget.StandaloneWindows64, ovApis);
+             }
++            if (buildFailed) EditorApplication.Exit(1);
+         }
+ 
+         private static string TryGitHead(string root)
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+index 3d6e9ce..4fd123c 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+@@ -231,6 +231,13 @@ namespace GreyRidge.P1
+             matWeed = Lit("Art_WeedStalk", new Color(0.520f, 0.460f, 0.300f), 0f, 0.02f, null, 1f);
+             matDebris = Lit("Art_Debris", new Color(0.340f, 0.310f, 0.270f), 0f, 0.04f, null, 1f);
+             matPebble = texRock != null ? Lit("Art_Pebble", new Color(0.80f, 0.82f, 0.84f), 0f, 0.05f, texRock, 1.2f) : Lit("Art_Pebble", new Color(0.42f, 0.41f, 0.38f), 0f, 0.06f, null, 1f);
++            // GR-P0-06：草甸草丛 / 低矮灌木 / 坡缘碎石（纯色+向上法线草叶，避免纯色纸片背光发黑）。
++            matP006Grass = Lit("Art_P006Grass", new Color(0.245f, 0.295f, 0.180f), 0f, 0.02f, null, 1f);
++            matP006GrassDry = Lit("Art_P006GrassDry", new Color(0.335f, 0.315f, 0.215f), 0f, 0.02f, null, 1f);
++            matP006BushOlive = Lit("Art_P006BushOlive", new Color(0.245f, 0.295f, 0.168f), 0f, 0.03f, null, 1f);
++            matP006BushDry = Lit("Art_P006BushDry", new Color(0.295f, 0.282f, 0.188f), 0f, 0.03f, null, 1f);
++            matP006RockA = Lit("Art_P006RockA", new Color(0.365f, 0.350f, 0.315f), 0f, 0.05f, null, 1f);
++            matP006RockB = Lit("Art_P006RockB", new Color(0.292f, 0.288f, 0.262f), 0f, 0.05f, null, 1f);
+ 
+             coneMesh = BuildConeMesh(2.0f, 4.2f, 8);
+ 
+@@ -244,6 +251,7 @@ namespace GreyRidge.P1
+             BuildClutter();
+             BuildMicroDetail();
+             BuildFieldProps();   // VISUAL-08：Blender 散落物（沙袋垛 / 弹药箱堆 / 油桶群）
++            BuildP006Dressing(); // GR-P0-06：坡缘碎石带 / 低矮灌木团 / 草甸草丛层（全部合并批次、无碰撞）
+             ApplyAtmosphere();
+ 
+             // 合并静态批次，压低移动端 draw call（装饰物全部不移动）。
+@@ -282,7 +290,8 @@ namespace GreyRidge.P1
+             if (m == null) return;
+             // GR-P0-05：优先使用 V4 地表（自然橄榄/枯草/裸土斑块 + 路肩过渡 + 不规则焦土，不再带规则弹坑阵列与十字路烘焙纹）；
+             // 缺失时逐级回退 V3 → V2 旧资源（回退安全）。
+-            Texture2D basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base_V4");
++            Texture2D basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base_V5");
++            if (basePbr == null) basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base_V4");
+             if (basePbr == null) basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base_V3");
+             if (basePbr == null) basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base");
+             Texture2D nrm = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Normal_V3");
+@@ -606,10 +615,13 @@ namespace GreyRidge.P1
+                 go.AddComponent<MeshFilter>().sharedMesh = smooth != null ? smooth : terrainMesh;
+                 var mr = go.AddComponent<MeshRenderer>();
+                 mr.sharedMaterial = matGround;
+-                mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
++                // GR-P0-06：PC 端让连续地形参与投影（坡面/台地能为坡脚提供真实自阴影与高差轮廓）；移动端继续保持 Off，严格遵守移动端性能边界。
++                bool pcTerrainShadow = !Application.isMobilePlatform;
++                mr.shadowCastingMode = pcTerrainShadow ? UnityEngine.Rendering.ShadowCastingMode.On : UnityEngine.Rendering.ShadowCastingMode.Off;
+                 mr.receiveShadows = true;
+-                Debug.Log("[P1Art] GROUND_DRESSED terrain=" + (smooth != null ? "smoothP005_1m_with_plateaus" : "baked") + " renderers=1 hiddenTiles=" + (ground != null ? ground.childCount : 0) +
+-                          (smooth != null ? " verts=" + smooth.vertexCount + " tris=" + (smooth.triangles.Length / 3) : ""));
++                Debug.Log("[P1Art] GROUND_DRESSED terrain=" + (smooth != null ? "smoothP006_1m_plateaus_craterVisual" : "baked") + " renderers=1 hiddenTiles=" + (ground != null ? ground.childCount : 0) +
++                          (smooth != null ? " verts=" + smooth.vertexCount + " tris=" + (smooth.triangles.Length / 3) : "") +
++                          " terrainShadow=" + (pcTerrainShadow ? "On_PC" : "Off_Mobile") + " groundTex=" + GroundTexTag());
+                 return;
+             }
+             if (ground == null) return;
+@@ -621,6 +633,44 @@ namespace GreyRidge.P1
+         /// <summary>GR-P0-05：把 P1BattlefieldArt.TerrainHeight（边缘抬升）与 P1Terrain.HeightAt（两处高地台地）合并进一张
+         /// 连续地形网格：240×184 m，1.0 m 格（240×184 格，88,320 三角形），平滑法线、V4 地表 1:1 世界 UV。
+         /// 纯渲染层：不写入任何碰撞体，单位移动/炮弹落点/建筑放置继续只读纯函数 P1Terrain.HeightAt，数值不变。</summary>
++        private string GroundTexTag()
++        {
++            Texture bt = (matGround != null && matGround.HasProperty("_BaseMap")) ? matGround.GetTexture("_BaseMap") : null;
++            return bt != null ? bt.name : "null";
++        }
++
++        /// <summary>GR-P0-06：弹坑纯视觉低矮凹陷（只写渲染地形顶点，不改 P1Terrain.HeightAt / 碰撞 / 寻路）。
++        /// 12 处手工弹坑：中心浅碗 -0.13 m、外缘轻微抛土环 +0.035 m，配合 V5 烘焙焦土渐变形成真实凹陷轮廓。</summary>
++        private static float CraterVisualOffset(float x, float z)
++        {
++            float off = 0f;
++            float[,] sites = P1BattlefieldMap.P005CraterSites;
++            for (int i = 0; i < sites.GetLength(0); i++)
++            {
++                float cx = sites[i, 0], cz = sites[i, 1];
++                float rx = sites[i, 2] * 1.05f, rz = sites[i, 3] * 1.05f;
++                float dx = x - cx, dz = z - cz;
++                if (Mathf.Abs(dx) > rx * 1.35f || Mathf.Abs(dz) > rz * 1.35f) continue;
++                float rot = sites[i, 4];
++                float cs = Mathf.Cos(rot), sn = Mathf.Sin(rot);
++                float u = (dx * cs + dz * sn) / rx;
++                float v = (-dx * sn + dz * cs) / rz;
++                float r = Mathf.Sqrt(u * u + v * v);
++                if (r >= 1.32f) continue;
++                if (r < 0.86f)
++                {
++                    float k = 1f - (r / 0.86f) * (r / 0.86f);
++                    off += -0.13f * k;
++                }
++                else
++                {
++                    float t = Mathf.InverseLerp(0.86f, 1.32f, r);
++                    off += 0.038f * Mathf.Sin(t * Mathf.PI) * (1f - t * 0.35f);
++                }
++            }
++            return off;
++        }
++
+         private Mesh BuildP005SmoothTerrain()
+         {
+             const float cell = 1.0f;
+@@ -636,7 +686,11 @@ namespace GreyRidge.P1
+                 {
+                     float x = Mathf.Lerp(x0, x1, ix / (float)nx);
+                     int i = iz * (nx + 1) + ix;
+-                    verts[i] = new Vector3(x, TerrainHeight(x, z) + P1Terrain.HeightAt(x, z), z);
++                    float baseH = TerrainHeight(x, z) + P1Terrain.HeightAt(x, z);
++                    // 只在可玩区平坦地面内叠加热坑视觉凹陷；边缘抬升区与高地不参与，避免与坡面/单位落点冲突。
++                    if (baseH < 0.05f && x > FlatX0 && x < FlatX1 && z > FlatZ0 && z < FlatZ1)
++                        baseH += CraterVisualOffset(x, z);
++                    verts[i] = new Vector3(x, baseH, z);
+                     uvs[i] = new Vector2((x - x0) / (x1 - x0), (z - z0) / (z1 - z0));
+                 }
+             }
+@@ -651,7 +705,7 @@ namespace GreyRidge.P1
+                     tris[t++] = b; tris[t++] = c; tris[t++] = d;
+                 }
+             }
+-            var mesh = new Mesh { name = "TerrainSmooth_P005", indexFormat = UnityEngine.Rendering.IndexFormat.UInt32 };
++            var mesh = new Mesh { name = "TerrainSmooth_P006", indexFormat = UnityEngine.Rendering.IndexFormat.UInt32 };
+             mesh.SetVertices(verts);
+             mesh.SetUVs(0, uvs);
+             mesh.SetTriangles(tris, 0);
+@@ -1525,6 +1579,8 @@ namespace GreyRidge.P1
+         private const float GrassLodOrtho = 30f;   // 超过此尺寸隐藏草丛批次（GrassTufts_*，2400 丛）
+         private const float BushLodOrtho = 44f;    // 超过此尺寸隐藏灌木批次（Bushes_*，42 丛）
+         private Material matDryPatch, matWeed, matDebris, matPebble;
++        private Material matP006Grass, matP006GrassDry, matP006BushOlive, matP006BushDry, matP006RockA, matP006RockB;
++        private MeshBatch bP006Grass, bP006GrassDry, bP006BushOlive, bP006BushDry, bP006RockA, bP006RockB;
+         private MeshBatch bDryPatch, bWeed, bDebris, bPebble;
+         private Mesh pebbleMesh;
+         private Renderer[] detailRenderers;
+@@ -1753,6 +1809,243 @@ namespace GreyRidge.P1
+             ComputeLodBudget();
+         }
+ 
++        // ------------------------------------------------------------------ GR-P0-06：坡缘碎石 / 低矮灌木 / 草甸草丛层
++        private static readonly float[,] P006HouseCenters =
++        {
++            { 30f, 9.5f }, { 50f, 8.5f }, { 80f, 9.5f }, { 100f, 9f },
++            { 30f, 71f }, { 52f, 72f }, { 80f, 71f }, { 104f, 71.5f }
++        };
++
++        private float P006GroundY(float x, float z) { return TerrainHeight(x, z) + P1Terrain.HeightAt(x, z); }
++
++        /// <summary>到最近道路/广场边界的近似距离（米，边界外为正）。几何纯辅助，不参与玩法。</summary>
++        private static float P006RoadMargin(float x, float z)
++        {
++            float best = Mathf.Abs(x - 60f) + Mathf.Abs(z - 40f);
++            best = Mathf.Min(best, Mathf.Sqrt((x - 60f) * (x - 60f) + (z - 40f) * (z - 40f)) - 8f);
++            float[,] rects =
++            {
++                { 2f, 37.3f, 118f, 42.7f }, { 34f, 23.9f, 86f, 28.1f }, { 34f, 51.9f, 86f, 56.1f },
++                { 31.9f, 23.9f, 36.1f, 56.1f }, { 57.9f, 23.9f, 62.1f, 56.1f }, { 83.9f, 23.9f, 88.1f, 56.1f }
++            };
++            for (int i = 0; i < rects.GetLength(0); i++)
++            {
++                float dx = Mathf.Max(Mathf.Max(rects[i, 0] - x, x - rects[i, 2]), 0f);
++                float dz = Mathf.Max(Mathf.Max(rects[i, 1] - z, z - rects[i, 3]), 0f);
++                best = Mathf.Min(best, Mathf.Sqrt(dx * dx + dz * dz));
++            }
++            return best;
++        }
++
++        private static bool P006InBasePad(float x, float z, float margin)
++        {
++            bool a = x > 2f - margin && x < 24f + margin && z > 25f - margin && z < 55f + margin;
++            bool b = x > 96f - margin && x < 118f + margin && z > 25f - margin && z < 55f + margin;
++            return a || b;
++        }
++
++        private static bool P006InHouseZone(float x, float z, float margin)
++        {
++            for (int i = 0; i < P006HouseCenters.GetLength(0); i++)
++                if (Mathf.Abs(x - P006HouseCenters[i, 0]) < 5.0f + margin && Mathf.Abs(z - P006HouseCenters[i, 1]) < 4.6f + margin) return true;
++            return false;
++        }
++
++        private static bool P006NearRuin(float x, float z, float margin)
++        {
++            for (int i = 0; i < RuinRects.Length; i++)
++                if (Mathf.Abs(x - RuinRects[i].x) < RuinRects[i].z + margin && Mathf.Abs(z - RuinRects[i].y) < RuinRects[i].w + margin) return true;
++            return false;
++        }
++
++        private static bool P006NearCrater(float x, float z, float rrMul)
++        {
++            float[,] sites = P1BattlefieldMap.P005CraterSites;
++            for (int i = 0; i < sites.GetLength(0); i++)
++            {
++                float dx = x - sites[i, 0], dz = z - sites[i, 1];
++                float rx = sites[i, 2] * rrMul, rz = sites[i, 3] * rrMul;
++                if ((dx * dx) / (rx * rx) + (dz * dz) / (rz * rz) < 1f) return true;
++            }
++            return false;
++        }
++
++        private void AddP006GrassClump(float x, float z, float h, float spread, int seed, bool dry)
++        {
++            MeshBatch b = dry ? bP006GrassDry : bP006Grass;
++            float y = P006GroundY(x, z);
++            const int blades = 5;
++            for (int i = 0; i < blades; i++)
++            {
++                float a = Hash01(i, 1, seed) * Mathf.PI * 2f + i * 0.7f;
++                float r0 = Hash01(i, 2, seed) * spread * 0.42f;
++                Vector3 bp = new Vector3(x + Mathf.Cos(a) * r0, y + 0.012f, z + Mathf.Sin(a) * r0);
++                Vector3 side = new Vector3(-Mathf.Sin(a), 0f, Mathf.Cos(a));
++                float w = 0.020f + 0.020f * Hash01(i, 3, seed);
++                float hh = h * (0.62f + 0.48f * Hash01(i, 4, seed));
++                Vector3 lean = new Vector3(Mathf.Cos(a), 0f, Mathf.Sin(a)) * (spread * 0.46f * Hash01(i, 5, seed));
++                Vector3 tip = bp + lean + Vector3.up * hh;
++                AddBlade(b, bp - side * w, bp + side * w, tip);
++            }
++            StatTufts++;
++        }
++
++        private void AddP006Shrub(MeshBatch b, float x, float z, float radius, float height, int seed)
++        {
++            float y = P006GroundY(x, z);
++            for (int i = 0; i < 4; i++)
++            {
++                float ang = Hash01(i, 1, seed) * Mathf.PI * 2f + i * 1.37f;
++                float off = i == 0 ? 0f : radius * (0.42f + 0.30f * Hash01(i, 2, seed));
++                float rr = i == 0 ? radius : radius * (0.40f + 0.22f * Hash01(i, 3, seed));
++                float sx = rr * (0.92f + 0.20f * Hash01(i, 4, seed));
++                float sy = (i == 0 ? height : height * 0.68f) * (0.54f + 0.10f * Hash01(i, 5, seed));
++                float sz = rr * (0.90f + 0.22f * Hash01(i, 6, seed));
++                Vector3 p = new Vector3(x + Mathf.Cos(ang) * off, y + sy * 0.34f, z + Mathf.Sin(ang) * off);
++                b.AddMesh(bushMesh, Matrix4x4.TRS(p, Quaternion.Euler(0f, Hash01(i, 7, seed) * 360f, 0f), new Vector3(sx, sy, sz)));
++            }
++            StatBushes++;
++        }
++
++        private void AddP006Rock(MeshBatch b, float x, float z, float sx, float sy, float sz, int seed)
++        {
++            float y = P006GroundY(x, z);
++            Quaternion rot = Quaternion.Euler((Hash01(seed, 1, 621) - 0.5f) * 22f, Hash01(seed, 2, 622) * 360f, (Hash01(seed, 3, 623) - 0.5f) * 22f);
++            b.AddMesh(pebbleMesh, Matrix4x4.TRS(new Vector3(x, y + sy * 0.12f, z), rot, new Vector3(sx, sy, sz)));
++            StatRocks++;
++        }
++
++        private void BuildP006Dressing()
++        {
++            bP006Grass = new MeshBatch(); bP006GrassDry = new MeshBatch();
++            bP006BushOlive = new MeshBatch(); bP006BushDry = new MeshBatch();
++            bP006RockA = new MeshBatch(); bP006RockB = new MeshBatch();
++            if (pebbleMesh == null) pebbleMesh = BuildBlobMesh(5, 3, 77);
++            var r = new System.Random(20261228);
++            int rocksBefore = StatRocks, bushesBefore = StatBushes, tuftsBefore = StatTufts;
++            int p006Clumps = 0;
++
++            // 1) 高地坡缘/坡脚碎石带：只落在坡面（台地顶面以下），打破两处高地过于干净的梯形轮廓。
++            for (int pi = 0; pi < P1Terrain.Plateaus.Length; pi++)
++            {
++                P1Terrain.Plateau p = P1Terrain.Plateaus[pi];
++                for (int side = 0; side < 4; side++)
++                {
++                    int count = 11;
++                    for (int k = 0; k < count; k++)
++                    {
++                        if (Hash01(k, side, 801 + pi) < 0.30f) continue;
++                        float t = (k + 0.25f + 0.5f * Hash01(k, side, 811 + pi)) / count;
++                        float off = 0.55f + 4.2f * Hash01(k, side, 821 + pi);
++                        float lx, lz;
++                        if (side == 0) { lx = Mathf.Lerp(-p.hx, p.hx, t); lz = p.hz + off; }
++                        else if (side == 1) { lx = Mathf.Lerp(-p.hx, p.hx, t); lz = -p.hz - off; }
++                        else if (side == 2) { lx = -p.hx - off; lz = Mathf.Lerp(-p.hz, p.hz, t); }
++                        else { lx = p.hx + off; lz = Mathf.Lerp(-p.hz, p.hz, t); }
++                        float x = p.cx + lx, z = p.cz + lz;
++                        if (x < TerrainX0 + 2f || x > TerrainX1 - 2f || z < TerrainZ0 + 2f || z > TerrainZ1 - 2f) continue;
++                        float ph = P1Terrain.PlateauHeight(p, x, z);
++                        if (ph < 0.10f || ph > p.top - 0.12f) continue;
++                        if (P006RoadMargin(x, z) < 1.0f || P006InHouseZone(x, z, 2.0f) || P006NearRuin(x, z, 1.5f) || P006NearCrater(x, z, 1.35f)) continue;
++                        if (Occupied(x, z, 0.65f)) continue;
++                        float h = Hash01(k, side, 831 + pi);
++                        float sx = 0.40f + 0.74f * h, sy = 0.24f + 0.34f * Hash01(k, side, 841 + pi), sz = 0.36f + 0.64f * Hash01(k, side, 851 + pi);
++                        MeshBatch rb = ((k + side + pi) & 1) == 0 ? bP006RockA : bP006RockB;
++                        AddP006Rock(rb, x, z, sx, sy, sz, 7000 + pi * 200 + side * 40 + k);
++                        clutterOccupied.Add(new Vector3(x, z, 0.55f));
++                    }
++                }
++            }
++
++            // 2) 低矮灌木团：路肩外侧 / 草甸边缘 / 高地坡脚，成簇而非等距排列。
++            int clusterTarget = 82, tries = 0, clusters = 0;
++            while (clusters < clusterTarget && tries < 9000)
++            {
++                tries++;
++                float cx = 2f + (float)r.NextDouble() * 116f;
++                float cz = 2f + (float)r.NextDouble() * 79f;
++                float roadM = P006RoadMargin(cx, cz);
++                if (roadM < 0.45f || P006InBasePad(cx, cz, 0.8f) || P006InHouseZone(cx, cz, 2.2f) || P006NearRuin(cx, cz, 1.4f) || P006NearCrater(cx, cz, 1.35f)) continue;
++                bool edgeBand = roadM < 4.8f;
++                bool meadowMask = Fbm(cx * 0.060f + 13f, cz * 0.060f + 7f, 977u, 3) > 0.50f;
++                if (!edgeBand && !meadowMask) continue;
++                if (Occupied(cx, cz, 1.1f)) continue;
++                float dryBias = Fbm(cx * 0.050f + 3f, cz * 0.050f + 19f, 983u, 2);
++                bool dry = dryBias > 0.62f;
++                MeshBatch bb = dry ? bP006BushDry : bP006BushOlive;
++                int parts = 2 + r.Next(3);
++                for (int k = 0; k < parts; k++)
++                {
++                    float ang = (float)r.NextDouble() * Mathf.PI * 2f;
++                    float off = k == 0 ? 0f : 0.45f + (float)r.NextDouble() * 1.25f;
++                    float x = cx + Mathf.Cos(ang) * off, z = cz + Mathf.Sin(ang) * off;
++                    if (P006RoadMargin(x, z) < 0.35f || P006NearCrater(x, z, 1.25f)) continue;
++                    float rad = 0.38f + (float)r.NextDouble() * 0.48f;
++                    float h = 0.40f + (float)r.NextDouble() * 0.48f;
++                    AddP006Shrub(bb, x, z, rad, h, 12000 + clusters * 37 + k * 7);
++                }
++                clutterOccupied.Add(new Vector3(cx, cz, 1.25f));
++                clusters++;
++            }
++            // 高地坡脚的灌木补点（沿坡面外缘，保持疏密有致）。
++            for (int pi = 0; pi < P1Terrain.Plateaus.Length; pi++)
++            {
++                P1Terrain.Plateau p = P1Terrain.Plateaus[pi];
++                for (int k = 0; k < 16; k++)
++                {
++                    if (Hash01(k, pi, 861) < 0.52f) continue;
++                    float ang = Hash01(k, pi, 862) * Mathf.PI * 2f;
++                    float ex = p.cx + Mathf.Clamp(Mathf.Cos(ang) * (p.hx + 3.0f), -p.hx - 4.4f, p.hx + 4.4f);
++                    float ez = p.cz + Mathf.Clamp(Mathf.Sin(ang) * (p.hz + 2.2f), -p.hz - 4.2f, p.hz + 4.2f);
++                    if (P1Terrain.PlateauHeight(p, ex, ez) > p.top - 0.25f) continue;
++                    if (P006RoadMargin(ex, ez) < 0.9f || P006InHouseZone(ex, ez, 2.0f) || P006NearRuin(ex, ez, 1.4f) || P006NearCrater(ex, ez, 1.35f)) continue;
++                    if (Occupied(ex, ez, 0.75f)) continue;
++                    float rad = 0.42f + 0.36f * Hash01(k, pi, 863);
++                    float h = 0.44f + 0.38f * Hash01(k, pi, 864);
++                    MeshBatch bb = ((k + pi) & 1) == 0 ? bP006BushOlive : bP006BushDry;
++                    AddP006Shrub(bb, ex, ez, rad, h, 15000 + pi * 100 + k * 5);
++                    clutterOccupied.Add(new Vector3(ex, ez, rad + 0.15f));
++                }
++            }
++
++            // 3) 草甸草丛层：路肩不规则外扩带 + 低洼/草甸噪声片，适量（约 560 丛），避免铺满全图。
++            int clumpTarget = 420, ctries = 0;
++            while (p006Clumps < clumpTarget && ctries < 30000)
++            {
++                ctries++;
++                float x = 1f + (float)r.NextDouble() * 118f;
++                float z = 1.5f + (float)r.NextDouble() * 79f;
++                float roadM = P006RoadMargin(x, z);
++                if (roadM < 0.30f || P006InBasePad(x, z, 0.5f) || P006InHouseZone(x, z, 1.5f) || P006NearRuin(x, z, 1.0f) || P006NearCrater(x, z, 1.20f)) continue;
++                float meadow = Fbm(x * 0.075f + 5f, z * 0.075f + 23f, 991u, 3);
++                bool shoulder = roadM > 0.30f && roadM < 3.6f;
++                if (!shoulder && meadow < 0.56f) continue;
++                if (Occupied(x, z, 0.35f)) continue;
++                if (Mathf.Abs(x - 60f) < 2.5f && Mathf.Abs(z - 40f) < 2.5f) continue;
++                bool dry = Fbm(x * 0.06f + 31f, z * 0.06f + 17f, 997u, 2) > 0.55f;
++                float h = 0.14f + (float)r.NextDouble() * 0.16f;
++                float spread = 0.14f + (float)r.NextDouble() * 0.09f;
++                AddP006GrassClump(x, z, h, spread, 20000 + p006Clumps * 13 + 7, dry);
++                p006Clumps++;
++            }
++
++            var rA = SpawnBatch("P006_SlopeRocks_A", bP006RockA, matP006RockA);
++            var rB = SpawnBatch("P006_SlopeRocks_B", bP006RockB, matP006RockB);
++            var bo = SpawnBatch("P006_Shrubs_Olive", bP006BushOlive, matP006BushOlive);
++            var bd = SpawnBatch("P006_Shrubs_Dry", bP006BushDry, matP006BushDry);
++            var gg = SpawnBatch("P006_Grass_Green", bP006Grass, matP006Grass, false);
++            var gd = SpawnBatch("P006_Grass_Dry", bP006GrassDry, matP006GrassDry, false);
++            if (gg != null) { var mr = gg.GetComponent<Renderer>(); if (mr != null) mr.receiveShadows = false; }
++            if (gd != null) { var mr = gd.GetComponent<Renderer>(); if (mr != null) mr.receiveShadows = false; }
++            var gr = new List<Renderer>();
++            if (grassRenderers != null) gr.AddRange(grassRenderers);
++            gr.Add(gg != null ? gg.GetComponent<Renderer>() : null);
++            gr.Add(gd != null ? gd.GetComponent<Renderer>() : null);
++            grassRenderers = gr.ToArray();
++            Debug.Log("[P1Art] P006_DRESSING slopeRocks=" + (StatRocks - rocksBefore) + " shrubClusters=" + clusters + " shrubsTotalDelta=" + (StatBushes - bushesBefore) +
++                      " grassClumps=" + p006Clumps + " addedRenderers=6 tris=" + ((bP006RockA.t.Count + bP006RockB.t.Count + bP006BushOlive.t.Count + bP006BushDry.t.Count + bP006Grass.t.Count + bP006GrassDry.t.Count) / 3));
++        }
++
+         /// <summary>第十三轮：统计三级 LOD 各档位的可见 Renderer 数与三角数（只做统计与日志，不改任何对象）。</summary>
+         private void ComputeLodBudget()
+         {
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs
+index bb01ec9..5105e1e 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs
+@@ -254,6 +254,7 @@ namespace GreyRidge.P1
+             BuildBase(0);
+             BuildBase(1);
+             BuildBuildings();
++            BuildSettlementDressing();
+             BuildSignposts();
+             // GR-P0-05：两处高地已并入 P1BattlefieldArt 的 1.0 m 连续地形网格（同一材质/UV/平滑法线），不再叠加 hillGround 覆盖片。
+             BuildCraters();
+@@ -273,14 +274,14 @@ namespace GreyRidge.P1
+                 mr.sharedMaterial = mat;
+                 // P0-05：立体的民房/帐篷/路缘/碎石等投射阴影；纯平地贴片不投影；所有层接收阴影（含地形/高地/草）。
+                 bool flat = kv.Key == "road" || kv.Key == "plaza" || kv.Key == "dash" || kv.Key == "padBlue" || kv.Key == "padRed" ||
+-                            kv.Key == "trimBlue" || kv.Key == "trimRed" || kv.Key == "hillGround" ||
++                            kv.Key == "trimBlue" || kv.Key == "trimRed" || kv.Key == "hillGround" || kv.Key == "gravelPath" ||
+                             kv.Key == "craterChar" || kv.Key == "craterSoil" || kv.Key == "craterRim";
+                 mr.shadowCastingMode = flat ? UnityEngine.Rendering.ShadowCastingMode.Off : UnityEngine.Rendering.ShadowCastingMode.On;
+                 mr.receiveShadows = true;
+                 renderers++;
+             }
+             StaticBatchingUtility.Combine(root.gameObject);
+-            Debug.Log("[P1Map] BATTLEFIELD_MAP renderers=" + renderers + " structures=" + statStructures + " buildings=" + buildings + " roads=1 highlands=" + P1Terrain.Plateaus.Length + " maxhill=" + P1Terrain.DefaultTop.ToString("F1") + " groundMap=V4 craters=3D");
++            Debug.Log("[P1Map] BATTLEFIELD_MAP renderers=" + renderers + " structures=" + statStructures + " buildings=" + buildings + " roads=1 highlands=" + P1Terrain.Plateaus.Length + " maxhill=" + P1Terrain.DefaultTop.ToString("F1") + " groundMap=V5 craters=lowRelief+scorch");
+         }
+ 
+         private int buildings;
+@@ -338,22 +339,59 @@ namespace GreyRidge.P1
+             // GR-P0-05：高地连续网格直接复用底层地表 V4 世界底图 + V3 法线/粗糙度/AO，与地形无缝同色。
+             Lit("hillGround", new Color(0.95f, 0.96f, 0.91f), 0.03f, null);
+             ApplyGroundMaps(mats["hillGround"]);
++            // GR-P0-06：聚落环境材质（门口碎石小径 / 低矮院墙 / 木栅栏 / 小棚屋屋面）
++            Lit("gravelPath", new Color(1.02f, 0.95f, 0.82f), 0.04f, "Tex_RoadDirt_V2", "Tex_RoadDirt_Normal");
++            Lit("gardenStone", new Color(0.76f, 0.75f, 0.69f), 0.05f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
++            Lit("shedRoof", new Color(0.58f, 0.44f, 0.35f), 0.06f, "Tex_RoofTiles_V2", "Tex_RoofTiles_Normal_V2");
+         }
+ 
+         // ---------------- 公路网 ----------------
++        // GR-P0-06：路面带不规则柔边（世界 UV 1/5.8m；路线中心/宽度/玩法完全不变）。
++        private void P006RoadStrip(Geo g, Vector3 a, Vector3 b, float halfW, float y, int seed)
++        {
++            Vector3 d = b - a; d.y = 0f;
++            float len = d.magnitude; if (len < 0.01f) return;
++            d /= len;
++            Vector3 side = new Vector3(-d.z, 0f, d.x);
++            int seg = Mathf.Max(2, Mathf.CeilToInt(len / 1.9f));
++            Vector3 prevL = Vector3.zero, prevR = Vector3.zero;
++            for (int i = 0; i <= seg; i++)
++            {
++                float s = len * i / (float)seg;
++                float c = a.x + d.x * s, cz = a.z + d.z * s;
++                // GR-P0-06：0.24+0.11 m 双频摆动 + 稀疏冲刷缺口，让路缘在近景/中景都不再是一条直线。
++                float notch = Mathf.Sin(s * 0.31f + seed * 0.9f) > 0.86f ? 0.14f : 0f;
++                float e0 = 0.24f * Mathf.Sin(s * 0.67f + seed * 1.7f) + 0.11f * Mathf.Sin(s * 1.83f + seed * 0.61f) + notch;
++                float e1 = 0.24f * Mathf.Sin(s * 0.71f + seed * 2.3f + 1.4f) + 0.11f * Mathf.Sin(s * 1.97f + seed * 0.43f + 2.1f) - notch * 0.6f;
++                if (i == 0 || i == seg) { e0 = 0f; e1 = 0f; }
++                Vector3 L = new Vector3(c, y, cz) - side * (halfW + e0);
++                Vector3 R = new Vector3(c, y, cz) + side * (halfW + e1);
++                if (i > 0)
++                {
++                    const float us = 1f / 5.8f;
++                    Vector2 ul = new Vector2(prevL.x * us, prevL.z * us), ur = new Vector2(prevR.x * us, prevR.z * us);
++                    Vector2 vl = new Vector2(L.x * us, L.z * us), vr = new Vector2(R.x * us, R.z * us);
++                    g.TriUV(prevL, L, prevR, ul, vl, ur);
++                    g.TriUV(prevR, L, R, ur, vl, vr);
++                }
++                prevL = L; prevR = R;
++            }
++        }
++
+         private void BuildRoads()
+         {
+             Geo road = G("road");
+             const float y = 0.045f;
++            // GR-P0-06：各路段用细分布条 + 近边界的毫米级高度差，避免交叉处共面闪烁。
+             // 中央主路（蓝方基地 → 红方基地），宽 5.4 m
+-            road.Ground(2f, 37.3f, 118f, 42.7f, y);
++            P006RoadStrip(road, new Vector3(2f, 0f, 40f), new Vector3(118f, 0f, 40f), 2.7f, y, 11);
+             // 北环路 / 南环路（z=26 / z=54），x 34..86，宽 4.2 m
+-            road.Ground(34f, 23.9f, 86f, 28.1f, y);
+-            road.Ground(34f, 51.9f, 86f, 56.1f, y);
++            P006RoadStrip(road, new Vector3(34f, 0f, 26f), new Vector3(86f, 0f, 26f), 2.1f, y + 0.0005f, 12);
++            P006RoadStrip(road, new Vector3(34f, 0f, 54f), new Vector3(86f, 0f, 54f), 2.1f, y + 0.0005f, 13);
+             // 纵向连接道 x=34 / 60 / 86，宽 4.2 m
+-            road.Ground(31.9f, 23.9f, 36.1f, 56.1f, y);
+-            road.Ground(57.9f, 23.9f, 62.1f, 56.1f, y);
+-            road.Ground(83.9f, 23.9f, 88.1f, 56.1f, y);
++            P006RoadStrip(road, new Vector3(34f, 0f, 23.9f), new Vector3(34f, 0f, 56.1f), 2.1f, y + 0.0010f, 14);
++            P006RoadStrip(road, new Vector3(60f, 0f, 23.9f), new Vector3(60f, 0f, 56.1f), 2.1f, y + 0.0010f, 15);
++            P006RoadStrip(road, new Vector3(86f, 0f, 23.9f), new Vector3(86f, 0f, 56.1f), 2.1f, y + 0.0010f, 16);
+             // 中央据点小广场（八边形近似圆，半径 8 m）
+             Geo plaza = G("plaza");
+             const int N = 8;
+@@ -366,8 +404,10 @@ namespace GreyRidge.P1
+             {
+                 float a0 = (i + 0.5f) / N * Mathf.PI * 2f;
+                 float a1 = (i + 1.5f) / N * Mathf.PI * 2f;
+-                Vector3 p0 = new Vector3(60f + Mathf.Cos(a0) * pr, y + 0.008f, 40f + Mathf.Sin(a0) * pr);
+-                Vector3 p1 = new Vector3(60f + Mathf.Cos(a1) * pr, y + 0.008f, 40f + Mathf.Sin(a1) * pr);
++                // 边缘轻微不规则（±0.10 m），打破规则八边形。
++                float r0 = pr + 0.10f * Mathf.Sin(a0 * 3f + 0.7f), r1 = pr + 0.10f * Mathf.Sin(a1 * 3f + 0.7f);
++                Vector3 p0 = new Vector3(60f + Mathf.Cos(a0) * r0, y + 0.008f, 40f + Mathf.Sin(a0) * r0);
++                Vector3 p1 = new Vector3(60f + Mathf.Cos(a1) * r1, y + 0.008f, 40f + Mathf.Sin(a1) * r1);
+                 plaza.TriUV(pc, p1, p0, pcu, new Vector2(p1.x * ps, p1.z * ps), new Vector2(p0.x * ps, p0.z * ps));
+             }
+             // 路缘石（主路两侧短桩，每 10 m 一块，交替两侧）
+@@ -476,6 +516,16 @@ namespace GreyRidge.P1
+         //       1 = 红砖工坊民居（red-brick workshop house，砖墙+石线脚+陶瓦+外露椽尾+宽工坊窗）；
+         //       2 = 灰石二层小楼（stone two-storey townhouse，石墙+腰线+门廊双柱+阳台+上下两层窗）。
+         // 位置/朝向/占地与旧版 8 栋完全一致：只做视觉替换，不新增碰撞体，不改变寻路/掩体/建筑放置规则。
++        private static float Hash01(int x, int y, int seed)
++        {
++            unchecked
++            {
++                uint h = (uint)(x * 374761393 + y * 668265263 + seed * 1274126177);
++                h = (h ^ (h >> 13)) * 1274126177u;
++                return ((h ^ (h >> 16)) & 0xffffff) / 16777215f;
++            }
++        }
++
+         private void HB(string key, Vector3 c, Quaternion q, float yaw, float lx, float ly, float lz, float sx, float sy, float sz)
+         {
+             G(key).Box(c + q * new Vector3(lx, ly, lz), new Vector3(sx, sy, sz), yaw);
+@@ -601,6 +651,111 @@ namespace GreyRidge.P1
+             }
+         }
+ 
++        // ---- GR-P0-06：聚落环境层（保留 A/B/C 三变体主体，补充门口碎石小径 / 低矮院墙 / 木栅栏 / 柴垛 / 石屋小棚） ----
++        private void BuildSettlementDressing()
++        {
++            // 与 BuildBuildings 完全一致的 8 栋位置/尺寸/朝向（不改任何建筑体量、位置、碰撞或玩法）。
++            float[,] spec =
++            {
++                { 30f, 9.5f, 5.4f, 4.2f, 3.2f, 1.5f, 8f },
++                { 50f, 8.5f, 6.2f, 4.4f, 3.6f, 1.7f, -6f },
++                { 80f, 9.5f, 5.2f, 4.2f, 3.0f, 1.4f, 5f },
++                { 100f, 9f, 4.6f, 4.0f, 3.0f, 1.3f, -9f },
++                { 30f, 71f, 5.4f, 4.2f, 3.2f, 1.5f, -5f },
++                { 52f, 72f, 6.2f, 4.4f, 3.6f, 1.7f, 6f },
++                { 80f, 71f, 5.2f, 4.2f, 3.0f, 1.4f, 10f },
++                { 104f, 71.5f, 4.6f, 4.0f, 3.4f, 1.4f, -4f },
++            };
++            Geo path = G("gravelPath");
++            const float us = 1f / 5.8f;
++            int added = 0;
++            for (int i = 0; i < spec.GetLength(0); i++)
++            {
++                float x = spec[i, 0], z = spec[i, 1], len = spec[i, 2], wid = spec[i, 3], h = spec[i, 4], rh = spec[i, 5], yaw = spec[i, 6];
++                bool south = z < 40f;
++                float face = south ? 1f : -1f;
++                Quaternion q = Quaternion.Euler(0f, yaw, 0f);
++                Vector3 c = new Vector3(x, 0f, z);
++                int variant = i % 3;
++                float doorX = (variant == 2) ? 0f : -len * 0.22f;
++
++                // 1) 门口碎石小径：5 段轻微摆动的世界空间贴地四边形（宽 1.56m → 0.86m，从门前台阶外缘延伸到约 4.7m，覆盖台阶投影区外）。
++                for (int k = 0; k < 5; k++)
++                {
++                    float zc = face * (wid * 0.5f + 1.00f + k * 0.74f);
++                    float lx = doorX + Mathf.Sin(i * 1.31f + k * 1.27f) * 0.13f;
++                    float hw = 0.76f - k * 0.075f;
++                    float hl = 0.44f;
++                    float py = 0.048f + i * 0.00045f + k * 0.00018f;
++                    Vector3 a = c + q * new Vector3(lx - hw, 0f, zc - hl); a.y = py;
++                    Vector3 b = c + q * new Vector3(lx - hw, 0f, zc + hl); b.y = py;
++                    Vector3 cc = c + q * new Vector3(lx + hw, 0f, zc + hl); cc.y = py;
++                    Vector3 d = c + q * new Vector3(lx + hw, 0f, zc - hl); d.y = py;
++                    Vector2 ua = new Vector2(a.x * us, a.z * us), ub = new Vector2(b.x * us, b.z * us);
++                    Vector2 uc = new Vector2(cc.x * us, cc.z * us), ud = new Vector2(d.x * us, d.z * us);
++                    path.TriUV(a, b, cc, ua, ub, uc);
++                    path.TriUV(a, cc, d, ua, uc, ud);
++                }
++
++                // 2) 低矮石院墙（入口一侧，带压顶石与端柱）+ 另一侧木栅栏/立桩，打破“建筑直接坐在空草地上”的孤立感。
++                float side = (i % 2 == 0) ? -1f : 1f;
++                float wallX = doorX + side * 1.34f;
++                float wallZ = face * (wid * 0.5f + 1.72f);
++                HB("gardenStone", c, q, yaw, wallX, 0.31f, wallZ, 0.30f, 0.62f, 2.05f);
++                HB("trimStone", c, q, yaw, wallX, 0.67f, wallZ, 0.40f, 0.10f, 2.18f);
++                HB("gardenStone", c, q, yaw, wallX, 0.42f, wallZ - face * 1.08f, 0.42f, 0.84f, 0.42f);
++                HB("trimStone", c, q, yaw, wallX, 0.88f, wallZ - face * 1.08f, 0.50f, 0.08f, 0.50f);
++                added += 4;
++                float fenceX = doorX - side * 1.36f;
++                float fenceZ = face * (wid * 0.5f + 1.55f);
++                if ((i % 2) == 1)
++                {
++                    HB("timberDark", c, q, yaw, fenceX, 0.45f, fenceZ - 0.78f, 0.11f, 0.90f, 0.11f);
++                    HB("timberDark", c, q, yaw, fenceX, 0.45f, fenceZ + 0.78f, 0.11f, 0.90f, 0.11f);
++                    HB("timber", c, q, yaw, fenceX, 0.70f, fenceZ, 0.075f, 0.10f, 1.72f);
++                    HB("timber", c, q, yaw, fenceX, 0.40f, fenceZ, 0.075f, 0.09f, 1.72f);
++                    added += 4;
++                }
++                else
++                {
++                    HB("gardenStone", c, q, yaw, fenceX, 0.24f, fenceZ, 0.34f, 0.48f, 1.62f);
++                    HB("trimStone", c, q, yaw, fenceX, 0.52f, fenceZ, 0.42f, 0.08f, 1.74f);
++                    added += 2;
++                }
++
++                // 3) 靠墙柴垛（两层短木，避开已有侧向附房），不做大量小道具堆叠。
++                bool hasSideShed = (variant == 0 && (i % 2) == 0) || (variant == 1 && (i % 2) == 1);
++                float woodSide = hasSideShed ? ((variant == 0) ? 1f : -1f) : ((i % 2 == 0) ? 1f : -1f);
++                float woodX = woodSide * (len * 0.5f + 0.53f);
++                float woodZ = -face * (wid * 0.5f - 0.62f);
++                for (int row = 0; row < 2; row++)
++                {
++                    for (int k = 0; k < 3 - row; k++)
++                    {
++                        float jz = (k - (2 - row) * 0.5f) * 0.23f;
++                        float jx = (Hash01(i * 17 + row * 5 + k, 3, 9501) - 0.5f) * 0.08f;
++                        HB("timber", c, q, yaw, woodX + jx, 0.15f + row * 0.15f, woodZ + jz, 0.78f, 0.14f, 0.19f);
++                        added++;
++                    }
++                }
++
++                // 4) 灰石二层小楼侧后小棚（仅 variant 2，2 栋）：木柱 + 单坡陶瓦顶，给聚落一点生活附属体量。
++                if (variant == 2)
++                {
++                    float bx = -woodSide * (len * 0.5f + 0.86f);
++                    float bz = -face * 0.15f;
++                    float bl = 1.22f, bw = wid * 0.50f, bh = 1.80f;
++                    HB("timber", c, q, yaw, bx, bh * 0.5f, bz, bl, bh, bw);
++                    for (int sx = -1; sx <= 1; sx += 2)
++                        HB("timberDark", c, q, yaw, bx + sx * (bl * 0.5f + 0.04f), bh * 0.5f, bz + bw * 0.5f + 0.04f, 0.12f, bh + 0.10f, 0.12f);
++                    HB("shedRoof", c, q, yaw, bx, bh + 0.10f, bz, bl + 0.42f, 0.13f, bw + 0.40f);
++                    HB("doorWood", c, q, yaw, bx + woodSide * (bl * 0.5f + 0.025f), 0.92f, bz, 0.07f, 1.56f, 0.74f);
++                    added += 5;
++                }
++            }
++            Debug.Log("[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=" + added);
++        }
++
+         // ---- 变体 A：木构灰泥农舍（暖灰泥 + 深木构架 + 百叶窗 + 石板/陶瓦双坡顶 + 门廊） ----
+         private void BuildHouseFarm(Vector3 c, Quaternion q, float yaw, float len, float wid, float h, float rh, float face, int idx)
+         {
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs b/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs
+index 6ecb263..604cb98 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs
+@@ -391,6 +391,26 @@ namespace GreyRidge.P1
+ 
+         private static Material MakeTransparentLit(Shader sh, Texture2D tex, string name, int queue)
+         {
++            // GR-P0-06：URP 17 Player 构建中运行时切 URP/Lit 透明变体可能被剥离，导致烧痕/弹坑贴花退化为不透明黑方片。
++            // 优先复用已进入构建的 GreyRidge/VFX/SoftSmoke 透明混合 Shader（同 P1Vfx 烟雾），关闭软深度淡出与自消融侵蚀。
++            Shader softSh = Shader.Find("GreyRidge/VFX/SoftSmoke");
++            if (softSh == null)
++            {
++                Material smRes = Resources.Load<Material>("P1Vfx/M_VfxSoftSmoke");
++                if (smRes != null) softSh = smRes.shader;
++            }
++            if (softSh != null)
++            {
++                Material sm = new Material(softSh);
++                sm.name = name;
++                sm.SetTexture("_MainTex", tex != null ? (Texture)tex : Texture2D.whiteTexture);
++                sm.SetColor("_Color", Color.white);
++                sm.SetFloat("_SoftDistance", 0.12f);
++                sm.SetFloat("_Dissolve", 1.0f);
++                sm.SetFloat("_SoftwareFade", 0.0f);
++                sm.renderQueue = queue;
++                return sm;
++            }
+             Material m = new Material(sh);
+             m.name = name;
+             if (tex != null) { m.mainTexture = tex; if (m.HasProperty("_BaseMap")) m.SetTexture("_BaseMap", tex); }
+diff --git a/Assets/_Project/Scripts/Runtime/QA/GRP0_05Verify.cs b/Assets/_Project/Scripts/Runtime/QA/GRP0_05Verify.cs
+index 3844c19..fd8a776 100644
+--- a/Assets/_Project/Scripts/Runtime/QA/GRP0_05Verify.cs
++++ b/Assets/_Project/Scripts/Runtime/QA/GRP0_05Verify.cs
+@@ -9,6 +9,8 @@ using UnityEngine;
+ using UnityEngine.Rendering;
+ using UnityEngine.Rendering.Universal;
+ using UnityEngine.SceneManagement;
++using UnityEngine.Profiling;
++using Unity.Profiling;
+ using GreyRidge.P1;
+ 
+ #if UNITY_STANDALONE
+@@ -81,8 +83,10 @@ namespace GreyRidge.P1.Verify
+             private int _screenCaptureOk, _screenCaptureFail;
+             private int _renderOk, _renderFail;
+             private readonly List<string> _captureStatsJson = new List<string>();
++            private bool perfPending = false;
+             private int _envCaptureCount;
+             private int _abPairCount;
++            private readonly List<string> _perfScenarioJson = new List<string>();
+             private bool _runtimeChecksOk = true;
+ 
+             private void L(string s) { _lines.Add(s); _log.AppendLine(s); Debug.Log("[GRP0_05-VERIFY] " + s); }
+@@ -99,7 +103,7 @@ namespace GreyRidge.P1.Verify
+                   " rp=" + rpName + " startScene=" + SceneManager.GetActiveScene().name + " screen=" + Screen.width + "x" + Screen.height);
+ 
+                 _json.AppendLine("{");
+-                _json.AppendLine("  \"task\": \"GR-P0-05\",");
++                _json.AppendLine("  \"task\": \"GR-P0-06\",");
+                 _json.AppendLine("  \"unityVersion\": \"" + Esc(Application.unityVersion) + "\",");
+                 _json.AppendLine("  \"platform\": \"" + Application.platform + "\",");
+                 _json.AppendLine("  \"graphicsDevice\": \"" + Esc(SystemInfo.graphicsDeviceName) + "\",");
+@@ -142,6 +146,7 @@ namespace GreyRidge.P1.Verify
+                 _json.AppendLine("  \"lightingABPairCount\": " + _abPairCount + ",");
+                 _json.AppendLine("  \"runtimeChecksOk\": " + (_runtimeChecksOk ? "true" : "false") + ",");
+                 _json.AppendLine("  \"captureStats\": [" + string.Join(",", _captureStatsJson.ToArray()) + "],");
++                _json.AppendLine("  \"performanceMetricsFile\": \"perf_metrics.json\",");
+                 _json.AppendLine("  \"ok\": " + (_allOk ? "true" : "false") + ",");
+                 _json.AppendLine("  \"log\": [" + JoinJson(_lines) + "]");
+                 _json.AppendLine("}");
+@@ -685,10 +690,18 @@ namespace GreyRidge.P1.Verify
+                         LogSceneProbe();
+                         bool envOk = CaptureEnvironmentSuite(mgr, bc, b14);
+                         if (!envOk) ok = false;
++                        perfPending = true;
+                     }
+                 }
+                 catch (Exception ex) { L("BF_EX " + ex.GetType().Name + ": " + ex.Message); ok = false; }
+-                finally { if (bcGo != null) UnityEngine.Object.Destroy(bcGo); }
++                if (perfPending && bc != null)
++                {
++                    bool perfOk = false;
++                    yield return CapturePerformanceSuite(mgr, bc, v => perfOk = v);
++                    if (!perfOk) ok = false;
++                    if (bcGo != null) UnityEngine.Object.Destroy(bcGo);
++                }
++                else if (bcGo != null) UnityEngine.Object.Destroy(bcGo);
+                 L("BF_SUMMARY coreBuildings=" + coreCount + " ok=" + ok);
+                 setResult(ok);
+             }
+@@ -908,10 +921,311 @@ namespace GreyRidge.P1.Verify
+                     ok &= CaptureCam(cam, "BF_AllThree_Red_rts.png", all.center, 52f, 45f, wide * 3.0f, wide);
+                 }
+                 else { L("ENV_RED_ALLTHREE_MISSING"); ok = false; }
++                // GR-P0-06：额外近景/聚落/坡缘/低角度弹坑真实 Unity 截图。
++                ok &= CaptureCam(cam, "P006_highland_NW_slope_close.png", new Vector3(16f, 1.2f, 63.0f), 22f, 20f, 14f, 6.5f);
++                ok &= CaptureCam(cam, "P006_highland_NC_slope_close.png", new Vector3(66f, 1.2f, 62.0f), 22f, 20f, 14f, 6.5f);
++                ok &= CaptureCam(cam, "P006_meadow_near.png", new Vector3(40f, 0.12f, 30f), 35f, 45f, 10f, 4.8f);
++                ok &= CaptureCam(cam, "P006_meadow_rts.png", new Vector3(38f, 0.12f, 30f), 55f, 45f, 32f, 12f);
++                ok &= CaptureCam(cam, "P006_road_edge_near.png", new Vector3(45f, 0.08f, 39.2f), 30f, 20f, 10f, 4.5f);
++                ok &= CaptureCam(cam, "P006_crater_low_angle.png", new Vector3(46f, 0.12f, 33f), 17f, 45f, 10f, 3.8f);
++                ok &= CaptureCam(cam, "P006_house_A_settlement.png", new Vector3(30f, 1.6f, 10.8f), 28f, 150f, 20f, 8.4f);
++                ok &= CaptureCam(cam, "P006_house_B_settlement.png", new Vector3(50f, 1.6f, 9.8f), 28f, 150f, 20f, 8.8f);
++                ok &= CaptureCam(cam, "P006_house_C_settlement.png", new Vector3(80f, 1.6f, 10.8f), 28f, 150f, 20f, 8.4f);
++                ok &= CaptureCam(cam, "P006_house_settlement_row.png", new Vector3(65f, 1.6f, 10.8f), 28f, 180f, 42f, 17f);
++                ok &= CaptureCam(cam, "P006_house_A_settlement_oblique.png", new Vector3(30f, 1.2f, 11.6f), 36f, 215f, 15f, 6.2f);
++                ok &= CaptureCam(cam, "P006_house_B_settlement_oblique.png", new Vector3(50f, 1.2f, 10.8f), 36f, 215f, 15f, 6.4f);
++                ok &= CaptureCam(cam, "P006_house_C_settlement_oblique.png", new Vector3(80f, 1.2f, 11.5f), 36f, 215f, 15f, 6.2f);
++                ok &= CaptureCam(cam, "P006_highland_NW_loose_shadowcheck.png", new Vector3(16f, 1.8f, 68f), 28f, 140f, 30f, 11f);
++                ok &= CaptureCam(cam, "P006_highland_NC_loose_shadowcheck.png", new Vector3(66f, 1.8f, 66.5f), 28f, 140f, 30f, 11f);
+                 L("ENV_SUMMARY ok=" + ok + " envCaptures=" + _envCaptureCount + " abPairs=" + _abPairCount);
+                 return ok;
+             }
+ 
++            // ============================================================ GR-P0-06 PC 性能采样（真实构建运行，非单次截图 renderMs）
++            private static void PlacePerfCam(Camera cam, Vector3 target, float pitch, float yaw, float dist, float orthoSize)
++            {
++                Quaternion rot = Quaternion.Euler(pitch, yaw, 0f);
++                cam.orthographic = true;
++                cam.orthographicSize = Mathf.Max(0.5f, orthoSize);
++                cam.transform.rotation = rot;
++                cam.transform.position = target - rot * Vector3.forward * dist;
++            }
++
++            private static double TextureMemoryBytes()
++            {
++                try
++                {
++                    Texture2D[] allTex = Resources.FindObjectsOfTypeAll<Texture2D>();
++                    var seen = new HashSet<Texture2D>();
++                    long total = 0;
++                    for (int i = 0; i < allTex.Length; i++)
++                    {
++                        Texture2D t = allTex[i];
++                        if (t == null) continue;
++                        if (!seen.Add(t)) continue;
++                        total += Profiler.GetRuntimeMemorySizeLong(t);
++                    }
++                    return total;
++                }
++                catch { return -1; }
++            }
++
++            private IEnumerator MeasurePerf(string scenario, int frames, Action<int> perFrame)
++            {
++                ProfilerRecorder rDraw = default(ProfilerRecorder), rBatch = default(ProfilerRecorder), rSetPass = default(ProfilerRecorder), rTris = default(ProfilerRecorder), rVerts = default(ProfilerRecorder);
++                try { rDraw = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Draw Calls Count"); } catch { }
++                try { rBatch = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Batches"); } catch { }
++                if (!rBatch.Valid) { try { rBatch = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Batches Count"); } catch { } }
++                try { rSetPass = ProfilerRecorder.StartNew(ProfilerCategory.Render, "SetPass Calls Count"); } catch { }
++                try { rTris = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Triangles Count"); } catch { }
++                try { rVerts = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Vertices Count"); } catch { }
++                for (int w = 0; w < 45; w++) yield return null;
++                var dts = new List<float>(frames);
++                double sumDraw = 0, sumBatch = 0, sumSetPass = 0, sumTris = 0, sumVerts = 0;
++                double sumCpuMt = 0, sumGpu = 0, sumCpuFrame = 0; int nCpuMt = 0, nGpu = 0, nCpuFrame = 0;
++                int drawValid = 0, batchValid = 0, setPassValid = 0, trisValid = 0, vertsValid = 0;
++                FrameTiming[] ft = new FrameTiming[1];
++                var sw = System.Diagnostics.Stopwatch.StartNew();
++                for (int f = 0; f < frames; f++)
++                {
++                    if (perFrame != null) perFrame(f);
++                    yield return null;
++                    float dt = Time.unscaledDeltaTime;
++                    if (dt > 0f && dt < 2f) dts.Add(dt);
++                    if (rDraw.Valid) { long v = rDraw.LastValue; if (v > 0) { sumDraw += v; drawValid++; } }
++                    if (rBatch.Valid) { long v = rBatch.LastValue; if (v > 0) { sumBatch += v; batchValid++; } }
++                    if (rSetPass.Valid) { long v = rSetPass.LastValue; if (v > 0) { sumSetPass += v; setPassValid++; } }
++                    if (rTris.Valid) { long v = rTris.LastValue; if (v > 0) { sumTris += v; trisValid++; } }
++                    if (rVerts.Valid) { long v = rVerts.LastValue; if (v > 0) { sumVerts += v; vertsValid++; } }
++                    try
++                    {
++                        FrameTimingManager.CaptureFrameTimings();
++                        uint ftCount = FrameTimingManager.GetLatestTimings(1, ft);
++                        if (ftCount > 0)
++                        {
++                            if (ft[0].cpuMainThreadFrameTime > 0.001f) { sumCpuMt += ft[0].cpuMainThreadFrameTime; nCpuMt++; }
++                            if (ft[0].gpuFrameTime > 0.001f) { sumGpu += ft[0].gpuFrameTime; nGpu++; }
++                            if (ft[0].cpuFrameTime > 0.001f) { sumCpuFrame += ft[0].cpuFrameTime; nCpuFrame++; }
++                        }
++                    }
++                    catch { }
++                }
++                sw.Stop();
++                int n = dts.Count;
++                dts.Sort();
++                double totalSec = 0; for (int i = 0; i < n; i++) totalSec += dts[i];
++                double avgMs = n > 0 ? totalSec * 1000.0 / n : 0;
++                double avgFps = totalSec > 0 ? n / totalSec : 0;
++                int slowCount = Mathf.Max(1, Mathf.CeilToInt(n * 0.01f));
++                double slowSum = 0; for (int i = Mathf.Max(0, n - slowCount); i < n; i++) slowSum += dts[i];
++                double low1Fps = slowSum > 0 ? slowCount / slowSum : 0;
++                double p95 = n > 0 ? dts[Mathf.Min(n - 1, Mathf.FloorToInt(n * 0.95f))] * 1000.0 : 0;
++                double p99 = n > 0 ? dts[Mathf.Min(n - 1, Mathf.FloorToInt(n * 0.99f))] * 1000.0 : 0;
++                double maxMs = n > 0 ? dts[n - 1] * 1000.0 : 0;
++                double texBytes = TextureMemoryBytes();
++                if (batchValid == 0)
++                {
++                    // Player 无 Batches Profiler counter 时，用 UnityStats.batches 反射回退（存在则取，否则保持 null 如实标注）。
++                    try
++                    {
++                        string[] tnames = { "UnityEngine.Rendering.UnityStats, UnityEngine.CoreModule", "UnityEngine.UnityStats, UnityEngine.CoreModule", "UnityEditor.UnityStats, UnityEditor.CoreModule" };
++                        for (int ti = 0; ti < tnames.Length && batchValid == 0; ti++)
++                        {
++                            Type ust = Type.GetType(tnames[ti]);
++                            PropertyInfo bp = ust != null ? ust.GetProperty("batches", BindingFlags.Public | BindingFlags.Static) : null;
++                            if (bp == null) continue;
++                            object bv = bp.GetValue(null, null);
++                            if (bv != null) { double d = Convert.ToDouble(bv); if (d > 0) { sumBatch = d; batchValid = 1; } }
++                        }
++                    }
++                    catch { }
++                }
++                bool cpuMtOk = nCpuMt > 0, gpuOk = nGpu > 0;
++                string obj = "{" +
++                    "\"scenario\":\"" + scenario + "\"," +
++                    "\"frames\":" + n + "," +
++                    "\"wallSeconds\":" + sw.Elapsed.TotalSeconds.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"avgFps\":" + avgFps.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"onePercentLowFps\":" + low1Fps.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"avgFrameMs\":" + avgMs.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"p95FrameMs\":" + p95.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"p99FrameMs\":" + p99.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"maxFrameMs\":" + maxMs.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + "," +
++                    "\"cpuMainThreadMs\":" + (cpuMtOk ? (sumCpuMt / nCpuMt).ToString("F3", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"cpuMainThreadSource\":\"" + (cpuMtOk ? "FrameTimingManager.cpuMainThreadFrameTime" : "unavailable") + "\"," +
++                    "\"gpuFrameMs\":" + (gpuOk ? (sumGpu / nGpu).ToString("F3", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"gpuFrameSource\":\"" + (gpuOk ? "FrameTimingManager.gpuFrameTime" : "unavailable") + "\"," +
++                    "\"cpuFrameMs\":" + (nCpuFrame > 0 ? (sumCpuFrame / nCpuFrame).ToString("F3", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"drawCalls\":" + (drawValid > 0 ? (sumDraw / drawValid).ToString("F1", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"batches\":" + (batchValid > 0 ? (sumBatch / batchValid).ToString("F1", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"setPassCalls\":" + (setPassValid > 0 ? (sumSetPass / setPassValid).ToString("F1", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"triangles\":" + (trisValid > 0 ? (sumTris / trisValid).ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"vertices\":" + (vertsValid > 0 ? (sumVerts / vertsValid).ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"textureMemoryBytes\":" + (texBytes >= 0 ? texBytes.ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "null") + "," +
++                    "\"shadows\":" + (int)QualitySettings.shadows + "," +
++                    "\"shadowDistance\":" + QualitySettings.shadowDistance.ToString("F1", System.Globalization.CultureInfo.InvariantCulture) +
++                    "}";
++                _perfScenarioJson.Add(obj);
++                L("PERF scenario=" + scenario + " frames=" + n + " avgFps=" + avgFps.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) +
++                  " 1%low=" + low1Fps.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) + " avgMs=" + avgMs.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) +
++                  " p99Ms=" + p99.ToString("F2", System.Globalization.CultureInfo.InvariantCulture) + " cpuMtMs=" + (cpuMtOk ? (sumCpuMt / nCpuMt).ToString("F2", System.Globalization.CultureInfo.InvariantCulture) : "NA") +
++                  " gpuMs=" + (gpuOk ? (sumGpu / nGpu).ToString("F2", System.Globalization.CultureInfo.InvariantCulture) : "NA") +
++                  " draw=" + (drawValid > 0 ? (sumDraw / drawValid).ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "NA") +
++                  " batches=" + (batchValid > 0 ? (sumBatch / batchValid).ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "NA") +
++                  " setPass=" + (setPassValid > 0 ? (sumSetPass / setPassValid).ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "NA") +
++                  " tris=" + (trisValid > 0 ? (sumTris / trisValid).ToString("F0", System.Globalization.CultureInfo.InvariantCulture) : "NA") +
++                  " texMemMB=" + (texBytes >= 0 ? (texBytes / 1048576.0).ToString("F1", System.Globalization.CultureInfo.InvariantCulture) : "NA"));
++                try { if (rDraw.Valid) rDraw.Dispose(); } catch { }
++                try { if (rBatch.Valid) rBatch.Dispose(); } catch { }
++                try { if (rSetPass.Valid) rSetPass.Dispose(); } catch { }
++                try { if (rTris.Valid) rTris.Dispose(); } catch { }
++                try { if (rVerts.Valid) rVerts.Dispose(); } catch { }
++            }
++
++            private IEnumerator CapturePerformanceSuite(P1BattleManager mgr, Camera cam, Action<bool> setResult)
++            {
++                bool ok = true;
++                _perfScenarioJson.Clear();
++                int oldVsync = QualitySettings.vSyncCount;
++                int oldTarget = Application.targetFrameRate;
++                UnityEngine.ShadowQuality oldShadows = UnityEngine.QualitySettings.shadows;
++                Camera mainCam = Camera.main;
++                bool mainWasEnabled = mainCam != null && mainCam.enabled;
++                try
++                {
++                    Screen.SetResolution(1280, 720, FullScreenMode.Windowed);
++                    QualitySettings.vSyncCount = 0;
++                    Application.targetFrameRate = -1;
++                    yield return null; yield return null; yield return new WaitForSecondsRealtime(0.35f);
++                    if (mainCam != null) mainCam.enabled = false;
++                    cam.enabled = true;
++                    cam.targetTexture = null;
++                    cam.depth = 0;
++                    cam.rect = new Rect(0f, 0f, 1f, 1f);
++                    cam.clearFlags = CameraClearFlags.Skybox;
++
++                    // 多单位同屏：使用正式生产部署路径 SpawnProducedSquad 追加 6 个班（24 人），加上原有 16 人 = 40 人。
++                    Vector3[] spawnPts =
++                    {
++                        new Vector3(51f, 0f, 39f), new Vector3(50f, 0f, 45f), new Vector3(56f, 0f, 31f),
++                        new Vector3(69f, 0f, 41f), new Vector3(71f, 0f, 35f), new Vector3(65f, 0f, 50f)
++                    };
++                    int[] teams = { 0, 0, 0, 1, 1, 1 };
++                    int spawned = 0;
++                    for (int i = 0; i < spawnPts.Length; i++)
++                        if (mgr.SpawnProducedSquad(teams[i], spawnPts[i], 100 + i)) spawned++;
++                    yield return null; yield return null; yield return new WaitForSecondsRealtime(0.35f);
++                    L("PERF_UNITS spawnedSquads=" + spawned + " totalUnits=" + mgr.Units.Count);
++                    if (spawned < 6) ok = false;
++
++                    // 1) 静态战场全景（无额外单位动作特写；实际对局相机）
++                    PlacePerfCam(cam, new Vector3(60f, 0f, 46f), 55f, 45f, 95f, 34f);
++                    for (int w = 0; w < 90; w++) yield return null; // 全景机位首帧渲染管线/阴影图集预热，避免一次性编译尖峰污染 1% low
++                    yield return MeasurePerf("static_battlefield_panoramic", 180, null);
++                    ok &= CaptureScreen("PERF_static_battlefield.png");
++
++                    // 2) 多单位同屏
++                    PlacePerfCam(cam, new Vector3(60f, 0f, 40f), 50f, 45f, 58f, 20f);
++                    for (int w = 0; w < 30; w++) yield return null;
++                    yield return MeasurePerf("multi_units_same_screen", 160, null);
++                    ok &= CaptureScreen("PERF_multi_units.png");
++
++                    // 3) 战斗特效（爆炸/冲击粒子持续触发）
++                    PlacePerfCam(cam, new Vector3(60f, 0f, 41f), 48f, 45f, 52f, 18f);
++                    Vector3[] fxPts =
++                    {
++                        new Vector3(55f, 0f, 40f), new Vector3(63f, 0f, 38f), new Vector3(59f, 0f, 44f),
++                        new Vector3(66f, 0f, 43f), new Vector3(53f, 0f, 35f)
++                    };
++                    Action<int> fx = delegate (int frame)
++                    {
++                        if (frame % 16 == 0 && mgr.CombatVfx != null)
++                        {
++                            Vector3 p = fxPts[(frame / 16) % fxPts.Length];
++                            mgr.CombatVfx.Explosion(p, 4.0f);
++                            mgr.CombatVfx.Impact(p + new Vector3(0.4f, 0.2f, 0.2f), Vector3.up, false);
++                        }
++                    };
++                    yield return MeasurePerf("combat_effects", 160, fx);
++                    ok &= CaptureScreen("PERF_combat_effects.png");
++
++                    // 4) 阴影开销：同一全景镜头对比 阴影开 / 关；再对比 地形投影开 / 关。
++                    PlacePerfCam(cam, new Vector3(60f, 0f, 46f), 55f, 45f, 95f, 34f);
++                    QualitySettings.shadows = UnityEngine.ShadowQuality.Disable;
++                    yield return null; yield return null; yield return new WaitForSecondsRealtime(0.2f);
++                    yield return MeasurePerf("static_shadows_disabled", 80, null);
++                    QualitySettings.shadows = oldShadows;
++                    yield return null; yield return null; yield return new WaitForSecondsRealtime(0.2f);
++
++                    Renderer terrainR = null;
++                    GameObject tgo = GameObject.Find("Terrain");
++                    if (tgo != null) terrainR = tgo.GetComponent<Renderer>();
++                    UnityEngine.Rendering.ShadowCastingMode origTerrainMode = terrainR != null ? terrainR.shadowCastingMode : UnityEngine.Rendering.ShadowCastingMode.Off;
++                    if (terrainR != null)
++                    {
++                        terrainR.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
++                        yield return null; yield return null; yield return new WaitForSecondsRealtime(0.2f);
++                        yield return MeasurePerf("static_terrain_shadow_off", 80, null);
++                        terrainR.shadowCastingMode = origTerrainMode;
++                    }
++                    else { L("PERF_TERRAIN_RENDERER_MISSING"); ok = false; }
++
++                    // 写 perf_metrics.json
++                    var sb = new StringBuilder();
++                    sb.AppendLine("{");
++                    sb.AppendLine("  \"task\": \"GR-P0-06\",");
++                    sb.AppendLine("  \"unityVersion\": \"" + Application.unityVersion + "\",");
++                    sb.AppendLine("  \"platform\": \"" + Application.platform + "\",");
++                    sb.AppendLine("  \"graphicsDevice\": \"" + Esc(SystemInfo.graphicsDeviceName) + "\",");
++                    sb.AppendLine("  \"graphicsApi\": \"" + SystemInfo.graphicsDeviceType + "\",");
++                    sb.AppendLine("  \"processor\": \"" + Esc(SystemInfo.processorType) + "\",");
++                    sb.AppendLine("  \"processorCount\": " + SystemInfo.processorCount + ",");
++                    sb.AppendLine("  \"systemMemoryMB\": " + SystemInfo.systemMemorySize + ",");
++                    sb.AppendLine("  \"quality\": \"" + Esc(QualitySettings.names[QualitySettings.GetQualityLevel()]) + "\",");
++                    sb.AppendLine("  \"resolution\": \"" + Screen.width + "x" + Screen.height + "\",");
++                    sb.AppendLine("  \"vsync\": 0,");
++                    sb.AppendLine("  \"targetFrameRate\": -1,");
++                    sb.AppendLine("  \"measurementNotes\": \"Built Windows Development player; vsync off; 45 warmup frames per scenario (plus 90-frame panoramic camera warmup); long sample windows (180/160/160/80/80 frames) for stable 1% low; FrameTimingManager for CPU main-thread/GPU time; ProfilerRecorder for Render stats; PNGs are single frames for visual cross-check only.\",");
++                    sb.AppendLine("  \"shadowCost\": {");
++                    double baseMs = 0, shadowOffMs = 0, terrainOffMs = 0;
++                    try
++                    {
++                        var o0 = JsonUtility.FromJson<PerfParse>(_perfScenarioJson[0]); baseMs = o0.avgFrameMs;
++                        var o1 = JsonUtility.FromJson<PerfParse>(_perfScenarioJson[3]); shadowOffMs = o1.avgFrameMs;
++                        var o2 = JsonUtility.FromJson<PerfParse>(_perfScenarioJson[4]); terrainOffMs = o2.avgFrameMs;
++                    }
++                    catch { }
++                    sb.AppendLine("    \"baselineAvgFrameMs\": " + baseMs.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + ",");
++                    sb.AppendLine("    \"shadowsDisabledAvgFrameMs\": " + shadowOffMs.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + ",");
++                    sb.AppendLine("    \"allShadowsCostMs\": " + (baseMs - shadowOffMs).ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + ",");
++                    sb.AppendLine("    \"terrainShadowOffAvgFrameMs\": " + terrainOffMs.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + ",");
++                    sb.AppendLine("    \"terrainShadowCostMs\": " + (baseMs - terrainOffMs).ToString("F3", System.Globalization.CultureInfo.InvariantCulture));
++                    sb.AppendLine("  },");
++                    sb.AppendLine("  \"scenarios\": [" + string.Join(",", _perfScenarioJson.ToArray()) + "],");
++                    sb.AppendLine("  \"ok\": " + (ok ? "true" : "false"));
++                    sb.AppendLine("}");
++                    File.WriteAllText(Path.Combine(s_outDir, "perf_metrics.json"), sb.ToString(), new UTF8Encoding(false));
++                    L("PERF_SAVED file=perf_metrics.json scenarios=" + _perfScenarioJson.Count + " ok=" + ok);
++                }
++                finally
++                {
++                    try
++                    {
++                        if (mainCam != null) mainCam.enabled = mainWasEnabled;
++                        cam.enabled = false;
++                        cam.targetTexture = null;
++                        QualitySettings.shadows = oldShadows;
++                        QualitySettings.vSyncCount = oldVsync;
++                        Application.targetFrameRate = oldTarget;
++                    }
++                    catch { }
++                }
++                setResult(ok);
++            }
++
++            [Serializable]
++            private sealed class PerfParse { public double avgFrameMs; }
++
+             private void LogRuntimeChecks(P1BattleManager mgr, string tag)
+             {
+                 L("LIGHT_PARAMS_P005 [" + tag + "] " + P1LightingV13.DebugString());

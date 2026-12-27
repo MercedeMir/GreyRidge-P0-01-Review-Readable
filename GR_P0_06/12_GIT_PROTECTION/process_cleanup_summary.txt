@@ -1,0 +1,4 @@
+unity_family_processes_final=0
+postPlayerProcessCount=0
+postUnityProcs=0
+serial rule: all Unity batch jobs launched through WMI Win32_Process.Create

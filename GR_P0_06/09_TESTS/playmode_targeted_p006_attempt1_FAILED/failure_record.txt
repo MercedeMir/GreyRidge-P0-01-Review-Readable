@@ -1,0 +1,7 @@
+# GR-P0-06 PlayModeTargeted p006_attempt1 FAILURE RECORD (preserved, not deleted)
+
+FAILED: GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests.WpS2_05_MainMenu_Settings_StartBattle_Pause_ReturnToMainMenu_FreshRestart
+reason:   version label is Chinese   Expected: False   But was:  True 
+
+Root cause: an earlier failed PC build attempt persisted bundleVersion=0.44-p0-05-pc-verify into ProjectSettings/ProjectSettings.asset; the menu test expects a Chinese-only version label.
+Fix: restored ProjectSettings.asset from baseline; fixed GreyRidgeP005Build.cs failure branch to restore PlayerSettings in finally before Exit(1); rerun targeted PlayMode p006_attempt3 = 20/20 PASS and full PlayMode p006_attempt2 = 71/71 PASS.

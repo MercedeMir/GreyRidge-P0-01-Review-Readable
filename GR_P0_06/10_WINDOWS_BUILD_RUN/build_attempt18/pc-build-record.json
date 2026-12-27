@@ -1,0 +1,23 @@
+{
+    "task": "GR-P0-05",
+    "attempt": "attempt18",
+    "builtAtUtc": "2026-12-27T16:46:50.9842553Z",
+    "unityVersion": "6000.7.0f1",
+    "target": "StandaloneWindows64",
+    "outputPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\builds\\PC\\attempt18\\GreyRidgeFrontline_P0_05_Win64.exe",
+    "bytes": 575488,
+    "sha256": "729e4487c655a72b64e6c69e5bbacc3b61fc2b672497017d4f0b624d585eb3ab",
+    "totalSize": 546629638,
+    "result": "Succeeded",
+    "totalErrors": 0,
+    "totalWarnings": 24,
+    "totalTime": "00:01:04.0734977",
+    "scenes": "Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity",
+    "scriptingBackend": "Mono2x",
+    "graphicsApis": "Direct3D11",
+    "configuration": "Development; defines=GR_P0_05_VERIFY (Standalone only, in-memory); verification-only hook inert without -grvP005VerifyOut",
+    "bundleVersion": "0.44-p0-05-pc-verify",
+    "applicationIdentifier": "com.greyridge.frontline",
+    "versionCode": 0,
+    "gitHead": "ce35eaa613d85ef019d8a85305966d6777031cde"
+}

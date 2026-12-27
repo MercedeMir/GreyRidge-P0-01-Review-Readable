@@ -1,0 +1,35 @@
+# GR-P0-06 failed PC build attempts (preserved in workdir, summary only)
+
+## attempt10 (failed; job_result.exitCode=null; durationSec=57.95)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(692,25): error CS1626: Cannot yield a value in the body of a try block with a catch clause
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(955,34): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,17): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,50): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,86): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,124): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+
+## attempt11 (failed; job_result.exitCode=null; durationSec=25.39)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(692,25): error CS1626: Cannot yield a value in the body of a try block with a catch clause
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(955,34): error CS0619: 'Object.GetInstanceID()' is obsolete: 'Use GetEntityId instead.'
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,17): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,50): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,86): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(966,124): error CS0246: The type or namespace name 'ProfilerRecorder' could not be found (are you missing a using directive or an assembly reference?)
+
+## attempt12 (failed; job_result.exitCode=null; durationSec=15.6)
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(693,25): error CS1626: Cannot yield a value in the body of a try block with a catch clause
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(1064,17): error CS0104: 'ShadowQuality' is an ambiguous reference between 'UnityEngine.ShadowQuality' and 'UnityEngine.Rendering.Universal.ShadowQuality'
+*** Tundra build failed (4.37 seconds), 2 items updated, 712 evaluated
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(693,25): error CS1626: Cannot yield a value in the body of a try block with a catch clause
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(1064,17): error CS0104: 'ShadowQuality' is an ambiguous reference between 'UnityEngine.ShadowQuality' and 'UnityEngine.Rendering.Universal.ShadowQuality'
+Assets\_Project\Scripts\Runtime\QA\GRP0_05Verify.cs(693,25): error CS1626: Cannot yield a value in the body of a try block with a catch clause
+
+## attempt16 (failed; job_result.exitCode=null; durationSec=25.47)
+Assets\Editor\P0Verification\GreyRidgeP005Build.cs(191,14): error CS1513: } expected
+*** Tundra build failed (12.78 seconds), 254 items updated, 712 evaluated
+Assets\Editor\P0Verification\GreyRidgeP005Build.cs(191,14): error CS1513: } expected
+Assets\Editor\P0Verification\GreyRidgeP005Build.cs(191,14): error CS1513: } expected
+Scripts have compiler errors.
+
+Final build attempt18 = exit 0 / SUCCEEDED with all final scripts (including GR-P0-06 P1CombatVfx transparent decal material fix).
+

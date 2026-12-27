@@ -1,0 +1,24 @@
+{
+  "task": "GR-P0-06",
+  "unityVersion": "6000.7.0f1",
+  "platform": "WindowsPlayer",
+  "graphicsDevice": "NVIDIA Quadro K4100M",
+  "graphicsApi": "Direct3D11",
+  "processor": "Intel(R) Core(TM) i7-4800MQ CPU @ 2.70GHz",
+  "processorCount": 8,
+  "systemMemoryMB": 24481,
+  "quality": "PC",
+  "resolution": "1280x720",
+  "vsync": 0,
+  "targetFrameRate": -1,
+  "measurementNotes": "Built Windows Development player; vsync off; 45 warmup frames per scenario (plus 90-frame panoramic camera warmup); long sample windows (180/160/160/80/80 frames) for stable 1% low; FrameTimingManager for CPU main-thread/GPU time; ProfilerRecorder for Render stats; PNGs are single frames for visual cross-check only.",
+  "shadowCost": {
+    "baselineAvgFrameMs": 10.558,
+    "shadowsDisabledAvgFrameMs": 10.794,
+    "allShadowsCostMs": -0.236,
+    "terrainShadowOffAvgFrameMs": 9.640,
+    "terrainShadowCostMs": 0.918
+  },
+  "scenarios": [{"scenario":"static_battlefield_panoramic","frames":180,"wallSeconds":1.899,"avgFps":94.71,"onePercentLowFps":51.66,"avgFrameMs":10.558,"p95FrameMs":13.960,"p99FrameMs":18.296,"maxFrameMs":20.417,"cpuMainThreadMs":8.601,"cpuMainThreadSource":"FrameTimingManager.cpuMainThreadFrameTime","gpuFrameMs":8.613,"gpuFrameSource":"FrameTimingManager.gpuFrameTime","cpuFrameMs":10.580,"drawCalls":1453.0,"batches":null,"setPassCalls":290.7,"triangles":1820405,"vertices":2130121,"textureMemoryBytes":145226036,"shadows":2,"shadowDistance":60.0},{"scenario":"multi_units_same_screen","frames":160,"wallSeconds":1.534,"avgFps":104.27,"onePercentLowFps":58.78,"avgFrameMs":9.591,"p95FrameMs":12.664,"p99FrameMs":16.904,"maxFrameMs":17.123,"cpuMainThreadMs":7.888,"cpuMainThreadSource":"FrameTimingManager.cpuMainThreadFrameTime","gpuFrameMs":7.792,"gpuFrameSource":"FrameTimingManager.gpuFrameTime","cpuFrameMs":9.583,"drawCalls":1111.0,"batches":null,"setPassCalls":276.3,"triangles":1914300,"vertices":2023095,"textureMemoryBytes":147337534,"shadows":2,"shadowDistance":60.0},{"scenario":"combat_effects","frames":160,"wallSeconds":1.723,"avgFps":92.93,"onePercentLowFps":50.14,"avgFrameMs":10.761,"p95FrameMs":15.988,"p99FrameMs":19.905,"maxFrameMs":19.983,"cpuMainThreadMs":9.402,"cpuMainThreadSource":"FrameTimingManager.cpuMainThreadFrameTime","gpuFrameMs":8.343,"gpuFrameSource":"FrameTimingManager.gpuFrameTime","cpuFrameMs":10.707,"drawCalls":1130.9,"batches":null,"setPassCalls":434.1,"triangles":1822540,"vertices":1847381,"textureMemoryBytes":147337534,"shadows":2,"shadowDistance":60.0},{"scenario":"static_shadows_disabled","frames":80,"wallSeconds":0.864,"avgFps":92.64,"onePercentLowFps":54.72,"avgFrameMs":10.794,"p95FrameMs":16.257,"p99FrameMs":18.276,"maxFrameMs":18.276,"cpuMainThreadMs":8.827,"cpuMainThreadSource":"FrameTimingManager.cpuMainThreadFrameTime","gpuFrameMs":8.666,"gpuFrameSource":"FrameTimingManager.gpuFrameTime","cpuFrameMs":10.866,"drawCalls":1494.1,"batches":null,"setPassCalls":368.9,"triangles":1798853,"vertices":2115834,"textureMemoryBytes":147337534,"shadows":0,"shadowDistance":60.0},{"scenario":"static_terrain_shadow_off","frames":80,"wallSeconds":0.771,"avgFps":103.73,"onePercentLowFps":68.84,"avgFrameMs":9.640,"p95FrameMs":12.512,"p99FrameMs":14.527,"maxFrameMs":14.527,"cpuMainThreadMs":6.992,"cpuMainThreadSource":"FrameTimingManager.cpuMainThreadFrameTime","gpuFrameMs":8.349,"gpuFrameSource":"FrameTimingManager.gpuFrameTime","cpuFrameMs":9.687,"drawCalls":1430.5,"batches":null,"setPassCalls":312.5,"triangles":1440079,"vertices":1934096,"textureMemoryBytes":147337534,"shadows":2,"shadowDistance":60.0}],
+  "ok": true
+}
