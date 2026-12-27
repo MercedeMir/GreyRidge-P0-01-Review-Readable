@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-28T03:05:16+08:00",
+  "snapshot_file_count": 718,
+  "matched": 718,
+  "mismatched": 0,
+  "missing": 0,
+  "mismatched_files": [],
+  "missing_files": [],
+  "note": "Pre-existing user uncommitted files from GR_P0_06R 00_PREFLIGHT snapshot re-hashed before GR_P0_06W local commit; GR_P0_06W evidence directory is new."
+}

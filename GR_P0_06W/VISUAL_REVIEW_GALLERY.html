@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GR-P0-06W — Visual Review Gallery</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body { margin: 0; background: #101214; color: #e5e7eb; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif; line-height: 1.55; }
+header.page { padding: 28px 24px 20px; border-bottom: 1px solid #2b3036; background: #14171a; }
+header.page h1 { margin: 0 0 8px; font-size: 26px; }
+header.page p { margin: 4px 0; color: #b9c0c9; max-width: 1120px; font-size: 14px; }
+nav.top { position: sticky; top: 0; z-index: 20; background: #0c0e10; border-bottom: 1px solid #2b3036; padding: 10px 18px; display: flex; flex-wrap: wrap; gap: 7px; }
+nav.top a { color: #9ecbff; text-decoration: none; font-size: 13px; padding: 4px 8px; border: 1px solid #2b3036; border-radius: 6px; background: #15191d; }
+nav.top a:hover { border-color: #6aa7e8; }
+main { max-width: 1140px; margin: 0 auto; padding: 20px 20px 80px; }
+.note { background: #15191d; border: 1px solid #2b3036; border-radius: 8px; padding: 12px 14px; margin: 14px 0 20px; font-size: 13px; color: #b9c0c9; }
+.note strong { color: #f3f4f6; }
+a { color: #8fc7ff; }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px; color: #d5dde7; word-break: break-all; }
+section.category { margin-top: 42px; padding-top: 8px; border-top: 1px solid #2b3036; }
+section.category h2 { font-size: 22px; margin: 0 0 4px; }
+section.category .meta { color: #9aa4b2; font-size: 13px; margin: 0 0 16px; }
+.figure { background: #161a1e; border: 1px solid #2b3036; border-radius: 10px; margin: 0 0 28px; overflow: hidden; }
+.figure .img-wrap { background: #000; text-align: center; }
+.figure img { display: block; width: auto; height: auto; max-width: 100%; margin: 0 auto; background: #000; }
+.figure figcaption { padding: 14px 16px 16px; }
+.figure h3 { margin: 0 0 8px; font-size: 16px; word-break: break-all; }
+.figure dl { display: grid; grid-template-columns: 160px 1fr; gap: 4px 12px; margin: 0; font-size: 13px; }
+.figure dt { color: #9aa4b2; }
+.figure dd { margin: 0; word-break: break-all; }
+.contact-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.contact-link { display: block; background: #161a1e; border: 1px solid #2b3036; border-radius: 8px; padding: 12px 14px; text-decoration: none; }
+.contact-link strong { color: #e5e7eb; display: block; margin-bottom: 3px; }
+.contact-link span { color: #9aa4b2; font-size: 13px; }
+.sheet { background: #161a1e; border: 1px solid #2b3036; border-radius: 10px; margin: 18px 0 28px; overflow: hidden; }
+.sheet .img-wrap { background: #000; text-align: center; }
+.sheet img { display: block; width: auto; height: auto; max-width: 100%; margin: 0 auto; background: #000; }
+.sheet figcaption { padding: 14px 16px 16px; font-size: 13px; color: #b9c0c9; }
+.member-list { padding-left: 20px; font-size: 13px; }
+.member-list li { margin-bottom: 8px; word-break: break-all; }
+footer { border-top: 1px solid #2b3036; padding: 18px 24px; color: #8b95a3; font-size: 12px; }
+@media (max-width: 720px) { .figure dl { grid-template-columns: 1fr; } .figure dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<header class="page">
+<h1>GR-P0-06W — Visual Review Gallery</h1>
+<p>60 existing GR-P0-06V JPEG review proxies (960×540) from 130 GR-P0-06R real Unity runtime captures. No re-encoding, no filters, no color/brightness changes.</p>
+<p>Static HTML · no JavaScript · no Base64 · images loaded from existing GR-P0-06V JPEG Raw URLs · source stage GR-P0-06R real Unity runtime captures.</p>
+</header>
+<nav class="top"><a href="#battlefield-overview">Battlefield Overview</a><a href="#v14-armor-factory">V14 Armor Factory</a><a href="#v15a-artillery-factory">V15A Artillery Factory</a><a href="#v15b-research-center">V15B Research Center</a><a href="#terrain">Terrain</a><a href="#roads">Roads</a><a href="#vegetation">Vegetation</a><a href="#settlement">Settlement</a><a href="#ruins">Ruins</a><a href="#hud-gameplay">HUD and Gameplay</a><a href="REVIEW_ACCESS_INDEX.md">Review Access Index</a></nav>
+<main>
+
+<div class="note">
+<strong>Status boundary:</strong> Stage target is <code>VISUAL_REVIEW_RENDER_ACCESS_READY</code>; browser rendering is validated separately and ChatGPT pixel access is marked honestly as <code>BROWSER_RENDER_PASS_CHATGPT_IMAGE_ACCESS_BLOCKED</code> unless ChatGPT independently confirms direct visual access. This page never signs art PASS / battlefield PASS / GR-P0 PASS.
+</div>
+<div class="note"><strong>Contact sheets:</strong> 
+<a href="Battlefield_Overview.html">Battlefield Overview (9 images)</a> · <a href="Three_Core_Buildings.html">Three Core Buildings (V14 / V15A / V15B) (18 images)</a> · <a href="Terrain_Road_Vegetation_Settlement.html">Terrain / Road / Vegetation / Settlement / Ruins (25 images)</a> · <a href="HUD_Gameplay_VFX.html">HUD / Gameplay / VFX (6 images)</a>
+</div>
+<div class="note"><strong>Quick navigation:</strong> 
+<a href="#battlefield-overview">Battlefield Overview (8)</a> · <a href="#v14-armor-factory">V14 Armor Factory (7)</a> · <a href="#v15a-artillery-factory">V15A Artillery Factory (6)</a> · <a href="#v15b-research-center">V15B Research Center (7)</a> · <a href="#terrain">Terrain (10)</a> · <a href="#roads">Roads (4)</a> · <a href="#vegetation">Vegetation (4)</a> · <a href="#settlement">Settlement (5)</a> · <a href="#ruins">Ruins (3)</a> · <a href="#hud-gameplay">HUD and Gameplay (6)</a>
+</div>
+<section class="category" id="contact-sheets"><h2>Contact Sheets</h2>
+<p class="meta">4 static contact sheet viewer pages; each opens the actual existing GR_P0_06V JPEG Raw URL and provides a full-size 1:1 raw link.</p>
+<div class="contact-grid">
+<a class="contact-link" href="Battlefield_Overview.html"><strong>Battlefield Overview</strong><span>9 source PNGs · 1076×814 JPEG · Blue/Red same-frame, Blue &amp; Red RTS, highland, lighting, building-road connection, settlement</span></a>
+<a class="contact-link" href="Three_Core_Buildings.html"><strong>Three Core Buildings (V14 / V15A / V15B)</strong><span>18 source PNGs · 2114×814 JPEG · Front Blue &amp; Red, side, elevated, RTS and Blue-Red same-frame for all three core buildings</span></a>
+<a class="contact-link" href="Terrain_Road_Vegetation_Settlement.html"><strong>Terrain / Road / Vegetation / Settlement / Ruins</strong><span>25 source PNGs · 1768×1286 JPEG · Highland, grass, mud, concrete, crater, road, vegetation, houses, settlement, ruins</span></a>
+<a class="contact-link" href="HUD_Gameplay_VFX.html"><strong>HUD / Gameplay / VFX</strong><span>6 source PNGs · 1076×578 JPEG · Battle HUD 1280x720 &amp; 1600x900, tech panel, settlement, multi-units, combat VFX</span></a>
+</div></section>
+<section class="category" id="battlefield-overview">
+<h2>Battlefield Overview <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(8 images)</span></h2>
+<p class="meta">整体战场、蓝红同屏、RTS 总览、同镜头 A/B overview 与建筑道路连接。</p>
+<figure class="figure" id="img-01">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_BlueRed_battlefield_sameframe.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_BlueRed_battlefield_sameframe.jpg" width="960" height="540" alt="BF_BlueRed_battlefield_sameframe.jpg — GR-P0-06R original PNG BF_BlueRed_battlefield_sameframe.png" decoding="async"></a></div>
+<figcaption>
+<h3>01. BF_BlueRed_battlefield_sameframe.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/BF_BlueRed_battlefield_sameframe.png">BF_BlueRed_battlefield_sameframe.png</a><br>SHA-256: <code>12509646e5766fae3357e586d376b54bc54eed10b7a70ef523345d8798d08d3a</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_BlueRed_battlefield_sameframe.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_BlueRed_battlefield_sameframe.jpg">Raw URL</a><br>SHA-256: <code>8ed7265b2f99656c2b4d4b9ed0e16719f7734059a002965795a44f69041a5202</code> · 960×540 · 58837 bytes</dd>
+<dt>Review use</dt><dd>蓝红双方同屏战场全景与阵营对照</dd>
+<dt>Gallery anchor</dt><dd><code>#img-01</code> · <a href="#img-01">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-02">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Blue_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Blue_rts.jpg" width="960" height="540" alt="BF_AllThree_Blue_rts.jpg — GR-P0-06R original PNG BF_AllThree_Blue_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>02. BF_AllThree_Blue_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/BF_AllThree_Blue_rts.png">BF_AllThree_Blue_rts.png</a><br>SHA-256: <code>121c2fa89b221a60e86f86557fb078d1af54ad0488b535f6b852b3adc9d69348</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Blue_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Blue_rts.jpg">Raw URL</a><br>SHA-256: <code>e0655fe2bd2e00dc0b1df0beb15cc68c76bb957fd25b5886a6298718956d8383</code> · 960×540 · 60646 bytes</dd>
+<dt>Review use</dt><dd>蓝方三座核心建筑 RTS 全景</dd>
+<dt>Gallery anchor</dt><dd><code>#img-02</code> · <a href="#img-02">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-03">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Red_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Red_rts.jpg" width="960" height="540" alt="BF_AllThree_Red_rts.jpg — GR-P0-06R original PNG BF_AllThree_Red_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>03. BF_AllThree_Red_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/BF_AllThree_Red_rts.png">BF_AllThree_Red_rts.png</a><br>SHA-256: <code>13a96bdd0ab92c2ce2564abf5c5b30ebac75c2dc2776583cb5b3bd410808b0b6</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Red_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_AllThree_Red_rts.jpg">Raw URL</a><br>SHA-256: <code>06f1d1125b782b06d3b6846b43ac1c914b528e54ec07203ae9d41f659a2fb7e1</code> · 960×540 · 60385 bytes</dd>
+<dt>Review use</dt><dd>红方三座核心建筑 RTS 全景</dd>
+<dt>Gallery anchor</dt><dd><code>#img-03</code> · <a href="#img-03">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-04">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/ENV_highland_NC_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/ENV_highland_NC_rts.jpg" width="960" height="540" alt="ENV_highland_NC_rts.jpg — GR-P0-06R original PNG ENV_highland_NC_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>04. ENV_highland_NC_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NC_rts.png">ENV_highland_NC_rts.png</a><br>SHA-256: <code>e4e9955d32fd0ff7b50890ae37195a86b4ce5f2c733021425478d88f16f2cff1</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/ENV_highland_NC_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/ENV_highland_NC_rts.jpg">Raw URL</a><br>SHA-256: <code>2b5fafbc0d6f9a444e8589484cd892be3ab2d82675026ac2d529ad2d68f5c5e9</code> · 960×540 · 46737 bytes</dd>
+<dt>Review use</dt><dd>NC 高地 RTS 视角与高差层次</dd>
+<dt>Gallery anchor</dt><dd><code>#img-04</code> · <a href="#img-04">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-05">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_Legacy_P0_04.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_Legacy_P0_04.jpg" width="960" height="540" alt="AB_1280x720_overview_Legacy_P0_04.jpg — GR-P0-06R original PNG AB_1280x720_overview_Legacy_P0_04.png" decoding="async"></a></div>
+<figcaption>
+<h3>05. AB_1280x720_overview_Legacy_P0_04.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_overview_Legacy_P0_04.png">AB_1280x720_overview_Legacy_P0_04.png</a><br>SHA-256: <code>b07cd6733653bc07747a731fedeafe13660620c4861588a9f86377f2c952c386</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_Legacy_P0_04.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_Legacy_P0_04.jpg">Raw URL</a><br>SHA-256: <code>f79f63cbc020fd459636d6e4b4044bb503fa3c1d6a9fc790f176dcdaa5c7f160</code> · 960×540 · 46142 bytes</dd>
+<dt>Review use</dt><dd>同镜头 A/B 对照：Legacy P0-04 基线画面（GR-P0-06R 实跑内采集）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-05</code> · <a href="#img-05">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-06">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_P0_05.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_P0_05.jpg" width="960" height="540" alt="AB_1280x720_overview_P0_05.jpg — GR-P0-06R original PNG AB_1280x720_overview_P0_05.png" decoding="async"></a></div>
+<figcaption>
+<h3>06. AB_1280x720_overview_P0_05.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_overview_P0_05.png">AB_1280x720_overview_P0_05.png</a><br>SHA-256: <code>2b98fae2821c12f16fdf884188aa2a41cf724589d14a193cd39c79e397e9cfee</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_P0_05.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1280x720_overview_P0_05.jpg">Raw URL</a><br>SHA-256: <code>0dfdfb4db52ed9ec2f8badb5cfd7de75432007ec7c82ac156d5c1dad8450b03a</code> · 960×540 · 63932 bytes</dd>
+<dt>Review use</dt><dd>同镜头 A/B 对照：当前版本战场整体光照 overview</dd>
+<dt>Gallery anchor</dt><dd><code>#img-06</code> · <a href="#img-06">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-07">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1600x900_overview_P0_05.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1600x900_overview_P0_05.jpg" width="960" height="540" alt="AB_1600x900_overview_P0_05.jpg — GR-P0-06R original PNG AB_1600x900_overview_P0_05.png" decoding="async"></a></div>
+<figcaption>
+<h3>07. AB_1600x900_overview_P0_05.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1600x900_overview_P0_05.png">AB_1600x900_overview_P0_05.png</a><br>SHA-256: <code>1d5e78298ac5af80bfab866c66d7400b46ce6920be76f10799ee5f2cd826fbcb</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1600x900_overview_P0_05.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/AB_1600x900_overview_P0_05.jpg">Raw URL</a><br>SHA-256: <code>53e66f1664cf196b95e3a07f17a238519fe3bf5aa587c0ad99dab24245aa79fe</code> · 960×540 · 63158 bytes</dd>
+<dt>Review use</dt><dd>1600×900 整体战场 overview</dd>
+<dt>Gallery anchor</dt><dd><code>#img-07</code> · <a href="#img-07">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-08">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_V14_Blue_road_connection.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_V14_Blue_road_connection.jpg" width="960" height="540" alt="BF_V14_Blue_road_connection.jpg — GR-P0-06R original PNG BF_V14_Blue_road_connection.png" decoding="async"></a></div>
+<figcaption>
+<h3>08. BF_V14_Blue_road_connection.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Battlefield Overview</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_road_connection.png">BF_V14_Blue_road_connection.png</a><br>SHA-256: <code>ebdedfb79a0f990fba0c22edee1081ff1c9b08293baf19b940e52af0757c244b</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_V14_Blue_road_connection.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Battlefield/BF_V14_Blue_road_connection.jpg">Raw URL</a><br>SHA-256: <code>dd074d4e18badc90b402df458f98acb5f1c634836059143ae75f507d1dff67c9</code> · 960×540 · 52117 bytes</dd>
+<dt>Review use</dt><dd>建筑与道路连接关系</dd>
+<dt>Gallery anchor</dt><dd><code>#img-08</code> · <a href="#img-08">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="v14-armor-factory">
+<h2>V14 Armor Factory <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(7 images)</span></h2>
+<p class="meta">V14 装甲工厂：正面蓝/红、侧面、斜上方、RTS、蓝红同框及与地形融合。</p>
+<figure class="figure" id="img-09">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_BlueRed_same_frame.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_BlueRed_same_frame.jpg" width="960" height="540" alt="V14_R4_BlueRed_same_frame.jpg — GR-P0-06R original PNG V14_R4_BlueRed_same_frame.png" decoding="async"></a></div>
+<figcaption>
+<h3>09. V14_R4_BlueRed_same_frame.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_BlueRed_same_frame.png">V14_R4_BlueRed_same_frame.png</a><br>SHA-256: <code>b7a4826c43c0972c3eeaf85e4e45a2f73c0af19d4ba97715a77673303c1a0eda</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_BlueRed_same_frame.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_BlueRed_same_frame.jpg">Raw URL</a><br>SHA-256: <code>81e4b3b67ae4dd8f9fcb00adc2514ea78c1cb9260950c2e2254657b817060fbb</code> · 960×540 · 27586 bytes</dd>
+<dt>Review use</dt><dd>V14 ArmorFactory 蓝红双方同框对照</dd>
+<dt>Gallery anchor</dt><dd><code>#img-09</code> · <a href="#img-09">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-10">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Blue.jpg" width="960" height="540" alt="V14_R4_front_Blue.jpg — GR-P0-06R original PNG V14_R4_front_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>10. V14_R4_front_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_front_Blue.png">V14_R4_front_Blue.png</a><br>SHA-256: <code>7ce33e40df2284c79802474e9a4f85157304c3651d370319a9ae99a79ecbc18b</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Blue.jpg">Raw URL</a><br>SHA-256: <code>cdf3f1d551e5a7aa444600c4bdc7dc01314661c9af80eaa66123ad16827e90c0</code> · 960×540 · 23623 bytes</dd>
+<dt>Review use</dt><dd>V14 ArmorFactory 正面（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-10</code> · <a href="#img-10">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-11">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Red.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Red.jpg" width="960" height="540" alt="V14_R4_front_Red.jpg — GR-P0-06R original PNG V14_R4_front_Red.png" decoding="async"></a></div>
+<figcaption>
+<h3>11. V14_R4_front_Red.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_front_Red.png">V14_R4_front_Red.png</a><br>SHA-256: <code>5bbd6c1518e40dd47ca96021405a99f56217054f6eab3eadeae4f78a352456ea</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Red.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_front_Red.jpg">Raw URL</a><br>SHA-256: <code>1bf616c8a2a162a4d305489e2e32c9ed3397d3f54fe9c2a39461c617979b3d7b</code> · 960×540 · 24110 bytes</dd>
+<dt>Review use</dt><dd>V14 ArmorFactory 正面（红方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-11</code> · <a href="#img-11">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-12">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_side_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_side_Blue.jpg" width="960" height="540" alt="V14_R4_side_Blue.jpg — GR-P0-06R original PNG V14_R4_side_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>12. V14_R4_side_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_side_Blue.png">V14_R4_side_Blue.png</a><br>SHA-256: <code>4bf6691900c361f70f5c726b0ee185e3707ca30ad2c29ab720d656ecf2423d81</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_side_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_side_Blue.jpg">Raw URL</a><br>SHA-256: <code>07f80de75b1a46fb3403f2d1bdfbb6851f8353b1033ae09fc266282ddfac4df2</code> · 960×540 · 17732 bytes</dd>
+<dt>Review use</dt><dd>V14 ArmorFactory 侧面（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-12</code> · <a href="#img-12">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-13">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_elevated_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_elevated_Blue.jpg" width="960" height="540" alt="V14_R4_elevated_Blue.jpg — GR-P0-06R original PNG V14_R4_elevated_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>13. V14_R4_elevated_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_elevated_Blue.png">V14_R4_elevated_Blue.png</a><br>SHA-256: <code>4c2627e9cb1051bd628463a380c096df5a98910e5ac66788eb7940a6dec92728</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_elevated_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_elevated_Blue.jpg">Raw URL</a><br>SHA-256: <code>2da09b4552d4d025dc4983cd81d7853c06bc4d42ed73311aa3a3017ee0762466</code> · 960×540 · 23647 bytes</dd>
+<dt>Review use</dt><dd>V14 ArmorFactory 斜上方（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-13</code> · <a href="#img-13">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-14">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_game_rts_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_game_rts_Blue.jpg" width="960" height="540" alt="V14_R4_game_rts_Blue.jpg — GR-P0-06R original PNG V14_R4_game_rts_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>14. V14_R4_game_rts_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V14_R4_game_rts_Blue.png">V14_R4_game_rts_Blue.png</a><br>SHA-256: <code>3f51bfa9e3d4fc3eae898f5db6ee2d5844df27bcf7b5f3bc3db621f0fbb3d826</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_game_rts_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V14_R4_game_rts_Blue.jpg">Raw URL</a><br>SHA-256: <code>30dfbd5a2107527811024fd22c597debd8cba703ca4fc8ab1e840bac89fa38f4</code> · 960×540 · 22190 bytes</dd>
+<dt>Review use</dt><dd>V14 ArmorFactory RTS 游戏视角（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-14</code> · <a href="#img-14">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-15">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V14_Blue_terrain_fusion.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V14_Blue_terrain_fusion.jpg" width="960" height="540" alt="BF_V14_Blue_terrain_fusion.jpg — GR-P0-06R original PNG BF_V14_Blue_terrain_fusion.png" decoding="async"></a></div>
+<figcaption>
+<h3>15. BF_V14_Blue_terrain_fusion.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V14 Armor Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V14_Blue_terrain_fusion.png">BF_V14_Blue_terrain_fusion.png</a><br>SHA-256: <code>d0ab05157b81c9f8d8985f0717b2ef36141ddd0ff51083c32d50e3c8dd736cd4</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V14_Blue_terrain_fusion.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V14_Blue_terrain_fusion.jpg">Raw URL</a><br>SHA-256: <code>20a78985b956f3395dd7f3305b4654e74f0a827b4a76b3e17cb71fce4142846b</code> · 960×540 · 65058 bytes</dd>
+<dt>Review use</dt><dd>V14 建筑与地形接触/融合</dd>
+<dt>Gallery anchor</dt><dd><code>#img-15</code> · <a href="#img-15">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="v15a-artillery-factory">
+<h2>V15A Artillery Factory <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(6 images)</span></h2>
+<p class="meta">V15A 火炮工厂：正面蓝/红、侧面、斜上方、RTS 与蓝红同框。</p>
+<figure class="figure" id="img-16">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_BlueRed_same_frame.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_BlueRed_same_frame.jpg" width="960" height="540" alt="V15A_R4_BlueRed_same_frame.jpg — GR-P0-06R original PNG V15A_R4_BlueRed_same_frame.png" decoding="async"></a></div>
+<figcaption>
+<h3>16. V15A_R4_BlueRed_same_frame.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15A Artillery Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_BlueRed_same_frame.png">V15A_R4_BlueRed_same_frame.png</a><br>SHA-256: <code>10f51c7b12745afce357abfaf9a3c761e1746635804967eff495bd1a93074062</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_BlueRed_same_frame.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_BlueRed_same_frame.jpg">Raw URL</a><br>SHA-256: <code>f01eb8e1e54194b102e50d4db91d9b20e155d90488484888e11aca8437a6723c</code> · 960×540 · 27646 bytes</dd>
+<dt>Review use</dt><dd>V15A ArtilleryFactory 蓝红双方同框对照</dd>
+<dt>Gallery anchor</dt><dd><code>#img-16</code> · <a href="#img-16">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-17">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Blue.jpg" width="960" height="540" alt="V15A_R4_front_Blue.jpg — GR-P0-06R original PNG V15A_R4_front_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>17. V15A_R4_front_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15A Artillery Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_front_Blue.png">V15A_R4_front_Blue.png</a><br>SHA-256: <code>0a6cbe6928defe73d12249acacde4d27270b831f8324a091231ecb2a45c523d5</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Blue.jpg">Raw URL</a><br>SHA-256: <code>bc24e13114de6f83fe2f1a0a162db081df22c9fdb77802e83b469e665b4a2ad3</code> · 960×540 · 24930 bytes</dd>
+<dt>Review use</dt><dd>V15A ArtilleryFactory 正面（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-17</code> · <a href="#img-17">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-18">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Red.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Red.jpg" width="960" height="540" alt="V15A_R4_front_Red.jpg — GR-P0-06R original PNG V15A_R4_front_Red.png" decoding="async"></a></div>
+<figcaption>
+<h3>18. V15A_R4_front_Red.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15A Artillery Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_front_Red.png">V15A_R4_front_Red.png</a><br>SHA-256: <code>d66160c418ee649847ac94d013d547ec8942de91265194aacf8b87dce692947c</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Red.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_front_Red.jpg">Raw URL</a><br>SHA-256: <code>8da2e8b935dccee971e9de1f033c5409ecc230b0fce9b08b794372d4216393d3</code> · 960×540 · 24966 bytes</dd>
+<dt>Review use</dt><dd>V15A ArtilleryFactory 正面（红方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-18</code> · <a href="#img-18">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-19">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_side_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_side_Blue.jpg" width="960" height="540" alt="V15A_R4_side_Blue.jpg — GR-P0-06R original PNG V15A_R4_side_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>19. V15A_R4_side_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15A Artillery Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_side_Blue.png">V15A_R4_side_Blue.png</a><br>SHA-256: <code>aaad1392409786648801988af73cc5803ff95ec37390bc1c8f800bbe343804e8</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_side_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_side_Blue.jpg">Raw URL</a><br>SHA-256: <code>5556476d0f09691da7729e910d64497b475bf6fd07ae9f043b4afa3c961367c1</code> · 960×540 · 20281 bytes</dd>
+<dt>Review use</dt><dd>V15A ArtilleryFactory 侧面（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-19</code> · <a href="#img-19">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-20">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_elevated_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_elevated_Blue.jpg" width="960" height="540" alt="V15A_R4_elevated_Blue.jpg — GR-P0-06R original PNG V15A_R4_elevated_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>20. V15A_R4_elevated_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15A Artillery Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_elevated_Blue.png">V15A_R4_elevated_Blue.png</a><br>SHA-256: <code>d17d444ce7f32aa17bc8177dd4819c0f2f3e9ee973492fce7824172a0f426cc9</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_elevated_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_elevated_Blue.jpg">Raw URL</a><br>SHA-256: <code>82a9d8889adc5c62e82e1cfd35e0da31c2674b9be04858a1b560ba44796f7fbe</code> · 960×540 · 24376 bytes</dd>
+<dt>Review use</dt><dd>V15A ArtilleryFactory 斜上方（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-20</code> · <a href="#img-20">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-21">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_game_rts_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_game_rts_Blue.jpg" width="960" height="540" alt="V15A_R4_game_rts_Blue.jpg — GR-P0-06R original PNG V15A_R4_game_rts_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>21. V15A_R4_game_rts_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15A Artillery Factory</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15A_R4_game_rts_Blue.png">V15A_R4_game_rts_Blue.png</a><br>SHA-256: <code>e87086ba1241996814e243da4781374d261ba680b68185d85b01e06caa1509e4</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_game_rts_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15A_R4_game_rts_Blue.jpg">Raw URL</a><br>SHA-256: <code>3104efd1ddd0464af2b911a1a9d4fdeac285ce9001a1645112d8d13f627bb175</code> · 960×540 · 23028 bytes</dd>
+<dt>Review use</dt><dd>V15A ArtilleryFactory RTS 游戏视角（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-21</code> · <a href="#img-21">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="v15b-research-center">
+<h2>V15B Research Center <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(7 images)</span></h2>
+<p class="meta">V15B 研究中心：正面蓝/红、侧面、斜上方、RTS、蓝红同框及与地形融合。</p>
+<figure class="figure" id="img-22">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_BlueRed_same_frame.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_BlueRed_same_frame.jpg" width="960" height="540" alt="V15B_R4_BlueRed_same_frame.jpg — GR-P0-06R original PNG V15B_R4_BlueRed_same_frame.png" decoding="async"></a></div>
+<figcaption>
+<h3>22. V15B_R4_BlueRed_same_frame.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_BlueRed_same_frame.png">V15B_R4_BlueRed_same_frame.png</a><br>SHA-256: <code>5f969dfbbf073f9c5740f2d1125562e6024a5a3475cd8bcb29c5f9fc5bbdfd90</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_BlueRed_same_frame.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_BlueRed_same_frame.jpg">Raw URL</a><br>SHA-256: <code>df0819ecd1faf5499593dac69c7ec06173bde2d4e4cee0e4a0e6aca464b54115</code> · 960×540 · 27511 bytes</dd>
+<dt>Review use</dt><dd>V15B ResearchCenter 蓝红双方同框对照</dd>
+<dt>Gallery anchor</dt><dd><code>#img-22</code> · <a href="#img-22">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-23">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Blue.jpg" width="960" height="540" alt="V15B_R4_front_Blue.jpg — GR-P0-06R original PNG V15B_R4_front_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>23. V15B_R4_front_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_front_Blue.png">V15B_R4_front_Blue.png</a><br>SHA-256: <code>44c534d9453a2cd5af152e74552ca89fe85e6fb132529983c9f2fcb6aeb7c8fb</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Blue.jpg">Raw URL</a><br>SHA-256: <code>9e0f40b84006c97719162e5c2ee9690cd0c1fe1f7a1cb47b7821647df230d757</code> · 960×540 · 21566 bytes</dd>
+<dt>Review use</dt><dd>V15B ResearchCenter 正面（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-23</code> · <a href="#img-23">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-24">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Red.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Red.jpg" width="960" height="540" alt="V15B_R4_front_Red.jpg — GR-P0-06R original PNG V15B_R4_front_Red.png" decoding="async"></a></div>
+<figcaption>
+<h3>24. V15B_R4_front_Red.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_front_Red.png">V15B_R4_front_Red.png</a><br>SHA-256: <code>ab159b582aa39ba4360d57446987fc53a44e1aa96a0c283ef5dcb8a125548352</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Red.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_front_Red.jpg">Raw URL</a><br>SHA-256: <code>d7ed25498155e240b29cf6434b97d648138c3cf90de2d4475e17da1037ab86f4</code> · 960×540 · 21860 bytes</dd>
+<dt>Review use</dt><dd>V15B ResearchCenter 正面（红方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-24</code> · <a href="#img-24">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-25">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_side_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_side_Blue.jpg" width="960" height="540" alt="V15B_R4_side_Blue.jpg — GR-P0-06R original PNG V15B_R4_side_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>25. V15B_R4_side_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_side_Blue.png">V15B_R4_side_Blue.png</a><br>SHA-256: <code>6c1af31c996478d67cfc9eff174f74aa74634d8a9f8ed66703c6821462458a59</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_side_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_side_Blue.jpg">Raw URL</a><br>SHA-256: <code>0a9b941ed539208df4267e62d7ef4ddd3d3abb4409839e461ce4dfffa960bec6</code> · 960×540 · 15193 bytes</dd>
+<dt>Review use</dt><dd>V15B ResearchCenter 侧面（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-25</code> · <a href="#img-25">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-26">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_elevated_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_elevated_Blue.jpg" width="960" height="540" alt="V15B_R4_elevated_Blue.jpg — GR-P0-06R original PNG V15B_R4_elevated_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>26. V15B_R4_elevated_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_elevated_Blue.png">V15B_R4_elevated_Blue.png</a><br>SHA-256: <code>cf546b3275234e323fec7e3a3a94c8d9f1f8be33924107347cb1a363ab580124</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_elevated_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_elevated_Blue.jpg">Raw URL</a><br>SHA-256: <code>a1002936f390e4eb3791bbb1bf67ca71c2b1cd5ac598ee264c93f43c16bf94a6</code> · 960×540 · 21414 bytes</dd>
+<dt>Review use</dt><dd>V15B ResearchCenter 斜上方（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-26</code> · <a href="#img-26">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-27">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_game_rts_Blue.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_game_rts_Blue.jpg" width="960" height="540" alt="V15B_R4_game_rts_Blue.jpg — GR-P0-06R original PNG V15B_R4_game_rts_Blue.png" decoding="async"></a></div>
+<figcaption>
+<h3>27. V15B_R4_game_rts_Blue.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/V15B_R4_game_rts_Blue.png">V15B_R4_game_rts_Blue.png</a><br>SHA-256: <code>d71fd1e41e8f21f950078aa11e587d54324d4b18b628b8d133b320bf9ceb82c7</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_game_rts_Blue.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/V15B_R4_game_rts_Blue.jpg">Raw URL</a><br>SHA-256: <code>6b19bdd22db0950d87a22d596f15b72716fb00720365f45c0b180c62aa4c2c22</code> · 960×540 · 21903 bytes</dd>
+<dt>Review use</dt><dd>V15B ResearchCenter RTS 游戏视角（蓝方）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-27</code> · <a href="#img-27">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-28">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V15B_Blue_terrain_fusion.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V15B_Blue_terrain_fusion.jpg" width="960" height="540" alt="BF_V15B_Blue_terrain_fusion.jpg — GR-P0-06R original PNG BF_V15B_Blue_terrain_fusion.png" decoding="async"></a></div>
+<figcaption>
+<h3>28. BF_V15B_Blue_terrain_fusion.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>V15B Research Center</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/BF_V15B_Blue_terrain_fusion.png">BF_V15B_Blue_terrain_fusion.png</a><br>SHA-256: <code>8fa6e550595dc21a0a3c394c5cefc8126810538805838b12acec8747ab92b48e</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V15B_Blue_terrain_fusion.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Buildings/BF_V15B_Blue_terrain_fusion.jpg">Raw URL</a><br>SHA-256: <code>ba91c1a4f73e08733b9f4c87ca3130705908b43bc9fee1efde82dbf39338eff9</code> · 960×540 · 63723 bytes</dd>
+<dt>Review use</dt><dd>V15B 建筑与地形接触/融合</dd>
+<dt>Gallery anchor</dt><dd><code>#img-28</code> · <a href="#img-28">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="terrain">
+<h2>Terrain <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(10 images)</span></h2>
+<p class="meta">高地、坡缘、草地、泥地、混凝土、弹坑与地形材质。</p>
+<figure class="figure" id="img-29">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_front.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_front.jpg" width="960" height="540" alt="ENV_highland_NW_front.jpg — GR-P0-06R original PNG ENV_highland_NW_front.png" decoding="async"></a></div>
+<figcaption>
+<h3>29. ENV_highland_NW_front.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NW_front.png">ENV_highland_NW_front.png</a><br>SHA-256: <code>f072d27f7d76dc56ade9e2f2fe32302ca16bb1c9f4b523a99e02f97cce9aaddd</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_front.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_front.jpg">Raw URL</a><br>SHA-256: <code>5864d044283f640309e019046b8b33f4073fa168a050ccf063e411851e112c3d</code> · 960×540 · 49551 bytes</dd>
+<dt>Review use</dt><dd>NW 高地正面坡缘与地表过渡</dd>
+<dt>Gallery anchor</dt><dd><code>#img-29</code> · <a href="#img-29">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-30">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_elevated.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_elevated.jpg" width="960" height="540" alt="ENV_highland_NW_elevated.jpg — GR-P0-06R original PNG ENV_highland_NW_elevated.png" decoding="async"></a></div>
+<figcaption>
+<h3>30. ENV_highland_NW_elevated.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_highland_NW_elevated.png">ENV_highland_NW_elevated.png</a><br>SHA-256: <code>597d81f27f57dc74a43be6e2d685e92c2ca3f56424af81582a462791ef66558a</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_elevated.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_highland_NW_elevated.jpg">Raw URL</a><br>SHA-256: <code>0b312cbdff1abf191aed2b10a5d0e801476f0b453159ad53ba65219719afc0cf</code> · 960×540 · 46123 bytes</dd>
+<dt>Review use</dt><dd>NW 高地斜上方地形轮廓</dd>
+<dt>Gallery anchor</dt><dd><code>#img-30</code> · <a href="#img-30">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-31">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NC_slope_close.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NC_slope_close.jpg" width="960" height="540" alt="P006_highland_NC_slope_close.jpg — GR-P0-06R original PNG P006_highland_NC_slope_close.png" decoding="async"></a></div>
+<figcaption>
+<h3>31. P006_highland_NC_slope_close.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_highland_NC_slope_close.png">P006_highland_NC_slope_close.png</a><br>SHA-256: <code>e82760cf104899f4b6fd8e4873c6e6d941f4d117874142c706267bb905140e2c</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NC_slope_close.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NC_slope_close.jpg">Raw URL</a><br>SHA-256: <code>da1ffdbb713b5534a89dff403830c8d1ad8b6a8379156ffc4c50789b273871db</code> · 960×540 · 39940 bytes</dd>
+<dt>Review use</dt><dd>NC 高地坡面近景与地表混合</dd>
+<dt>Gallery anchor</dt><dd><code>#img-31</code> · <a href="#img-31">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-32">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NW_slope_close.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NW_slope_close.jpg" width="960" height="540" alt="P006_highland_NW_slope_close.jpg — GR-P0-06R original PNG P006_highland_NW_slope_close.png" decoding="async"></a></div>
+<figcaption>
+<h3>32. P006_highland_NW_slope_close.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_highland_NW_slope_close.png">P006_highland_NW_slope_close.png</a><br>SHA-256: <code>9da72f6adb805bd7c819da62cff37920d7b07b80e7146ac5146e121f7481337e</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NW_slope_close.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_highland_NW_slope_close.jpg">Raw URL</a><br>SHA-256: <code>d999a937a09c8c2d3c639b7908c2ad4a21023a45029ceec02b3713245d257a75</code> · 960×540 · 47679 bytes</dd>
+<dt>Review use</dt><dd>NW 高地坡面近景与岩土过渡</dd>
+<dt>Gallery anchor</dt><dd><code>#img-32</code> · <a href="#img-32">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-33">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_grass.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_grass.jpg" width="960" height="540" alt="ENV_material_grass.jpg — GR-P0-06R original PNG ENV_material_grass.png" decoding="async"></a></div>
+<figcaption>
+<h3>33. ENV_material_grass.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_grass.png">ENV_material_grass.png</a><br>SHA-256: <code>c317018ca6443d3a18ba3a384becb0cd83c21a362cc6cba5dd3355a7939a72db</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_grass.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_grass.jpg">Raw URL</a><br>SHA-256: <code>0167f9d8c9638bf1716e99d8980082808dd78237b80a5e37125f8d008c522d62</code> · 960×540 · 47349 bytes</dd>
+<dt>Review use</dt><dd>草地材质近景</dd>
+<dt>Gallery anchor</dt><dd><code>#img-33</code> · <a href="#img-33">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-34">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_mud_crater_soil.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_mud_crater_soil.jpg" width="960" height="540" alt="ENV_material_mud_crater_soil.jpg — GR-P0-06R original PNG ENV_material_mud_crater_soil.png" decoding="async"></a></div>
+<figcaption>
+<h3>34. ENV_material_mud_crater_soil.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_mud_crater_soil.png">ENV_material_mud_crater_soil.png</a><br>SHA-256: <code>9e728d529917d6be8c538a2042336f9b0dc1e5f07d80c27d266234e364edd40e</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_mud_crater_soil.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_mud_crater_soil.jpg">Raw URL</a><br>SHA-256: <code>72a2b332d20d0b4e8ef23495e60b008aec2acd8b5b574ae57c7e249037fa659a</code> · 960×540 · 35347 bytes</dd>
+<dt>Review use</dt><dd>泥地/弹坑土壤近景</dd>
+<dt>Gallery anchor</dt><dd><code>#img-34</code> · <a href="#img-34">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-35">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_concrete_pad.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_concrete_pad.jpg" width="960" height="540" alt="ENV_material_concrete_pad.jpg — GR-P0-06R original PNG ENV_material_concrete_pad.png" decoding="async"></a></div>
+<figcaption>
+<h3>35. ENV_material_concrete_pad.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_material_concrete_pad.png">ENV_material_concrete_pad.png</a><br>SHA-256: <code>1b1ad90fd194fdf9974fc15eb7c1a9d2f3fc8c89c12edd038d9b3e55a1deece5</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_concrete_pad.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_material_concrete_pad.jpg">Raw URL</a><br>SHA-256: <code>0ef058d96c6a47303529e22d4c9ce898ad802b61183bb3ce61e5a3228550eb2b</code> · 960×540 · 61123 bytes</dd>
+<dt>Review use</dt><dd>混凝土硬质地表近景</dd>
+<dt>Gallery anchor</dt><dd><code>#img-35</code> · <a href="#img-35">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-36">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_meadow_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_meadow_rts.jpg" width="960" height="540" alt="P006_meadow_rts.jpg — GR-P0-06R original PNG P006_meadow_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>36. P006_meadow_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_meadow_rts.png">P006_meadow_rts.png</a><br>SHA-256: <code>ba5e772e5d76b3bfbc64fbb78ff223f07896fd06997a6f29a5a73df3e106f663</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_meadow_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_meadow_rts.jpg">Raw URL</a><br>SHA-256: <code>bca99f43104d07cc876badc06c9248ae8c2b5d3efba19d795112969a033b09fc</code> · 960×540 · 46776 bytes</dd>
+<dt>Review use</dt><dd>草甸 RTS 视角与区域变化</dd>
+<dt>Gallery anchor</dt><dd><code>#img-36</code> · <a href="#img-36">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-37">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_crater_low_angle.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_crater_low_angle.jpg" width="960" height="540" alt="P006_crater_low_angle.jpg — GR-P0-06R original PNG P006_crater_low_angle.png" decoding="async"></a></div>
+<figcaption>
+<h3>37. P006_crater_low_angle.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_crater_low_angle.png">P006_crater_low_angle.png</a><br>SHA-256: <code>7f7d9c01610cf664cad6cc4317767402474d41ee67c0ffdb2d6f247b1523f46c</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_crater_low_angle.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/P006_crater_low_angle.jpg">Raw URL</a><br>SHA-256: <code>c8a9f5e2f9ad389a673684240f4af8d729a9e2aeeebda455f12f7801fcb27588</code> · 960×540 · 45899 bytes</dd>
+<dt>Review use</dt><dd>弹坑低角度近景与凹陷/焦土边缘</dd>
+<dt>Gallery anchor</dt><dd><code>#img-37</code> · <a href="#img-37">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-38">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_crater_46_33_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_crater_46_33_near.jpg" width="960" height="540" alt="ENV_crater_46_33_near.jpg — GR-P0-06R original PNG ENV_crater_46_33_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>38. ENV_crater_46_33_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Terrain</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_crater_46_33_near.png">ENV_crater_46_33_near.png</a><br>SHA-256: <code>cafb4b612437723a12f3f40b1065b89f5185f8df1d9b61084e347f41e954f84a</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_crater_46_33_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Terrain/ENV_crater_46_33_near.jpg">Raw URL</a><br>SHA-256: <code>6b21e506d9631a8cca6044aa6daec27ca53699e37aaacae7d06105f24c80b148</code> · 960×540 · 33962 bytes</dd>
+<dt>Review use</dt><dd>弹坑 (46,33) 近景与接触阴影</dd>
+<dt>Gallery anchor</dt><dd><code>#img-38</code> · <a href="#img-38">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="roads">
+<h2>Roads <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(4 images)</span></h2>
+<p class="meta">道路近景、RTS、路缘近景与道路 A/B 对照。</p>
+<figure class="figure" id="img-39">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_near.jpg" width="960" height="540" alt="ENV_road_near.jpg — GR-P0-06R original PNG ENV_road_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>39. ENV_road_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Roads</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_road_near.png">ENV_road_near.png</a><br>SHA-256: <code>2011e5a7d8c94e7d3479a495cec51f2f94cf43e5d3808bf799df2de811923b07</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_near.jpg">Raw URL</a><br>SHA-256: <code>f4eef1a60f7a7fad45ce6438a04bc892981ff7c28919f621c18aa160c67ba206</code> · 960×540 · 43967 bytes</dd>
+<dt>Review use</dt><dd>道路近景与路肩过渡</dd>
+<dt>Gallery anchor</dt><dd><code>#img-39</code> · <a href="#img-39">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-40">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_rts.jpg" width="960" height="540" alt="ENV_road_rts.jpg — GR-P0-06R original PNG ENV_road_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>40. ENV_road_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Roads</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_road_rts.png">ENV_road_rts.png</a><br>SHA-256: <code>75e019153435b74f95a362e350222b72e14f369e417734453a9ce7737b671143</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/ENV_road_rts.jpg">Raw URL</a><br>SHA-256: <code>f6379dc3bdc63bdf6bc61ae445a9dbd223ff7f9e3083f065ac76aa2149d01e2b</code> · 960×540 · 59602 bytes</dd>
+<dt>Review use</dt><dd>道路 RTS 视角</dd>
+<dt>Gallery anchor</dt><dd><code>#img-40</code> · <a href="#img-40">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-41">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/P006_road_edge_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/P006_road_edge_near.jpg" width="960" height="540" alt="P006_road_edge_near.jpg — GR-P0-06R original PNG P006_road_edge_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>41. P006_road_edge_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Roads</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_road_edge_near.png">P006_road_edge_near.png</a><br>SHA-256: <code>40769be84de7f76ec8e264736d689582616d0746651b234f5212f6c813a73105</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Roads/P006_road_edge_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/P006_road_edge_near.jpg">Raw URL</a><br>SHA-256: <code>8ef0d3f38714766ef85d56d2ae1eb48bd89d7298a41ca6f32e64f3cf725ef70a</code> · 960×540 · 46636 bytes</dd>
+<dt>Review use</dt><dd>道路边缘近景与波浪路缘</dd>
+<dt>Gallery anchor</dt><dd><code>#img-41</code> · <a href="#img-41">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-42">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/AB_1280x720_road_P0_05.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/AB_1280x720_road_P0_05.jpg" width="960" height="540" alt="AB_1280x720_road_P0_05.jpg — GR-P0-06R original PNG AB_1280x720_road_P0_05.png" decoding="async"></a></div>
+<figcaption>
+<h3>42. AB_1280x720_road_P0_05.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Roads</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/AB_1280x720_road_P0_05.png">AB_1280x720_road_P0_05.png</a><br>SHA-256: <code>4399ce5c233c18b60f7647d90d6b3f5160f6a6c4a60ddb971bc9b3037287b677</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Roads/AB_1280x720_road_P0_05.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Roads/AB_1280x720_road_P0_05.jpg">Raw URL</a><br>SHA-256: <code>b3fca6fe8d1219bb2cdf5a1b0e35d156013a690c298f16a334006b834ed88405</code> · 960×540 · 47728 bytes</dd>
+<dt>Review use</dt><dd>同镜头道路 A/B 对照：当前版本画面</dd>
+<dt>Gallery anchor</dt><dd><code>#img-42</code> · <a href="#img-42">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="vegetation">
+<h2>Vegetation <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(4 images)</span></h2>
+<p class="meta">北侧与西侧植被近景和 RTS 视角。</p>
+<figure class="figure" id="img-43">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_near.jpg" width="960" height="540" alt="ENV_vegetation_north_near.jpg — GR-P0-06R original PNG ENV_vegetation_north_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>43. ENV_vegetation_north_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Vegetation</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_north_near.png">ENV_vegetation_north_near.png</a><br>SHA-256: <code>041663d537d5fa2271fde63e3ae592a983fe96f8619d7a6d6ae6c1f4e1d3686d</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_near.jpg">Raw URL</a><br>SHA-256: <code>2698e4725a33e9d45a5d4ee40921cd909fed399a9308cedcd5e5dd0ba218e579</code> · 960×540 · 35591 bytes</dd>
+<dt>Review use</dt><dd>北侧植被近景与接地关系</dd>
+<dt>Gallery anchor</dt><dd><code>#img-43</code> · <a href="#img-43">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-44">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_rts.jpg" width="960" height="540" alt="ENV_vegetation_north_rts.jpg — GR-P0-06R original PNG ENV_vegetation_north_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>44. ENV_vegetation_north_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Vegetation</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_north_rts.png">ENV_vegetation_north_rts.png</a><br>SHA-256: <code>c2b8352e2ea9057a242c4080ce6ea3c60a07d07bffc12e32d1b7b8aed43fc860</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_north_rts.jpg">Raw URL</a><br>SHA-256: <code>34f34e4a083050235e80e9fd59305dc51fe8966e213d9c92776f475b97f6bcb4</code> · 960×540 · 31722 bytes</dd>
+<dt>Review use</dt><dd>北侧植被 RTS 视角</dd>
+<dt>Gallery anchor</dt><dd><code>#img-44</code> · <a href="#img-44">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-45">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_near.jpg" width="960" height="540" alt="ENV_vegetation_west_near.jpg — GR-P0-06R original PNG ENV_vegetation_west_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>45. ENV_vegetation_west_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Vegetation</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_west_near.png">ENV_vegetation_west_near.png</a><br>SHA-256: <code>691b2a296a4b3917a109fda3380b84d9a98f4f85ea3ea5a3088b004f06889451</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_near.jpg">Raw URL</a><br>SHA-256: <code>5c85d9d180a8aa763269fff5da5c06d431604e4d15181b86845e33656cd88ca7</code> · 960×540 · 50776 bytes</dd>
+<dt>Review use</dt><dd>西侧植被近景与颜色变化</dd>
+<dt>Gallery anchor</dt><dd><code>#img-45</code> · <a href="#img-45">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-46">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_rts.jpg" width="960" height="540" alt="ENV_vegetation_west_rts.jpg — GR-P0-06R original PNG ENV_vegetation_west_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>46. ENV_vegetation_west_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Vegetation</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_vegetation_west_rts.png">ENV_vegetation_west_rts.png</a><br>SHA-256: <code>3de62fb58b3f2c8fbf4e42d37cf284ee4b854930d023444c190c035c73081f28</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Vegetation/ENV_vegetation_west_rts.jpg">Raw URL</a><br>SHA-256: <code>580ac769b21bcefd913314b3fddb7e2c6bc242d7cf8bc4769402fa1f5afaf011</code> · 960×540 · 47066 bytes</dd>
+<dt>Review use</dt><dd>西侧植被 RTS 视角</dd>
+<dt>Gallery anchor</dt><dd><code>#img-46</code> · <a href="#img-46">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="settlement">
+<h2>Settlement <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(5 images)</span></h2>
+<p class="meta">民房 A/B/C、聚落排景与北侧聚落 RTS。</p>
+<figure class="figure" id="img-47">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_A_settlement.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_A_settlement.jpg" width="960" height="540" alt="P006_house_A_settlement.jpg — GR-P0-06R original PNG P006_house_A_settlement.png" decoding="async"></a></div>
+<figcaption>
+<h3>47. P006_house_A_settlement.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Settlement</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_A_settlement.png">P006_house_A_settlement.png</a><br>SHA-256: <code>d8c8c1c71b312734ab7eba97a70bf094261805327329547c14f8bbc708377283</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_A_settlement.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_A_settlement.jpg">Raw URL</a><br>SHA-256: <code>0058013dc31a7d8bed3290a3b5896726a2f156a14e162c590567bc9a26ebb1d0</code> · 960×540 · 36213 bytes</dd>
+<dt>Review use</dt><dd>民房 A 聚落近景（农舍变体）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-47</code> · <a href="#img-47">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-48">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_B_settlement.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_B_settlement.jpg" width="960" height="540" alt="P006_house_B_settlement.jpg — GR-P0-06R original PNG P006_house_B_settlement.png" decoding="async"></a></div>
+<figcaption>
+<h3>48. P006_house_B_settlement.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Settlement</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_B_settlement.png">P006_house_B_settlement.png</a><br>SHA-256: <code>de19a940c2814bf124b52a2844f408145bdeaa423be21bcebb696bc4cd7d500e</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_B_settlement.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_B_settlement.jpg">Raw URL</a><br>SHA-256: <code>ddb172afb12ef65d78e015c328127157301dac879da07a6b90ad6db4685b233e</code> · 960×540 · 35677 bytes</dd>
+<dt>Review use</dt><dd>民房 B 聚落近景（砖房变体）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-48</code> · <a href="#img-48">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-49">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_C_settlement.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_C_settlement.jpg" width="960" height="540" alt="P006_house_C_settlement.jpg — GR-P0-06R original PNG P006_house_C_settlement.png" decoding="async"></a></div>
+<figcaption>
+<h3>49. P006_house_C_settlement.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Settlement</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_C_settlement.png">P006_house_C_settlement.png</a><br>SHA-256: <code>7c940fb6010bf1ed220fe8b7d06f79cf06d3541e46ca0e32c1709fdd95ba6e81</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_C_settlement.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_C_settlement.jpg">Raw URL</a><br>SHA-256: <code>05a691aeb52e1ff01b9d7feefb5e77475c9be3f6c18a32f3305ab05ae15a6886</code> · 960×540 · 33798 bytes</dd>
+<dt>Review use</dt><dd>民房 C 聚落近景（石砌变体）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-49</code> · <a href="#img-49">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-50">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_settlement_row.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_settlement_row.jpg" width="960" height="540" alt="P006_house_settlement_row.jpg — GR-P0-06R original PNG P006_house_settlement_row.png" decoding="async"></a></div>
+<figcaption>
+<h3>50. P006_house_settlement_row.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Settlement</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/P006_house_settlement_row.png">P006_house_settlement_row.png</a><br>SHA-256: <code>c4552af21ad65ebd2cfdb7318692e21b8c4eefadeca61c3dca245ae5a7311297</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_settlement_row.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/P006_house_settlement_row.jpg">Raw URL</a><br>SHA-256: <code>addd6659d3c47808bb5736c48185f290c3412d3375467aeb5a39515fdbb7a7e2</code> · 960×540 · 48474 bytes</dd>
+<dt>Review use</dt><dd>聚落整体排景与重复感检查</dd>
+<dt>Gallery anchor</dt><dd><code>#img-50</code> · <a href="#img-50">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-51">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/ENV_houses_north_row.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/ENV_houses_north_row.jpg" width="960" height="540" alt="ENV_houses_north_row.jpg — GR-P0-06R original PNG ENV_houses_north_row.png" decoding="async"></a></div>
+<figcaption>
+<h3>51. ENV_houses_north_row.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Settlement</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_houses_north_row.png">ENV_houses_north_row.png</a><br>SHA-256: <code>35ddded6ca7be183ee623290e8518e616987d3a40591db1bb43ff80f6717e535</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Settlement/ENV_houses_north_row.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Settlement/ENV_houses_north_row.jpg">Raw URL</a><br>SHA-256: <code>999be39e5878c1036bb1790a6675d4ae3907dd8ea8092d624f8eba345d87efae</code> · 960×540 · 63259 bytes</dd>
+<dt>Review use</dt><dd>北侧聚落 RTS 环境视角</dd>
+<dt>Gallery anchor</dt><dd><code>#img-51</code> · <a href="#img-51">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="ruins">
+<h2>Ruins <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(3 images)</span></h2>
+<p class="meta">北侧/南侧废墟近景与东侧废墟 RTS。</p>
+<figure class="figure" id="img-52">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_North_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_North_near.jpg" width="960" height="540" alt="ENV_ruin_North_near.jpg — GR-P0-06R original PNG ENV_ruin_North_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>52. ENV_ruin_North_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Ruins</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_North_near.png">ENV_ruin_North_near.png</a><br>SHA-256: <code>721ff9770913d36904a812eff1c28153276da7e44cd5fd10e43b91ef7eb7b6fb</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_North_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_North_near.jpg">Raw URL</a><br>SHA-256: <code>7c434db76a4bd94a96a208164246b9a4580a192bf91b4c386129e66cde8d503e</code> · 960×540 · 44767 bytes</dd>
+<dt>Review use</dt><dd>北侧废墟近景、碎石与地面接触</dd>
+<dt>Gallery anchor</dt><dd><code>#img-52</code> · <a href="#img-52">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-53">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_South_near.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_South_near.jpg" width="960" height="540" alt="ENV_ruin_South_near.jpg — GR-P0-06R original PNG ENV_ruin_South_near.png" decoding="async"></a></div>
+<figcaption>
+<h3>53. ENV_ruin_South_near.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Ruins</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_South_near.png">ENV_ruin_South_near.png</a><br>SHA-256: <code>f486f29f304f754608cc8582e233fa324b8e820a02917b590fbabcbf90821d1b</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_South_near.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_South_near.jpg">Raw URL</a><br>SHA-256: <code>2ad79cd2c4c25c7e101b955571964e0ae24e3b6a5137d19254a009efd848b0d6</code> · 960×540 · 44519 bytes</dd>
+<dt>Review use</dt><dd>南侧废墟近景与布局变化</dd>
+<dt>Gallery anchor</dt><dd><code>#img-53</code> · <a href="#img-53">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-54">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_East_rts.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_East_rts.jpg" width="960" height="540" alt="ENV_ruin_East_rts.jpg — GR-P0-06R original PNG ENV_ruin_East_rts.png" decoding="async"></a></div>
+<figcaption>
+<h3>54. ENV_ruin_East_rts.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>Ruins</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/ENV_ruin_East_rts.png">ENV_ruin_East_rts.png</a><br>SHA-256: <code>39f317a0f8295838d617126b89e3d3a9f8140be00c69b646b038c96bf0019a74</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_East_rts.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Ruins/ENV_ruin_East_rts.jpg">Raw URL</a><br>SHA-256: <code>d53e65c33559b6e75ab5ea694d32f8e916429b68816441ebb15257c0c2803aea</code> · 960×540 · 41689 bytes</dd>
+<dt>Review use</dt><dd>东侧废墟 RTS 视角与辨识度</dd>
+<dt>Gallery anchor</dt><dd><code>#img-54</code> · <a href="#img-54">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+<section class="category" id="hud-gameplay">
+<h2>HUD and Gameplay <span style="font-size:13px;color:#9aa4b2;font-weight:normal">(6 images)</span></h2>
+<p class="meta">1280×720 与 1600×900 战斗 HUD、科技面板、结算、多单位与战斗特效。</p>
+<figure class="figure" id="img-55">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_battle_R4_scene.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_battle_R4_scene.jpg" width="960" height="540" alt="PC_run_1280x720_battle_R4_scene.jpg — GR-P0-06R original PNG PC_run_1280x720_battle_R4_scene.png" decoding="async"></a></div>
+<figcaption>
+<h3>55. PC_run_1280x720_battle_R4_scene.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>HUD and Gameplay</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_battle_R4_scene.png">PC_run_1280x720_battle_R4_scene.png</a><br>SHA-256: <code>330c651779f5852767fa8c6a2814b4209ec5358d76e3d39f4e98e774cf826ae6</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_battle_R4_scene.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_battle_R4_scene.jpg">Raw URL</a><br>SHA-256: <code>052ba3d2c645420fb689c5c069088e182712aebdb064b7995cb3022adb40aca2</code> · 960×540 · 76652 bytes</dd>
+<dt>Review use</dt><dd>1280×720 战斗 HUD（R4 场景）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-55</code> · <a href="#img-55">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-56">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1600x900_battle.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1600x900_battle.jpg" width="960" height="540" alt="PC_run_1600x900_battle.jpg — GR-P0-06R original PNG PC_run_1600x900_battle.png" decoding="async"></a></div>
+<figcaption>
+<h3>56. PC_run_1600x900_battle.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>HUD and Gameplay</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1600x900_battle.png">PC_run_1600x900_battle.png</a><br>SHA-256: <code>3016a06c573ef1794a2dec0a0928e1b3a1cbf69474a2b37fef08b6806bad355e</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1600x900_battle.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1600x900_battle.jpg">Raw URL</a><br>SHA-256: <code>6aadab781cc3a19aaf3742014be1b608d6b2133f1da87a611e167c5d81032cc5</code> · 960×540 · 76204 bytes</dd>
+<dt>Review use</dt><dd>1600×900 战斗 HUD</dd>
+<dt>Gallery anchor</dt><dd><code>#img-56</code> · <a href="#img-56">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-57">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_tech_expanded.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_tech_expanded.jpg" width="960" height="540" alt="PC_run_1280x720_tech_expanded.jpg — GR-P0-06R original PNG PC_run_1280x720_tech_expanded.png" decoding="async"></a></div>
+<figcaption>
+<h3>57. PC_run_1280x720_tech_expanded.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>HUD and Gameplay</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_tech_expanded.png">PC_run_1280x720_tech_expanded.png</a><br>SHA-256: <code>b1fca3a21586e2ca255f4325314fde992cde6dc769c69bb6ee1b3cb60f06ee82</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_tech_expanded.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_tech_expanded.jpg">Raw URL</a><br>SHA-256: <code>93ca770c40a47538fcb4a78d1bb017d5e883ab058dff094463b2e096cf6c6770</code> · 960×540 · 81803 bytes</dd>
+<dt>Review use</dt><dd>1280×720 科技面板展开</dd>
+<dt>Gallery anchor</dt><dd><code>#img-57</code> · <a href="#img-57">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-58">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_settlement.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_settlement.jpg" width="960" height="540" alt="PC_run_1280x720_settlement.jpg — GR-P0-06R original PNG PC_run_1280x720_settlement.png" decoding="async"></a></div>
+<figcaption>
+<h3>58. PC_run_1280x720_settlement.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>HUD and Gameplay</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/PC_run_1280x720_settlement.png">PC_run_1280x720_settlement.png</a><br>SHA-256: <code>4897da2be7086960c89ccc1b76009020f356d50def66a930e7972b57988463c5</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_settlement.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PC_run_1280x720_settlement.jpg">Raw URL</a><br>SHA-256: <code>dd082728b86ce42b00e193d49b75ecb6dbd654a1cbb129c19172008bc790afef</code> · 960×540 · 76056 bytes</dd>
+<dt>Review use</dt><dd>1280×720 结算界面</dd>
+<dt>Gallery anchor</dt><dd><code>#img-58</code> · <a href="#img-58">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-59">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_multi_units.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_multi_units.jpg" width="960" height="540" alt="PERF_multi_units.jpg — GR-P0-06R original PNG PERF_multi_units.png" decoding="async"></a></div>
+<figcaption>
+<h3>59. PERF_multi_units.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>HUD and Gameplay</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/PERF_multi_units.png">PERF_multi_units.png</a><br>SHA-256: <code>15a19b190e55400b42e30ef2fad5720f6198e2f0fc166e8f86344e027771f541</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_multi_units.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_multi_units.jpg">Raw URL</a><br>SHA-256: <code>0fe8cdc81112e78cd7be4e27fab37416cb5074f5dc6453b1180474dc3f48ebea</code> · 960×540 · 76338 bytes</dd>
+<dt>Review use</dt><dd>多单位场景与远景单位辨识</dd>
+<dt>Gallery anchor</dt><dd><code>#img-59</code> · <a href="#img-59">relative link</a></dd>
+</dl>
+</figcaption></figure>
+<figure class="figure" id="img-60">
+<div class="img-wrap"><a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_combat_effects.jpg" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_combat_effects.jpg" width="960" height="540" alt="PERF_combat_effects.jpg — GR-P0-06R original PNG PERF_combat_effects.png" decoding="async"></a></div>
+<figcaption>
+<h3>60. PERF_combat_effects.jpg</h3>
+<dl>
+<dt>Gallery section</dt><dd>HUD and Gameplay</dd>
+<dt>Source stage</dt><dd>GR_P0_06R — real Unity runtime capture</dd>
+<dt>Original PNG</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06R/04_RUNTIME_CAPTURES/PERF_combat_effects.png">PERF_combat_effects.png</a><br>SHA-256: <code>6e45e3675ec71cfb0caec0457c1646cc60d997b0f16a2ba6dc2ce8c3b31e471b</code></dd>
+<dt>JPEG proxy</dt><dd><a href="https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_combat_effects.jpg">GitHub Blob</a> · <a href="https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/main/GR_P0_06V/JPEG_PROXIES/Gameplay/PERF_combat_effects.jpg">Raw URL</a><br>SHA-256: <code>094c69e31f64b6dacd87d5e95acf8531eb596212cbad867d093a6ee81a1c5d35</code> · 960×540 · 76411 bytes</dd>
+<dt>Review use</dt><dd>战斗特效场景（烟尘/火光/焦土）</dd>
+<dt>Gallery anchor</dt><dd><code>#img-60</code> · <a href="#img-60">relative link</a></dd>
+</dl>
+</figcaption></figure>
+</section>
+</main>
+<footer>GR-P0-06W visual review render access · MainAgent does not sign any art PASS, battlefield PASS or GR-P0 final PASS. ChatGPT is the independent review node; Android remains BLOCKED and P1 has not started.</footer>
+</body>
+</html>
