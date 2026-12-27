@@ -1,0 +1,22 @@
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-15 01:37:33)
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Total files 0 | Changed 0 | Failed 0
+Info: Saved "ArmorFactory_R3.blend"
+
+FBX export starting... 'E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ArmorFactory_R3.fbx'
+export finished in 0.0469 sec.
+R2_MODEL_DONE {"name": "ArmorFactory_R3", "tris": 14012, "verts": 7744, "materials": ["M_BldConcrete", "M_BldBody", "M_BldStripe", "M_BldMetal", "M_BldRoof", "M_BldDark", "M_BldGlass", "M_BldWood"], "boundsBlender": {"min": [-4.705, -2.9, -0.028], "max": [4.51, 3.5, 6.35], "size": [9.215, 6.4, 6.378]}, "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ArmorFactory_R3.fbx", "fbxBytes": 274044}
+Info: Saved "ArtilleryFactory_R3.blend"
+
+FBX export starting... 'E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ArtilleryFactory_R3.fbx'
+export finished in 0.0469 sec.
+R2_MODEL_DONE {"name": "ArtilleryFactory_R3", "tris": 15204, "verts": 8452, "materials": ["M_BldConcrete", "M_BldStripe", "M_BldBody", "M_BldMetal", "M_BldRoof", "M_BldGlass", "M_BldDark", "M_BldWood"], "boundsBlender": {"min": [-4.65, -2.9, 0.0], "max": [4.7, 3.93, 8.22], "size": [9.35, 6.83, 8.22]}, "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ArtilleryFactory_R3.fbx", "fbxBytes": 292764}
+Info: Saved "ResearchCenter_R3.blend"
+
+FBX export starting... 'E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ResearchCenter_R3.fbx'
+export finished in 0.0469 sec.
+R2_MODEL_DONE {"name": "ResearchCenter_R3", "tris": 16132, "verts": 8810, "materials": ["M_BldConcrete", "M_BldDark", "M_BldBody", "M_BldMetal", "M_BldGlass", "M_BldStripe", "M_BldRoof", "M_BldWood"], "boundsBlender": {"min": [-4.49, -2.8, 0.0], "max": [4.606, 3.06, 5.95], "size": [9.096, 5.86, 5.95]}, "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ResearchCenter_R3.fbx", "fbxBytes": 354844}
+R2_ALL_DONE {"task": "GR-P0-04 R2 rework models (R3 internal)", "generated": "2026-12-27T18:12:44", "models": [{"name": "ArmorFactory_R3", "tris": 14012, "verts": 7744, "materials": ["M_BldConcrete", "M_BldBody", "M_BldStripe", "M_BldMetal", "M_BldRoof", "M_BldDark", "M_BldGlass", "M_BldWood"], "boundsBlender": {"min": [-4.705, -2.9, -0.028], "max": [4.51, 3.5, 6.35], "size": [9.215, 6.4, 6.378]}, "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ArmorFactory_R3.fbx", "fbxBytes": 274044, "key": "V14"}, {"name": "ArtilleryFactory_R3", "tris": 15204, "verts": 8452, "materials": ["M_BldConcrete", "M_BldStripe", "M_BldBody", "M_BldMetal", "M_BldRoof", "M_BldGlass", "M_BldDark", "M_BldWood"], "boundsBlender": {"min": [-4.65, -2.9, 0.0], "max": [4.7, 3.93, 8.22], "size": [9.35, 6.83, 8.22]}, "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ArtilleryFactory_R3.fbx", "fbxBytes": 292764, "key": "V15A"}, {"name": "ResearchCenter_R3", "tris": 16132, "verts": 8810, "materials": ["M_BldConcrete", "M_BldDark", "M_BldBody", "M_BldMetal", "M_BldGlass", "M_BldStripe", "M_BldRoof", "M_BldWood"], "boundsBlender": {"min": [-4.49, -2.8, 0.0], "max": [4.606, 3.06, 5.95], "size": [9.096, 5.86, 5.95]}, "fbx": "E:\\Game_AI_Agent\\GreyRidgeGame\\Assets\\GreyRidge\\Art\\Resources\\P1Buildings\\R3\\ResearchCenter_R3.fbx", "fbxBytes": 354844, "key": "V15B"}]}
+
+Blender quit

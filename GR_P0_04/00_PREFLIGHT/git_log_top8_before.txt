@@ -1,0 +1,8 @@
+abd9a71 GR-P0-03: closeout report, checksum manifests and final preflight snapshots
+3f256f7 GR-P0-03: R2 building rework, UDS recovery evidence and final test closure
+ab5d96d GR-P0-02: close core P0 defects, HUD recovery and regression tests
+c5ff493 GR-VISUAL-15B-CLOSEOUT: evidence index addendum (main commit 3a90dc4 hash backfill)
+3a90dc4 GR-VISUAL-15B-CLOSEOUT: independent review pack, PC/Android build evidence, tests and acceptance reports
+acd3612 ART-PIPELINE-01 P0 round1: SG_Substation 玻璃渐变贴图+EMISSION+实时反射探针、混凝土/墙板去噪与流痕、草地-土混合地面贴图、Probe 光照提亮（PC/Mobile 各 13 张复拍）；自审仍 PARTIAL（玻璃/颗粒未闭环，新增 Mobile 偏暗观察项 D-1）
+3ed7581 VISUAL-15B: evidence index addendum (git final state, manifest, SHA256SUMS)
+b046979 VISUAL-15B: ResearchCenter dedicated model + V15B PBR material system

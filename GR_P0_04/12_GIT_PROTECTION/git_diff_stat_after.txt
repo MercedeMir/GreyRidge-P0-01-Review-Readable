@@ -1,0 +1,13 @@
+ Assets/Settings/Mobile_RPAsset.asset               |  2 +-
+ Assets/Settings/PC_RPAsset.asset                   | 14 ++++--
+ .../P1ArtilleryFactoryV15APlayModeTests.cs         | 19 ++++----
+ .../PlayMode/P1ResearchCenterV15BPlayModeTests.cs  | 19 ++++----
+ Assets/_Project/Scripts/Runtime/P1/P1Base.cs       | 25 ++++++++--
+ Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs    | 11 +++--
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         | 28 ++++++-----
+ .../Scripts/Runtime/P1/P1BattlefieldMap.cs         | 54 +++++++++++++++-------
+ Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs  | 12 +++++
+ Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs     | 24 +++++-----
+ .../_Project/Scripts/Runtime/P1/P1LightingV13.cs   | 25 +++++++++-
+ README.md                                          | 23 +++++----
+ 12 files changed, 173 insertions(+), 83 deletions(-)

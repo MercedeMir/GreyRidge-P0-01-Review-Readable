@@ -1,0 +1,40 @@
+MAIN: Launching Unity Data Store - E:/Unity/Editors/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+MAIN: Unity Data Store artifact dir = Library/DataStore, working dir = E:/Game_AI_Agent/GreyRidgeGameUnity Data Store running and initialised
+MAIN: Assets\_Project\Scripts\Editor\Build\P1ProdCapture.cs(21,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: mgr, sys, cam, rig, outDir, quality, phase, startTime, done, hooked, setupDone, queued, ordered, redFacShot, redTankShot, timeoutLogged, retreated, blueTankIdx, tankMovePos, hudShotFrame.
+MAIN: Assets\_Project\Scripts\Editor\Build\P1ProdCapture.cs(21,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: mgr, sys, cam, rig, outDir, quality, phase, startTime, done, hooked, setupDone, queued, ordered, redFacShot, redTankShot, timeoutLogged, retreated, blueTankIdx, tankMovePos, hudShotFrame.
+MAIN: Starting new worker id: 0 with log in E:/Game_AI_Agent/GreyRidgeGame/Logs/AssetImportWorkerHW0.log
+MAIN: Asset Pipeline Refresh (id=e127895abcc98d64cb644426b8809fcc): Total: 53.446 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+MAIN: Unity Data Store service shutdown timeout
+MAIN: Unity Data Store service was successfully shut down
+MAIN: UDS shutting down local client system
+AssetImportWorkerHW0-prev.log: [Licensing::Module] LicensingClient has failed validation; ignoring
+AssetImportWorkerHW0-prev.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0-prev.log: 	initialDomainReloadingComplete (442ms)
+AssetImportWorkerHW0-prev.log: 			LogAssemblyErrors (5ms)
+AssetImportWorkerHW0-prev.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0-prev.log: 	initialDomainReloadingComplete (208ms)
+AssetImportWorkerHW0-prev.log: 			LogAssemblyErrors (6ms)
+AssetImportWorkerHW0-UDS-prev.log: Initialising UDS system complete:
+AssetImportWorkerHW0-UDS-prev.log:   - Service connected: true
+AssetImportWorkerHW0-UDS.log: Initialising UDS system complete:
+AssetImportWorkerHW0-UDS.log:   - Service connected: true
+AssetImportWorkerHW0.log: [Licensing::Module] LicensingClient has failed validation; ignoring
+AssetImportWorkerHW0.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0.log: 	initialDomainReloadingComplete (769ms)
+AssetImportWorkerHW0.log: 			LogAssemblyErrors (7ms)
+AssetImportWorkerHW0.log: [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+AssetImportWorkerHW0.log: 	initialDomainReloadingComplete (250ms)
+AssetImportWorkerHW0.log: 			LogAssemblyErrors (7ms)
+Editor-UDS-prev.log: Initialising UDS system complete:
+Editor-UDS-prev.log:   - Service connected: false
+Editor-UDS-prev.log: Shut down UDS service system complete
+Editor-UDS.log: Initialising UDS system complete:
+Editor-UDS.log:   - Service connected: false
+Editor-UDS.log: Shut down UDS service system complete
+UDS-Service-prev.log: Initialising UDS system complete:
+UDS-Service-prev.log: Starting Unity Data Store Application
+UDS-Service-prev.log: Unity Data Store Application Complete
+UDS-Service-prev.log: Shut down UDS service system complete
+UDS-Service.log: Initialising UDS system complete:
+UDS-Service.log: Starting Unity Data Store Application
+UDS-Service.log: Unity Data Store Application Complete

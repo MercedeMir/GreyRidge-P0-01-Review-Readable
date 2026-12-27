@@ -1,0 +1,5 @@
+abd9a71 GR-P0-03: closeout report, checksum manifests and final preflight snapshots
+3f256f7 GR-P0-03: R2 building rework, UDS recovery evidence and final test closure
+ab5d96d GR-P0-02: close core P0 defects, HUD recovery and regression tests
+c5ff493 GR-VISUAL-15B-CLOSEOUT: evidence index addendum (main commit 3a90dc4 hash backfill)
+3a90dc4 GR-VISUAL-15B-CLOSEOUT: independent review pack, PC/Android build evidence, tests and acceptance reports

@@ -1,0 +1,1 @@
+"E:\Unity\Editors\6000.7.0f1\Editor\Unity.exe" -batchmode -projectPath E:\Game_AI_Agent\GreyRidgeGame -buildTarget StandaloneWindows64 -executeMethod GreyRidge.Editor.GreyRidgeP004Build.BuildPcDevelopment -grp004Attempt attempt8 -quit -logFile E:\Game_AI_Agent\GreyRidge\P0_04_EVIDENCE\jobs\BuildPc\attempt8\unity.log

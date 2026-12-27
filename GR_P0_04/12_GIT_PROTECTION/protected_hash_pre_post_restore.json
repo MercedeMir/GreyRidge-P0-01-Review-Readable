@@ -1,0 +1,74 @@
+[
+  {
+    "baseline": "Assets___Project__Scenes__00_MainMenu.unity",
+    "target": "Assets\\_Project\\Scenes\\00_MainMenu.unity",
+    "baselineSha256": "61000FD4E26206D3B5769A8596C4540FE00AB1A2FA6BB0866C82DCF6CFF34270",
+    "preSha256": "61000FD4E26206D3B5769A8596C4540FE00AB1A2FA6BB0866C82DCF6CFF34270",
+    "restored": false,
+    "postSha256": "61000FD4E26206D3B5769A8596C4540FE00AB1A2FA6BB0866C82DCF6CFF34270",
+    "match": true
+  },
+  {
+    "baseline": "Assets___Project__Scenes__01_GreyboxBattle.unity",
+    "target": "Assets\\_Project\\Scenes\\01_GreyboxBattle.unity",
+    "baselineSha256": "368C53C5CCC9129BCB9BF8B96286503283F7EDDA480B9CAC01D05D1D4B74EEB7",
+    "preSha256": "368C53C5CCC9129BCB9BF8B96286503283F7EDDA480B9CAC01D05D1D4B74EEB7",
+    "restored": false,
+    "postSha256": "368C53C5CCC9129BCB9BF8B96286503283F7EDDA480B9CAC01D05D1D4B74EEB7",
+    "match": true
+  },
+  {
+    "baseline": "Assets__Settings__Mobile_RPAsset.asset",
+    "target": "Assets\\Settings\\Mobile_RPAsset.asset",
+    "baselineSha256": "78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6",
+    "preSha256": "78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6",
+    "restored": false,
+    "postSha256": "78C6EE31DBA885FA0558C28A4B27E5B91928054E0A474C1679B79C7A6DECFDF6",
+    "match": true
+  },
+  {
+    "baseline": "Assets__Settings__PC_RPAsset.asset",
+    "target": "Assets\\Settings\\PC_RPAsset.asset",
+    "baselineSha256": "4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA",
+    "preSha256": "A02F9085416C285DBC313B92F93E83F9CC00D8B6872AA2AF4A3DA97FE2A79A4B",
+    "restored": true,
+    "postSha256": "4C1324BE5167758AF153CF60EDDC155D717F0BEFCAEAA019F178665D37758BFA",
+    "match": true
+  },
+  {
+    "baseline": "Assets__Settings__UniversalRenderPipelineGlobalSettings.asset",
+    "target": "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset",
+    "baselineSha256": "72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5",
+    "preSha256": "C650008D42E7E259C4AB03AB5EBBB56DD46BD2EE5B874D4D8E62A434AB598787",
+    "restored": true,
+    "postSha256": "72B6D571B2971780BA8E3B035B35BD5DEED303AFD569CA1EC990C1C5578945D5",
+    "match": true
+  },
+  {
+    "baseline": "BuildConfig__version-counter.json",
+    "target": "BuildConfig\\version-counter.json",
+    "baselineSha256": "397FC0986C024DFE713AFF91F1B982AF660BA0744DB3C4F0101E0DADFB4C8709",
+    "preSha256": "397FC0986C024DFE713AFF91F1B982AF660BA0744DB3C4F0101E0DADFB4C8709",
+    "restored": false,
+    "postSha256": "397FC0986C024DFE713AFF91F1B982AF660BA0744DB3C4F0101E0DADFB4C8709",
+    "match": true
+  },
+  {
+    "baseline": "ProjectSettings__EditorBuildSettings.asset",
+    "target": "ProjectSettings\\EditorBuildSettings.asset",
+    "baselineSha256": "47F29A1ADAB4671A84572EC231F4CA842DC486647187AF466DA779CBE648C5C6",
+    "preSha256": "47F29A1ADAB4671A84572EC231F4CA842DC486647187AF466DA779CBE648C5C6",
+    "restored": false,
+    "postSha256": "47F29A1ADAB4671A84572EC231F4CA842DC486647187AF466DA779CBE648C5C6",
+    "match": true
+  },
+  {
+    "baseline": "ProjectSettings__ProjectSettings.asset",
+    "target": "ProjectSettings\\ProjectSettings.asset",
+    "baselineSha256": "6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541",
+    "preSha256": "B29B607AC42DF84D74378D04C1B244DEB77EC357005164EFF4F8EF1539335CF8",
+    "restored": true,
+    "postSha256": "6093151177C6E94AA997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541",
+    "match": true
+  }
+]
