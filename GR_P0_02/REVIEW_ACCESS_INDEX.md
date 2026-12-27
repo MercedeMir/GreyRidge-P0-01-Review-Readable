@@ -12,19 +12,19 @@
 
 | 项目 | 值 |
 |---|---|
-| 镜像文件数（含 README/INDEX/SUMS/12_HASHES 说明） | 103 |
-| 镜像总字节 | 26024486 |
+| 镜像文件数（含 README/INDEX/SUMS/GR_P0_02_SHA256SUMS/12_HASHES 说明） | 104 |
+| 镜像总大小 | 约 26 MB |
 | 从本地原始证据目录逐字节复制文件数 | 99 |
-| 镜像新增说明文件数（README/INDEX/SUMS/12_HASHES README） | 4 |
+| 镜像新增说明/哈希文件数（README/INDEX/REVIEW_ACCESS_SHA256SUMS/GR_P0_02_SHA256SUMS/12_HASHES README） | 5 |
 | 发生格式转换文件数 | 0 |
 | 无法公开文件 | PlayMode attempt6/7 完整 unity.log（约 40 MB/个，保留本地；镜像保留 job_result 与失败摘要）；PC build 目录（约 429 MB）与 APK（约 122 MB）二进制未推入 GitHub（保留本地，哈希与构建记录已公开） |
 
 ## 2. 来源追溯与转换说明
 
 - 本目录所有文件均从本地 `Docs/Evidence/GR_P0_02/` 逐字节复制（`Copy-Item`），未编辑报告内容，未删改不利结论，未把 PARTIAL 改写为 PASS，未删除 Android Debug 证书、UDS 数据库错误等风险说明，未将 MainAgent 自检伪装成 ChatGPT 独立审查。
-- `12_HASHES/README.md` 为本次镜像新增的索引说明文件（非原始证据），已如实列入下表。
+- `12_HASHES/README.md`、`README.md`、`REVIEW_ACCESS_INDEX.md`、`REVIEW_ACCESS_SHA256SUMS.txt`、`GR_P0_02_SHA256SUMS.txt` 为本次镜像新增的说明/清单文件（非原始证据），已如实说明。
 - 所有文件 `converted=false`；无转换前后哈希差异。
-- 源文件路径与镜像路径一一对应：镜像相对路径 `<rel>` ↔ 本地 `Docs/Evidence/GR_P0_02/<rel>`（`12_HASHES/README.md` 除外，为镜像新增）。
+- 源文件路径与镜像路径一一对应：镜像相对路径 `<rel>` ↔ 本地 `Docs/Evidence/GR_P0_02/<rel>`（`12_HASHES/README.md` 及镜像根目录下 README/INDEX/两个 SHA256SUMS 除外，为镜像新增说明/清单）。`REVIEW_ACCESS_SHA256SUMS.txt` 列出镜像除自身外的全部 103 个文件；`GR_P0_02_SHA256SUMS.txt` 为本地证据清单（排除自身与 REVIEW_ACCESS_SHA256SUMS.txt，避免循环哈希），两者分别用于镜像回读与本地证据核验。
 
 ## 3. 文件清单与 SHA-256
 
@@ -144,5 +144,7 @@
 - 目录页：https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/tree/main/GR_P0_02 HTTP 200。
 - 无法访问文件数：0；未发现凭据、令牌、私钥或签名密钥泄露。
 - 说明：INDEX 与 SUMS 自身在验证后有一次元数据更新（补录本节验证结果及更新 SUMS），随后再次推送并匿名复核最终快照；文件清单以 REVIEW_ACCESS_SHA256SUMS.txt 为准。
+
+
 
 
