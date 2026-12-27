@@ -1,0 +1,157 @@
+{
+  "attempt": "attempt3",
+  "exe": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\builds\\PC\\attempt6\\GreyRidgeFrontline_P0_02_Win64.exe",
+  "command": "\"E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\builds\\PC\\attempt6\\GreyRidgeFrontline_P0_02_Win64.exe\" -screen-width 1280 -screen-height 720 -screen-fullscreen 0 -grvP002VerifyOut E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\pc_run\\attempt3\\captures -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\pc_run\\attempt3\\player.log",
+  "startTime": "2026-12-27T14:41:37.0913714+08:00",
+  "endTime": "2026-12-27T14:42:00.8368651+08:00",
+  "durationSeconds": 23.75,
+  "timeoutSeconds": 180,
+  "timedOut": false,
+  "exitCode": 0,
+  "verifyOk": true,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\pc_run\\attempt3\\player.log",
+  "logExists": true,
+  "logBytes": 1292744,
+  "verifyJsonExists": true,
+  "captureDir": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\pc_run\\attempt3\\captures",
+  "captureCount": 27,
+  "captures": [
+    {
+      "name": "1280x720_battle_prod_expanded.png",
+      "bytes": 802110,
+      "sha256": "077888dc0e2a2c7799dd640701171a7e7875a31185b28c2548d978eae60ef5d9"
+    },
+    {
+      "name": "1280x720_pause.png",
+      "bytes": 769225,
+      "sha256": "b6523a980b69f35f95f69bbb3482c2db2157c6e36b4d4884fd103ee98090791c"
+    },
+    {
+      "name": "1280x720_settlement.png",
+      "bytes": 786889,
+      "sha256": "3c2dfdcaaf7ba0f8847849b9e668684e6cce02d16a1928a4f79685e9a9538793"
+    },
+    {
+      "name": "1280x720_tech_expanded.png",
+      "bytes": 803014,
+      "sha256": "7a6987f6d5c2e4af9a36332f95a1c8a1beb96950fad426caeb57c511b05dd29e"
+    },
+    {
+      "name": "1280x720_unit_selected.png",
+      "bytes": 797562,
+      "sha256": "a8ffc053aca15adfb47473db8d4746c8f304420468b91c1576d38272ea9acacb"
+    },
+    {
+      "name": "1920x1080_battle_prod_expanded.png",
+      "bytes": 1573392,
+      "sha256": "02d4476318d71fa6d10c4602e747eae076a54ff029192e8abdda97de3edba1b4"
+    },
+    {
+      "name": "1920x1080_pause.png",
+      "bytes": 1507178,
+      "sha256": "960243c83a4743cd95d693b37aaa228e6e2a9c866daae1516ea4ecf71c77eb7e"
+    },
+    {
+      "name": "1920x1080_settlement.png",
+      "bytes": 1540034,
+      "sha256": "3cb52bdcdb2bab25fbe2b3f93a9b58b739db6b365e1ba45beb86cf16a6d33930"
+    },
+    {
+      "name": "1920x1080_tech_expanded.png",
+      "bytes": 1573390,
+      "sha256": "bfbb7d2cfefe89ef4eaf4eea69837ec3ba297ad40c193357580a71a44713dbc1"
+    },
+    {
+      "name": "1920x1080_unit_selected.png",
+      "bytes": 1565709,
+      "sha256": "e0b12c55b4e0c460c765e10461d38ee7bce3566ab192f0e0218985476db9630a"
+    },
+    {
+      "name": "V14_ArmorFactory_Blue_game_rts.png",
+      "bytes": 290538,
+      "sha256": "ac4a972ddae49bd8fede3df337fa4c65099dd384fffb89e1ef86baffd045c162"
+    },
+    {
+      "name": "V14_ArmorFactory_Blue_hero.png",
+      "bytes": 517627,
+      "sha256": "85bb15dc7af34bc769474b4124af97c5f908a30a7866ef16bab4c5da4dadafb3"
+    },
+    {
+      "name": "V14_ArmorFactory_BlueRed_game_rts.png",
+      "bytes": 355133,
+      "sha256": "7a69c13284361b356a2317ee55377922bfa7827df8f97d2a86e2a09315804fe7"
+    },
+    {
+      "name": "V14_ArmorFactory_Red_game_rts.png",
+      "bytes": 295431,
+      "sha256": "be3e7e43ac4ea6e6761449fc19b6a9dff1c0ce9de83b301cc05713a396241b80"
+    },
+    {
+      "name": "V14_ArmorFactory_Red_hero.png",
+      "bytes": 538984,
+      "sha256": "5c343b1e62b5e6188115de507de33371dce8163390d75dc29f25c6fb007c747f"
+    },
+    {
+      "name": "V15A_ArtilleryFactory_Blue_game_rts.png",
+      "bytes": 420553,
+      "sha256": "eff6c4a7bd9b306faaecc8dfc3e958aa9437878c081d4adbf0164a7b179f8ff1"
+    },
+    {
+      "name": "V15A_ArtilleryFactory_Blue_hero.png",
+      "bytes": 605848,
+      "sha256": "1e6929abe273ef8ed6ec6946a783f75c89593cfe5da78bb023c091cc935abb32"
+    },
+    {
+      "name": "V15A_ArtilleryFactory_BlueRed_game_rts.png",
+      "bytes": 474267,
+      "sha256": "2d82d01a2fe2c05a60e0667f69dffe04078465839160dbf21a9fc996b5df5947"
+    },
+    {
+      "name": "V15A_ArtilleryFactory_Red_game_rts.png",
+      "bytes": 416397,
+      "sha256": "611298144c5f973f6fda9ac97a7c7e033226e8133484fc752e4c0e1b8d4d0097"
+    },
+    {
+      "name": "V15A_ArtilleryFactory_Red_hero.png",
+      "bytes": 615454,
+      "sha256": "0059180301cbdc520c50846d2f1f4535cd741c3030849779b2593dcd1c535fc2"
+    },
+    {
+      "name": "V15B_ResearchCenter_Blue_game_rts.png",
+      "bytes": 335289,
+      "sha256": "d827748385a4a184b38e47ba4ff62f7546e91e6ed287e6515672f8587f671533"
+    },
+    {
+      "name": "V15B_ResearchCenter_Blue_hero.png",
+      "bytes": 560050,
+      "sha256": "84013d95f4cebe285bd27bc3a65dba1a35158f5c85459a9b3281cb503da54aa1"
+    },
+    {
+      "name": "V15B_ResearchCenter_BlueRed_game_rts.png",
+      "bytes": 393466,
+      "sha256": "caa5f92e52991f515963f421d566761ab7d85c505f27b8f6e4b600484bedb01e"
+    },
+    {
+      "name": "V15B_ResearchCenter_Red_game_rts.png",
+      "bytes": 334741,
+      "sha256": "6ca09b8d9e23a64c1f2ab29d9076b98a91a32db5b10baafb31afb48bf220af1a"
+    },
+    {
+      "name": "V15B_ResearchCenter_Red_hero.png",
+      "bytes": 562073,
+      "sha256": "23bea03cd6cd1a2b92ded72bdd41f741dda35c50e13102a8a50877956a367f24"
+    },
+    {
+      "name": "verify.json",
+      "bytes": 13333,
+      "sha256": "31ec299e310f8fa7a331fea060fdb277d2a5a32886c14d45b2b85ad3e642128f"
+    },
+    {
+      "name": "verify.log",
+      "bytes": 5023,
+      "sha256": "2c825a611dccce5e1e8e41387f1f95cf6975f7c06637ff5ac2f4d431f8dd12db"
+    }
+  ],
+  "leftoverProcessesKilled": [],
+  "postPlayerProcessCount": 0
+}

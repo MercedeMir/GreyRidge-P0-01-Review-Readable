@@ -1,0 +1,1344 @@
+diff --git a/Assets/Tests/PlayMode/ConquestPlayModeHarness.cs b/Assets/Tests/PlayMode/ConquestPlayModeHarness.cs
+index c7eacef..c172b5c 100644
+--- a/Assets/Tests/PlayMode/ConquestPlayModeHarness.cs
++++ b/Assets/Tests/PlayMode/ConquestPlayModeHarness.cs
+@@ -81,7 +81,30 @@ namespace GreyRidge.P1.Tests.PlayMode
+             _fGameOver.SetValue(mgr, false);
+             _fResultText.SetValue(mgr, "");
+             _fLastEndReason.SetValue(mgr, "");
+-            for (int i = 0; i < mgr.Units.Count; i++) mgr.Units[i].alive = true;
++            // P0-D-02/P0-D-01: revive every formal combat unit (infantry + tanks + field guns + AT squads),
++            // because elimination now counts all of them, not only infantry.
++            for (int i = 0; i < mgr.Units.Count; i++)
++            {
++                P1Unit u = mgr.Units[i];
++                u.alive = true;
++                u.hp = u.maxHp;
++                if (!u.gameObject.activeSelf) u.gameObject.SetActive(true);
++            }
++            if (mgr.Tanks != null)
++            {
++                for (int i = 0; i < mgr.Tanks.Tanks.Count; i++)
++                {
++                    P1Tank t = mgr.Tanks.Tanks[i]; t.alive = true; t.hp = t.maxHp; if (!t.gameObject.activeSelf) t.gameObject.SetActive(true);
++                }
++                for (int i = 0; i < mgr.Tanks.Artillery.Count; i++)
++                {
++                    P1Artillery a = mgr.Tanks.Artillery[i]; a.alive = true; a.hp = P1ArtilleryRules.MaxHp; if (!a.gameObject.activeSelf) a.gameObject.SetActive(true);
++                }
++                for (int i = 0; i < mgr.Tanks.AntiArmor.Count; i++)
++                {
++                    P1AntiArmorSquad q = mgr.Tanks.AntiArmor[i]; q.alive = true; q.hp = P1AntiArmorRules.MaxHp; if (!q.gameObject.activeSelf) q.gameObject.SetActive(true);
++                }
++            }
+             ParkAll();
+         }
+ 
+@@ -111,11 +134,23 @@ namespace GreyRidge.P1.Tests.PlayMode
+         internal void KillTeam(int team)
+         {
+             for (int i = 0; i < mgr.Units.Count; i++) if (mgr.Units[i].team == team) mgr.Units[i].alive = false;
++            if (mgr.Tanks != null)
++            {
++                for (int i = 0; i < mgr.Tanks.Tanks.Count; i++) if (mgr.Tanks.Tanks[i].team == team) mgr.Tanks.Tanks[i].alive = false;
++                for (int i = 0; i < mgr.Tanks.Artillery.Count; i++) if (mgr.Tanks.Artillery[i].team == team) mgr.Tanks.Artillery[i].alive = false;
++                for (int i = 0; i < mgr.Tanks.AntiArmor.Count; i++) if (mgr.Tanks.AntiArmor[i].team == team) mgr.Tanks.AntiArmor[i].alive = false;
++            }
+         }
+ 
+         internal void KillAll()
+         {
+             for (int i = 0; i < mgr.Units.Count; i++) mgr.Units[i].alive = false;
++            if (mgr.Tanks != null)
++            {
++                for (int i = 0; i < mgr.Tanks.Tanks.Count; i++) mgr.Tanks.Tanks[i].alive = false;
++                for (int i = 0; i < mgr.Tanks.Artillery.Count; i++) mgr.Tanks.Artillery[i].alive = false;
++                for (int i = 0; i < mgr.Tanks.AntiArmor.Count; i++) mgr.Tanks.AntiArmor[i].alive = false;
++            }
+         }
+ 
+         internal int AliveCount(int team)
+diff --git a/Assets/Tests/PlayMode/P1MenuPlayModeTests.cs b/Assets/Tests/PlayMode/P1MenuPlayModeTests.cs
+index 4bc5eba..3fc5a94 100644
+--- a/Assets/Tests/PlayMode/P1MenuPlayModeTests.cs
++++ b/Assets/Tests/PlayMode/P1MenuPlayModeTests.cs
+@@ -83,7 +83,13 @@ namespace GreyRidge.P1.Tests.PlayMode
+             _h.PointerDown(GuiToRaw(r.center));
+         }
+ 
+-        private Vector2 CardCenter(int i) { return GuiToRaw(new Vector2(155f, 137f + i * 96f)); }
++        private Vector2 CardCenter(int i)
++        {
++            MethodInfo m = typeof(P1BattleManager).GetMethod("CardRect", BindingFlags.NonPublic | BindingFlags.Instance);
++            Assert.IsNotNull(m, "missing P1BattleManager rect method CardRect");
++            Rect r = (Rect)m.Invoke(_mgr, new object[] { i });
++            return GuiToRaw(r.center);
++        }
+ 
+         private void InvokeUpdate()
+         {
+@@ -443,7 +449,10 @@ namespace GreyRidge.P1.Tests.PlayMode
+ 
+             // dirty the battle: select squad, give an order, change tickets and capture progress, pause
+             ConquestPlayModeHarness h = new ConquestPlayModeHarness(mgr);
+-            h.PointerDown(GuiCenterToRaw(new Vector2(155f, 137f))); // card A centre (raw screen pixels)
++            MethodInfo cardRectMethod = typeof(P1BattleManager).GetMethod("CardRect", BindingFlags.NonPublic | BindingFlags.Instance);
++            Assert.IsNotNull(cardRectMethod, "missing P1BattleManager rect method CardRect");
++            Rect cardA = (Rect)cardRectMethod.Invoke(mgr, new object[] { 0 });
++            h.PointerDown(GuiCenterToRaw(cardA.center)); // card A centre (raw screen pixels)
+             Assert.AreEqual(0, (int)GetField(mgr, "selectedSquad"), "card A selected before leaving the battle");
+             mgr.Tickets[0] = 77;
+             mgr.Tickets[1] = 33;
+diff --git a/Assets/Tests/PlayMode/P1TouchUiPlayModeTests.cs b/Assets/Tests/PlayMode/P1TouchUiPlayModeTests.cs
+index 4d5ada2..e167901 100644
+--- a/Assets/Tests/PlayMode/P1TouchUiPlayModeTests.cs
++++ b/Assets/Tests/PlayMode/P1TouchUiPlayModeTests.cs
+@@ -71,7 +71,13 @@ namespace GreyRidge.P1.Tests.PlayMode
+ 
+         private Vector2 RawCenter { get { return new Vector2(Screen.width * 0.5f, Screen.height * 0.5f); } }
+ 
+-        private Vector2 CardCenter(int i) { return GuiToRaw(new Vector2(155f, 137f + i * 96f)); } // CardRect(i)=(20, 96+i*96, 270, 82)
++        private Vector2 CardCenter(int i)
++        {
++            MethodInfo m = typeof(P1BattleManager).GetMethod("CardRect", BindingFlags.NonPublic | BindingFlags.Instance);
++            Assert.IsNotNull(m, "missing P1BattleManager rect method CardRect");
++            Rect r = (Rect)m.Invoke(_mgr, new object[] { i });
++            return GuiToRaw(r.center);
++        }
+ 
+         private Camera Cam { get { return Camera.main; } }
+ 
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1AntiArmor.cs b/Assets/_Project/Scripts/Runtime/P1/P1AntiArmor.cs
+index d17c34f..d91d8a2 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1AntiArmor.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1AntiArmor.cs
+@@ -68,12 +68,14 @@ namespace GreyRidge.P1
+     /// AI：每 0.3 s 搜索射程内、有视线的敌方存活装甲（最近优先）；瞄准 1.6 s 后发射直射火箭；
+     /// 命中结算：对装甲按 DamageToArmor、对敌方步兵按 SplashToInfantry；可被装甲战车炮弹溅射摧毁。
+     /// </summary>
+-    public class P1AntiArmorSquad : MonoBehaviour
++    public class P1AntiArmorSquad : MonoBehaviour, IP1CombatUnit
+     {
+         public int team;
+         public string displayName;
+         public float hp = P1AntiArmorRules.MaxHp;
+         public bool alive = true;
++        int IP1CombatUnit.CombatTeam { get { return team; } }
++        bool IP1CombatUnit.IsCombatAlive { get { return alive && hp > 0f; } }
+         public int shotsFired;
+         public int ammoLeft = P1AntiArmorRules.Ammo;
+         public P1Tank target { get; private set; }
+@@ -115,6 +117,7 @@ namespace GreyRidge.P1
+             rng = new System.Random(teamId * 7919 + 13);
+             BuildVisual(dark);
+             BuildRocket();
++            if (mgr != null) mgr.RegisterCombatUnit(this);
+         }
+ 
+         private static GameObject Prim(PrimitiveType type, string name, Transform parent, Vector3 lp, Vector3 ls, Material m)
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Artillery.cs b/Assets/_Project/Scripts/Runtime/P1/P1Artillery.cs
+index 7ab3380..fbafe14 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Artillery.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Artillery.cs
+@@ -53,12 +53,14 @@ namespace GreyRidge.P1
+     /// 状态机：行军(hasOrder) → 展开(DeploySeconds) → 就绪 → 瞄准(AimSeconds) → 开火 → 装填(ReloadSeconds) → …；
+     /// 复用了 P1TankRules 的弹道求解/平地距离、P1CombatFeedback 的炮口焰/爆炸/屏震/合成音与 P1CombatVfx 池。
+     /// </summary>
+-    public class P1Artillery : MonoBehaviour
++    public class P1Artillery : MonoBehaviour, IP1CombatUnit
+     {
+         public int team;
+         public string displayName;
+         public float hp = P1ArtilleryRules.MaxHp;
+         public bool alive = true;
++        int IP1CombatUnit.CombatTeam { get { return team; } }
++        bool IP1CombatUnit.IsCombatAlive { get { return alive && hp > 0f; } }
+         public int shotsFired;
+         public int shells = P1ArtilleryRules.ShellsMax;   // R41：剩余炮弹
+         public int enemyHits;
+@@ -71,6 +73,13 @@ namespace GreyRidge.P1
+         public float reloadTimer { get; private set; }
+         public float deployTimer { get; private set; }
+         public string stateLabel = "就绪";
++        // GR-P0-02 P0-D-04: read-only task telemetry (used by HUD cache and regression tests).
++        public string MissionVia { get { return missionVia; } }
++        public float AimTimer { get { return aimTimer; } }
++        public bool ShellInFlight { get { return shellActive; } }
++        public int MissionSerial { get { return missionSerial; } }
++        private string missionVia = "";
++        private int missionSerial;
+ 
+         private P1BattleManager mgr;
+         private P1TankSystem sys;
+@@ -128,6 +137,7 @@ namespace GreyRidge.P1
+             transform.position = new Vector3(pos.x, 0f, pos.z);
+             BuildVisual(dark);
+             BuildShell();
++            if (mgr != null) mgr.RegisterCombatUnit(this);
+         }
+ 
+         private static GameObject Prim(PrimitiveType type, string name, Transform parent, Vector3 lp, Vector3 ls, Vector3 le, Material m)
+@@ -272,6 +282,9 @@ namespace GreyRidge.P1
+         public void SetDestination(Vector3 dest)
+         {
+             if (!alive || mgr == null) return;
++            // P0-D-04: a new movement order overrides and clears the old fire mission;
++            // any shell already in flight keeps flying and resolves through TickShell.
++            if (hasMission) ClearMission();
+             dest.y = 0f;
+             destination = dest;
+             hasOrder = true;
+@@ -281,10 +294,11 @@ namespace GreyRidge.P1
+             pathIndex = 0;
+         }
+ 
+-        /// <summary>下达射击任务点（炮位为原点）；射程外拒绝。</summary>
++        /// <summary>下达射击任务点（炮位为原点）；射程外拒绝。新任务覆盖旧任务并重置瞄准计时；
++        /// 已在飞行的旧炮弹不受影响，继续完成结算。</summary>
+         public bool SetMission(Vector3 point, string via)
+         {
+-            if (!alive) return false;
++            if (!alive || mgr == null) return false;
+             point.y = 0f;
+             float flat = P1TankRules.FlatDistance(transform.position, point);
+             if (!P1ArtilleryRules.InRange(flat))
+@@ -292,17 +306,33 @@ namespace GreyRidge.P1
+                 mgr.Log("ART_MISSION_REJECTED unit=" + displayName + " dist=" + flat.ToString("F1") + " range=" + P1ArtilleryRules.MinRange.ToString("F0") + "-" + P1ArtilleryRules.MaxRange.ToString("F0") + " via=" + via);
+                 return false;
+             }
++            // A valid new fire mission overrides an existing movement order (must deploy again before firing).
++            if (hasOrder)
++            {
++                hasOrder = false;
++                path = null;
++                pathIndex = 0;
++                arrived = true;
++                deployTimer = P1ArtilleryRules.DeploySeconds;
++            }
++            bool replacing = hasMission;
+             hasMission = true;
+             missionPoint = point;
++            missionVia = via ?? "";
+             aimTimer = 0f;
+-            mgr.Log("ART_MISSION unit=" + displayName + " target=" + point.x.ToString("F1") + "," + point.z.ToString("F1") + " dist=" + flat.ToString("F1") + " via=" + via);
++            missionSerial++;
++            mgr.Log("ART_MISSION unit=" + displayName + " target=" + point.x.ToString("F1") + "," + point.z.ToString("F1") + " dist=" + flat.ToString("F1") + " via=" + missionVia + (replacing ? " replaces=1" : ""));
+             return true;
+         }
+ 
+         public void ClearMission()
+         {
++            if (!hasMission) return;
+             hasMission = false;
++            missionVia = "";
+             aimTimer = 0f;
++            missionSerial++;
++            if (mgr != null) mgr.Log("ART_MISSION_CLEARED unit=" + displayName + " shots=" + shotsFired + " shells=" + shells + " shell_in_flight=" + (shellActive ? "true" : "false"));
+         }
+ 
+         private float dustAcc;   // VISUAL-12 ①：行军扬尘发射间隔累加（纯视觉）
+@@ -355,6 +385,9 @@ namespace GreyRidge.P1
+         {
+             if (mgr == null) return;
+             if (!alive) { stateLabel = "已击毁"; return; }
++            // P0-D-04: an already fired shell always keeps advancing and resolves exactly once,
++            // even while moving, deploying, reloading, after ClearMission, or after a new mission.
++            TickShell(dt);
+             if (hasOrder)
+             {
+                 stateLabel = "行军";
+@@ -364,6 +397,7 @@ namespace GreyRidge.P1
+             if (deployTimer > 0f)
+             {
+                 deployTimer -= dt;
++                if (deployTimer < 0f) deployTimer = 0f;
+                 stateLabel = "展开";
+                 return;
+             }
+@@ -372,13 +406,11 @@ namespace GreyRidge.P1
+             {
+                 // 无任务时炮管回到行军角
+                 if (Mathf.Abs(pitch - 6f) > 0.2f) { pitch = Mathf.MoveTowards(pitch, 6f, 30f * dt); ApplyYawPitch(); }
+-                stateLabel = "就绪";
+-                TickShell(dt);
++                stateLabel = shells <= 0 ? "弹药耗尽" : "就绪";
+                 return;
+             }
+-            Vector3 muzzle = MuzzlePosition;
+             float flat = P1TankRules.FlatDistance(transform.position, missionPoint);
+-            if (!P1ArtilleryRules.InRange(flat)) { stateLabel = "射程外"; TickShell(dt); return; }
++            if (!P1ArtilleryRules.InRange(flat)) { stateLabel = "射程外"; return; }
+             float wantYaw = Mathf.Atan2(missionPoint.x - transform.position.x, missionPoint.z - transform.position.z) * Mathf.Rad2Deg;
+             // 仰角：随距离按弹道估算（纯表现：10°..52°），与炮弹实际 SolveBallistic 方向一致即可读
+             float wantPitch = Mathf.Clamp(10f + flat * 0.52f, 10f, 52f);
+@@ -389,29 +421,27 @@ namespace GreyRidge.P1
+             if (reloadTimer > 0f)
+             {
+                 stateLabel = "装填 " + reloadTimer.ToString("F1") + "s";
+-                TickShell(dt);
+                 return;
+             }
+             if (shells <= 0)   // R41：弹药耗尽 → 停火，需回 HQ/FOB 补弹
+             {
+                 stateLabel = "弹药耗尽";
+-                TickShell(dt);
+                 return;
+             }
+-            if (!aligned) { stateLabel = "瞄准"; aimTimer = 0f; TickShell(dt); return; }
++            if (!aligned) { stateLabel = "瞄准"; aimTimer = 0f; return; }
+             aimTimer += dt;
+             stateLabel = "瞄准";
+-            if (aimTimer >= P1ArtilleryRules.AimSeconds) Fire();
+-            TickShell(dt);
++            // A single gun cannot own two in-flight shells; never overwrite an active shell trajectory.
++            if (aimTimer >= P1ArtilleryRules.AimSeconds && !shellActive) Fire();
+         }
+ 
+         private void Fire()
+         {
++            if (!alive || !hasMission || shells <= 0 || shellActive) return;
+             aimTimer = 0f;
+             reloadTimer = P1ArtilleryRules.ReloadSeconds;
+             shotsFired++;
+             shells--;
+-            if (shells <= 0) mgr.Log("AMMO_OUT unit=" + displayName + " kind=Artillery ammo=0/" + P1ArtilleryRules.ShellsMax + " shots=" + shotsFired);
+             Vector3 muzzle = MuzzlePosition;
+             float sx = ((float)rng.NextDouble() * 2f - 1f) * P1ArtilleryRules.ScatterRadius;
+             float sz = ((float)rng.NextDouble() * 2f - 1f) * P1ArtilleryRules.ScatterRadius;
+@@ -431,6 +461,15 @@ namespace GreyRidge.P1
+             if (mgr.Feedback != null) mgr.Feedback.OnArtilleryShot(muzzle, dir, team);
+             mgr.Log("ART_FIRE unit=" + displayName + " team=" + team + " target=" + aim.x.ToString("F1") + "," + aim.z.ToString("F1") +
+                 " dist=" + flat.ToString("F1") + " flight=" + shellFlight.ToString("F2") + " shots=" + shotsFired + " ammo_left=" + shells);
++            if (shells <= 0)
++            {
++                // Mission ends when the magazine reaches zero; the shell just fired stays in flight.
++                mgr.Log("AMMO_OUT unit=" + displayName + " kind=Artillery ammo=0/" + P1ArtilleryRules.ShellsMax + " shots=" + shotsFired);
++                hasMission = false;
++                missionVia = "";
++                missionSerial++;
++                stateLabel = "弹药耗尽";
++            }
+         }
+ 
+         private void TickShell(float dt)
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+index 2a76c0c..8064abb 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+@@ -1949,24 +1949,33 @@ namespace GreyRidge.P1
+                     else if (Time.frameCount % 300 == 0) Log("AI_RED research_place_failed reason=" + why + " supply=" + Supply[1] + " try=" + c);
+                 }
+             }
+-            // ---- R42：装甲/炮兵生产决策（现有兵力 + 经济）：队列为空时才下新单（一次一项，与玩家同一队列/上限规则） ----
++            // ---- R42 / GR-P0-02 P0-D-02：装甲/炮兵/步兵生产决策与科技研究独立评估 ----
++            // 生产请求失败（缺 FOB / 资源不足 / 队列已满 / 建筑或上限不满足）只影响该项决策，绝不再中断本 Tick 的后续决策。
++            // 每 Tick 每项生产最多提交一次；队列为空时才尝试下一项，保证不会重复排队/重复扣费。
+             if (armorBuilt > 0 && prodQueue[1].Count == 0)
+             {
+                 int redTanks = CountTanks(1), blueTanks = CountTanks(0);
+-                bool canTank = redTanks < blueTanks + 1 && redTanks < P1BaseRules.AiRedMaxTanks && VehicleCount(1) < P1BaseRules.VehicleCapFor(1) && Supply[1] >= P1BaseRules.TankSupply;
+-                if (canTank)
++                bool wantTank = redTanks < blueTanks + 1 && redTanks < P1BaseRules.AiRedMaxTanks && VehicleCount(1) < P1BaseRules.VehicleCapFor(1);
++                if (wantTank)
+                 {
+-                    if (QueueUnit(1, P1BaseRules.UnitTank, out why) >= 0)
++                    int q = QueueUnit(1, P1BaseRules.UnitTank, out why);
++                    if (q >= 0)
+                         Log("AI_RED queue_tank supply_left=" + Supply[1] + " red_tanks=" + redTanks + " blue_tanks=" + blueTanks + " vehicles=" + VehicleCount(1) + " vcap=" + P1BaseRules.VehicleCapFor(1));
+-                    return;
++                    else if (Time.frameCount % 300 == 0)
++                        Log("AI_RED queue_tank_rejected reason=" + why + " supply=" + Supply[1]);
+                 }
++            }
++            if (artyBuilt > 0 && prodQueue[1].Count == 0)
++            {
+                 int redGuns = CountArtillery(1);
+-                bool canGun = artyBuilt > 0 && redGuns < P1BaseRules.AiRedMaxGuns && VehicleCount(1) < P1BaseRules.VehicleCapFor(1) && Supply[1] >= P1BaseRules.FieldGunSupply;
+-                if (canGun)
++                bool wantGun = redGuns < P1BaseRules.AiRedMaxGuns && VehicleCount(1) < P1BaseRules.VehicleCapFor(1);
++                if (wantGun)
+                 {
+-                    if (QueueUnit(1, P1BaseRules.UnitFieldGun, out why) >= 0)
++                    int q = QueueUnit(1, P1BaseRules.UnitFieldGun, out why);
++                    if (q >= 0)
+                         Log("AI_RED queue_field_gun supply_left=" + Supply[1] + " red_guns=" + redGuns + " vehicles=" + VehicleCount(1) + " vcap=" + P1BaseRules.VehicleCapFor(1));
+-                    return;
++                    else if (Time.frameCount % 300 == 0)
++                        Log("AI_RED queue_field_gun_rejected reason=" + why + " supply=" + Supply[1]);
+                 }
+             }
+             // ---- R41 原有：兵营按资源/人力/上限产兵（队列空时排 1 个班；已被 R42 队列取代 prodActiveArr 判定） ----
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs
+index f0db204..604a787 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs
+@@ -64,6 +64,9 @@ namespace GreyRidge.P1
+         public float CaptureProgress { get { return Points.Count == 0 ? 0f : Points[Points.Count > 1 ? 1 : 0].progress; } }
+         public readonly List<P1Cover> Covers = new List<P1Cover>();
+         public readonly List<P1Unit> Units = new List<P1Unit>();
++        // GR-P0-02 P0-D-01: unified combat-unit registry (infantry, tanks, field guns, AT squads).
++        // Engineer, supply truck and buildings intentionally do not register.
++        private readonly HashSet<IP1CombatUnit> combatUnits = new HashSet<IP1CombatUnit>();
+         public readonly int[] Tickets = { 120, 120 };
+ 
+         private P1CameraRig cameraRig;
+@@ -144,6 +147,9 @@ namespace GreyRidge.P1
+         private GUIStyle labelStyle;
+         private GUIStyle smallStyle;
+         private GUIStyle bigStyle;
++        private GUIStyle buttonStyle;
++        private GUIStyle commandStyle;
++        private GUIStyle legendStyle;
+         private Texture2D solidTex;
+         private Material coverSandbagMat;
+         private Material coverLowWallMat;
+@@ -877,30 +883,82 @@ namespace GreyRidge.P1
+ 
+         // ============================ R40：基地建设 UI / 放置预览 / 生产部署 ============================
+ 
+-        private Rect BasePanelRect() { return new Rect(20f, 706f, 760f, 168f); }
+-        private Rect BuildMenuBtnRect() { return new Rect(32f, 806f, 136f, 42f); }
+-        private Rect BuildFobBtnRect() { return new Rect(176f, 806f, 136f, 42f); }
+-        private Rect BuildBarracksBtnRect() { return new Rect(320f, 806f, 136f, 42f); }
+-        private Rect BuildRotateBtnRect() { return new Rect(464f, 806f, 96f, 42f); }
+-        private Rect BuildProdBtnRect() { return new Rect(568f, 806f, 200f, 42f); }
+-
+-        // ---- R42：生产与科技面板（基地面板右侧；1080 参考坐标，横屏 1920 宽内） ----
+-        private Rect ProdPanelRect() { return new Rect(1144f, 566f, 760f, 308f); }
+-        private Rect BuildArmorBtnRect() { return new Rect(1152f, 600f, 236f, 46f); }
+-        private Rect BuildArtyBtnRect() { return new Rect(1396f, 600f, 236f, 46f); }
+-        private Rect BuildResearchBtnRect() { return new Rect(1640f, 600f, 236f, 46f); }
+-        private Rect ProdTankBtnRect() { return new Rect(1152f, 652f, 236f, 44f); }
+-        private Rect ProdGunBtnRect() { return new Rect(1396f, 652f, 236f, 44f); }
+-        private Rect ProdCancelBtnRect() { return new Rect(1640f, 652f, 236f, 44f); }
+-        private Rect TechBtnRect(int i) { return new Rect(1152f + i * 146f, 730f, 140f, 42f); }
+-        private Rect ResearchCancelBtnRect() { return new Rect(1640f, 778f, 236f, 40f); }
++        // ============================ P0-D-05：HUD 信息架构 ============================
++        // 顶栏：票数 / 时间 / 据点（高 72）；左侧：单位状态卡；右侧：可折叠生产/科技侧栏；底部：战术命令。
++        // 坐标以 1080 逻辑高为基准，宽度按实际宽高比自适应，所有关键矩形避免互相覆盖。
++        private const float HudTopBarH = 72f;
++        private const float DockTop = 84f;
++        private const float DockBottom = 1066f;
++        private const float LeftDockX = 14f;
++        private const float LeftCardW = 320f;
++        private const float LeftCardH = 70f;
++        private const float LeftCardStep = 76f;
++        private float HudLogicalW { get { return Screen.width / UiScale; } }
++        private float DockW { get { return Mathf.Clamp(HudLogicalW * 0.23f, 380f, 440f); } }
++        private float DockX { get { return HudLogicalW - DockW - 14f; } }
++        private float DockContentX { get { return DockX + 12f; } }
++        private float DockContentW { get { return DockW - 24f; } }
++        private float CenterX { get { return LeftDockX + LeftCardW + 12f; } }
++        private float CenterW { get { return Mathf.Max(320f, DockX - 12f - CenterX); } }
++        private bool hudProdExpanded = true;
++        private bool hudTechExpanded = false;
++
++        private Rect TopBarRect() { return new Rect(0f, 0f, HudLogicalW, HudTopBarH); }
++        private Rect RightDockRect() { return new Rect(DockX, DockTop, DockW, DockBottom - DockTop); }
++        private Rect ResourcesRect() { return new Rect(DockContentX, 94f, DockContentW, 62f); }
++        private Rect LegendRect() { return new Rect(DockContentX, 934f, DockContentW, 124f); }
++
++        private Rect ProdHeaderBtnRect() { return new Rect(DockContentX, 164f, DockContentW, 42f); }
++        private Rect BasePanelRect() { return new Rect(DockContentX, 164f, DockContentW, hudProdExpanded ? 426f : 42f); }
++        private Rect BuildMenuBtnRect() { return RowCellRect(240f, 40f, 0, 4, 0.31f, 0.25f, 0.27f, 0.17f); }
++        private Rect BuildFobBtnRect() { return RowCellRect(240f, 40f, 1, 4, 0.31f, 0.25f, 0.27f, 0.17f); }
++        private Rect BuildBarracksBtnRect() { return RowCellRect(240f, 40f, 2, 4, 0.31f, 0.25f, 0.27f, 0.17f); }
++        private Rect BuildRotateBtnRect() { return RowCellRect(240f, 40f, 3, 4, 0.31f, 0.25f, 0.27f, 0.17f); }
++        private Rect BuildProdBtnRect() { return new Rect(DockContentX, 286f, DockContentW, 40f); }
++
++        // Production / tech sections live inside the right dock; rect names are kept stable for input/tests.
++        private Rect ProdPanelRect() { return new Rect(DockContentX, 164f, DockContentW, hudProdExpanded ? 426f : 42f); }
++        private Rect BuildArmorBtnRect() { return new Rect(DockContentX, 360f, DockContentW, 42f); }
++        private Rect BuildArtyBtnRect() { return new Rect(DockContentX, 408f, DockContentW, 42f); }
++        private Rect BuildResearchBtnRect() { return new Rect(DockContentX, 456f, DockContentW, 42f); }
++        private Rect ProdTankBtnRect() { return RowCellRect(512f, 42f, 0, 3); }
++        private Rect ProdGunBtnRect() { return RowCellRect(512f, 42f, 1, 3); }
++        private Rect ProdCancelBtnRect() { return RowCellRect(512f, 42f, 2, 3); }
++        private Rect TechHeaderBtnRect() { return new Rect(DockContentX, hudProdExpanded ? 594f : 214f, DockContentW, 42f); }
++        private Rect TechBtnRect(int i)
++        {
++            float gap = 6f;
++            // 26px status + 48px effect block reserved above the button grid (P0-D-05).
++            float ty = TechHeaderBtnRect().yMax + 8f + 26f + 48f + 8f;
++            float bw = (DockContentW - 2f * gap) / 3f;
++            int col = i % 3, row = i / 3;
++            return new Rect(DockContentX + col * (bw + gap), ty + row * 46f, bw, 40f);
++        }
++        private Rect ResearchCancelBtnRect() { return new Rect(DockContentX, TechBtnRect(3).yMax + 8f, DockContentW, 38f); }
++
++        private Rect RowCellRect(float y, float h, int cell, int count, params float[] weights)
++        {
++            float gap = 6f;
++            float total = DockContentW - gap * (count - 1);
++            float x = DockContentX;
++            for (int i = 0; i < cell; i++) x += total * (weights != null && i < weights.Length ? weights[i] : 1f / count) + gap;
++            float w = total * (weights != null && cell < weights.Length ? weights[cell] : 1f / count);
++            return new Rect(x, y, w, h);
++        }
++        private Rect RowCellRect(float y, float h, int cell, int count)
++        {
++            return RowCellRect(y, h, cell, count, null);
++        }
+ 
+         private int prodUiKey = -1;
+         private string prodLine1 = "";
+         private string prodLine2 = "";
+         private string prodLine3 = "";
++        private string prodTechEffect = "";
+         private string prodHint = "";
+         private float prodHintUntil;
++        private string hudResource1 = "";
++        private string hudResource2 = "";
+ 
+         private float baseUiTimer;
+         private string baseStatus1 = "";
+@@ -1008,6 +1066,7 @@ namespace GreyRidge.P1
+         /// <summary>R42：生产与科技面板交互（装甲工厂/炮兵工厂/研究中心卡片、主战坦克/野战炮入队、取消队首、科技研究、取消研究）。</summary>
+         private void HandleProdUiPointer(Vector2 p)
+         {
++            if (!hudProdExpanded) return;
+             string reason;
+             if (BuildArmorBtnRect().Contains(p)) { BaseSystem.BeginPlacement(P1BaseRules.KindArmorFactory); return; }
+             if (BuildArtyBtnRect().Contains(p)) { BaseSystem.BeginPlacement(P1BaseRules.KindArtilleryFactory); return; }
+@@ -1015,13 +1074,13 @@ namespace GreyRidge.P1
+             if (ProdTankBtnRect().Contains(p))
+             {
+                 int q = BaseSystem.QueueUnit(0, P1BaseRules.UnitTank, out reason);
+-                ShowProdHint(q >= 0 ? ("已入队：主战坦克（-" + P1BaseRules.TankSupply + "补给，" + P1BaseRules.TankTime.ToString("F0") + "s）") : ("无法生产主战坦克：" + ProdRejectText(reason)));
++                ShowProdHint(q >= 0 ? ("已入队：主战坦克（-" + P1BaseRules.TankSupply + "补给）") : ("无法生产主战坦克：" + ProdRejectText(reason)));
+                 return;
+             }
+             if (ProdGunBtnRect().Contains(p))
+             {
+                 int q = BaseSystem.QueueUnit(0, P1BaseRules.UnitFieldGun, out reason);
+-                ShowProdHint(q >= 0 ? ("已入队：野战炮（-" + P1BaseRules.FieldGunSupply + "补给，" + P1BaseRules.FieldGunTime.ToString("F0") + "s）") : ("无法生产野战炮：" + ProdRejectText(reason)));
++                ShowProdHint(q >= 0 ? ("已入队：野战炮（-" + P1BaseRules.FieldGunSupply + "补给）") : ("无法生产野战炮：" + ProdRejectText(reason)));
+                 return;
+             }
+             if (ProdCancelBtnRect().Contains(p))
+@@ -1030,11 +1089,17 @@ namespace GreyRidge.P1
+                 else ShowProdHint("当前没有可取消的生产");
+                 return;
+             }
++        }
++
++        private void HandleTechUiPointer(Vector2 p)
++        {
++            if (!hudTechExpanded) return;
++            string reason;
+             for (int i = 0; i < P1TechRules.Count; i++)
+             {
+                 if (TechBtnRect(i).Contains(p))
+                 {
+-                    if (BaseSystem.StartResearch(0, i, out reason)) ShowProdHint("开始研究：" + P1TechRules.Name(i) + "（-" + P1TechRules.Cost(i) + "补给，" + P1TechRules.Time(i).ToString("F0") + "s）");
++                    if (BaseSystem.StartResearch(0, i, out reason)) ShowProdHint("开始研究：" + P1TechRules.Name(i) + "（-" + P1TechRules.Cost(i) + "补给）");
+                     else ShowProdHint("无法研究：" + ProdRejectText(reason));
+                     return;
+                 }
+@@ -1058,12 +1123,19 @@ namespace GreyRidge.P1
+             return s;
+         }
+ 
+-        /// <summary>R42：生产与科技面板绘制（字符串按状态键缓存，仅状态变化时重建）。</summary>
++        /// <summary>P0-D-05：右侧可折叠生产/科技侧栏 + 资源摘要 + 图例页脚。所有绘制均在右侧栏内，不占用中央战场。</summary>
+         private void DrawProdPanel()
+         {
+             if (BaseSystem == null) return;
+-            Rect r = ProdPanelRect();
+-            DrawPanel(r, new Color(0.09f, 0.11f, 0.13f, 0.86f));
++            DrawPanel(RightDockRect(), new Color(0.07f, 0.09f, 0.11f, 0.90f));
++
++            // Always-visible resource / logistics summary.
++            Rect res = ResourcesRect();
++            DrawPanel(res, new Color(0.12f, 0.15f, 0.18f, 0.92f));
++            string r1 = string.IsNullOrEmpty(hudResource1) ? baseStatus1 : hudResource1;
++            string r2 = string.IsNullOrEmpty(hudResource2) ? baseStatus2 : hudResource2;
++            GUI.Label(new Rect(res.x + 10f, res.y + 3f, res.width - 20f, 27f), r1, smallStyle);
++            GUI.Label(new Rect(res.x + 10f, res.y + 31f, res.width - 20f, 27f), r2, smallStyle);
+ 
+             int q = BaseSystem.QueueCount(0);
+             int head = BaseSystem.QueueHead(0);
+@@ -1077,93 +1149,159 @@ namespace GreyRidge.P1
+             if (key != prodUiKey)
+             {
+                 prodUiKey = key;
+-                if (q == 0) prodLine1 = "生产队列：空闲（选卡片入队；装甲/炮兵单位需已建成 FOB）";
+-                else
+-                {
+-                    string qs = "";
+-                    for (int i = 0; i < q; i++) { if (i > 0) qs += "、"; qs += P1BaseRules.UnitName(BaseSystem.prodQueue[0][i]); }
+-                    prodLine1 = "生产中：" + P1BaseRules.UnitName(head) + " " + (pausedFlag == 1 ? "（暂停：已达上限）" : (pct + "%" + "（" + BaseSystem.prodProgress.ToString("F0") + "/" + BaseSystem.prodTime.ToString("F0") + "s）")) + "  队列" + q + "/" + P1BaseRules.QueueCap + "：" + qs;
+-                }
++                if (q == 0) prodLine1 = "生产队列：空闲（上限 " + P1BaseRules.QueueCap + "）";
++                else prodLine1 = "生产中：" + P1BaseRules.UnitName(head) + " " + (pausedFlag == 1 ? "暂停(上限)" : (pct + "%")) + "  队列 " + q + "/" + P1BaseRules.QueueCap;
+                 prodLine2 = BaseSystem.researchActive[0]
+-                    ? ("研究中：" + P1TechRules.Name(rtech) + " " + rpct + "%（" + BaseSystem.researchProgress[0].ToString("F0") + "/" + BaseSystem.researchTime[0].ToString("F0") + "s）→ " + P1TechRules.EffectDesc(rtech))
+-                    : ("研究：空闲（已完成 " + BaseSystem.ResearchDoneCount[0] + "/" + P1TechRules.Count + "）  装甲科技需装甲工厂 / 炮兵科技需炮兵工厂");
++                    ? ("研究中：" + P1TechRules.Name(rtech) + " " + rpct + "%  " + BaseSystem.researchProgress[0].ToString("F0") + "/" + BaseSystem.researchTime[0].ToString("F0") + "s")
++                    : ("研究：空闲  已完成 " + BaseSystem.ResearchDoneCount[0] + "/" + P1TechRules.Count);
++                prodTechEffect = BaseSystem.researchActive[0]
++                    ? ("效果：" + P1TechRules.EffectDesc(rtech))
++                    : "研究需已建成研究中心；装甲/炮兵科技需对应工厂";
+                 prodLine3 = "科技加成：" + TechBonusSummary(doneMask);
+             }
+ 
+-            GUI.Label(new Rect(r.x + 8f, r.y + 6f, 744f, 26f), prodLine1, smallStyle);
+-
+-            // 三张建筑卡片：装甲工厂 / 炮兵工厂 / 研究中心
+-            bool canArmor = BaseSystem.Supply[0] >= P1BaseRules.CostArmorFactory;
+-            bool canArty = BaseSystem.Supply[0] >= P1BaseRules.CostArtilleryFactory;
+-            bool canRes = BaseSystem.Supply[0] >= P1BaseRules.CostResearchCenter;
+-            bool selArmor = BaseSystem.PlacementKind == P1BaseRules.KindArmorFactory;
+-            bool selArty = BaseSystem.PlacementKind == P1BaseRules.KindArtilleryFactory;
+-            bool selRes = BaseSystem.PlacementKind == P1BaseRules.KindResearchCenter;
+-            DrawPanel(BuildArmorBtnRect(), selArmor ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canArmor ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
+-            GUI.Label(new Rect(BuildArmorBtnRect().x + 8f, BuildArmorBtnRect().y + 2f, 224f, 24f), "装甲工厂 Armor Factory", smallStyle);
+-            GUI.Label(new Rect(BuildArmorBtnRect().x + 8f, BuildArmorBtnRect().y + 22f, 224f, 22f), P1BaseRules.CostArmorFactory + "补给 · " + P1BaseRules.BuildTimeArmorFactory.ToString("F0") + "s · 产坦克", smallStyle);
+-            DrawPanel(BuildArtyBtnRect(), selArty ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canArty ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
+-            GUI.Label(new Rect(BuildArtyBtnRect().x + 8f, BuildArtyBtnRect().y + 2f, 224f, 24f), "炮兵工厂 Artillery Factory", smallStyle);
+-            GUI.Label(new Rect(BuildArtyBtnRect().x + 8f, BuildArtyBtnRect().y + 22f, 224f, 22f), P1BaseRules.CostArtilleryFactory + "补给 · " + P1BaseRules.BuildTimeArtilleryFactory.ToString("F0") + "s · 产野战炮", smallStyle);
+-            DrawPanel(BuildResearchBtnRect(), selRes ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canRes ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
+-            GUI.Label(new Rect(BuildResearchBtnRect().x + 8f, BuildResearchBtnRect().y + 2f, 224f, 24f), "研究中心 Research Center", smallStyle);
+-            GUI.Label(new Rect(BuildResearchBtnRect().x + 8f, BuildResearchBtnRect().y + 22f, 224f, 22f), P1BaseRules.CostResearchCenter + "补给 · " + P1BaseRules.BuildTimeResearchCenter.ToString("F0") + "s · 研究科技", smallStyle);
+-
+-            // 生产按钮：主战坦克 / 野战炮 / 取消队首
+-            bool canTank = BaseSystem.CountBuildings(0, P1BaseRules.KindArmorFactory, true) > 0 && BaseSystem.CountBuildings(0, P1BaseRules.KindFob, true) > 0 && BaseSystem.Supply[0] >= P1BaseRules.TankSupply && q < P1BaseRules.QueueCap;
+-            bool canGun = BaseSystem.CountBuildings(0, P1BaseRules.KindArtilleryFactory, true) > 0 && BaseSystem.CountBuildings(0, P1BaseRules.KindFob, true) > 0 && BaseSystem.Supply[0] >= P1BaseRules.FieldGunSupply && q < P1BaseRules.QueueCap;
+-            DrawPanel(ProdTankBtnRect(), canTank ? new Color(0.18f, 0.34f, 0.24f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f));
+-            GUI.Label(new Rect(ProdTankBtnRect().x + 8f, ProdTankBtnRect().y + 4f, 224f, 36f), "造主战坦克 " + P1BaseRules.TankSupply + "补给", smallStyle);
+-            DrawPanel(ProdGunBtnRect(), canGun ? new Color(0.18f, 0.34f, 0.24f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f));
+-            GUI.Label(new Rect(ProdGunBtnRect().x + 8f, ProdGunBtnRect().y + 4f, 224f, 36f), "造野战炮 " + P1BaseRules.FieldGunSupply + "补给", smallStyle);
+-            bool hasQ = q > 0;
+-            DrawPanel(ProdCancelBtnRect(), hasQ ? new Color(0.42f, 0.22f, 0.18f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.72f));
+-            GUI.Label(new Rect(ProdCancelBtnRect().x + 8f, ProdCancelBtnRect().y + 4f, 224f, 36f), hasQ ? "取消队首（全额退还）" : "取消（队列为空）", smallStyle);
+-
+-            GUI.Label(new Rect(800f, 700f, 744f, 26f), prodLine2, smallStyle);
+-
+-            // 5 个科技按钮
+-            for (int i = 0; i < P1TechRules.Count; i++)
++            // ---- Production & build section (collapsible) ----
++            Rect ph = ProdHeaderBtnRect();
++            DrawPanel(ph, new Color(0.15f, 0.26f, 0.38f, 0.96f));
++            GUI.Label(ph, "生产与建造 " + (hudProdExpanded ? "▼" : "▶") + "   队列 " + q + "/" + P1BaseRules.QueueCap, buttonStyle);
++
++            bool placing = BaseSystem.PlacementKind >= 0;
++            bool showCards = BaseSystem.MenuOpen || placing;
++            if (hudProdExpanded)
+             {
+-                bool done = BaseSystem.TechDone(0, i);
+-                bool busy = BaseSystem.researchActive[0] && BaseSystem.researchTech[0] == i;
+-                int pb = P1TechRules.PrereqBuilding(i);
+-                bool hasPre = pb < 0 || BaseSystem.CountBuildings(0, pb, true) > 0;
+-                bool hasCenter = BaseSystem.CountBuildings(0, P1BaseRules.KindResearchCenter, true) > 0;
+-                bool can = !done && !BaseSystem.researchActive[0] && hasCenter && hasPre && BaseSystem.Supply[0] >= P1TechRules.Cost(i);
+-                Color c = done ? new Color(0.16f, 0.30f, 0.20f, 0.90f) : (busy ? new Color(0.40f, 0.34f, 0.14f, 0.95f) : (can ? new Color(0.18f, 0.26f, 0.40f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f)));
+-                DrawPanel(TechBtnRect(i), c);
+-                string label = P1TechRules.ShortName(i) + (done ? " 已完成" : (busy ? (" " + rpct + "%") : (" " + P1TechRules.Cost(i) + "补")));
+-                GUI.Label(new Rect(TechBtnRect(i).x + 4f, TechBtnRect(i).y + 6f, 132f, 30f), label, smallStyle);
+-            }
+-            GUI.Label(new Rect(800f, 778f, 480f, 26f), prodLine3, smallStyle);
+-            bool researching = BaseSystem.researchActive[0];
+-            DrawPanel(ResearchCancelBtnRect(), researching ? new Color(0.42f, 0.22f, 0.18f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.72f));
+-            GUI.Label(new Rect(ResearchCancelBtnRect().x + 8f, ResearchCancelBtnRect().y + 4f, 224f, 30f), researching ? "取消研究（全额退还）" : "取消研究", smallStyle);
+-            bool hintOn = prodHint.Length > 0 && Time.time < prodHintUntil;
+-            GUI.Label(new Rect(800f, 824f, 744f, 26f), hintOn ? prodHint : "提示：装甲/炮兵单位需对应工厂 + 已建成 FOB；车辆上限 " + P1BaseRules.VehicleCapPerTeam + "（含开局 1 坦克 1 炮）", smallStyle);
++                DrawPanel(new Rect(DockContentX, 210f, DockContentW, 376f), new Color(0.09f, 0.12f, 0.14f, 0.80f));
++                GUI.Label(new Rect(DockContentX + 8f, 212f, DockContentW - 16f, 26f), prodLine1, smallStyle);
++
++                // Row 1: 建造菜单 / FOB / 兵营 / 旋转
++                DrawPanel(BuildMenuBtnRect(), placing ? new Color(0.45f, 0.20f, 0.16f, 0.95f) : new Color(0.16f, 0.27f, 0.40f, 0.95f));
++                GUI.Label(BuildMenuBtnRect(), placing ? "取消" : (showCards ? "菜单 ▲" : "菜单 ▼"), buttonStyle);
++                bool canFob = BaseSystem.Supply[0] >= P1BaseRules.CostFob;
++                bool canBrk = BaseSystem.Supply[0] >= P1BaseRules.CostBarracks;
++                bool selFob = BaseSystem.PlacementKind == P1BaseRules.KindFob;
++                bool selBrk = BaseSystem.PlacementKind == P1BaseRules.KindBarracks;
++                DrawPanel(BuildFobBtnRect(), !showCards ? new Color(0.12f, 0.12f, 0.13f, 0.55f) : (selFob ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canFob ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f))));
++                GUI.Label(BuildFobBtnRect(), "FOB " + P1BaseRules.CostFob, buttonStyle);
++                DrawPanel(BuildBarracksBtnRect(), !showCards ? new Color(0.12f, 0.12f, 0.13f, 0.55f) : (selBrk ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canBrk ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f))));
++                GUI.Label(BuildBarracksBtnRect(), "兵营 " + P1BaseRules.CostBarracks, buttonStyle);
++                DrawPanel(BuildRotateBtnRect(), new Color(0.20f, 0.22f, 0.26f, 0.92f));
++                GUI.Label(BuildRotateBtnRect(), "旋转", buttonStyle);
++
++                // Row 2: produce infantry (barracks)
++                bool canProd = BaseSystem.CountBuildings(0, P1BaseRules.KindBarracks, true) > 0;
++                DrawPanel(BuildProdBtnRect(), canProd ? new Color(0.18f, 0.34f, 0.24f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f));
++                GUI.Label(BuildProdBtnRect(), canProd ? ("造步兵班  " + BaseSystem.InfSupplyCostFor(0) + "补给 / " + BaseSystem.InfManpowerCostFor(0) + "人力") : "造步兵班（需兵营）", buttonStyle);
++
++                string l3 = placing
++                    ? ("放置中：点地图确认（绿=可建 红=不可建）" + (BaseSystem.LastPointValid ? "" : "  " + BaseSystem.LastReason))
++                    : (BaseSystem.MenuOpen ? "选择 FOB/兵营卡片 → 地图落点" : "点[菜单]展开 FOB / 兵营");
++                GUI.Label(new Rect(DockContentX + 8f, 330f, DockContentW - 16f, 26f), l3, smallStyle);
++
++                // Three building cards (always visible entry points)
++                bool canArmor = BaseSystem.Supply[0] >= P1BaseRules.CostArmorFactory;
++                bool canArty = BaseSystem.Supply[0] >= P1BaseRules.CostArtilleryFactory;
++                bool canRes = BaseSystem.Supply[0] >= P1BaseRules.CostResearchCenter;
++                bool selArmor = BaseSystem.PlacementKind == P1BaseRules.KindArmorFactory;
++                bool selArty = BaseSystem.PlacementKind == P1BaseRules.KindArtilleryFactory;
++                bool selRes = BaseSystem.PlacementKind == P1BaseRules.KindResearchCenter;
++                DrawPanel(BuildArmorBtnRect(), selArmor ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canArmor ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
++                GUI.Label(new Rect(BuildArmorBtnRect().x + 10f, BuildArmorBtnRect().y, BuildArmorBtnRect().width - 20f, BuildArmorBtnRect().height), "装甲工厂  " + P1BaseRules.CostArmorFactory + "补给 · " + P1BaseRules.BuildTimeArmorFactory.ToString("F0") + "s · 产坦克", smallStyle);
++                DrawPanel(BuildArtyBtnRect(), selArty ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canArty ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
++                GUI.Label(new Rect(BuildArtyBtnRect().x + 10f, BuildArtyBtnRect().y, BuildArtyBtnRect().width - 20f, BuildArtyBtnRect().height), "炮兵工厂  " + P1BaseRules.CostArtilleryFactory + "补给 · " + P1BaseRules.BuildTimeArtilleryFactory.ToString("F0") + "s · 产野战炮", smallStyle);
++                DrawPanel(BuildResearchBtnRect(), selRes ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canRes ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
++                GUI.Label(new Rect(BuildResearchBtnRect().x + 10f, BuildResearchBtnRect().y, BuildResearchBtnRect().width - 20f, BuildResearchBtnRect().height), "研究中心  " + P1BaseRules.CostResearchCenter + "补给 · " + P1BaseRules.BuildTimeResearchCenter.ToString("F0") + "s · 研究科技", smallStyle);
++
++                // Production queue buttons.
++                bool canTank = BaseSystem.CountBuildings(0, P1BaseRules.KindArmorFactory, true) > 0 && BaseSystem.CountBuildings(0, P1BaseRules.KindFob, true) > 0 && BaseSystem.Supply[0] >= P1BaseRules.TankSupply && q < P1BaseRules.QueueCap;
++                bool canGun = BaseSystem.CountBuildings(0, P1BaseRules.KindArtilleryFactory, true) > 0 && BaseSystem.CountBuildings(0, P1BaseRules.KindFob, true) > 0 && BaseSystem.Supply[0] >= P1BaseRules.FieldGunSupply && q < P1BaseRules.QueueCap;
++                DrawPanel(ProdTankBtnRect(), canTank ? new Color(0.18f, 0.34f, 0.24f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f));
++                GUI.Label(ProdTankBtnRect(), "主战坦克 " + P1BaseRules.TankSupply, buttonStyle);
++                DrawPanel(ProdGunBtnRect(), canGun ? new Color(0.18f, 0.34f, 0.24f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f));
++                GUI.Label(ProdGunBtnRect(), "野战炮 " + P1BaseRules.FieldGunSupply, buttonStyle);
++                bool hasQ = q > 0;
++                DrawPanel(ProdCancelBtnRect(), hasQ ? new Color(0.42f, 0.22f, 0.18f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.72f));
++                GUI.Label(ProdCancelBtnRect(), hasQ ? "取消队首" : "取消(空)", buttonStyle);
++
++                bool hintOn = prodHint.Length > 0 && Time.time < prodHintUntil;
++                GUI.Label(new Rect(DockContentX + 8f, 562f, DockContentW - 16f, 24f), hintOn ? prodHint : ("提示：装甲/炮兵需工厂 + FOB；车辆上限 " + P1BaseRules.VehicleCapPerTeam), smallStyle);
++            }
++
++            // ---- Tech section (collapsible; header always shows research status) ----
++            Rect th = TechHeaderBtnRect();
++            DrawPanel(th, new Color(0.18f, 0.22f, 0.34f, 0.96f));
++            string techSummary = BaseSystem.researchActive[0] ? ("研究中 " + rpct + "%") : ("空闲 " + BaseSystem.ResearchDoneCount[0] + "/" + P1TechRules.Count);
++            GUI.Label(th, "科技研究 " + (hudTechExpanded ? "▼" : "▶") + "   " + techSummary, buttonStyle);
++            if (hudTechExpanded)
++            {
++                float ty = th.yMax + 8f;
++                // P0-D-05: fixed-height rows (status 26 + wrapped effect 48 + two tech rows + cancel + wrapped bonus)
++                // so expanded tech never overlaps its own buttons or the footer legend at 1280x720.
++                DrawPanel(new Rect(DockContentX, ty - 4f, DockContentW, 286f), new Color(0.09f, 0.12f, 0.14f, 0.80f));
++                GUI.Label(new Rect(DockContentX + 8f, ty, DockContentW - 16f, 26f), prodLine2, smallStyle);
++                GUI.Label(new Rect(DockContentX + 8f, ty + 26f, DockContentW - 16f, 48f), prodTechEffect, smallStyle);
++                for (int i = 0; i < P1TechRules.Count; i++)
++                {
++                    bool done = BaseSystem.TechDone(0, i);
++                    bool busy = BaseSystem.researchActive[0] && BaseSystem.researchTech[0] == i;
++                    int pb = P1TechRules.PrereqBuilding(i);
++                    bool hasPre = pb < 0 || BaseSystem.CountBuildings(0, pb, true) > 0;
++                    bool hasCenter = BaseSystem.CountBuildings(0, P1BaseRules.KindResearchCenter, true) > 0;
++                    bool can = !done && !BaseSystem.researchActive[0] && hasCenter && hasPre && BaseSystem.Supply[0] >= P1TechRules.Cost(i);
++                    Color c = done ? new Color(0.16f, 0.30f, 0.20f, 0.90f) : (busy ? new Color(0.40f, 0.34f, 0.14f, 0.95f) : (can ? new Color(0.18f, 0.26f, 0.40f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f)));
++                    DrawPanel(TechBtnRect(i), c);
++                    string label = P1TechRules.ShortName(i) + (done ? " 已" : (busy ? (" " + rpct + "%") : (" " + P1TechRules.Cost(i))));
++                    GUI.Label(TechBtnRect(i), label, buttonStyle);
++                }
++                bool researching = BaseSystem.researchActive[0];
++                DrawPanel(ResearchCancelBtnRect(), researching ? new Color(0.42f, 0.22f, 0.18f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.72f));
++                GUI.Label(ResearchCancelBtnRect(), researching ? "取消研究（全额退还）" : "取消研究", buttonStyle);
++                GUI.Label(new Rect(DockContentX + 8f, ResearchCancelBtnRect().yMax + 6f, DockContentW - 16f, 46f), prodLine3, smallStyle);
++            }
++
++            // Footer legend (inside right dock, never overlapping command bar / battlefield feedback).
++            Rect lg = LegendRect();
++            DrawPanel(lg, new Color(0.06f, 0.08f, 0.10f, 0.72f));
++            GUI.Label(new Rect(lg.x + 8f, lg.y + 3f, lg.width - 16f, 56f), legend1Content, legendStyle);
++            GUI.Label(new Rect(lg.x + 8f, lg.y + 61f, lg.width - 16f, 58f), legend2Content, legendStyle);
+         }
+ 
+         private bool HandleBaseUiPointer(Vector2 p)
+         {
+-            if (ProdPanelRect().Contains(p)) { HandleProdUiPointer(p); return true; }
+-            if (!BasePanelRect().Contains(p)) return false;
+-            if (BuildMenuBtnRect().Contains(p))
++            if (!RightDockRect().Contains(p)) return false;
++            if (ProdHeaderBtnRect().Contains(p))
+             {
+-                if (BaseSystem.PlacementKind >= 0) BaseSystem.CancelPlacement("button");
+-                else { BaseSystem.MenuOpen = !BaseSystem.MenuOpen; Log("BUILD_MENU " + (BaseSystem.MenuOpen ? "open" : "close")); }
++                hudProdExpanded = !hudProdExpanded;
++                Log("HUD_PANEL section=prod expanded=" + (hudProdExpanded ? "true" : "false"));
+                 return true;
+             }
+-            if (BuildFobBtnRect().Contains(p)) { BaseSystem.BeginPlacement(P1BaseRules.KindFob); return true; }
+-            if (BuildBarracksBtnRect().Contains(p)) { BaseSystem.BeginPlacement(P1BaseRules.KindBarracks); return true; }
+-            if (BuildRotateBtnRect().Contains(p)) { if (BaseSystem.PlacementKind >= 0) BaseSystem.RotatePlacement(); return true; }
+-            if (BuildProdBtnRect().Contains(p))
++            if (TechHeaderBtnRect().Contains(p))
+             {
+-                string reason;
+-                BaseSystem.QueueInfantry(out reason);
++                hudTechExpanded = !hudTechExpanded;
++                Log("HUD_PANEL section=tech expanded=" + (hudTechExpanded ? "true" : "false"));
+                 return true;
+             }
+-            return true;   // 面板空白处也消费点击，避免误点地图
++            bool placing = BaseSystem.PlacementKind >= 0;
++            bool showCards = BaseSystem.MenuOpen || placing;
++            if (hudProdExpanded)
++            {
++                if (BuildMenuBtnRect().Contains(p))
++                {
++                    if (placing) BaseSystem.CancelPlacement("button");
++                    else { BaseSystem.MenuOpen = !BaseSystem.MenuOpen; Log("BUILD_MENU " + (BaseSystem.MenuOpen ? "open" : "close")); }
++                    return true;
++                }
++                if (showCards && BuildFobBtnRect().Contains(p)) { BaseSystem.BeginPlacement(P1BaseRules.KindFob); return true; }
++                if (showCards && BuildBarracksBtnRect().Contains(p)) { BaseSystem.BeginPlacement(P1BaseRules.KindBarracks); return true; }
++                if (BuildRotateBtnRect().Contains(p)) { if (placing) BaseSystem.RotatePlacement(); return true; }
++                if (BuildProdBtnRect().Contains(p))
++                {
++                    string reason;
++                    BaseSystem.QueueInfantry(out reason);
++                    return true;
++                }
++                HandleProdUiPointer(p);
++            }
++            if (hudTechExpanded) HandleTechUiPointer(p);
++            return true;   // 侧栏空白处也消费点击，避免误点地图
+         }
+ 
+         /// <summary>R40：兵营生产完成的步兵班部署到战场：真实 4 人 P1Unit，注册为新的 squad（可被地图点选 / 接受命令）。</summary>
+@@ -1294,6 +1432,15 @@ namespace GreyRidge.P1
+                         baseUiTimer = 0.4f;
+                         baseStatus1 = BaseSystem.StatusLine1();
+                         baseStatus2 = BaseSystem.StatusLine2();
++                        hudResource1 = "补给 " + BaseSystem.Supply[0] + "   人力 " + BaseSystem.Manpower[0] +
++                            "   部队 " + BaseSystem.CountAliveUnits(0) + "/" + BaseSystem.UnitCapFor(0) +
++                            "   车辆 " + BaseSystem.VehicleCount(0) + "/" + P1BaseRules.VehicleCapFor(0);
++                        P1SupplyTruck ht = BaseSystem.Truck(0, 0);
++                        P1Engineer he = BaseSystem.Engineer(0, 0);
++                        string hfob = BaseSystem.CountBuildings(0, P1BaseRules.KindFob, true) > 0 ? ("FOB×" + BaseSystem.CountBuildings(0, P1BaseRules.KindFob, true)) : "无FOB";
++                        string htruck = ht == null ? "无卡车" : (ht.alive ? ("卡车:" + ht.stateLabel + " 载" + ht.cargo) : "卡车:已击毁");
++                        string heng = he == null ? "无工程" : (he.alive ? ("工程:" + he.stateLabel) : "工程:已击毁");
++                        hudResource2 = hfob + "   " + htruck + "   " + heng;
+                     }
+                     UpdateBuildGhost();
+                 }
+@@ -1437,17 +1584,11 @@ namespace GreyRidge.P1
+                 if (BaseSystem.BaseEliminated[0]) { EndGame(1, "base_destroyed"); return; }
+                 if (BaseSystem.BaseEliminated[1]) { EndGame(0, "base_destroyed"); return; }
+             }
+-            int blueAlive = 0, redAlive = 0;
+-            for (int i = 0; i < Units.Count; i++)
+-            {
+-                P1Unit u = Units[i];
+-                if (u == null || !u.alive) continue;
+-                if (u.team == 0) blueAlive++;
+-                else redAlive++;
+-            }
+-            if (blueAlive == 0 && redAlive == 0) { EndGame(-1, "draw_all_dead"); return; }
+-            if (blueAlive == 0) { EndGame(1, "eliminated"); return; }
+-            if (redAlive == 0) { EndGame(0, "eliminated"); return; }
++            bool blueAlive = HasLivingCombatUnits(0);
++            bool redAlive = HasLivingCombatUnits(1);
++            if (!blueAlive && !redAlive) { EndGame(-1, "draw_all_dead"); return; }
++            if (!blueAlive) { EndGame(1, "eliminated"); return; }
++            if (!redAlive) { EndGame(0, "eliminated"); return; }
+             if (Tickets[0] <= 0 && Tickets[1] <= 0) { EndGame(-1, "draw_tickets"); return; }
+             if (Tickets[0] <= 0) { EndGame(1, "tickets"); return; }
+             if (Tickets[1] <= 0) { EndGame(0, "tickets"); return; }
+@@ -1459,6 +1600,33 @@ namespace GreyRidge.P1
+             }
+         }
+ 
++        /// <summary>P0-D-01: register a formal combat unit in the unified elimination registry.
++        /// Duplicate registrations are ignored by the HashSet; destroyed/dead entries are pruned lazily.</summary>
++        public void RegisterCombatUnit(IP1CombatUnit unit)
++        {
++            if (unit == null) return;
++            combatUnits.Add(unit);
++        }
++
++        /// <summary>P0-D-01: count living, active, non-destroyed combat units of a team. Removes stale entries.</summary>
++        public int LivingCombatUnitCount(int team)
++        {
++            combatUnits.RemoveWhere(u => !P1CombatUnitUtil.IsLiving(u));
++            int alive = 0;
++            foreach (IP1CombatUnit u in combatUnits)
++            {
++                if (P1CombatUnitUtil.IsLiving(u) && u.CombatTeam == team) alive++;
++            }
++            return alive;
++        }
++
++        /// <summary>P0-D-01: true while the team has at least one living formal combat unit.
++        /// Engineer, supply truck and buildings are excluded by contract.</summary>
++        public bool HasLivingCombatUnits(int team)
++        {
++            return LivingCombatUnitCount(team) > 0;
++        }
++
+         private void UpdateMarkers()
+         {
+             int n = 0;
+@@ -1539,25 +1707,26 @@ namespace GreyRidge.P1
+ 
+         private Rect CardRect(int i)
+         {
+-            return new Rect(20f, 96f + i * 96f, 270f, 82f);
++            // P0-D-05: compact left-column status cards (6 cards, top-aligned; battlefield center stays clear).
++            return new Rect(LeftDockX, DockTop + 2f + i * LeftCardStep, LeftCardW, LeftCardH);
+         }
+ 
+         /// <summary>R37：装甲单位卡片（小队卡片下方第三张）。</summary>
+         private Rect TankCardRect()
+         {
+-            return new Rect(20f, 96f + 2 * 96f + 10f, 270f, 82f);
++            return CardRect(2);
+         }
+ 
+         /// <summary>R38-A：红方装甲状态卡（蓝方装甲卡下方；只读）。</summary>
+         private Rect RedTankCardRect()
+         {
+-            return new Rect(20f, 96f + 3 * 96f + 20f, 270f, 82f);
++            return CardRect(3);
+         }
+ 
+         /// <summary>R38-B：反装甲步兵班卡片（蓝方第 5 张；显示蓝方班组状态与红方班组血量）。</summary>
+         private Rect AtCardRect()
+         {
+-            return new Rect(20f, 96f + 4 * 96f + 30f, 270f, 82f);
++            return CardRect(4);
+         }
+ 
+         // R38-B：反装甲步兵班选择 / 卡片缓存
+@@ -1569,7 +1738,7 @@ namespace GreyRidge.P1
+         /// <summary>R39-B：野战炮卡片（蓝方第 6 张；显示蓝/红双方炮的状态）。</summary>
+         private Rect ArtCardRect()
+         {
+-            return new Rect(20f, 96f + 5 * 96f + 40f, 270f, 82f);
++            return CardRect(5);
+         }
+ 
+         // R39-B：野战炮选择 / 卡片缓存
+@@ -1582,20 +1751,22 @@ namespace GreyRidge.P1
+         /// <summary>R37：战斗特效质量切换按钮（命令栏右侧，高/中/关三档循环）。</summary>
+         private Rect VfxBtnRect()
+         {
+-            return new Rect(20f + 6 * 156f + 16f, 1080f - 96f, 146f, 72f);
++            return new Rect(CenterX + CenterW - 124f, 1008f, 124f, 52f);
+         }
+ 
+         private Rect CommandRect(int i)
+         {
+-            float w = Screen.width / UiScale;
+-            return new Rect(20f + i * 156f, 1080f - 96f, 146f, 72f);
++            const float gap = 8f;
++            float cmdTotal = CenterW - 124f - gap * 2f - gap;
++            float bw = (cmdTotal - gap * (commandContents.Length - 1)) / commandContents.Length;
++            return new Rect(CenterX + i * (bw + gap), 1008f, bw, 52f);
+         }
+ 
+         private Rect PauseBtnRect()
+         {
+             // WP-S4 (GDD §13 L317 "左上暂停按钮"): pause/resume button sits in the top-left corner;
+             // the blue ticket label shifts right of it in OnGUI.
+-            return new Rect(16f, 14f, 110f, 50f);
++            return new Rect(12f, 12f, 92f, 48f);
+         }
+ 
+         private Rect RestartBtnRect()
+@@ -1619,16 +1790,10 @@ namespace GreyRidge.P1
+             // WP-S2 (GDD §13 L319): the pause panel and its confirm dialog are modal - no HUD, card
+             // or map press underneath them; only the pause panel's own buttons are read in HandlePointerDown.
+             if (paused && !gameOver) return true;
+-            if (new Rect(0, 0, w, 78).Contains(p)) return true;
+-            for (int i = 0; i < 2; i++) if (CardRect(i).Contains(p)) return true;
+-            if (TankCardRect().Contains(p)) return true;
+-            if (RedTankCardRect().Contains(p)) return true;
+-            if (AtCardRect().Contains(p)) return true;
+-            if (ArtCardRect().Contains(p)) return true;
+-            if (BasePanelRect().Contains(p)) return true;   // R40：基地面板/按钮
+-            if (ProdPanelRect().Contains(p)) return true;   // R42：生产与科技面板
+-            if (VfxBtnRect().Contains(p)) return true;
+-            for (int i = 0; i < commandContents.Length; i++) if (CommandRect(i).Contains(p)) return true;
++            if (TopBarRect().Contains(p)) return true;
++            for (int i = 0; i < 6; i++) if (CardRect(i).Contains(p)) return true;
++            if (RightDockRect().Contains(p)) return true;   // 右侧生产/科技栏（整块侧栏消费点击）
++            if (new Rect(CenterX, 972f, CenterW, 92f).Contains(p)) return true; // 底部提示 + 战术命令 + 特效按钮
+             if (PauseBtnRect().Contains(p)) return true;
+             if (gameOver && (RestartBtnRect().Contains(p) || GameOverMenuBtnRect().Contains(p))) return true;
+             return false;
+@@ -12021,12 +12186,23 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 // no matching font the built-in skin font stays in place.
+                 Font uiFont = ResolveUiFont();
+                 if (uiFont != null) labelStyle.font = uiFont;
+-                labelStyle.fontSize = 20;
++                labelStyle.fontSize = 21;
+                 labelStyle.normal.textColor = Color.white;
+                 labelStyle.alignment = TextAnchor.MiddleCenter;
+                 smallStyle = new GUIStyle(labelStyle);
+-                smallStyle.fontSize = 17;
++                smallStyle.fontSize = 18;
+                 smallStyle.alignment = TextAnchor.MiddleLeft;
++                buttonStyle = new GUIStyle(labelStyle);
++                buttonStyle.fontSize = 18;
++                buttonStyle.fontStyle = FontStyle.Bold;
++                buttonStyle.alignment = TextAnchor.MiddleCenter;
++                commandStyle = new GUIStyle(buttonStyle);
++                commandStyle.wordWrap = true;
++                legendStyle = new GUIStyle(labelStyle);
++                legendStyle.fontSize = 16;
++                legendStyle.alignment = TextAnchor.UpperLeft;
++                legendStyle.wordWrap = true;
++                legendStyle.normal.textColor = new Color(0.82f, 0.86f, 0.88f, 0.92f);
+                 bigStyle = new GUIStyle(labelStyle);
+                 bigStyle.fontSize = 46;
+                 bigStyle.fontStyle = FontStyle.Bold;
+@@ -12044,7 +12220,7 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 solidTex = Texture2D.whiteTexture;
+             }
+ 
+-            DrawPanel(new Rect(0, 0, w, 78), new Color(0.05f, 0.06f, 0.06f, 0.82f));
++            DrawPanel(TopBarRect(), new Color(0.05f, 0.06f, 0.06f, 0.86f));
+             if (cachedBlueTickets != Tickets[0])
+             {
+                 cachedBlueTickets = Tickets[0];
+@@ -12071,10 +12247,13 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 cachedRemainSeconds = remainSec;
+                 conquestContent.text = (remainSec >= 0 ? "剩余 " + (remainSec / 60).ToString("D2") + ":" + (remainSec % 60).ToString("D2") + "  |  " : "") + BuildConquestHudText();
+             }
+-            // WP-S4: pause button occupies the top-left corner (110 px); the blue ticket label starts right of it.
+-            GUI.Label(new Rect(136, 14, 380, 48), blueTicketContent, labelStyle);
+-            GUI.Label(new Rect(w * 0.5f - 400, 14, 800, 48), conquestContent, labelStyle);
+-            GUI.Label(new Rect(w - 455, 14, 280, 48), redTicketContent, labelStyle);
++            // P0-D-05 top bar: Pause [12..104] | Blue tickets [116..356] | Time + capture objective (centered, responsive) | Red tickets (right).
++            const float topSideW = 240f;
++            const float topBlueX = 116f;
++            float topCenterW = Mathf.Min(860f, Mathf.Max(320f, w - 2f * (topBlueX + topSideW + 12f)));
++            GUI.Label(new Rect(topBlueX, 12f, topSideW, 48f), blueTicketContent, labelStyle);
++            GUI.Label(new Rect((w - topCenterW) * 0.5f, 12f, topCenterW, 48f), conquestContent, labelStyle);
++            GUI.Label(new Rect(w - topBlueX - topSideW, 12f, topSideW, 48f), redTicketContent, labelStyle);
+ 
+             DrawPanel(PauseBtnRect(), new Color(0.20f, 0.24f, 0.24f, 0.95f));
+             GUI.Label(PauseBtnRect(), paused ? resumeContent : pauseContent, labelStyle);
+@@ -12101,8 +12280,8 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 }
+                 Color cardColor = i == selectedSquad ? new Color(0.25f, 0.42f, 0.62f, 0.95f) : new Color(0.10f, 0.14f, 0.16f, 0.85f);
+                 DrawPanel(CardRect(i), cardColor);
+-                GUI.Label(new Rect(CardRect(i).x + 12, CardRect(i).y + 8, 250, 30), squadAliveContent[i], smallStyle);
+-                GUI.Label(new Rect(CardRect(i).x + 12, CardRect(i).y + 40, 250, 30), squadHpContent[i], smallStyle);
++                GUI.Label(new Rect(CardRect(i).x + 12f, CardRect(i).y + 6f, CardRect(i).width - 24f, 28f), squadAliveContent[i], smallStyle);
++                GUI.Label(new Rect(CardRect(i).x + 12f, CardRect(i).y + 35f, CardRect(i).width - 24f, 26f), squadHpContent[i], smallStyle);
+             }
+ 
+             // R37：装甲卡片（小队卡片下方第三张）+ R38-A：红方装甲状态卡（第四张，只读）+ 特效质量按钮（命令栏右侧）。
+@@ -12123,8 +12302,8 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 if (!bt.alive) tc = new Color(0.12f, 0.12f, 0.12f, 0.70f);
+                 DrawPanel(TankCardRect(), tc);
+                 if (selectedTank == 0) DrawPanel(new Rect(TankCardRect().x, TankCardRect().y, 6f, TankCardRect().height), new Color(0.55f, 0.82f, 1f, 1f)); // 选中高亮条
+-                GUI.Label(new Rect(TankCardRect().x + 12, TankCardRect().y + 8, 250, 30), tankCardLine1, smallStyle);
+-                GUI.Label(new Rect(TankCardRect().x + 12, TankCardRect().y + 40, 250, 30), tankCardLine2, smallStyle);
++                GUI.Label(new Rect(TankCardRect().x + 12f, TankCardRect().y + 6f, TankCardRect().width - 24f, 28f), tankCardLine1, smallStyle);
++                GUI.Label(new Rect(TankCardRect().x + 12f, TankCardRect().y + 35f, TankCardRect().width - 24f, 26f), tankCardLine2, smallStyle);
+ 
+                 if (Tanks.Tanks.Count > 1)
+                 {
+@@ -12140,8 +12319,8 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                     }
+                     Color rc = rt.alive ? new Color(0.34f, 0.14f, 0.12f, 0.85f) : new Color(0.12f, 0.12f, 0.12f, 0.70f);
+                     DrawPanel(RedTankCardRect(), rc);
+-                    GUI.Label(new Rect(RedTankCardRect().x + 12, RedTankCardRect().y + 8, 250, 30), redTankCardLine1, smallStyle);
+-                    GUI.Label(new Rect(RedTankCardRect().x + 12, RedTankCardRect().y + 40, 250, 30), redTankCardLine2, smallStyle);
++                    GUI.Label(new Rect(RedTankCardRect().x + 12f, RedTankCardRect().y + 6f, RedTankCardRect().width - 24f, 28f), redTankCardLine1, smallStyle);
++                    GUI.Label(new Rect(RedTankCardRect().x + 12f, RedTankCardRect().y + 35f, RedTankCardRect().width - 24f, 26f), redTankCardLine2, smallStyle);
+                 }
+             }
+             // R38-B：反装甲步兵班卡片（第 5 张）：蓝方班组状态 + 红方班组血量；字符串按状态缓存。
+@@ -12163,8 +12342,8 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 if (!ba.alive) ac = new Color(0.12f, 0.12f, 0.12f, 0.70f);
+                 DrawPanel(AtCardRect(), ac);
+                 if (selectedAt == 0) DrawPanel(new Rect(AtCardRect().x, AtCardRect().y, 6f, AtCardRect().height), new Color(0.55f, 1f, 0.82f, 1f));
+-                GUI.Label(new Rect(AtCardRect().x + 12, AtCardRect().y + 8, 250, 30), atCardLine1, smallStyle);
+-                GUI.Label(new Rect(AtCardRect().x + 12, AtCardRect().y + 40, 250, 30), atCardLine2, smallStyle);
++                GUI.Label(new Rect(AtCardRect().x + 12f, AtCardRect().y + 6f, AtCardRect().width - 24f, 28f), atCardLine1, smallStyle);
++                GUI.Label(new Rect(AtCardRect().x + 12f, AtCardRect().y + 35f, AtCardRect().width - 24f, 26f), atCardLine2, smallStyle);
+             }
+             if (Tanks != null && Tanks.Artillery.Count > 0)
+             {
+@@ -12173,65 +12352,34 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                 int ahp = Mathf.CeilToInt(Mathf.Max(0f, ba2.hp));
+                 int amax = Mathf.RoundToInt(P1ArtilleryRules.MaxHp);
+                 int rhp3 = ra2 != null ? Mathf.CeilToInt(Mathf.Max(0f, ra2.hp)) : 0;
+-                int s1 = ba2.stateLabel != null && ba2.stateLabel.Length > 0 ? (int)ba2.stateLabel[0] : 0;
+-                int s2 = ra2 != null && ra2.stateLabel != null && ra2.stateLabel.Length > 0 ? (int)ra2.stateLabel[0] : 0;
+-                int ast2 = ((ahp * 128 + rhp3) * 8 + (ba2.alive ? 4 : 0) + (selectedArt == 0 ? 2 : 0)) * 64 + s1 + (ra2 != null && ra2.alive ? 1 : 0) + s2;
++                int s1 = ba2.stateLabel != null ? ba2.stateLabel.GetHashCode() : 0;
++                int s2 = ra2 != null && ra2.stateLabel != null ? ra2.stateLabel.GetHashCode() : 0;
++                int ast2 = ahp * 1000003 ^ rhp3 * 7919 ^ ba2.shells * 131 ^ ba2.shotsFired * 17 ^ ba2.MissionSerial * 65537 ^ (ba2.hasMission ? 1 : 0) ^
++                    (ba2.ShellInFlight ? 2 : 0) ^ (selectedArt == 0 ? 4 : 0) ^ (ba2.alive ? 8 : 0) ^ (ra2 != null && ra2.alive ? 16 : 0) ^
++                    (ra2 != null ? ra2.MissionSerial * 31 : 0) ^ s1 ^ s2;
+                 if (artCachedState != ast2)
+                 {
+                     artCachedState = ast2;
+-                    artCardLine1 = !ba2.alive ? "野战炮 蓝方 · 已击毁" : (selectedArt == 0 ? "野战炮 蓝方 · 已选中 · " + ba2.stateLabel : "野战炮 蓝方 · " + ba2.stateLabel);
+-                    artCardLine2 = "蓝 " + (ba2.alive ? ahp : 0) + "/" + amax + " 炮击 " + ba2.shotsFired + "  红 " + (ra2 != null && ra2.alive ? rhp3 + "/" + amax + " " + ra2.stateLabel : "0/" + amax);
++                    artCardLine1 = !ba2.alive ? "野战炮 · 已击毁" : ((selectedArt == 0 ? "★ " : "") + "野战炮 · " + ba2.stateLabel);
++                    string missionTxt = ba2.hasMission ? (ba2.MissionVia == "ai" ? "AI" : "手动") : "无";
++                    artCardLine2 = "弹 " + ba2.shells + "/" + P1ArtilleryRules.ShellsMax + "  炮击 " + ba2.shotsFired + "  任务:" + missionTxt + (ba2.ShellInFlight ? "  弹道中" : "");
+                 }
+                 Color ac2 = selectedArt == 0 ? new Color(0.40f, 0.34f, 0.16f, 0.98f) : new Color(0.14f, 0.13f, 0.10f, 0.85f);
+                 if (!ba2.alive) ac2 = new Color(0.12f, 0.12f, 0.12f, 0.70f);
+                 DrawPanel(ArtCardRect(), ac2);
+                 if (selectedArt == 0) DrawPanel(new Rect(ArtCardRect().x, ArtCardRect().y, 6f, ArtCardRect().height), new Color(1f, 0.86f, 0.45f, 1f));
+-                GUI.Label(new Rect(ArtCardRect().x + 12, ArtCardRect().y + 8, 250, 30), artCardLine1, smallStyle);
+-                GUI.Label(new Rect(ArtCardRect().x + 12, ArtCardRect().y + 40, 250, 30), artCardLine2, smallStyle);
+-            }
+-            // R40：基地面板（补给/人力/部队/建筑/卡车/工程/生产 + 建造菜单 / 建筑卡片 / 旋转 / 造兵）
+-            if (BaseSystem != null)
+-            {
+-                Rect bp = BasePanelRect();
+-                DrawPanel(bp, new Color(0.09f, 0.11f, 0.13f, 0.86f));
+-                GUI.Label(new Rect(bp.x + 12f, bp.y + 6f, 740f, 30f), baseStatus1, smallStyle);
+-                GUI.Label(new Rect(bp.x + 12f, bp.y + 36f, 740f, 30f), baseStatus2, smallStyle);
+-                bool placing = BaseSystem.PlacementKind >= 0;
+-                string l3 = placing ? ("放置：点地图确认（绿=可建 红=不可建），点[取消放置]退出" + (BaseSystem.LastPointValid ? "" : "  原因:" + BaseSystem.LastReason))
+-                                    : (BaseSystem.MenuOpen ? "选择建筑卡片 → 移动预览 → 点地图放置（旋转 每次+45°）" : "点[建造菜单]展开：前线基地 FOB / 兵营 Barracks");
+-                GUI.Label(new Rect(bp.x + 12f, bp.y + 66f, 740f, 30f), l3, smallStyle);
+-
+-                DrawPanel(BuildMenuBtnRect(), placing ? new Color(0.45f, 0.20f, 0.16f, 0.95f) : new Color(0.16f, 0.27f, 0.40f, 0.95f));
+-                GUI.Label(new Rect(BuildMenuBtnRect().x + 10f, BuildMenuBtnRect().y + 6f, 130f, 30f), placing ? "取消放置" : (BaseSystem.MenuOpen ? "建造菜单 ▲" : "建造菜单 ▼"), smallStyle);
+-
+-                bool showCards = BaseSystem.MenuOpen || placing;
+-                if (showCards)
+-                {
+-                    bool canFob = BaseSystem.Supply[0] >= P1BaseRules.CostFob;
+-                    bool canBrk = BaseSystem.Supply[0] >= P1BaseRules.CostBarracks;
+-                    bool selFob = BaseSystem.PlacementKind == P1BaseRules.KindFob;
+-                    bool selBrk = BaseSystem.PlacementKind == P1BaseRules.KindBarracks;
+-                    DrawPanel(BuildFobBtnRect(), selFob ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canFob ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
+-                    GUI.Label(new Rect(BuildFobBtnRect().x + 8f, BuildFobBtnRect().y + 6f, 130f, 30f), "前线基地 FOB", smallStyle);
+-                    GUI.Label(new Rect(BuildFobBtnRect().x + 8f, BuildFobBtnRect().y + 22f, 130f, 22f), P1BaseRules.CostFob + "补给 · " + P1BaseRules.BuildTimeFob.ToString("F0") + "s", smallStyle);
+-                    DrawPanel(BuildBarracksBtnRect(), selBrk ? new Color(0.42f, 0.34f, 0.14f, 0.98f) : (canBrk ? new Color(0.16f, 0.30f, 0.20f, 0.95f) : new Color(0.20f, 0.13f, 0.13f, 0.85f)));
+-                    GUI.Label(new Rect(BuildBarracksBtnRect().x + 8f, BuildBarracksBtnRect().y + 6f, 130f, 30f), "兵营 Barracks", smallStyle);
+-                    GUI.Label(new Rect(BuildBarracksBtnRect().x + 8f, BuildBarracksBtnRect().y + 22f, 130f, 22f), P1BaseRules.CostBarracks + "补给 · " + P1BaseRules.BuildTimeBarracks.ToString("F0") + "s", smallStyle);
+-                }
+-                DrawPanel(BuildRotateBtnRect(), new Color(0.20f, 0.22f, 0.26f, 0.92f));
+-                GUI.Label(new Rect(BuildRotateBtnRect().x + 8f, BuildRotateBtnRect().y + 8f, 90f, 30f), "旋转 " + BaseSystem.PlaceYaw.ToString("F0") + "°", smallStyle);
+-                bool canProd = BaseSystem.CountBuildings(0, P1BaseRules.KindBarracks, true) > 0;
+-                DrawPanel(BuildProdBtnRect(), canProd ? new Color(0.18f, 0.34f, 0.24f, 0.95f) : new Color(0.16f, 0.16f, 0.17f, 0.80f));
+-                GUI.Label(new Rect(BuildProdBtnRect().x + 8f, BuildProdBtnRect().y + 6f, 196f, 30f), canProd ? ("造步兵班 " + BaseSystem.InfSupplyCostFor(0) + "补给/" + BaseSystem.InfManpowerCostFor(0) + "人") : "造步兵班 (需兵营)", smallStyle);
+-                DrawProdPanel();
++                GUI.Label(new Rect(ArtCardRect().x + 12f, ArtCardRect().y + 6f, ArtCardRect().width - 24f, 28f), artCardLine1, smallStyle);
++                GUI.Label(new Rect(ArtCardRect().x + 12f, ArtCardRect().y + 35f, ArtCardRect().width - 24f, 26f), artCardLine2, smallStyle);
+             }
++            // P0-D-05: right-side dock replaces the old bottom-left base panel and bottom-right stacked prod panel.
++            if (BaseSystem != null) DrawProdPanel();
+             if (vfxCachedLevel != P1CombatVfx.Quality)
+             {
+                 vfxCachedLevel = P1CombatVfx.Quality;
+                 vfxQualityContent.text = "特效：" + P1CombatVfx.QualityLabel(vfxCachedLevel);
+             }
+             DrawPanel(VfxBtnRect(), new Color(0.14f, 0.18f, 0.20f, 0.90f));
+-            GUI.Label(VfxBtnRect(), vfxQualityContent, labelStyle);
++            GUI.Label(VfxBtnRect(), vfxQualityContent, buttonStyle);
+ 
+             // Command buttons.
+             for (int i = 0; i < commandContents.Length; i++)
+@@ -12257,16 +12405,11 @@ private void RunG17EnemyOrderHysteresisSelfTest()
+                     }
+                 }
+                 DrawPanel(CommandRect(i), c);
+-                GUI.Label(CommandRect(i), commandContents[i], labelStyle);
++                GUI.Label(CommandRect(i), commandContents[i], commandStyle);
+             }
+-            if (commandContents.Length > 5)
+-            {
+-                GUI.Label(new Rect(CommandRect(5).x - 10f, 1080f - 130f, 320f, 28f), engagementHintContent, smallStyle);
+-            }
+-
+-            // Legend bottom-right.
+-            GUI.Label(new Rect(w - 920, 1080f - 80f, 900, 30), legend1Content, smallStyle);
+-            GUI.Label(new Rect(w - 920, 1080f - 46f, 900, 30), legend2Content, smallStyle);
++            // Engagement hint sits in a slim center strip directly above the command bar (never over panels).
++            DrawPanel(new Rect(CenterX, 972f, CenterW, 30f), new Color(0.04f, 0.06f, 0.07f, 0.64f));
++            GUI.Label(new Rect(CenterX + 8f, 972f, CenterW - 16f, 30f), engagementHintContent, buttonStyle);
+ 
+             // v0.69: floating "FLANK!" tags over units whose cover was bypassed by a hit.
+             if (flankTags.Count > 0)
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Tank.cs b/Assets/_Project/Scripts/Runtime/P1/P1Tank.cs
+index d69cb9e..d506189 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Tank.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Tank.cs
+@@ -95,7 +95,7 @@ namespace GreyRidge.P1
+     /// 复用现有 P1Grid 寻路、P1CameraRig 选择/命令投影、P1CombatFeedback 表现层；
+     /// 伤害结算走 P1BattleManager 统一日志：步兵经 P1Unit.TakeDamage，装甲单位经 P1Tank.TakeDamage。
+     /// </summary>
+-    public class P1Tank : MonoBehaviour
++    public class P1Tank : MonoBehaviour, IP1CombatUnit
+     {
+         public int team;
+         public int index;
+@@ -103,6 +103,8 @@ namespace GreyRidge.P1
+         public float hp = P1TankRules.MaxHp;
+         public float maxHp = P1TankRules.MaxHp;
+         public bool alive = true;
++        int IP1CombatUnit.CombatTeam { get { return team; } }
++        bool IP1CombatUnit.IsCombatAlive { get { return alive && hp > 0f; } }
+         public int shells = P1TankRules.ShellsMax;   // R41：剩余炮弹
+         public float hullYaw;
+         public float turretYaw;
+@@ -227,6 +229,7 @@ namespace GreyRidge.P1
+             transform.rotation = Quaternion.Euler(0f, hullYaw, 0f);
+             gameObject.layer = 9;
+             BuildVisual(track, wheel, barrel);
++            if (mgr != null) mgr.RegisterCombatUnit(this);
+         }
+ 
+         private static GameObject Prim(PrimitiveType type, string name, Transform parent, Material mat, Vector3 localPos, Vector3 localScale, Vector3 localEuler)
+@@ -1028,34 +1031,110 @@ namespace GreyRidge.P1
+             if (artAiTimer <= 0f)
+             {
+                 artAiTimer = 2.0f;
+-                for (int i = 0; i < Artillery.Count; i++)
++                TickRedArtilleryTargeting();
++            }
++        }
++
++        /// <summary>P0-D-04: periodic red artillery target re-evaluation. Called every 2 s from Tick;
++        /// exposed as a separate method so regression tests can drive re-evaluation deterministically.</summary>
++        private void TickRedArtilleryTargeting()
++        {
++            for (int i = 0; i < Artillery.Count; i++)
++            {
++                P1Artillery a = Artillery[i];
++                if (a == null || !a.alive || a.team != 1 || a.hasOrder) continue;
++                // Non-AI missions (if any) are left untouched; player/AI separation stays explicit.
++                if (a.hasMission && a.MissionVia != "ai") continue;
++                // Out of ammo -> end any stale AI fire mission; do not pick a new one.
++                if (a.shells <= 0)
+                 {
+-                    P1Artillery a = Artillery[i];
+-                    if (a == null || !a.alive || a.team != 1 || a.hasMission || a.hasOrder) continue;
+-                    Vector3 tp = Vector3.zero; bool found = false;
+-                    // R42：蓝方可能有多辆坦克（初始 1 辆 + 装甲工厂自产）→ 遍历全部存活蓝方坦克
+-                    for (int k = 0; k < Tanks.Count && !found; k++)
+-                    {
+-                        P1Tank bt = Tanks[k];
+-                        if (bt != null && bt.alive && bt.team == 0 && P1ArtilleryRules.InRange(P1TankRules.FlatDistance(a.transform.position, bt.transform.position)))
+-                        {
+-                            tp = bt.transform.position; found = true;
+-                        }
+-                    }
+-                    if (!found)
++                    if (a.hasMission) a.ClearMission();
++                    continue;
++                }
++                Vector3 tp; string kind, targetName;
++                if (!TryPickRedArtilleryTarget(a, out tp, out kind, out targetName))
++                {
++                    if (a.hasMission)
+                     {
+-                        for (int k = 0; k < AntiArmor.Count && !found; k++)
+-                        {
+-                            P1AntiArmorSquad q = AntiArmor[k];
+-                            if (q != null && q.alive && q.team == 0 && P1ArtilleryRules.InRange(P1TankRules.FlatDistance(a.transform.position, q.transform.position)))
+-                            {
+-                                tp = q.transform.position; found = true;
+-                            }
+-                        }
++                        mgr.Log("ART_AI_REASSESS unit=" + a.displayName + " action=clear reason=no_valid_target");
++                        a.ClearMission();
+                     }
+-                    if (found) a.SetMission(tp, "ai");
++                    continue;
++                }
++                // Keep the current AI mission while its point is still valid and essentially unchanged,
++                // so aimTimer is never reset every evaluation cycle. If the old target died / moved / left range,
++                // the picked point differs and SetMission re-aims (or clears above when no target remains).
++                if (a.hasMission && P1TankRules.FlatDistance(a.missionPoint, tp) <= 1.5f) continue;
++                bool replacing = a.hasMission;
++                if (a.SetMission(tp, "ai"))
++                {
++                    mgr.Log("ART_AI_REASSESS unit=" + a.displayName + " action=" + (replacing ? "retarget" : "assign") +
++                        " kind=" + kind + " target=" + targetName + " serial=" + a.MissionSerial +
++                        " point=" + tp.x.ToString("F1") + "," + tp.z.ToString("F1"));
++                }
++            }
++        }
++
++        /// <summary>P0-D-04: red artillery target picker using current battlefield info.
++        /// Priority: living blue armor -> living blue anti-armor squad -> densest in-range blue infantry cluster.
++        /// Only targets currently inside [MinRange, MaxRange] are returned; empty result means "no valuable target".</summary>
++        private bool TryPickRedArtilleryTarget(P1Artillery a, out Vector3 point, out string kind, out string targetName)
++        {
++            point = Vector3.zero;
++            kind = "";
++            targetName = "";
++            Vector3 ap = a.transform.position;
++            float best = float.MaxValue;
++            for (int k = 0; k < Tanks.Count; k++)
++            {
++                P1Tank bt = Tanks[k];
++                if (bt == null || !bt.alive || bt.team != 0) continue;
++                float d = P1TankRules.FlatDistance(ap, bt.transform.position);
++                if (!P1ArtilleryRules.InRange(d) || d >= best) continue;
++                best = d; point = bt.transform.position; targetName = bt.displayName;
++            }
++            if (targetName.Length > 0) { kind = "tank"; point.y = 0f; return true; }
++
++            best = float.MaxValue;
++            for (int k = 0; k < AntiArmor.Count; k++)
++            {
++                P1AntiArmorSquad q = AntiArmor[k];
++                if (q == null || !q.alive || q.team != 0) continue;
++                float d = P1TankRules.FlatDistance(ap, q.transform.position);
++                if (!P1ArtilleryRules.InRange(d) || d >= best) continue;
++                best = d; point = q.transform.position; targetName = q.displayName;
++            }
++            if (targetName.Length > 0) { kind = "anti_armor"; point.y = 0f; return true; }
++
++            float bestClusterScore = float.NegativeInfinity;
++            float clusterRadius = P1ArtilleryRules.BlastRadius * 0.65f;
++            for (int i = 0; i < mgr.Units.Count; i++)
++            {
++                P1Unit u = mgr.Units[i];
++                if (u == null || !u.alive || u.hp <= 0f || u.team != 0) continue;
++                if (!P1ArtilleryRules.InRange(P1TankRules.FlatDistance(ap, u.transform.position))) continue;
++                int near = 0;
++                Vector3 sum = Vector3.zero;
++                for (int j = 0; j < mgr.Units.Count; j++)
++                {
++                    P1Unit v = mgr.Units[j];
++                    if (v == null || !v.alive || v.hp <= 0f || v.team != 0) continue;
++                    if (P1TankRules.FlatDistance(v.transform.position, u.transform.position) > clusterRadius) continue;
++                    near++;
++                    sum += v.transform.position;
+                 }
++                Vector3 center = near > 1 ? sum / near : u.transform.position;
++                center.y = 0f;
++                if (!P1ArtilleryRules.InRange(P1TankRules.FlatDistance(ap, center))) center = new Vector3(u.transform.position.x, 0f, u.transform.position.z);
++                float flat = P1TankRules.FlatDistance(ap, center);
++                float score = near * 100f - flat;
++                if (score <= bestClusterScore) continue;
++                bestClusterScore = score;
++                point = center;
++                targetName = u.displayName + "_x" + near;
+             }
++            if (targetName.Length > 0) { kind = "infantry_cluster"; point.y = 0f; return true; }
++            return false;
+         }
+ 
+         public void FireShell(P1Tank owner, Vector3 muzzle, Vector3 aim)
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Unit.cs b/Assets/_Project/Scripts/Runtime/P1/P1Unit.cs
+index c0faad5..813ead1 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Unit.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Unit.cs
+@@ -26,7 +26,7 @@ namespace GreyRidge.P1
+     /// P1 placeholder soldier: 100 HP, simple state machine, grid path following,
+     /// cover occupation, LOS gated firing, damage and suppression. No external assets.
+     /// </summary>
+-    public class P1Unit : MonoBehaviour
++    public class P1Unit : MonoBehaviour, IP1CombatUnit
+     {
+         // GDD v1.2 §4 locked value (48 m); read from the balance config (P1Rules).
+         public static float VisionRange { get { return P1Rules.Config.maxRange; } }
+@@ -38,6 +38,8 @@ namespace GreyRidge.P1
+         public float hp = 100f;
+         public float maxHp = 100f;
+         public bool alive = true;
++        int IP1CombatUnit.CombatTeam { get { return team; } }
++        bool IP1CombatUnit.IsCombatAlive { get { return alive && hp > 0f; } }
+         public P1UnitMode mode = P1UnitMode.Move;
+         public float suppression;
+         // v0.64: base greybox colour (for hit-flash reset) and live direction info.
+@@ -238,6 +240,7 @@ namespace GreyRidge.P1
+             blindFireActive = false;
+             lastShotExposed = false;
+             SetupHitbox();
++            if (mgr != null) mgr.RegisterCombatUnit(this);
+         }
+ 
+         /// <summary>v0.64: true while this unit is actually walking between path waypoints.</summary>

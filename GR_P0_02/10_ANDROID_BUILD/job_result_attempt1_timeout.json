@@ -1,0 +1,22 @@
+{
+  "job": "BuildAndroid",
+  "attempt": "attempt1",
+  "timeoutSeconds": 900,
+  "command": "\"E:\\Unity\\Editors\\6000.7.0f1\\Editor\\Unity.exe\" -batchmode -projectPath E:\\Game_AI_Agent\\GreyRidgeGame -buildTarget Android -executeMethod GreyRidge.Editor.GreyRidgeP002Build.BuildAndroidReleaseConfig -grp002Attempt attempt1 -quit -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\jobs\\BuildAndroid\\attempt1\\unity.log",
+  "startTime": "2026-12-27T14:44:36.2559093+08:00",
+  "endTime": "2026-12-27T14:59:41.0021683+08:00",
+  "durationSeconds": 904.75,
+  "pid": 208,
+  "timedOut": true,
+  "killedProcessTree": true,
+  "exitCode": 1,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\jobs\\BuildAndroid\\attempt1\\unity.log",
+  "logExists": true,
+  "logBytes": 442210,
+  "xmlPath": null,
+  "xmlExists": false,
+  "xmlBytes": 0,
+  "leftoverOursKilled": [],
+  "postUnityFamilyProcessCount": 0,
+  "postUnityFamilyProcesses": []
+}

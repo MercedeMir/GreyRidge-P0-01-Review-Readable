@@ -1,0 +1,30 @@
+{
+  "captured_at": "2026-12-27T12:54:28.2613703+08:00",
+  "branch": "wp/integrate-v035",
+  "head": "c5ff493b99dd882b4b13234d3d3be43db062576b",
+  "unity_version": "m_EditorVersion: 6000.7.0f1\nm_EditorVersionWithRevision: 6000.7.0f1 (ea2b73bb28cf)\r\n",
+  "editmode": {
+    "path": "E:\\Game_AI_Agent\\GreyRidge\\GR_P0_01_REVIEW_HANDOFF\\03_TESTS\\editmode\\editmode.xml",
+    "sha256": "A1FADD7F1077192DAABADE599D1E2C6C3D9CA5CE9BA681A8FA3625935A4B7315",
+    "total": 362,
+    "passed": 362,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0,
+    "result": "Passed",
+    "duration": "4.3372427"
+  },
+  "playmode": {
+    "path": "E:\\Game_AI_Agent\\GreyRidge\\GR_P0_01_REVIEW_HANDOFF\\03_TESTS\\playmode\\playmode.xml",
+    "sha256": "E82C235F143D72C10C6BB2432D67CC582C9F509DECD0C61556A7534F83248C44",
+    "total": 51,
+    "passed": 51,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0,
+    "result": "Passed",
+    "duration": "126.0068197"
+  },
+  "existing_test_scripts_editmode": 44,
+  "existing_test_scripts_playmode": 11
+}

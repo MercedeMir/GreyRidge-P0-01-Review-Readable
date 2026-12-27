@@ -1,0 +1,12 @@
+GR-P0-02 Android device / emulator check - 2026-12-27T15:07:41.7496467+08:00
+APK=E:\Game_AI_Agent\GreyRidge\P0_02_EVIDENCE\builds\Android\attempt2\GreyRidgeFrontline_P0_02_Android.apk
+APK_BYTES=121896022
+APK_SHA256=7C76ADA1AF19FF800C6EEF942FE18934C80A52861D3BC1BC2C353DBF241B84FC
+ADB_EXISTS=True
+ADB_EXIT=0
+ADB_OUTPUT:
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+List of devices attached
+ONLINE_DEVICE_COUNT=0
+DEVICE_TEST_STATUS=NOT TESTED / BLOCKED (no Android device or emulator connected)

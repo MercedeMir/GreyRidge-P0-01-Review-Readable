@@ -1,0 +1,3 @@
+captured_at=2026-12-27T12:54:28.2613703+08:00
+branch=wp/integrate-v035
+head=c5ff493b99dd882b4b13234d3d3be43db062576b

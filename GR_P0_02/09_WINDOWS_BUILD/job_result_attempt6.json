@@ -1,0 +1,22 @@
+{
+  "job": "BuildPc",
+  "attempt": "attempt6",
+  "timeoutSeconds": 900,
+  "command": "\"E:\\Unity\\Editors\\6000.7.0f1\\Editor\\Unity.exe\" -batchmode -projectPath E:\\Game_AI_Agent\\GreyRidgeGame -buildTarget StandaloneWindows64 -executeMethod GreyRidge.Editor.GreyRidgeP002Build.BuildPcDevelopment -grp002Attempt attempt6 -quit -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\jobs\\BuildPc\\attempt6\\unity.log",
+  "startTime": "2026-12-27T14:38:55.7830763+08:00",
+  "endTime": "2026-12-27T14:41:25.6933168+08:00",
+  "durationSeconds": 149.91,
+  "pid": 20824,
+  "timedOut": false,
+  "killedProcessTree": false,
+  "exitCode": 0,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\jobs\\BuildPc\\attempt6\\unity.log",
+  "logExists": true,
+  "logBytes": 74174,
+  "xmlPath": null,
+  "xmlExists": false,
+  "xmlBytes": 0,
+  "leftoverOursKilled": [],
+  "postUnityFamilyProcessCount": 0,
+  "postUnityFamilyProcesses": []
+}

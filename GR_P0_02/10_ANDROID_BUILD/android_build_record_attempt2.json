@@ -1,0 +1,23 @@
+{
+    "task": "GR-P0-02",
+    "attempt": "attempt2",
+    "builtAtUtc": "2026-12-27T07:05:51.6511078Z",
+    "unityVersion": "6000.7.0f1",
+    "target": "Android",
+    "outputPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\builds\\Android\\attempt2\\GreyRidgeFrontline_P0_02_Android.apk",
+    "bytes": 121896022,
+    "sha256": "7c76ada1af19ff800c6eef942fe18934c80a52861d3bc1bc2c353dbf241b84fc",
+    "totalSize": 934034310,
+    "result": "Succeeded",
+    "totalErrors": 0,
+    "totalWarnings": 1,
+    "totalTime": "00:03:46.4161065",
+    "scenes": "Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity",
+    "scriptingBackend": "IL2CPP",
+    "graphicsApis": "OpenGLES3;Vulkan",
+    "configuration": "ReleaseConfiguration(None); ARM64; minSdk=29; targetSdk=36; auto debug signing (NOT a production-signed package); no GR_P0_02_VERIFY define",
+    "bundleVersion": "0.41",
+    "applicationIdentifier": "com.greyridge.frontline",
+    "versionCode": 41,
+    "gitHead": "c5ff493b99dd882b4b13234d3d3be43db062576b"
+}

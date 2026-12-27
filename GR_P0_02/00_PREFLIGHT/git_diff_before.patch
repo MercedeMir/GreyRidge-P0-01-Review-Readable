@@ -1,0 +1,100 @@
+diff --git a/Assets/Settings/Mobile_RPAsset.asset b/Assets/Settings/Mobile_RPAsset.asset
+index 66caa10..7735494 100644
+--- a/Assets/Settings/Mobile_RPAsset.asset
++++ b/Assets/Settings/Mobile_RPAsset.asset
+@@ -13,7 +13,7 @@ MonoBehaviour:
+   m_Name: Mobile_RPAsset
+   m_EditorClassIdentifier: 
+   k_AssetVersion: 15
+-  k_AssetPreviousVersion: 14
++  k_AssetPreviousVersion: 15
+   m_RendererType: 1
+   m_RendererData: {fileID: 0}
+   m_RendererDataList:
+diff --git a/Assets/Settings/PC_RPAsset.asset b/Assets/Settings/PC_RPAsset.asset
+index 864631f..c17151a 100644
+--- a/Assets/Settings/PC_RPAsset.asset
++++ b/Assets/Settings/PC_RPAsset.asset
+@@ -12,8 +12,8 @@ MonoBehaviour:
+   m_Script: {fileID: 11500000, guid: bf2edee5c58d82540a51f03df9d42094, type: 3}
+   m_Name: PC_RPAsset
+   m_EditorClassIdentifier: 
+-  k_AssetVersion: 14
+-  k_AssetPreviousVersion: 14
++  k_AssetVersion: 15
++  k_AssetPreviousVersion: 15
+   m_RendererType: 1
+   m_RendererData: {fileID: 0}
+   m_RendererDataList:
+@@ -28,12 +28,18 @@ MonoBehaviour:
+   m_MSAA: 1
+   m_RenderScale: 1
+   m_UpscalingFilter: 0
++  m_ScalingMode: 0
++  m_SelectedUpscalerName: 
++  m_UpscalerPriority:
++  - upscalerId: unity.auto
++    upscalerName: Auto (Bilinear or Nearest-Neighbor)
++  m_UpscalerOptions: []
+   m_FsrOverrideSharpness: 0
+   m_FsrSharpness: 0.92
+   m_EnableLODCrossFade: 1
+   m_LODCrossFadeDitheringType: 1
+   m_ShEvalMode: 0
+-  m_LightFalloffMode: 0
++  m_ObsoleteLightFalloffMode: 0
+   m_LightProbeSystem: 0
+   m_ProbeVolumeMemoryBudget: 1024
+   m_ProbeVolumeBlendingMemoryBudget: 256
+@@ -133,6 +139,8 @@ MonoBehaviour:
+   m_PrefilterReflectionProbeAtlas: 0
+   m_PrefilterPointSamplingUpsampling: 0
+   m_PrefilterExposure: 0
++  m_PrefilterVolumetricFog: 0
++  m_PrefilterLightFalloffQuadratic: 1
+   m_Light2DPrefilteringMode: 0
+   m_Light2DKeptVariantCombos: []
+   m_ShaderVariantLogLevel: 0
+diff --git a/README.md b/README.md
+index 34ec6cf..333b850 100644
+--- a/README.md
++++ b/README.md
+@@ -1,22 +1,27 @@
+ # GreyRidge: Frontline / 灰脊战线
+ 
+-Android 横屏单机 RTS 的独立 Unity 工程（内部代号 GreyRidge）。
++Windows PC + Android 横屏写实军事 RTS 的独立 Unity 工程（内部代号 GreyRidge）。
+ 
+-- 阶段：**G0 空项目与构建链验证**
+-- 引擎：Unity **6000.7.0f1**（Unity 6.7 LTS）+ URP 17.7.0
+-- 目标平台：Android ARM64，横屏
++- 当前阶段：**GR-P0-01 / FOUNDATION-STABILIZATION（工程稳定性与基线治理）**，执行证据与阶段结论见治理目录 `E:\Game_AI_Agent\GreyRidge\GR-AUTONOMOUS-CYCLE-REPORT.md`、`GR_P0_BASELINE_VERIFICATION.md`、`GR_P0_EVIDENCE_MANIFEST.md`。
++- 工程状态：已超出最初的 G0 空项目阶段，包含可运行的灰盒战斗原型（`Assets/_Project`），但尚未达到完整游戏或商业交付标准；V14 / V15A / V15B 美术资产仅完成技术接入与证据整理，独立美术验收尚未完成，不代表商业美术通过。
++- 当前实际运行配置（以 `Assets/_Project/Resources/P1Balance/P1Balance_GDD.asset` 为准）：P1 对局 **300 秒**、双方各 **120 票**、单一中央据点，`enableThreePointConquest = 0`（三点占领默认关闭，不作为正式可玩功能）。最终设计基线以治理目录 `GR_DESIGN_BASELINE_DECISION.md` 及审查裁定为准，本轮不改运行数值。
++- 引擎：Unity **6000.7.0f1**（Unity 6 LTS）+ URP 17.7.0
++- 目标平台：Windows PC（StandaloneWindows64）与 Android ARM64，横屏；当前仅桌面 PC 播放器可本地运行验证，Android 无真机/模拟器，设备运行状态为 **NOT TESTED / BLOCKED**。
+ - 项目目录：`E:\Game_AI_Agent\GreyRidgeGame`
++- 治理目录：`E:\Game_AI_Agent\GreyRidge`
+ - 包名：`com.greyridge.frontline`
+ - 显示名：灰脊战线
+-- G0 批准原话：`开始 G0`（2026-12-17，详见治理仓库 `E:\Game_AI_Agent\GreyRidge\开发前总定稿包\00_用户批准记录.md`）
+-- 执行基线：`E:\Game_AI_Agent\GreyRidge\Handover_v1.2` 与 `开发前总定稿包`；P1 及后续阶段须另行批准。
++- 场景：`Assets/_Project/Scenes/00_MainMenu.unity`（主菜单）、`Assets/_Project/Scenes/01_GreyboxBattle.unity`（灰盒战斗）
++- 历史 G0 批准记录：`开始 G0`（2026-12-17，详见治理仓库 `E:\Game_AI_Agent\GreyRidge\开发前总定稿包\00_用户批准记录.md`）；G0 构建链验证已完成，后续阶段以治理目录各阶段报告与 ChatGPT 正式执行令为准。
+ 
+-## 构建
++## 构建与验证
+ 
+-见 `Docs/BuildGuide.md`。所有版本与构建记录见 `Docs/BuildRecords.md`，整数版本计数器在 `BuildConfig/version-counter.json`。
++- 构建说明见 `Docs/BuildGuide.md`，版本与构建记录见 `Docs/BuildRecords.md`，整数版本计数器在 `BuildConfig/version-counter.json`。
++- 测试与构建必须串行执行，并遵守超时、留证和最多一次有记录重试规则，详见治理目录 `GR_VALIDATION_PROTOCOL.md`、`GR_UDS_STABILITY_PLAN.md`。
++- 历史上的 362/362 EditMode、51/51 PlayMode 与双平台构建只作为历史证据；当前轮验证结果以 `GR_P0_BASELINE_VERIFICATION.md` 与 `GR_P0_EVIDENCE_MANIFEST.md` 为准。
+ 
+ ## 边界
+ 
+ - 仅从零新建，不引用或复制竞品代码/资产。
+ - 不提交密钥、许可证、APK 或 Unity 生成目录。
+-- G0 只做空项目与构建链验证，不加入玩法代码。
+\ No newline at end of file
++- 本阶段（GR-P0-01）只做工程稳定性与基线治理：不扩展游戏内容、不重构 `P1BattleManager`、不修改正式玩法数值、不修复未授权玩法缺陷、不启动美术返工、不 Push / Merge / 发布。
+\ No newline at end of file

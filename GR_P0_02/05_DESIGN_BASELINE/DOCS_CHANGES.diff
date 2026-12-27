@@ -1,0 +1,100 @@
+=== DOC DIFF: README.md (before -> after) ===
+warning: in the working copy of '<backup>\README.before.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '<governance>Game\README.md', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\README.before.md" "b/E:\\Game_AI_Agent\\GreyRidgeGame\\README.md"
+index 333b850..3fc96a9 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\README.before.md"
++++ "b/E:\\Game_AI_Agent\\GreyRidgeGame\\README.md"
+@@ -2,9 +2,9 @@
+ 
+ Windows PC + Android 横屏写实军事 RTS 的独立 Unity 工程（内部代号 GreyRidge）。
+ 
+-- 当前阶段：**GR-P0-01 / FOUNDATION-STABILIZATION（工程稳定性与基线治理）**，执行证据与阶段结论见治理目录 `<governance>\GR-AUTONOMOUS-CYCLE-REPORT.md`、`GR_P0_BASELINE_VERIFICATION.md`、`GR_P0_EVIDENCE_MANIFEST.md`。
+-- 工程状态：已超出最初的 G0 空项目阶段，包含可运行的灰盒战斗原型（`Assets/_Project`），但尚未达到完整游戏或商业交付标准；V14 / V15A / V15B 美术资产仅完成技术接入与证据整理，独立美术验收尚未完成，不代表商业美术通过。
+-- 当前实际运行配置（以 `Assets/_Project/Resources/P1Balance/P1Balance_GDD.asset` 为准）：P1 对局 **300 秒**、双方各 **120 票**、单一中央据点，`enableThreePointConquest = 0`（三点占领默认关闭，不作为正式可玩功能）。最终设计基线以治理目录 `GR_DESIGN_BASELINE_DECISION.md` 及审查裁定为准，本轮不改运行数值。
++- 当前阶段：**GR-P0-02 / CORE DEFECT CLOSURE & QUALITY RECOVERY（核心缺陷关闭与质量恢复）**。GR-P0-01 基线治理与公开审查镜像已完成（`https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable`）；GR-P0-02 修复与证据位于 `Docs/Evidence/GR_P0_02/`，等待 ChatGPT 独立审查，不自行宣布 P0 最终 PASS。
++- 工程状态：已超出最初的 G0 空项目阶段，包含可运行的灰盒战斗原型（`Assets/_Project`），但尚未达到完整游戏或商业交付标准；V14 / V15A / V15B 美术资产的最终独立审美裁定仍归 ChatGPT，未经独立通过前不写成 PASS。
++- **权威设计基线（GR-P0-02 统一）**：以 `Handover_v1.2 / GDD_v1.2` 为当前权威设计依据；当前 P1+ 原型运行配置（`Assets/_Project/Resources/P1Balance/P1Balance_GDD.asset`）为对局 **300 秒**、双方各 **120 票**、**单一中央据点（B 点）**、票数流失 **0.5/秒**、单地图单模式 RTS 原型，`enableThreePointConquest = 0`。结束条件：据点票数归零、基地被摧毁、战斗单位全歼（含步枪兵、主战坦克、野战炮、反装甲班；工程车/补给卡车/建筑不计入）、时间到比票。旧版 10 分钟/300 票 GDD v1.0 仅作历史归档保留；未来 MVP 8–10 分钟/300 票作为未来设计目标单独记录，不套用于当前原型。本阶段不改变既有经济、伤害、射程、生产、科技数值。
+ - 引擎：Unity **6000.7.0f1**（Unity 6 LTS）+ URP 17.7.0
+ - 目标平台：Windows PC（StandaloneWindows64）与 Android ARM64，横屏；当前仅桌面 PC 播放器可本地运行验证，Android 无真机/模拟器，设备运行状态为 **NOT TESTED / BLOCKED**。
+ - 项目目录：`<governance>Game`
+@@ -24,4 +24,4 @@ Windows PC + Android 横屏写实军事 RTS 的独立 Unity 工程（内部代
+ 
+ - 仅从零新建，不引用或复制竞品代码/资产。
+ - 不提交密钥、许可证、APK 或 Unity 生成目录。
+-- 本阶段（GR-P0-01）只做工程稳定性与基线治理：不扩展游戏内容、不重构 `P1BattleManager`、不修改正式玩法数值、不修复未授权玩法缺陷、不启动美术返工、不 Push / Merge / 发布。
+\ No newline at end of file
++- 本阶段（GR-P0-02）在用户最高执行授权范围内完成核心缺陷修复（P0-D-01 全歼判定、P0-D-02 红方 AI 生产拒绝不中断、P0-D-04 炮击任务语义与 AI 重评估、P0-D-05 HUD 布局整改）、GDD_v1.2 权威基线统一、回归测试与全量验证、V14/V15A/V15B 视觉复核证据与可读 GitHub 证据交付；不启动 P1，不 Push/Merge 正式工程，不发布正式版本，不修改原始 P0-01 报告与证据。
+\ No newline at end of file
+
+=== DOC DIFF: 02-游戏设计规格书GDD.md (before -> after) ===
+warning: in the working copy of '<backup>\02-GDD.v1.0.historical.before.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '<governance>\02-游戏设计规格书GDD.md', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\02-GDD.v1.0.historical.before.md" "b/E:\\Game_AI_Agent\\GreyRidge\\02-游戏设计规格书GDD.md"
+index cd7872e..92a7dc8 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\02-GDD.v1.0.historical.before.md"
++++ "b/E:\\Game_AI_Agent\\GreyRidge\\02-游戏设计规格书GDD.md"
+@@ -1,3 +1,5 @@
++> **历史版本标记（GR-P0-02，2026-12-27）**：本文件为 Handover_v1.1 / GDD v1.0 历史归档副本（10 分钟 / 300 票口径），已被 `Handover_v1.2/02-游戏设计规格书GDD.md`（GDD_v1.2）取代，**不再作为当前 P1+ RTS 原型的权威设计依据**。当前权威基线：5 分钟（300 秒）/ 双方各 120 票 / 单一中央据点 / 0.5 票每秒；未来 MVP 8–10 分钟 / 300 票仅作为未来设计目标单独记录。本文件保留不删除，仅作历史追溯。
++
+ # 02-游戏设计规格书 GDD
+ 
+ | 信息项 | 内容 |
+
+=== DOC DIFF: GR_DESIGN_BASELINE_DECISION.md (before -> after) ===
+warning: in the working copy of '<backup>\GR_DESIGN_BASELINE_DECISION.before.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '<governance>\GR_DESIGN_BASELINE_DECISION.md', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\GR_DESIGN_BASELINE_DECISION.before.md" "b/E:\\Game_AI_Agent\\GreyRidge\\GR_DESIGN_BASELINE_DECISION.md"
+index 67311b9..14f7ce3 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\GR_DESIGN_BASELINE_DECISION.before.md"
++++ "b/E:\\Game_AI_Agent\\GreyRidge\\GR_DESIGN_BASELINE_DECISION.md"
+@@ -1,5 +1,7 @@
+ # GR-P0-01 设计基线确认与数值决策表
+ 
++> **GR-P0-02 权威基线统一更新（2026-12-27）**：用户已通过《GR-P0-02 — CORE DEFECT CLOSURE & QUALITY RECOVERY》明确裁定：以 `Handover_v1.2` / `GDD_v1.2` 为当前权威设计依据。当前 P1+ 原型采用：对局时间 **300 秒**、初始蓝/红票 **120:120**、默认**单一中央据点**、票数流失 **0.5/秒**、结束条件为据点票数归零 / 基地被摧毁 / 战斗单位全歼 / 时间到；当前阶段为**单地图、单模式 RTS 原型**。旧主目录 GDD v1.0（10 分钟 / 300 票）已加历史版本标记并保留不删除；未来 **MVP 8–10 分钟 / 300 票**作为未来设计目标单独记录，不套用于当前 P1+ 原型。不改动既有经济、伤害、射程、生产、科技数值。下文保留 GR-P0-01 当时“待 ChatGPT 确认”的历史表述，其推荐结论已由本次用户执行令确认生效；原始文件备份与哈希见 `P0_02_EVIDENCE/backups/before_docs/`。
++
+ - 任务编号：`GR-P0-01 / GR-P0-01A + GR-P0-01B`
+ - 核查日期：2026-12-27（UTC+8）
+ - 性质：只读核查与决策建议；**未修改任何 GDD、ScriptableObject、运行时常量或对局数值**
+
+=== DOC DIFF: GR_GAME_DELIVERY_ROADMAP.md (before -> after) ===
+warning: in the working copy of '<backup>\GR_GAME_DELIVERY_ROADMAP.before.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '<governance>\GR_GAME_DELIVERY_ROADMAP.md', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\GR_GAME_DELIVERY_ROADMAP.before.md" "b/E:\\Game_AI_Agent\\GreyRidge\\GR_GAME_DELIVERY_ROADMAP.md"
+index 22efce4..e658c58 100644
+--- "a/E:\\Game_AI_Agent\\GreyRidge\\P0_02_EVIDENCE\\backups\\before_docs\\GR_GAME_DELIVERY_ROADMAP.before.md"
++++ "b/E:\\Game_AI_Agent\\GreyRidge\\GR_GAME_DELIVERY_ROADMAP.md"
+@@ -1,5 +1,14 @@
+ # GR-GAME-DELIVERY-ROADMAP 灰脊战线完整游戏交付路线图
+ 
++> **GR-P0-02 更新（2026-12-27，权威基线统一与状态覆盖）**
++>
++> 1. 本路线图以下正文保留为 P0-01 只读盘点时的**历史基线快照**；凡与本节冲突之处，以本节及 `P0_02_EVIDENCE/05_DESIGN_BASELINE/GDD_v1.2_AUTHORITATIVE_BASELINE.md` 为准。
++> 2. **权威设计基线已统一**：以 `Handover_v1.2 / 02-游戏设计规格书GDD.md` 为当前权威依据——对局 300 秒、蓝红初始票数 120:120、默认中央单一据点（B，半径 7m）、票数流失 0.5/秒；结束条件为据点票数归零、基地被摧毁、战斗单位全歼或时间到；当前阶段为单地图、单模式 RTS 原型。旧主目录 `02-游戏设计规格书GDD.md`（10 分钟/300 票）已标记为**历史版本**并保留，不得删除。
++> 3. **未来目标单列，不作为当前配置**：MVP 8–10 分钟 / 300 票仅是未来设计目标，当前运行配置 `P1Balance_GDD.asset`、`P1BattleManager` 与测试断言均保持 300 秒 / 120:120 / 单据点。
++> 4. **P0-01 留下的文档漂移与基线冲突已处理**：`README.md`、主目录旧 GDD、`GR_DESIGN_BASELINE_DECISION.md` 与本路线图已统一标注；GR-P0-02 不改变现有经济、伤害、射程、生产、科技数值。
++> 5. **当前阶段**：执行 `GR-P0-02 — CORE DEFECT CLOSURE & QUALITY RECOVERY`，目标为关闭 P0-D-01/P0-D-02/P0-D-04、整改 P0-D-05 HUD、完成全量测试/双平台构建与 V14/V15A/V15B 真实 Unity 视觉复核；最终状态以 `Docs/Evidence/GR_P0_02/GR_P0_02_CLOSEOUT_REPORT.md` 为准。
++> 6. **独立审查门禁不变**：V14 ArmorFactory、V15A ArtilleryFactory、V15B ResearchCenter 均不得由 Agent 自签美术 PASS，最终审美裁定归 ChatGPT；Android 真机未连接保持 NOT TESTED/BLOCKED，Debug 签名 APK 不视为正式发布包；UDS 未根治保持 PARTIAL。
++
+ | 项目 | 内容 |
+ |---|---|
+ | 配套基线 | `GR-PROJECT-BASELINE-01` / `GR_PROJECT_BASELINE_REPORT.md` |
+@@ -61,7 +70,7 @@
+ | 美术资产 | 6 建筑 FBX；坦克/榴弹炮/卡车/步兵样板/树/道具；3 座核心建筑有专用 PBR 重制与真实 Unity 截图 | HQ/FOB/Barracks 仍是早期共享 PBR；反装甲班无专用模型；步兵只有一套样板；环境仅 1 张灰盒图；VFX/UI 无商业级美术体系；独立美术审查未闭环 |
+ | 测试与构建 | EditMode 362/362、PlayMode 51/51 历史全过；PC Development 构建+自动运行通过；Android Release 配置 APK 构建与包核验通过 | PlayMode 覆盖偏少；无完整对局/长时/多分辨率/真机/返回键/音频/存档自动化；Android 运行 NOT TESTED/BLOCKED；UDS 导致重试与退出挂起；无稳定 CI |
+ | 双平台交付 | PC 测试构建可启动并自动截图；Android APK 可构建并验证包结构 | PC 非 Release；Android 为 Debug 签名、未真机运行；无正式发布签名/安装包流程；Windows 与 Android 均未达到最终交付标准 |
+-| 文档基线 | 大量历史轮次报告、测试 XML、构建记录、证据 manifest | `README.md` 仍写 G0；GDD 文本与运行时配置（时长/票数）冲突；R37 草案与实际实现偏离；需要 ChatGPT 确认权威设计文档 |
++| 文档基线 | 大量历史轮次报告、测试 XML、构建记录、证据 manifest | `README.md` 仍写 G0；GDD 文本与运行时配置（时长/票数）冲突；R37 草案与实际实现偏离；需要 ChatGPT 确认权威设计文档 | **【已由 GR-P0-02 顶部更新关闭】** README/旧 GDD/基线决策/路线图已统一至 GDD_v1.2 权威基线（300 秒、120:120、中央单据点），旧 GDD 保留并标历史 |
+ 
+ ### 2.3 尚未开始
+ 
+@@ -89,7 +98,7 @@
+ | UDS 环境稳定性 | Unity 6000.7.0f1 本机 `udsdb_open error 6`（Win32 `ERROR_INVALID_HANDLE`）；PlayMode 前两次挂起、Android 构建成功后在退出阶段挂起；根因已定位但环境未修复（`UDS_ROOT_CAUSE_REPORT.md`，PARTIAL） | 测试/构建可能概率性挂起或需重试，阻塞稳定自动化与 CI；重任务串行、超时/重试与日志保全要求提高 | 在授权的环境治理任务中确定修复方案或可接受的重试/超时执行器；不得擅自换 Unity 版本、删 Library 或改正式工程来绕过 |
+ | 独立美术审查结论未闭环 | V15B 的 6 张审图拼图已交付 ChatGPT 且已确认收到；最终独立美术结论尚未在可核验记录中取得；`VISUAL_15B_CLOSEOUT` 整体为 PARTIAL | 无法确定 ResearchCenter 是否美术通过、是否需要 R3 返工；未授权前不得自行返工或把自评当 PASS | ChatGPT 给出独立美术验收结论与后续授权；按结论进入通过归档或返工阶段 |
+ | 正式 Android 发布签名与签名配置 | 当前 APK 使用 `CN=Android Debug` 调试证书；正式工程内检索 `.keystore/.jks` 数量为 0；无正式发布签名证据 | 不能作为正式 Android 发布版本交付 | 由用户/ChatGPT 授权提供正式发布 keystore 与签名流程（密钥不得进入仓库/报告/日志），完成正式签名与校验 |
+-| 权威设计基线冲突待裁定 | 主目录 GDD 文本（10 分钟/300 票）与运行时 `P1Balance_GDD.asset` / `P1BattleManager`（300 秒/120:120）不一致；README 仍写 G0；R37 草案与实际实现偏离 | 继续开发前如果不定权威基线，会导致玩法数值、验收和路线图分歧 | ChatGPT/设计权威方确认权威 GDD 版本与数值基线，并授权文档更新任务 |
++| 权威设计基线冲突待裁定 | **【已由 GR-P0-02 顶部更新关闭】** 主目录旧 GDD 文本（10 分钟/300 票）已标历史；当前权威为 Handover_v1.2 / GDD_v1.2（300 秒 / 120:120 / 中央单据点）；运行时 `P1Balance_GDD.asset` 与 `P1BattleManager` 已核对一致 | 历史盘点记录保留 | GR-P0-02 已按授权统一文档与状态；不再存在基线冲突 |
+ 
+ ### 2.5 依赖其他功能
+ 
+
