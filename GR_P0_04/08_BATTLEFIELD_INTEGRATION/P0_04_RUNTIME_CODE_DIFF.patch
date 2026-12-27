@@ -1,0 +1,372 @@
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+index 8064abb..5e0422e 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+@@ -355,6 +355,7 @@ namespace GreyRidge.P1
+         public bool hasEngineer;
+         public float buildTime = 8f;
+         public float yaw;
++        public string modelVariant = "";   // GR-P0-04：R3 = P0-04 R2 返工资产；R2 = P0-03 R2 回退；空 = 旧版
+         public int DamageBand { get { float k = hp / Mathf.Max(1f, maxHp); return k <= 0.3f ? 2 : (k <= 0.7f ? 1 : 0); } }
+ 
+         private Transform modelRoot;      // 完整外观（建成后显示）
+@@ -436,9 +437,24 @@ namespace GreyRidge.P1
+             Box(progressRoot, "Frame", new Vector3(0f, 0.45f, 0f), new Vector3(5.2f, 0.8f, 4.6f), stripe, Vector3.zero);
+ 
+             GameObject mr = new GameObject("Model"); mr.transform.SetParent(transform, false); modelRoot = mr.transform;
+-            // VISUAL-05：优先用 Blender 建成态建筑模型（Resources/P1Buildings/<Kind>）；缺失时回退下方盒体拼装。
+-            // 模型材质名 M_Bld* 由 P1BaseArt.RemapBuildingModel 在 CreateArt 时按队伍重映射到既有材质。
+-            GameObject bldPrefab = Resources.Load<GameObject>("P1Buildings/" + P1BaseArtRules.KindName(kind));
++            // GR-P0-04：三座核心建筑优先加载 P0-04 返工版 R3（独立资源目录，可逐级回退 R2 -> 旧版 P0-02 资产）。
++            // R3 资产由 Tools/Blender/P0_04_R2 生成；旧版 FBX/材质/贴图完全保留，不覆盖。
++            string kindName = P1BaseArtRules.KindName(kind);
++            GameObject bldPrefab = null;
++            string variant = "";
++            bool coreFactory = kind == P1BaseRules.KindArmorFactory || kind == P1BaseRules.KindArtilleryFactory || kind == P1BaseRules.KindResearchCenter;
++            if (coreFactory)
++            {
++                bldPrefab = Resources.Load<GameObject>("P1Buildings/R3/" + kindName + "_R3");
++                if (bldPrefab != null) variant = "R3";
++                if (bldPrefab == null)
++                {
++                    bldPrefab = Resources.Load<GameObject>("P1Buildings/R2/" + kindName + "_R2");
++                    if (bldPrefab != null) variant = "R2";
++                }
++            }
++            if (bldPrefab == null) bldPrefab = Resources.Load<GameObject>("P1Buildings/" + kindName);
++            modelVariant = bldPrefab != null ? variant : "";
+             if (bldPrefab != null)
+             {
+                 GameObject binst = Instantiate(bldPrefab, modelRoot);
+@@ -446,7 +462,8 @@ namespace GreyRidge.P1
+                 binst.transform.localPosition = Vector3.zero;
+                 // 保留 prefab 根节点的导入轴向旋转（Blender 直出单网格 FBX 根为 (270,0,0) 做 Z-up→Y-up），清成 identity 会让模型横躺。
+                 binst.transform.localRotation = bldPrefab.transform.localRotation;
+-                binst.transform.localScale = Vector3.one;
++                // R3 略收敛到 0.92 倍，与 8m 格网、单位体量和 6.4m 场地底板保持合理比例（仍显著大于旧 6.4m 壳体）。
++                binst.transform.localScale = variant == "R3" ? Vector3.one * 0.92f : Vector3.one;
+                 return;
+             }
+             if (kind == P1BaseRules.KindHq)
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
+index 3766523..2526251 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
+@@ -467,13 +467,14 @@ namespace GreyRidge.P1
+                 Transform mm = bModelRoot.Find("ModelMesh");
+                 if (mm != null)
+                 {
+-                    // VISUAL-14：装甲工厂（ArmorFactory）优先取 V14 专用材质集。
+-                    // VISUAL-15A：炮兵工厂（ArtilleryFactory）优先取 V15A 专用材质集（独立 PBR 贴图与蓝/红专用材质）。
+-                    // VISUAL-15B：研究中心（ResearchCenter）优先取 V15B 专用材质集（天文台穹顶 + 实验楼/附楼/动力站，独立 PBR 与蓝/红专用材质）；其余建筑维持原共享 M_Bld* 材质。
+-                    // 子目录缺件时 PbrBld 仍逐槽回退共享 P1Buildings/Materials/<name>（不破坏其它建筑与玩法）。
+-                    bldMatSub = (kind == P1BaseRules.KindArmorFactory) ? "V14/"
++                    // GR-P0-04：modelVariant=="R3" 时优先取本轮返工材质 R3/V14|V15A|V15B；"R2" 回退 P0-03 R2 材质；
++                    // 旧版模型维持既有 V14/V15A/V15B 目录。逐槽缺件仍回退共享 P1Buildings/Materials/<name>。
++                    string varDir = (kind == P1BaseRules.KindArmorFactory) ? "V14/"
+                               : (kind == P1BaseRules.KindArtilleryFactory) ? "V15A/"
+                               : (kind == P1BaseRules.KindResearchCenter) ? "V15B/" : "";
++                    if (b.modelVariant == "R3") bldMatSub = "R3/" + varDir;
++                    else if (b.modelVariant == "R2") bldMatSub = "R2/" + varDir;
++                    else bldMatSub = varDir;
+                     try { hasBldModel = RemapBuildingModel(mm, bm, b.team); }
+                     finally { bldMatSub = ""; }
+                 }
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+index 33be4b8..f6bc9da 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+@@ -207,18 +207,18 @@ namespace GreyRidge.P1
+             else matGround = Lit("Art_Ground", Color.white, 0f, 0.05f, MakeGroundTexture(), 4f);
+             matCrater = Lit("Art_Crater", ColCrater, 0f, 0.05f, null, 1f);
+             matTrunk = texWood != null ? Lit("Art_Trunk", new Color(0.56f, 0.46f, 0.38f), 0f, 0.03f, texWood, 1f) : Lit("Art_Trunk", ColTrunk, 0f, 0.05f, null, 1f);
+-            matStone = texStone != null ? Lit("Art_Stone", Color.white, 0f, 0.05f, texStone, 2f) : Lit("Art_Stone", ColStone, 0f, 0.08f, null, 1f);
+-            matStoneDark = texStone != null ? Lit("Art_StoneDark", new Color(0.80f, 0.79f, 0.76f), 0f, 0.05f, texStone, 2f) : Lit("Art_StoneDark", ColStoneDark, 0f, 0.08f, null, 1f);
++            matStone = texStone != null ? Lit("Art_Stone", new Color(0.80f, 0.78f, 0.73f), 0f, 0.05f, texStone, 2f) : Lit("Art_Stone", ColStone, 0f, 0.08f, null, 1f);
++            matStoneDark = texStone != null ? Lit("Art_StoneDark", new Color(0.62f, 0.61f, 0.57f), 0f, 0.05f, texStone, 2f) : Lit("Art_StoneDark", ColStoneDark, 0f, 0.08f, null, 1f);
+             matWood = texWood != null ? Lit("Art_Wood", Color.white, 0f, 0.06f, texWood, 1f) : Lit("Art_Wood", ColWood, 0f, 0.05f, null, 1f);
+             matRock = texRock != null ? Lit("Art_Rock", new Color(0.84f, 0.87f, 0.90f), 0f, 0.05f, texRock, 0.6f) : Lit("Art_Rock", ColRock, 0f, 0.10f, null, 1f);
+             matSnow = Lit("Art_Snow", ColSnow, 0f, 0.12f, null, 1f);
+             // 第六轮针叶树：8 层锯齿枝裙，上 3 层霜/雪（沿用 LookDev v5 的层次配色）。
+-            matPine = Lit("Art_Pine", new Color(0.105f, 0.185f, 0.130f), 0f, 0.04f, null, 1f);
+-            matPineFrost = Lit("Art_PineFrost", new Color(0.210f, 0.280f, 0.265f), 0f, 0.04f, null, 1f);
+-            matPineSnow = Lit("Art_PineSnow", new Color(0.640f, 0.700f, 0.740f), 0f, 0.04f, null, 1f);
++            matPine = Lit("Art_Pine", new Color(0.120f, 0.200f, 0.135f), 0f, 0.04f, null, 1f);
++            matPineFrost = Lit("Art_PineFrost", new Color(0.185f, 0.255f, 0.240f), 0f, 0.04f, null, 1f);
++            matPineSnow = Lit("Art_PineSnow", new Color(0.590f, 0.650f, 0.690f), 0f, 0.04f, null, 1f);
+             // 第九轮：战场细部（灌木 / 草丛 / 杂物）。
+-            matBush = Lit("Art_Bush", new Color(0.145f, 0.215f, 0.150f), 0f, 0.03f, null, 1f);
+-            matBushFrost = Lit("Art_BushFrost", new Color(0.250f, 0.315f, 0.295f), 0f, 0.03f, null, 1f);
++            matBush = Lit("Art_Bush", new Color(0.160f, 0.235f, 0.155f), 0f, 0.03f, null, 1f);
++            matBushFrost = Lit("Art_BushFrost", new Color(0.230f, 0.295f, 0.270f), 0f, 0.03f, null, 1f);
+             matTuftGreen = Lit("Art_TuftGreen", new Color(0.292f, 0.345f, 0.215f), 0f, 0.02f, null, 1f);
+             matTuftDry = Lit("Art_TuftDry", new Color(0.400f, 0.385f, 0.250f), 0f, 0.02f, null, 1f);
+             matPropWood = texWood != null ? Lit("Art_PropWood", new Color(0.82f, 0.78f, 0.70f), 0f, 0.05f, texWood, 0.8f) : Lit("Art_PropWood", ColWood, 0f, 0.05f, null, 1f);
+@@ -226,7 +226,7 @@ namespace GreyRidge.P1
+             // 第十二轮：中段微细节材质（共享、纯色/贴图，枯草斑偏灰黄以区别于第九轮绿草丛）。
+             matDryPatch = Lit("Art_DryPatch", new Color(0.435f, 0.405f, 0.268f), 0f, 0.02f, null, 1f);
+             matWeed = Lit("Art_WeedStalk", new Color(0.405f, 0.360f, 0.235f), 0f, 0.02f, null, 1f);
+-            matDebris = Lit("Art_Debris", new Color(0.300f, 0.275f, 0.235f), 0f, 0.04f, null, 1f);
++            matDebris = Lit("Art_Debris", new Color(0.265f, 0.245f, 0.215f), 0f, 0.04f, null, 1f);
+             matPebble = texRock != null ? Lit("Art_Pebble", new Color(0.80f, 0.82f, 0.84f), 0f, 0.05f, texRock, 1.2f) : Lit("Art_Pebble", new Color(0.42f, 0.41f, 0.38f), 0f, 0.06f, null, 1f);
+ 
+             coneMesh = BuildConeMesh(2.0f, 4.2f, 8);
+@@ -277,9 +277,13 @@ namespace GreyRidge.P1
+         private void ApplyGroundPbr(Material m)
+         {
+             if (m == null) return;
+-            Texture2D basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base");
+-            Texture2D nrm = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Normal");
+-            Texture2D ms = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_MS");
++            // GR-P0-04：优先使用 V3 地表（低频色块柔化 + 自然橄榄棕调 + 法线细节增强 + 低粗糙度）；缺失时回退 V2 旧资源。
++            Texture2D basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base_V3");
++            if (basePbr == null) basePbr = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Base");
++            Texture2D nrm = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Normal_V3");
++            if (nrm == null) nrm = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_Normal");
++            Texture2D ms = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_MS_V3");
++            if (ms == null) ms = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_MS");
+             Texture2D ao = Resources.Load<Texture2D>(ResDir + "Tex_P1GroundPBR_AO");
+             if (basePbr != null)
+             {
+@@ -291,7 +295,7 @@ namespace GreyRidge.P1
+             {
+                 m.SetTexture("_BumpMap", nrm);
+                 m.EnableKeyword("_NORMALMAP");
+-                m.SetFloat("_BumpScale", 1.0f);
++                m.SetFloat("_BumpScale", 1.25f);
+             }
+             if (ms != null && m.HasProperty("_MetallicGlossMap"))
+             {
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs
+index 436f01b..7f6c6ad 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs
+@@ -110,7 +110,11 @@ namespace GreyRidge.P1
+             /// <summary>贴地矩形（y 固定，法线朝上）。</summary>
+             public void Ground(float x0, float z0, float x1, float z1, float y)
+             {
++                int ui = uv.Count;
+                 Face(new Vector3((x0 + x1) * 0.5f, y, (z0 + z1) * 0.5f), Vector3.right, Vector3.forward, (x1 - x0) * 0.5f, (z1 - z0) * 0.5f);
++                // GR-P0-04：地面四边形改用世界空间 UV（1 次平铺 = 3.6 m），路面/广场/基地台地可承接真实细节贴图。
++                const float s = 1f / 3.6f;
++                for (int i = ui; i < uv.Count; i++) uv[i] = new Vector2(v[i].x * s, v[i].z * s);
+             }
+ 
+             public Mesh ToMesh(string name)
+@@ -134,7 +138,7 @@ namespace GreyRidge.P1
+             return g;
+         }
+ 
+-        private Material Lit(string key, Color c, float smooth, string texName)
++        private Material Lit(string key, Color c, float smooth, string texName, string normalName = null)
+         {
+             Material m;
+             if (mats.TryGetValue(key, out m)) return m;
+@@ -149,7 +153,17 @@ namespace GreyRidge.P1
+                 if (tex != null)
+                 {
+                     if (m.HasProperty("_BaseMap")) { m.SetTexture("_BaseMap", tex); m.SetTextureScale("_BaseMap", new Vector2(1f, 1f)); }
+-                    if (m.HasProperty("_MainTex")) m.SetTexture("_MainTex", tex);
++                    if (m.HasProperty("_MainTex")) { m.SetTexture("_MainTex", tex); m.mainTextureScale = new Vector2(1f, 1f); }
++                }
++            }
++            if (normalName != null)
++            {
++                Texture2D nrm = Resources.Load<Texture2D>("P1Battlefield/" + normalName);
++                if (nrm != null && m.HasProperty("_BumpMap"))
++                {
++                    m.SetTexture("_BumpMap", nrm);
++                    m.EnableKeyword("_NORMALMAP");
++                    m.SetFloat("_BumpScale", 0.9f);
+                 }
+             }
+             mats[key] = m;
+@@ -198,29 +212,31 @@ namespace GreyRidge.P1
+         // 材质表：全部纯色/复用既有烘焙贴图（缺失时自动纯色），原创。
+         private void EnsureMats()
+         {
+-            Lit("road", new Color(0.36f, 0.32f, 0.26f), 0.04f, null);
+-            Lit("plaza", new Color(0.31f, 0.28f, 0.24f), 0.05f, null);
+-            Lit("kerb", new Color(0.50f, 0.49f, 0.46f), 0.06f, null);
+-            Lit("dash", new Color(0.62f, 0.58f, 0.46f), 0.02f, null);
+-            Lit("padBlue", new Color(0.16f, 0.21f, 0.29f), 0.05f, null);
+-            Lit("padRed", new Color(0.28f, 0.17f, 0.15f), 0.05f, null);
+-            Lit("trimBlue", new Color(0.24f, 0.52f, 0.95f), 0.10f, null);
+-            Lit("trimRed", new Color(0.88f, 0.30f, 0.24f), 0.10f, null);
+-            Lit("concrete", new Color(0.52f, 0.52f, 0.50f), 0.07f, "Tex_Stone");
++            // GR-P0-04：道路/广场/台地改用 512² 无缝地表细节贴图 + 法线（石基/泥路/板岩），不再依赖大面积纯色平涂。
++            Lit("road", new Color(1.00f, 0.97f, 0.92f), 0.05f, "Tex_RoadDirt", "Tex_RoadDirt_Normal");
++            Lit("plaza", new Color(0.95f, 0.94f, 0.90f), 0.06f, "Tex_PlazaSlabs", "Tex_PlazaSlabs_Normal");
++            Lit("kerb", new Color(0.88f, 0.86f, 0.80f), 0.07f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
++            Lit("dash", new Color(0.44f, 0.385f, 0.30f), 0.02f, null);
++            Lit("padBlue", new Color(0.56f, 0.68f, 0.86f), 0.07f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
++            Lit("padRed", new Color(0.88f, 0.58f, 0.50f), 0.07f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
++            Lit("trimBlue", new Color(0.24f, 0.48f, 0.82f), 0.10f, null);
++            Lit("trimRed", new Color(0.80f, 0.32f, 0.26f), 0.10f, null);
++            Lit("concrete", new Color(0.92f, 0.91f, 0.88f), 0.06f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
+             Lit("wood", new Color(0.42f, 0.31f, 0.20f), 0.05f, "Tex_Wood");
+             Lit("metal", new Color(0.24f, 0.25f, 0.26f), 0.30f, null);
+             Lit("tentBlue", new Color(0.24f, 0.36f, 0.52f), 0.04f, null);
+             Lit("tentRed", new Color(0.52f, 0.28f, 0.22f), 0.04f, null);
+             Lit("flagBlue", new Color(0.20f, 0.46f, 0.96f), 0.10f, null);
+             Lit("flagRed", new Color(0.90f, 0.24f, 0.20f), 0.10f, null);
+-            Lit("wall", new Color(0.58f, 0.55f, 0.48f), 0.05f, "Tex_Stone");
+-            Lit("wallAlt", new Color(0.66f, 0.62f, 0.54f), 0.05f, "Tex_Stone");
+-            Lit("roof", new Color(0.38f, 0.22f, 0.17f), 0.05f, null);
+-            Lit("roofAlt", new Color(0.24f, 0.26f, 0.30f), 0.07f, null);
++            Lit("wall", new Color(0.94f, 0.90f, 0.82f), 0.05f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
++            Lit("wallAlt", new Color(1.00f, 0.96f, 0.88f), 0.05f, "Tex_ConcreteStain", "Tex_ConcreteStain_Normal");
++            Lit("roof", new Color(0.94f, 0.95f, 0.98f), 0.06f, "Tex_RoofTiles", "Tex_RoofTiles_Normal");
++            Lit("roofAlt", new Color(0.66f, 0.74f, 0.84f), 0.08f, "Tex_RoofTiles", "Tex_RoofTiles_Normal");
+             Lit("dark", new Color(0.06f, 0.06f, 0.06f), 0.02f, null);
+             Lit("sign", new Color(0.72f, 0.66f, 0.42f), 0.04f, null);
+-            Lit("hillTop", new Color(0.34f, 0.43f, 0.22f), 0.03f, null);
+-            Lit("hillSlope", new Color(0.42f, 0.36f, 0.24f), 0.03f, null);
++            // GR-P0-04：两处高地台地/斜坡改用可平铺的 Tex_Ground / Tex_Earth 细节贴图（世界 UV，1 次平铺 = 4 m），消除大面积纯绿/纯土黄平涂三角面。
++            Lit("hillTop", new Color(1.00f, 1.00f, 0.82f), 0.03f, "Tex_Ground", null);
++            Lit("hillSlope", new Color(1.00f, 0.92f, 0.80f), 0.03f, "Tex_Earth", null);
+         }
+ 
+         // ---------------- 公路网 ----------------
+@@ -422,6 +438,10 @@ namespace GreyRidge.P1
+                 slope.Quad(new Vector3(x1, topY, z1), new Vector3(x1 + s, 0.012f, z1 + s), new Vector3(x1 + s, 0.012f, z0 - s), new Vector3(x1, topY, z0));
+                 statStructures += 6;
+             }
++            // 世界空间 UV（1 次平铺 = 4 m），让高地表面承接可平铺地表细节。
++            const float hs = 1f / 4f;
++            for (int i = 0; i < top.v.Count; i++) top.uv[i] = new Vector2(top.v[i].x * hs, top.v[i].z * hs);
++            for (int i = 0; i < slope.v.Count; i++) slope.uv[i] = new Vector2(slope.v[i].x * hs, slope.v[i].z * hs);
+         }
+         private void BuildSignposts()
+         {
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs b/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs
+index dfe9cdf..6ecb263 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs
+@@ -261,7 +261,14 @@ namespace GreyRidge.P1
+             AtlasReady = tSmoke != null && tFire != null;
+ 
+             // VISUAL-04B：若 URP 软粒子 Shader（GreyRidge/VFX/SoftSmoke：软深度淡出 + 贴图自消融）可用则替换，失败/缺失自动沿用上方 URP/Lit 圆片回退。
++            // GR-P0-04：Shader.Find 在裁剪后的 Player 构建中找不到未被材质引用的自定义 VFX Shader（会退回不透明 URP/Lit 白片）。
++            // 通过 Resources 下的材质资产（M_VfxSoftSmoke / M_VfxFlameCore）确保自定义 Shader 进入构建并被取回。
+             Shader vfxSh = Shader.Find("GreyRidge/VFX/SoftSmoke");
++            if (vfxSh == null)
++            {
++                Material smRes = Resources.Load<Material>("P1Vfx/M_VfxSoftSmoke");
++                if (smRes != null) vfxSh = smRes.shader;
++            }
+             if (vfxSh != null)
+             {
+                 Material sm = new Material(vfxSh);
+@@ -284,6 +291,11 @@ namespace GreyRidge.P1
+             // ---- VISUAL-04B/05：爆闪/枪口焰池用 Additive GreyRidge/VFX/FlameCore（HDR 强度 + 自消融）----
+             Material flashMat = mat;
+             Shader flameSh = Shader.Find("GreyRidge/VFX/FlameCore");
++            if (flameSh == null)
++            {
++                Material fmRes = Resources.Load<Material>("P1Vfx/M_VfxFlameCore");
++                if (fmRes != null) flameSh = fmRes.shader;
++            }
+             if (flameSh != null)
+             {
+                 Material fm = new Material(flameSh);
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs
+index 51c586d..34d4423 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs
+@@ -289,7 +289,7 @@ namespace GreyRidge.P1
+                     while (s < r.length - 0.6f)
+                     {
+                         float len = Mathf.Min(rng.Range(main ? 3.2f : 2.6f, main ? 5.6f : 4.2f), r.length - 0.2f - s);
+-                        float w = rng.Range(main ? 0.55f : 0.34f, main ? 0.95f : 0.62f);
++                        float w = rng.Range(main ? 0.95f : 0.65f, main ? 1.55f : 1.05f);
+                         float jit = rng.Range(-0.05f, 0.05f);
+                         if (len >= 0.9f)
+                         {
+@@ -457,7 +457,7 @@ namespace GreyRidge.P1
+                 tries++;
+                 float x = rng.Range(6f, 114f), z = rng.Range(12f, 70f);
+                 if (!GrassAllowed(x, z)) continue;
+-                p.Grass.Add(new EnvTuft { x = x, z = z, h = rng.Range(0.22f, GrassMaxHeight), w = rng.Range(0.28f, 0.56f), yaw = rng.Range(0f, 180f), kind = 0 });
++                p.Grass.Add(new EnvTuft { x = x, z = z, h = rng.Range(0.24f, GrassMaxHeight), w = rng.Range(0.36f, 0.72f), yaw = rng.Range(0f, 180f), kind = 0 });
+                 placedGrass++;
+             }
+             p.GrassField = placedGrass;
+@@ -474,7 +474,7 @@ namespace GreyRidge.P1
+                         RoadPoint(si, s, lat, out x, out z);
+                         bool flat = rng.Next01() < 0.10f;
+                         float h = flat ? rng.Range(0.05f, 0.11f) : rng.Range(0.16f, 0.40f);
+-                        float w = flat ? rng.Range(0.50f, 0.90f) : rng.Range(0.30f, 0.58f);
++                        float w = flat ? rng.Range(0.55f, 0.98f) : rng.Range(0.36f, 0.68f);
+                         float yaw = rng.Range(0f, 180f);
+                         if (GrassAllowed(x, z))
+                         {
+@@ -725,16 +725,16 @@ namespace GreyRidge.P1
+             // 六套原创环境材质（颜色为 sRGB 目标观感；贴图只承载明度/颗粒）
+             // 注意：线性色彩空间下 Lit 材质的 _BaseColor 以线性值参与计算，且与贴图（sRGB→线性）相乘，
+             // 因此这里的数值是按"最终观感 ≈ 主路底色 (0.36,0.32,0.26) 的明暗比例"反推校准过的线性系数。
+-            int iGravel = M("envGravel", new Color(0.50f, 0.47f, 0.42f), "P:gravel", 0.14f);     // 碎石路肩（比主路亮）
+-            int iDitch = M("envDitch", new Color(0.30f, 0.255f, 0.205f), "P:mud", 0.32f);        // 排水沟湿土
+-            int iDry = M("envDryDirt", new Color(0.55f, 0.48f, 0.39f), "P:dirt", 0.10f);         // 干燥泥土（裸露土壤）
+-            int iWet = M("envWetMud", new Color(0.32f, 0.26f, 0.20f), "P:mud", 0.42f);           // 潮湿泥土（水坑边环/湿泥芯）
+-            int iMud = M("envMudRoad", new Color(0.40f, 0.33f, 0.255f), "P:mud", 0.36f);         // 泥泞路面
+-            int iRut = M("envRut", new Color(0.335f, 0.28f, 0.225f), "P:mud", 0.34f);             // 车辙压痕
++            int iGravel = M("envGravel", new Color(0.46f, 0.435f, 0.385f), "P:gravel", 0.10f);   // 碎石路肩（比主路亮但不过曝）
++            int iDitch = M("envDitch", new Color(0.275f, 0.235f, 0.190f), "P:mud", 0.26f);      // 排水沟湿土
++            int iDry = M("envDryDirt", new Color(0.49f, 0.435f, 0.355f), "P:dirt", 0.08f);       // 干燥泥土（裸露土壤）
++            int iWet = M("envWetMud", new Color(0.285f, 0.235f, 0.182f), "P:mud", 0.34f);         // 潮湿泥土（水坑边环/湿泥芯）
++            int iMud = M("envMudRoad", new Color(0.355f, 0.295f, 0.232f), "P:mud", 0.28f);       // 泥泞路面
++            int iRut = M("envRut", new Color(0.295f, 0.248f, 0.200f), "P:mud", 0.26f);           // 车辙压痕
+             int iWater = M("envWater", new Color(0.30f, 0.35f, 0.38f), null, 0.9f, "P1Battlefield/EnvWater"); // 积水表面（原创 Shader）
+-            int iGrassA = M("envGrassA", new Color(0.50f, 0.60f, 0.34f), "P:grass", 0.04f);      // 草地（普通）
+-            int iGrassB = M("envGrassB", new Color(0.58f, 0.58f, 0.36f), "P:grass", 0.04f);      // 草地（偏枯）
+-            int iGrassDry = M("envGrassDry", new Color(0.62f, 0.58f, 0.40f), "P:grass", 0.04f);  // 路侧杂草
++            int iGrassA = M("envGrassA", new Color(0.43f, 0.50f, 0.31f), "P:grass", 0.04f);      // 草地（自然橄榄绿）
++            int iGrassB = M("envGrassB", new Color(0.50f, 0.48f, 0.32f), "P:grass", 0.04f);      // 草地（偏枯）
++            int iGrassDry = M("envGrassDry", new Color(0.54f, 0.50f, 0.36f), "P:grass", 0.04f);  // 路侧杂草
+             int iSand = M("envSandbag", new Color(0.60f, 0.55f, 0.44f), "P:dirt", 0.05f);
+             int iIron = M("envIron", new Color(0.30f, 0.33f, 0.34f), null, 0.30f);
+             int iRust = M("envRust", new Color(0.44f, 0.32f, 0.25f), null, 0.2f);
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs b/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs
+index 686ea5f..f1c2dfd 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs
+@@ -30,8 +30,8 @@ namespace GreyRidge.P1
+         public const float TunedSunYaw = -42f;
+         public const float TunedSunIntensity = 1.42f;
+         public static readonly Color TunedSunColor = new Color(1f, 0.92f, 0.80f);
+-        public static readonly Color TunedAmbient = new Color(0.44f, 0.48f, 0.54f);
+-        public const float TunedFillIntensity = 0.26f;
++        public static readonly Color TunedAmbient = new Color(0.48f, 0.52f, 0.57f);
++        public const float TunedFillIntensity = 0.30f;
+ 
+         /// <summary>A/B 开关（默认 true = 正式对局使用调优后的光照）。</summary>
+         public static bool Tuned = true;
+@@ -67,6 +67,27 @@ namespace GreyRidge.P1
+             if (fillLight != null)
+                 fillLight.intensity = Tuned ? TunedFillIntensity : OrigFillIntensity;
+             RenderSettings.ambientLight = Tuned ? TunedAmbient : OrigAmbient;
++            // GR-P0-04：仅 PC 独立构建启用低强度主光软阴影（接地感），Editor 测试与移动端保持既有零阴影基线，不改 RPAsset。
++            bool pcShadowBuild = !UnityEngine.Application.isEditor && !UnityEngine.Application.isMobilePlatform;
++            if (pcShadowBuild && Tuned && !ShadowsExperimentOn)
++            {
++                QualitySettings.shadows = ShadowQuality.All;
++                QualitySettings.shadowDistance = 46f;
++                QualitySettings.shadowCascades = 2;
++                QualitySettings.shadowResolution = ShadowResolution.High;
++                if (sunLight != null)
++                {
++                    sunLight.shadows = LightShadows.Soft;
++                    sunLight.shadowStrength = 0.50f;
++                    sunLight.shadowBias = 0.06f;
++                    sunLight.shadowNormalBias = 0.45f;
++                }
++            }
++            else if (!ShadowsExperimentOn)
++            {
++                QualitySettings.shadows = ShadowQuality.Disable;
++                if (sunLight != null) sunLight.shadows = LightShadows.None;
++            }
+         }
+ 
+         /// <summary>由 P1BattleManager.BuildWorld 末尾调用（P1Light / EnvFillLight / 环境光均就绪之后）。</summary>
