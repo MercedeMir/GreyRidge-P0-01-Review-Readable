@@ -1,0 +1,54 @@
+{
+  "stage": "GR-P0-06W",
+  "generated_at": "2026-12-28T03:14:18+08:00",
+  "formal_repository": {
+    "path": "E:\\Game_AI_Agent\\GreyRidgeGame",
+    "branch": "wp/integrate-v035",
+    "head": "f3beed7e87a8e4f1af0faeda5baa4bb96c1ba77b",
+    "tracked_modified_files_preexisting_user": [
+      "Assets/Settings/Mobile_RPAsset.asset",
+      "Assets/Settings/PC_RPAsset.asset",
+      "README.md"
+    ],
+    "evidence_dir_status": [
+      "?? Docs/Evidence/GR_P0_06W/"
+    ],
+    "no_push_merge_rebase": true,
+    "gr_p0_06w_only_explicit_paths": "Docs/Evidence/GR_P0_06W"
+  },
+  "protected_files": {
+    "declared": 8,
+    "matched": 8,
+    "all_match": true
+  },
+  "user_uncommitted_snapshot": {
+    "declared": 718,
+    "matched": 718,
+    "mismatched": 0,
+    "missing": 0
+  },
+  "original_png_immutability": {
+    "declared": 130,
+    "matched": 130,
+    "unchanged": true
+  },
+  "processes": {
+    "unity_family_count": 0,
+    "unity_family": [],
+    "playwright_headless_chrome_count": 0
+  },
+  "public_state_at_pre_publish_commit": {
+    "repo": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+    "main_before_stage": "750a46aa4da00c6a97a8f61b5bb1b2b3c8c5ab53",
+    "main_base_commit": "7bbe3a917f95ac3d818ca84fa2281479769e40a8",
+    "gh_pages_commit": "b1d1873dbfd46307b3d90cb90f0cb084656eb669",
+    "rendered_gallery": "https://mercedemir.github.io/GreyRidge-P0-01-Review-Readable/GR_P0_06W/VISUAL_REVIEW_GALLERY.html"
+  },
+  "boundary": {
+    "android": "BLOCKED",
+    "p1": "NOT_STARTED",
+    "mainagent_pass_signature": "NONE",
+    "target_status": "VISUAL_REVIEW_RENDER_ACCESS_READY",
+    "chatgpt_image_access_boundary": "BROWSER_RENDER_PASS_CHATGPT_IMAGE_ACCESS_BLOCKED"
+  }
+}
