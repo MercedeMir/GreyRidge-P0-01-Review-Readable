@@ -1,0 +1,8 @@
+3da5b8a GR-P0-04: record GitHub anonymous readback verification
+259a7f0 GR-P0-04: closeout addendum (main commit 7d5588e hash backfill, checksum manifests and ignored evidence logs)
+7d5588e GR-P0-04: R3 buildings, real battlefield integration, environment polish and verification evidence
+abd9a71 GR-P0-03: closeout report, checksum manifests and final preflight snapshots
+3f256f7 GR-P0-03: R2 building rework, UDS recovery evidence and final test closure
+ab5d96d GR-P0-02: close core P0 defects, HUD recovery and regression tests
+c5ff493 GR-VISUAL-15B-CLOSEOUT: evidence index addendum (main commit 3a90dc4 hash backfill)
+3a90dc4 GR-VISUAL-15B-CLOSEOUT: independent review pack, PC/Android build evidence, tests and acceptance reports
