@@ -2,13 +2,13 @@
 
 | 项目 | 内容 |
 |---|---|
-| 文档编号 / 版本 | GR-A-01A / V1.0（GR-A 阶段正式设计规格，提交独立审查） |
+| 文档编号 / 版本 | GR-A-01A / V1.1（有限修订，响应 `GR-A-01-REVIEW-FIX-01` / FIX-03；V1.0 保留于历史提交 `3a840da49c45c9b72b74bc13e57c922fdf550f81`） |
 | 项目 | 灰脊战线（Grey Ridge） |
 | 战略基线 | `GREY_RIDGE_MASTER_PRODUCT_ART_DIRECTION_PLAN_V1.1.md`（191,220 bytes；SHA-256 `BEE10688E29F75EC56235049E8BEED1D7C3804CFC653515FFE13939B31E9D77F`） |
 | 日期 | 2026-12-28（UTC+8） |
 | 当前正式状态 | `GR-P0-06W = DEVELOPMENT FREEZE`；正式工程 `wp/integrate-v035` / HEAD `90dde4078dbe311ead4e6c92a214cd12d2270012` |
 | 文档性质 | 正式视觉设计规范与验收依据；**不是美术制作、工程修改、Unity 启动、构建或解冻授权** |
-| 审查状态 | 待 ChatGPT 独立审查；MainAgent 不得自签任何视觉 PASS |
+| 审查状态 | V1.1 有限修订提交 ChatGPT 独立复审；MainAgent 不得自签任何视觉 PASS |
 
 > **基线优先级**：战略基线 V1.1 → 本圣经 → `GR_A_01_ASSET_DISPOSITION_SPEC.md` / `GR_A_01_PC_ANDROID_UI_SPEC.md` / `GR_A_01_PLATFORM_PERFORMANCE_BUDGET.md` / `GR_A_01_QUALITY_ACCEPTANCE_STANDARD.md`。其他文件引用本圣经的条款编号（如 `ADB-6.3`），不得另行定义相互冲突的数值；若发现冲突，以 V1.1 为准并在 A 阶段审查中统一修订。
 
@@ -147,31 +147,98 @@
 
 ### 5.1 通用 PBR 制作要求
 
-1. 使用 **PBR Metallic-Roughness** 工作流；最终材质必须接入当前项目可用的 URP 材质路径（具体贴图通道/Shader 槽在 Asset Review 资产卡中列明，并保证 SRP Batcher 兼容）。禁止为凑“PBR”新建大量不兼容/独立材质实例。
-2. 必需贴图：Albedo/BaseColor（sRGB）、Normal（切线空间、无压缩伪影）、Metallic+Smoothness/Roughness 与 AO/遮蔽或 Mask 通道（按项目材质槽约定打包）；玻璃/植被/透明材质另附透明/透射配置说明。
-3. 贴图规范：2 的幂次分辨率；所有通道同 UV 对齐；禁止未压缩/过度压缩；mipmap 开启；明显接缝需修；不得把光照/强阴影烘进 Albedo（除允许的轻量 AO 辅助），Albedo 低对比、材质身份靠 BaseColor + Roughness + 法线表达。
+1. 使用 **PBR Metallic-Roughness** 工作流；最终材质必须接入当前项目可用的 URP 材质路径（P0 常规 PBR 表面以 `Universal Render Pipeline/Lit` 实际槽位为准，见 §5.1.1；资产卡必须列明实际 Shader 名称/GUID、槽位与读通道，并保证 SRP Batcher 兼容）。禁止为凑“PBR”新建大量不兼容/独立材质实例。
+2. 必需贴图：Albedo/BaseColor（sRGB）、Normal（切线空间、无压缩伪影）、`T_PBR_Mask`（线性：R=Metallic、G=AO、A=Smoothness，B=保留常量；写入 `_MetallicGlossMap`/`_OcclusionMap` 的实际映射见 §5.1.1）与透明度/透射配置说明。**Roughness 与 Smoothness 必须按 `Smoothness = 1 − Roughness` 换算，严禁混用。**
+3. 贴图规范：2 的幂次分辨率；所有通道同 UV 对齐；禁止未压缩/过度压缩；mipmap 开启；明显接缝需修；不得把光照/强阴影烘进 Albedo（除允许的轻量 AO 辅助），Albedo 低对比、材质身份靠 BaseColor + Roughness（换算为 Smoothness 后写入 URP Mask.A，见 §5.1.1） + 法线表达。
 4. 旧化逻辑按 **“水往下流、尘往上积、手摸处掉漆、接缝先脏”**：每栋建筑/大型设施 3–5 层旧化（大面积色差 → 接缝污渍 → 雨痕/锈痕 → 局部标识/修补）；随机污点不得满贴、重复或悬浮。
 5. 禁止：整面镜面镀铬/塑料高光、纯灰无缝大块、全楼发光霓虹、荧光绿植被、把噪点当细节、同一材质包打整座建筑。
 6. 移动端使用 ASTC 压缩与合理 mip/图集/材质合并；允许降低贴图密度/细节法线强度但不允许抹掉主要材质层次（详见性能预算）。
 
+### 5.1.1 Roughness / Smoothness 数值、通道打包与 URP 实际槽位（ADB-5.1.1，强制）
+
+**1. 数值定义与换算（不得混用）**
+
+- **Roughness（粗糙度）**：制作端源贴图/参数的粗糙程度，0 = 光滑、1 = 粗糙；§5.2 表的 `Roughness` 列全部为源制作目标。
+- **Smoothness（光滑度）**：URP Lit 运行时写入 `SurfaceData.smoothness` 的值，0 = 完全粗糙、1 = 完全光滑；两者互为补数：**`Smoothness = 1 − Roughness`**，`Roughness = 1 − Smoothness`。
+- **禁止**把 Roughness 数值直接写入或当作 Smoothness 使用：例如混凝土 Roughness 0.85–0.95 对应 Smoothness 0.05–0.15；涂装金属 Roughness 0.50–0.70 对应 Smoothness 0.30–0.50。混用即判材质不合格。
+
+**2. URP 实际 Shader 槽位（以当前正式工程只读核对为准）**
+
+- 正式工程核心建筑 R4 材质（只读样例 `Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R4/V14/M_BldBody_Blue.mat`）使用 **`Universal Render Pipeline/Lit`**（`Lit.shader` GUID `933532a4fcc9baf4fa0491de14d08ed7`；`_WorkflowMode: 1` Metallic 工作流；已启用关键字 `_METALLICSPECGLOSSMAP`、`_NORMALMAP`、`_OCCLUSIONMAP`）。
+- URP Lit 实际槽位与读取通道：
+
+| Shader 属性（实际槽位） | 导入/色彩空间 | URP Lit 实际读取通道与含义 | 本规范要求 |
+|---|---|---|---|
+| `_BaseMap`（Albedo） | 2D，sRGB ON | RGB = BaseColor；A = Alpha/裁剪透明度；**不作为 Smoothness**（除非启用 `_SmoothnessTextureChannel=1`，本流程禁止） | RGB 为唯一基色；不透明材质 A=1.0 或按裁剪需要；不得用 `_BaseMap.a` 承载 Smoothness |
+| `_BumpMap`（Normal） | 2D，Normal Map（线性） | RGB = 切线空间法线 | 按 Normal Map 导入，不参与 M/S 打包 |
+| `_MetallicGlossMap`（Inspector 显示“Metallic”） | 2D，sRGB OFF（线性） | **R = Metallic（金属度 0–1）；A = Smoothness（光滑度 0–1）；G/B 在该槽位不参与 Metallic/Smoothness 计算**（若同一贴图另赋 `_OcclusionMap`，其 G 按 AO 读取） | 必须保留 Alpha（RGBA）；A 通道存 `1 − Roughness`；不得使用丢弃 Alpha 的格式 |
+| `_OcclusionMap`（Occlusion） | 2D，sRGB OFF（线性） | **G = Ambient Occlusion（AO，1=无遮挡）**；受 `_OcclusionStrength` 调节 | 可与 `_MetallicGlossMap` 共用同一 `T_PBR_Mask`（R=Metallic、G=AO、B=保留常量、A=Smoothness）；也可用独立 AO；资产卡须列明实际引用 |
+| `_EmissionMap`（可选） | 2D，sRGB ON | RGB = Emission | 不承载 Roughness/Smoothness |
+
+- **URP Lit 实际计算（只读核对包内 `LitInput.hlsl` / `MetallicSpecGloss.hlsl` / `OcclusionMap.hlsl`）**：
+  - 启用 `_METALLICSPECGLOSSMAP` 且 `_SmoothnessTextureChannel = 0`（Metallic Alpha）时：`metallic = _MetallicGlossMap.r`；`smoothness = _MetallicGlossMap.a × _Smoothness`（`_Smoothness` 为 0–1 标量乘子）；此时 `_Metallic` 标量不提供金属度（由 R 通道决定）。
+  - `_SmoothnessTextureChannel = 1` 时改读 `_BaseMap.a × _Smoothness`；本流程禁止该模式，除非资产卡明确记录并经独立审查认可。
+  - `_OcclusionMap` 实际读取 G 通道：`occlusion = lerp(1, G, _OcclusionStrength)`。
+- **新资产强制设置**：`_Smoothness = 1.0`、`_SmoothnessTextureChannel = 0`；不得把目标 Roughness 或目标 Smoothness 直接填入 `_Smoothness` 标量。若特殊材质需非 1.0 标量，必须按 `Mask.A = 目标 Smoothness ÷ _Smoothness` 反算，并在资产卡同时记录标量、Mask.A 范围与最终值，经独立审查认可。
+- **只读现状警示**：上述 R4 材质当前 `_SmoothnessTextureChannel: 0`、`_Smoothness: 0.36`、已绑定 `_MetallicGlossMap`；其最终光滑度 = `_MetallicGlossMap.a × 0.36`（并非 Mask.A 原值）。该现状仅作事实记录，**不是新资产默认值**；不得把 0.36 当作目标光滑度或用于反推 Roughness，也不代表现有 R4 已达标（仍按 ADS 为“大幅重制”）。
+
+**3. 贴图打包规范（标准 `T_PBR_Mask`）**
+
+- 每个 PBR 材质/图集的标准打包贴图为一张线性 RGBA 主贴图 `T_<Asset>_Mask.png`：
+  - **R = Metallic**：线性 0–1；0 = 电介质/非金属，1 = 裸金属；涂装、氧化层、锈层、泥土覆盖按真实材质分层赋值，不得用 BaseColor 亮色/高光伪造金属。
+  - **G = Ambient Occlusion**：线性 0–1；1 = 无遮挡；仅影响微遮蔽，不代替光照、接地或烘焙阴影。
+  - **B = 保留常量 1.0**（URP Lit 的 Metallic/Occlusion 读取不依赖 B；不得把 Roughness/Smoothness/AO 塞入 B 后依赖 URP Lit 读取）。
+  - **A = Smoothness**：线性 0–1；由源 Roughness 逐像素计算 `A = 1 − Roughness`，禁止把源 Roughness 灰度直接拷入 A。
+- `T_<Asset>_BaseColor`：RGB 为 sRGB BaseColor；不透明材质 A=1.0（或仅按裁剪/透明需求）；**绝不**将 Smoothness 存入 BaseColor 的 A。`T_<Asset>_Normal`：切线空间法线，不做 sRGB，也不进行 M/S 打包。
+- 若源 Roughness 为灰度贴图或 ORM/其他打包贴图（如 R=AO、G=Roughness、B=Metallic 等非 URP 约定），必须在导出/打包脚本中按上述通道重映射；不得把非 URP 打包原样接入 `_MetallicGlossMap` 导致通道语义错位。转换脚本类型/路径与输入输出哈希记入资产卡。
+- 导入设置：`T_<Asset>_Mask` 必须 `sRGB (Color Texture) = OFF`、`Mipmap = ON`、Alpha Source = Input Texture Alpha；PC 与 Android 均不得使用丢弃 Alpha 的压缩格式（如 BC1/DXT1、RGB24 等）。
+
+**4. 资产卡记录方式**
+
+- 资产卡必须分列 **Roughness（源制作目标）** 与 **Smoothness（写入目标 = 1 − Roughness）** 两个字段，禁止合并为同一个数字；并记录 Shader 最终实际读到的值。模板示例（示例数值仅示意）：
+
+| 字段 | 记录内容（示例） |
+|---|---|
+| 材质/资产 | V14_R4_Refit_RoofMetal_A |
+| 源值 Roughness（制作目标） | 0.50–0.70（源粗糙度贴图/参数 min–max/mean） |
+| Smoothness 目标（写入值） | 0.30–0.50（= 1 − Roughness） |
+| 打包贴图与哈希 | `T_V14_Roof_Mask.png`，RGBA8，sRGB OFF，2048×2048，SHA-256 `…`；R=Metallic、G=AO、B=保留常量 1.0、A=Smoothness |
+| URP Shader / 关键字 | `Universal Render Pipeline/Lit`，GUID `933532a4fcc9baf4fa0491de14d08ed7`；`_METALLICSPECGLOSSMAP`、`_NORMALMAP`、`_OCCLUSIONMAP` |
+| 实际槽位映射 | `_MetallicGlossMap` = `T_V14_Roof_Mask`（R/A）；`_OcclusionMap` = `T_V14_Roof_Mask`（G）；`_BaseMap` = `T_V14_Roof_BaseColor`；`_BumpMap` = `T_V14_Roof_Normal`；`_EmissionMap` = 无 |
+| Shader 标量 | `_Smoothness = 1.0`；`_SmoothnessTextureChannel = 0`；`_OcclusionStrength = 1.0`；`_Metallic` 仅记录、不代替 R 通道 |
+| 源通道校验 | `A = 1 − Roughness` 逐像素核对，误差 ≤1/255；A 与 Roughness 反相关；R 与 Metallic 源一致 |
+| 平台压缩设置 | PC：2048×2048 BC7（RGBA，sRGB OFF，Mipmap ON）；Android：按性能预算分辨率，ASTC RGBA（保留 Alpha，sRGB OFF，Mipmap ON）；实际 `GraphicsFormat` 以构建报告/导入元数据为准 |
+| 压缩后通道核验 | 记录 PC/Android 各自解码后的通道相关性、MAE、反相趋势、判定结果、截图/日志路径与哈希（见第 5 条） |
+| 视觉证据 | 默认光照材质球、R/G/B/A 通道分图、默认/近/远 RTS 镜头 PNG、线框、资产卡哈希 |
+
+**5. PC 与 Android 压缩后的通道一致性检查（强制）**
+
+- 两端必须来自同一 `T_PBR_Mask` 主贴图与同一通道定义；平台侧只允许改变分辨率、压缩格式/块大小与 mip，不允许一端做 Roughness 反转另一端不做，也不允许独立替换 R/G/A 通道含义。
+- 构建后检查（B 样板与后续正式资产均执行，结果写入资产卡与送审索引）：
+  1. **格式/色彩空间**：从导入元数据或构建报告核对 PC 与 Android 的 Mask 贴图均为线性（sRGB OFF）且含 Alpha；记录实际 `GraphicsFormat`（PC：BC7 RGBA；Android：ASTC RGBA；禁止无 Alpha 格式）；核对 `_SmoothnessTextureChannel = 0` 且 `_BaseMap.a` 未承载 Smoothness。
+  2. **通道解码一致性**：以只读审计脚本或在隔离测试场景中把压缩后的贴图回读为 RGBA8，降采样到同一分辨率后与主贴图比较：`R` 对应 Metallic、`G` 对应 AO、`A` 对应 Smoothness；要求 Smoothness A 与主贴图相关系数 ≥0.98、Metallic R 与主贴图相关系数 ≥0.98（AO 若打包 ≥0.98），平均绝对误差（MAE）≤5/255（约 0.02）；不得出现 R/A 互换、A 全为 1.0（主贴图非常数时）或灰度直通等通道交换/丢失。
+  3. **反相与最终值抽查**：在材质球或已知粗糙度阶梯测试块上核对最终 `smoothness = decoded_A × _Smoothness` 与目标 `1 − Roughness` 在 mip0 的偏差 ≤0.03；检查方向正确（粗糙处不出现镜面高光、光滑处不被压成哑光）；PC 与 Android 的阶梯方向与分档必须一致。
+  4. **失败处理**：任一平台缺少 Alpha、通道交换、相关性/MAE 超限或反相趋势错误即判不通过；修正导入/压缩设置后重新打包与复验；不得以“看起来差不多”或仅 PC 通过代替。当前 PC/Android 压缩后检查均为【未验证】（B 阶段资产与构建尚未存在）。
+- 上述源图/通道分图、PC 与 Android 压缩后审计结果及哈希必须随资产卡提交，作为 B 及后续 Asset Review 的强制证据。
+
 ### 5.2 材质参数基准表（ADB-5.2）
 
-以下为材质校准起点；B 阶段样板须在默认光照下给出材质球/贴图通道对照并由独立审查确认。数值为该类材质的典型范围，局部区域可按叙事变化，但整体不得反物理。
+以下为材质校准起点；B 阶段样板须在默认光照下给出材质球/贴图通道对照并由独立审查确认。数值为该类材质的典型范围，局部区域可按叙事变化，但整体不得反物理。**表中 `Roughness` 列是源制作目标；`Smoothness 目标` 列按 `1 − Roughness` 换算，是应写入 `T_PBR_Mask.a` 的值（`_Smoothness` 标量按 §5.1.1 设为 1.0）；不得把 Roughness 数值直接当作 Smoothness 数值。**
 
-| 材质类别 | 明度/基色（参考） | Roughness | Metallic | 关键纹理与旧化特征 | 禁止表现 |
-|---|---|---|---|---|---|
-| 建筑涂装金属/褪色橄榄钢板 | 中低明度，橄榄/铁灰/灰蓝 | 0.50–0.70 | 0.10–0.30 | 卷材/接缝、轻微色差、雨痕向下、边缘/螺栓磨蚀、局部掉漆露底与锈 | 大面积镜面高光、整片纯色、无接缝的塑料板 |
-| 裸露钢/锈蚀钢件 | 深灰褐至铁锈棕 | 0.45–0.75 | 0.6–0.9（裸钢）；锈层可降至 0.1–0.3 | 氧化层、焊缝、油渍、粉尘；法线强度克制 | 硅胶感、亮银镜面、均匀锈橙满铺 |
-| 混凝土/水泥基座 | 明度约 0.35–0.50（灰 `#8C8B84` 附近） | 0.85–0.95 | 0.0 | 浇筑缝、模板痕、水渍、地衣/泥痕、边角缺损、勒脚污染 | 纯灰平涂、无缝大块、像光滑塑料 |
-| 砖石/砌块（含民房/废墟） | 暗红砖/灰石/土色 | 0.80–0.95 | 0.0 | 砌缝、风化边、局部修补/破损、水渍与泥溅 | 规则重复贴图、每块砖一样、像泡沫块 |
-| 屋顶/金属瓦/波纹板 | 铁灰、暗蓝灰、耐候钢色 | 0.50–0.75 | 0.1–0.4 | 搭接边、螺钉、排水沟、雨渍/锈痕从固定点向下 | 单一纯色平顶、镜面反射过强 |
-| 玻璃/窗带 | 深蓝灰低明度 | 0.08–0.25 | 0.0 | 反射天空/环境，少量室内暖光点缀，脏污/雨痕在边缘 | 全楼发光霓虹、纯黑无反射洞、卡通高光条 |
-| 木材/木箱/梁柱 | 风化灰褐/暗棕 | 0.80–0.92 | 0.0 | 木纹、节理、开裂、湿痕、端面吸水变深 | 塑料木色、统一新木纹满贴 |
-| 土壤/泥地 | 土褐 `#5D5647`、泥 `#4A4134` | 0.90–0.98（湿地可略低） | 0.0 | 湿区变深、粗糙度下降；车辙/踩踏路径/石块嵌入；与草/碎石过渡 | 平铺色块、泥土像油漆、无过渡 |
-| 草地/地被/叶片 | 低饱和橄榄绿/黄绿/枯草 | 0.65–0.85 | 0.0 | 叶/茎明度差、局部枯萎、根部裸土与落叶；薄层透光仅轻微 | 荧光绿、统一纯色面片、片状层叠树冠 |
-| 沥青/硬质路面 | 焦油黑灰 `#35393B` | 0.75–0.90（湿区略低） | 0.0 | 裂缝、修补块、油污、胎痕、路缘碎石与排水低点 | 大面积镜面湿路、均匀黑块 |
-| 橡胶/履带/轮胎 | 炭黑/暗灰 | 0.75–0.92 | 0.0 | 尘土、边缘磨耗、泥渍 | 光滑塑料黑、纯黑无层次 |
-| 帆布/织物/沙袋 | 褪色橄榄/土黄/卡其 | 0.85–0.95 | 0.0 | 织纹、褶皱、水渍、捆扎与泥污 | 平滑塑料布、高饱和色 |
+| 材质类别 | 明度/基色（参考） | Roughness（源制作目标） | Smoothness 目标（= 1 − Roughness，写入 Mask.A） | Metallic | 关键纹理与旧化特征 | 禁止表现 |
+|---|---|---|---|---|---|---|
+| 建筑涂装金属/褪色橄榄钢板 | 中低明度，橄榄/铁灰/灰蓝 | 0.50–0.70 | **0.30–0.50** | 0.10–0.30 | 卷材/接缝、轻微色差、雨痕向下、边缘/螺栓磨蚀、局部掉漆露底与锈 | 大面积镜面高光、整片纯色、无接缝的塑料板 |
+| 裸露钢/锈蚀钢件 | 深灰褐至铁锈棕 | 0.45–0.75 | **0.25–0.55** | 0.6–0.9（裸钢）；锈层可降至 0.1–0.3 | 氧化层、焊缝、油渍、粉尘；法线强度克制 | 硅胶感、亮银镜面、均匀锈橙满铺 |
+| 混凝土/水泥基座 | 明度约 0.35–0.50（灰 `#8C8B84` 附近） | 0.85–0.95 | **0.05–0.15** | 0.0 | 浇筑缝、模板痕、水渍、地衣/泥痕、边角缺损、勒脚污染 | 纯灰平涂、无缝大块、像光滑塑料 |
+| 砖石/砌块（含民房/废墟） | 暗红砖/灰石/土色 | 0.80–0.95 | **0.05–0.20** | 0.0 | 砌缝、风化边、局部修补/破损、水渍与泥溅 | 规则重复贴图、每块砖一样、像泡沫块 |
+| 屋顶/金属瓦/波纹板 | 铁灰、暗蓝灰、耐候钢色 | 0.50–0.75 | **0.25–0.50** | 0.1–0.4 | 搭接边、螺钉、排水沟、雨渍/锈痕从固定点向下 | 单一纯色平顶、镜面反射过强 |
+| 玻璃/窗带 | 深蓝灰低明度 | 0.08–0.25 | **0.75–0.92** | 0.0 | 反射天空/环境，少量室内暖光点缀，脏污/雨痕在边缘 | 全楼发光霓虹、纯黑无反射洞、卡通高光条 |
+| 木材/木箱/梁柱 | 风化灰褐/暗棕 | 0.80–0.92 | **0.08–0.20** | 0.0 | 木纹、节理、开裂、湿痕、端面吸水变深 | 塑料木色、统一新木纹满贴 |
+| 土壤/泥地 | 土褐 `#5D5647`、泥 `#4A4134` | 0.90–0.98（湿地可略低） | **0.02–0.10** | 0.0 | 湿区变深、粗糙度下降；车辙/踩踏路径/石块嵌入；与草/碎石过渡 | 平铺色块、泥土像油漆、无过渡 |
+| 草地/地被/叶片 | 低饱和橄榄绿/黄绿/枯草 | 0.65–0.85 | **0.15–0.35** | 0.0 | 叶/茎明度差、局部枯萎、根部裸土与落叶；薄层透光仅轻微 | 荧光绿、统一纯色面片、片状层叠树冠 |
+| 沥青/硬质路面 | 焦油黑灰 `#35393B` | 0.75–0.90（湿区略低） | **0.10–0.25** | 0.0 | 裂缝、修补块、油污、胎痕、路缘碎石与排水低点 | 大面积镜面湿路、均匀黑块 |
+| 橡胶/履带/轮胎 | 炭黑/暗灰 | 0.75–0.92 | **0.08–0.25** | 0.0 | 尘土、边缘磨耗、泥渍 | 光滑塑料黑、纯黑无层次 |
+| 帆布/织物/沙袋 | 褪色橄榄/土黄/卡其 | 0.85–0.95 | **0.05–0.15** | 0.0 | 织纹、褶皱、水渍、捆扎与泥污 | 平滑塑料布、高饱和色 |
 
 ### 5.3 贴图密度与分辨率分级（ADB-5.3）
 
@@ -340,7 +407,7 @@
 - [ ] 源文件/FBX/贴图/材质槽/LOD 清单/资产卡/哈希齐全；无 fallback/primitive/占位/缺失材质。
 - [ ] 真实比例正确（门/人/车/建筑/单位尺度），枢轴/缩放/碰撞/朝向符合约定。
 - [ ] 结构可信：无浮空/破面/翻面/明显拉伸/共面闪烁；柱梁/屋顶/排水/烟囱/设备等符合功能与受力逻辑（建筑）；单位关键结构（坦克履带/炮塔/炮管，步兵持握，反装甲发射器，工程车吊臂/铲等）成立。
-- [ ] 材质：PBR 粗糙度/金属度/明度符合 §5，无明显镜面塑料感/纯色平涂/重复污渍；Albedo 无强烘培光照；贴图通道/分辨率/压缩可核对。
+- [ ] 材质：PBR 粗糙度/金属度/明度符合 §5；`Smoothness = 1 − Roughness` 换算、`T_PBR_Mask` 打包与 URP Lit 槽位/标量符合 §5.1.1；资产卡分列 Roughness 源值与 Smoothness 写入值，PC/Android 压缩后通道一致性检查通过；无明显镜面塑料感/纯色平涂/重复污渍；Albedo 无强烘培光照；贴图通道/分辨率/压缩可核对。
 - [ ] 纹理质量：默认 RTS 距离与近景均清晰；法线/旧化/边缘磨损合理；无明显拉伸/接缝/糊化。
 - [ ] 多角度原始 PNG + 线框 + 贴图通道 + 贴图球对照 + 默认/最近/最远 RTS 镜头齐备；包含动画/绑定者附状态序列。
 - [ ] 轮廓与识别：默认 20 与最远 38 下可区分/可读；蓝红识别面积 5–10% 且不是整栋染色；对比/饱和度符合色板。
