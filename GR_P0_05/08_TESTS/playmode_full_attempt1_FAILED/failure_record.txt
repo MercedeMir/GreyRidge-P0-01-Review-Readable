@@ -1,0 +1,7 @@
+# GR-P0-05 Full PlayMode attempt1 FAILURE RECORD (preserved, not deleted)
+
+FAILED: GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests.WpS2_05_MainMenu_Settings_StartBattle_Pause_ReturnToMainMenu_FreshRestart
+reason:   version label is Chinese   Expected: False   But was:  True 
+
+Root cause: PC build script GreyRidgeP005Build.cs set PlayerSettings.bundleVersion=0.44-p0-05-pc-verify and other PlayerSettings in-memory; Unity 6000.7 persisted them into ProjectSettings/ProjectSettings.asset on exit.
+The menu test expects Chinese-only version label (no A-Za-z). Fix: restored ProjectSettings.asset to P0-05 baseline 6093151177C6E94A997D4F3E60072599AF50F94E9F378DFFD9DDF6E92D2C541 and added try/finally restoration of all PlayerSettings fields in GreyRidgeP005Build.cs. Re-run = playmode_full_attempt2 (71/71 PASS).

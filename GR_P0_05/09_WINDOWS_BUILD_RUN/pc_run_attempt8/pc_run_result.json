@@ -1,0 +1,592 @@
+{
+  "attempt": "attempt8",
+  "exe": "E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\builds\\PC\\attempt9\\GreyRidgeFrontline_P0_05_Win64.exe",
+  "command": "\"E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\builds\\PC\\attempt9\\GreyRidgeFrontline_P0_05_Win64.exe\" -screen-width 1280 -screen-height 720 -screen-fullscreen 0 -grvP005VerifyOut E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\pc_run\\attempt8\\captures -logFile E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\pc_run\\attempt8\\player.log",
+  "startTime": "2026-12-27T22:59:27.6930439+08:00",
+  "endTime": "2026-12-27T23:00:08.3481571+08:00",
+  "durationSeconds": 40.66,
+  "timeoutSeconds": 360,
+  "timedOut": false,
+  "exitCode": 0,
+  "verifyOk": true,
+  "logPath": "E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\pc_run\\attempt8\\player.log",
+  "logExists": true,
+  "logBytes": 1717961,
+  "verifyJsonExists": true,
+  "captureDir": "E:\\Game_AI_Agent\\GreyRidge\\P0_05_EVIDENCE\\pc_run\\attempt8\\captures",
+  "captureCount": 114,
+  "captures": [
+    {
+      "name": "AB_1280x720_building_closeup_Legacy_P0_04.png",
+      "bytes": 1155591,
+      "sha256": "1a92c111f807e7b6ff1723f14e53dfbb9d936689e6f07f765d22c73a2626f0ec"
+    },
+    {
+      "name": "AB_1280x720_building_closeup_P0_05.png",
+      "bytes": 1353501,
+      "sha256": "e5a64cf4243149ac6568988b38bb3178c67e1266e3f9411982eefbbf41eaebf8"
+    },
+    {
+      "name": "AB_1280x720_overview_Legacy_P0_04.png",
+      "bytes": 1189074,
+      "sha256": "1c1cf27931ca5b25b18c0559fd5def9dd62ffe9f8e506bde61ce4a4cebbe66ce"
+    },
+    {
+      "name": "AB_1280x720_overview_P0_05.png",
+      "bytes": 1477911,
+      "sha256": "3ac04db5f8acd5b6ea6ba85ef36f307faee4e5d037be603f2a5364a70cec0a3d"
+    },
+    {
+      "name": "AB_1280x720_road_Legacy_P0_04.png",
+      "bytes": 856614,
+      "sha256": "fc0e8a1cbfdf9689baf1ce9da6b95a541b36181da59348d53ff4ee235f84db23"
+    },
+    {
+      "name": "AB_1280x720_road_P0_05.png",
+      "bytes": 1094006,
+      "sha256": "2233f774df0a0274e250743484a92230e352dc3b971c686890c2ac6cb5408403"
+    },
+    {
+      "name": "AB_1280x720_ruins_Legacy_P0_04.png",
+      "bytes": 942346,
+      "sha256": "8183a48388679eab5f91535e05bb99f8ea214afdbce1bd17d6717a4f5f40e8f2"
+    },
+    {
+      "name": "AB_1280x720_ruins_P0_05.png",
+      "bytes": 1132712,
+      "sha256": "ef12b521588a46aa5929e9993c91fef527b328dc69b188db74a7b3633c593d83"
+    },
+    {
+      "name": "AB_1280x720_vegetation_Legacy_P0_04.png",
+      "bytes": 801134,
+      "sha256": "957e4529d0f3fcfe5d46e5f911f177907b06fc1a7149e6a47d22a0b2bbf27cff"
+    },
+    {
+      "name": "AB_1280x720_vegetation_P0_05.png",
+      "bytes": 1000758,
+      "sha256": "89780f4f3b6bf57dccab7e41e3e1fc5f840143ee4cd823e563bae611eba14d78"
+    },
+    {
+      "name": "AB_1600x900_overview_Legacy_P0_04.png",
+      "bytes": 1754214,
+      "sha256": "7f7a0b98791c2cb1da699e090761a934bfea2af90fa8ec326995062b9e3f4e21"
+    },
+    {
+      "name": "AB_1600x900_overview_P0_05.png",
+      "bytes": 2187508,
+      "sha256": "b728248a247e3c81513fab60a2cea721df69b0f49319f99d6f30b6787a854f57"
+    },
+    {
+      "name": "BF_AllThree_Blue_rts.png",
+      "bytes": 1390847,
+      "sha256": "55187d4e9d62852f811e804a6323760022751847f385dd96dcef3bda1761d3b0"
+    },
+    {
+      "name": "BF_AllThree_Red_rts.png",
+      "bytes": 1338436,
+      "sha256": "d301c51dd91d23eacc8a369f7ffd75c1f229c77f0fc3e5575179ae8bf8759731"
+    },
+    {
+      "name": "BF_BlueRed_battlefield_sameframe.png",
+      "bytes": 1471671,
+      "sha256": "4f5e7457556a8f54f3e39ca7fcae706397b21b563ce21b713717cc57d088da78"
+    },
+    {
+      "name": "BF_V14_Blue_elevated.png",
+      "bytes": 1359907,
+      "sha256": "01b1635ed0719f9ac72304f6d8282870d722386516860524f58d9d9d5aefd21d"
+    },
+    {
+      "name": "BF_V14_Blue_front.png",
+      "bytes": 1186570,
+      "sha256": "aa700a691268ffe558e5bcbc970d54f27438bcf3ca3f8525ec474d8b5be10d0b"
+    },
+    {
+      "name": "BF_V14_Blue_road_connection.png",
+      "bytes": 1163176,
+      "sha256": "18c68d66fb9bdb7e83f25078f840c4026f63739c91e61d225008e883cdb306b6"
+    },
+    {
+      "name": "BF_V14_Blue_rts.png",
+      "bytes": 1410762,
+      "sha256": "a8f64f3859d2835024fd2b084f83420ffdaf267a9d472c4a8df446a4a94ae898"
+    },
+    {
+      "name": "BF_V14_Blue_side.png",
+      "bytes": 1275903,
+      "sha256": "ad1c26ce5ee962af53b7c2e06b6b75908e2cd0c2d3e72aa6fddf29ecbaed6da5"
+    },
+    {
+      "name": "BF_V14_Blue_terrain_fusion.png",
+      "bytes": 1374226,
+      "sha256": "f4dfa7f2958e878ebb936495659663681c285a64ba0d34db88edd801a44162ad"
+    },
+    {
+      "name": "BF_V14_Red_elevated.png",
+      "bytes": 1204949,
+      "sha256": "9f9793523375a3bf464c4740392033f7664095390f594586136b92e8b2476be4"
+    },
+    {
+      "name": "BF_V14_Red_front.png",
+      "bytes": 1107270,
+      "sha256": "7390b7d930cbf8df42dfcc9f5464f718323702e978cf8cb80cbb407d0cc72acc"
+    },
+    {
+      "name": "BF_V14_Red_rts.png",
+      "bytes": 1229203,
+      "sha256": "e333a8c612f7074a8a24d590fa4b53ec985249ff3d5a507b9b67d6bfe5a24094"
+    },
+    {
+      "name": "BF_V14_Red_side.png",
+      "bytes": 1018725,
+      "sha256": "84503b0ada80d8e9984e69904277f10a3048f991ed881cd4fd8526b018d5b3db"
+    },
+    {
+      "name": "BF_V15A_Blue_elevated.png",
+      "bytes": 1140273,
+      "sha256": "38da3c395f1c840108b29a4bd9b5b6c2ce8024e7eb761762b142365665cbce02"
+    },
+    {
+      "name": "BF_V15A_Blue_front.png",
+      "bytes": 1141263,
+      "sha256": "813601b8bac6a522896353713f98b33ada10c4ba651e4bf727200900c7d038e1"
+    },
+    {
+      "name": "BF_V15A_Blue_rts.png",
+      "bytes": 1249936,
+      "sha256": "e2e7ba250ae8ba9453e61d0ff6ef5fd04ced96cbc4d5d711804b89a54218542c"
+    },
+    {
+      "name": "BF_V15A_Blue_side.png",
+      "bytes": 1309593,
+      "sha256": "d0323e89cdb4257bc81cfabf4798c620f7d6a925a8398da2c26d85a002913891"
+    },
+    {
+      "name": "BF_V15A_Red_elevated.png",
+      "bytes": 1280961,
+      "sha256": "ef37abfa4963d4efa7d99bdf1c1adbaf13b80672cb949cbd922b30a8ad3d6359"
+    },
+    {
+      "name": "BF_V15A_Red_front.png",
+      "bytes": 1139977,
+      "sha256": "31f299141c206eefbf19b8616bbbd0619a54162fb026ef50f6417e406341a8e4"
+    },
+    {
+      "name": "BF_V15A_Red_rts.png",
+      "bytes": 1207047,
+      "sha256": "38658ea231b18a86ca7e173bdafe8b1321860964c9376759bbf543e49bed32e3"
+    },
+    {
+      "name": "BF_V15A_Red_side.png",
+      "bytes": 1078275,
+      "sha256": "5fd778b1d42e0f9f192bd46596d15a8f494b3df2dd5e00774242c77343ff3445"
+    },
+    {
+      "name": "BF_V15B_Blue_elevated.png",
+      "bytes": 1232628,
+      "sha256": "eeae87c2e139f84f7b1a17f7d9a6f27f5d876e6b4f2508e5e47c9b25b3b0e0f8"
+    },
+    {
+      "name": "BF_V15B_Blue_front.png",
+      "bytes": 1124636,
+      "sha256": "d1978da3004fc7a4a4f5a889624b23c087dc951261ad39b0675be16b43862c77"
+    },
+    {
+      "name": "BF_V15B_Blue_rts.png",
+      "bytes": 1136782,
+      "sha256": "1bcb5878a11f17c27d4273e1d08067a6cd338cf1c2f70ffeeef4ccb18d9d030d"
+    },
+    {
+      "name": "BF_V15B_Blue_side.png",
+      "bytes": 1115030,
+      "sha256": "6fededf45674760aaee4bd6e6c9f73b37ee70f4df3b7602b661fed038dd6e007"
+    },
+    {
+      "name": "BF_V15B_Blue_terrain_fusion.png",
+      "bytes": 1274075,
+      "sha256": "35573ce472008cc34f248def4101437e75f6969a9c3753e7db3f6d2d9508e652"
+    },
+    {
+      "name": "BF_V15B_Red_elevated.png",
+      "bytes": 1298723,
+      "sha256": "173c78038d00cc10026e49e7e76aa5dfb1e8c19f7a1444e17f92f194a5e58c25"
+    },
+    {
+      "name": "BF_V15B_Red_front.png",
+      "bytes": 1196603,
+      "sha256": "7b4de9734202726f3dde05c8d37c9bcd07f09b304298f2b21d849e995c46ffd3"
+    },
+    {
+      "name": "BF_V15B_Red_rts.png",
+      "bytes": 1327813,
+      "sha256": "22c35aed7da0aaaefeda38a9cd9adf1c6221cbf77e54858061bf9a418bed67c1"
+    },
+    {
+      "name": "BF_V15B_Red_side.png",
+      "bytes": 1065074,
+      "sha256": "78a750b2516853a1f2340c6c1be372694a188daddb9c1e7d43e9121dcda78a6a"
+    },
+    {
+      "name": "ENV_blue_red_battlefield_wide.png",
+      "bytes": 1474240,
+      "sha256": "b808a064ebc43bf42a41f3bc502a2ac206324f9715bdc05558e98d344f0f53a0"
+    },
+    {
+      "name": "ENV_crater_46_33_near.png",
+      "bytes": 991660,
+      "sha256": "efb7b2fe0ab6c71fc5669c00f7458eb2c38f5c709b4994a03253aa26dfb9c7bd"
+    },
+    {
+      "name": "ENV_crater_46_33_rts.png",
+      "bytes": 1332122,
+      "sha256": "2d152f3858c26abfb7438e5877a3fd218fadcc3185f950700e5c05496b684b0c"
+    },
+    {
+      "name": "ENV_crater_90_62_near.png",
+      "bytes": 1078116,
+      "sha256": "a7a9537eadabd6c6779d045ed948084efc403f03522ccf641d7fae1ba586b97d"
+    },
+    {
+      "name": "ENV_crater_90_62_rts.png",
+      "bytes": 1280396,
+      "sha256": "584fa5e1167303b0b6b45d03aaa40d64b944d52eeb8f2b0671ece2870fc4dd56"
+    },
+    {
+      "name": "ENV_highland_NC_elevated.png",
+      "bytes": 1179170,
+      "sha256": "a3cf05e52e3f479b6b93421d36975f1b6d46cc802ba1095190abf211496d7de5"
+    },
+    {
+      "name": "ENV_highland_NC_front.png",
+      "bytes": 1101157,
+      "sha256": "c93d78b00306da9f3afc9ca08fe3ae8b2e6fd7e0708e29393e350ae3b18858cf"
+    },
+    {
+      "name": "ENV_highland_NC_rts.png",
+      "bytes": 1210078,
+      "sha256": "5da24eb9ea72f3df2a43390094ee9be0d06c7fec26b8c4e06473455de1a8b165"
+    },
+    {
+      "name": "ENV_highland_NW_elevated.png",
+      "bytes": 1193697,
+      "sha256": "7d8b0f50b3c520a7059ca4fed6e8838e27b96b8e6c1b26fd156d1fccebcc815a"
+    },
+    {
+      "name": "ENV_highland_NW_front.png",
+      "bytes": 1107521,
+      "sha256": "e541d8dca55943bd86f28133a99dc8072db8cbfb3dfc9fc94197689fd94aae56"
+    },
+    {
+      "name": "ENV_highland_NW_rts.png",
+      "bytes": 1190333,
+      "sha256": "89c7e8411c705b685ddf4da4c2de7b83b1847126e1ddbdc024eaa3075505c055"
+    },
+    {
+      "name": "ENV_house_A_Farmhouse_elevated.png",
+      "bytes": 897049,
+      "sha256": "ee17f92a568004cad84edda24bd1aa2459e3a9c8acb73617a0356355aaab9d95"
+    },
+    {
+      "name": "ENV_house_A_Farmhouse_front.png",
+      "bytes": 871475,
+      "sha256": "70e837c66726fabf6e49968a0ea8af9f311c3f6375600437483fe854adf31e5b"
+    },
+    {
+      "name": "ENV_house_A_Farmhouse_rts.png",
+      "bytes": 952669,
+      "sha256": "e66eeea238757a5a81c95468bac212a1231dbe889b755b6b0f11e106f862ead8"
+    },
+    {
+      "name": "ENV_house_A_Farmhouse_side.png",
+      "bytes": 909750,
+      "sha256": "a6488c9d48686cfb6070a01e1e9a8ff1e6da090ec53d7932d1470031110a62c0"
+    },
+    {
+      "name": "ENV_house_B_BrickWorkshop_elevated.png",
+      "bytes": 929827,
+      "sha256": "406acf06fcc2d9f141fbf186939c87cd17151431de581f17e81c15b4f16a1631"
+    },
+    {
+      "name": "ENV_house_B_BrickWorkshop_front.png",
+      "bytes": 881555,
+      "sha256": "fceacd0fc84e55f9b8abbc8b71c3eda1d3c815390a9f7c9ac95634b4ea387f27"
+    },
+    {
+      "name": "ENV_house_B_BrickWorkshop_rts.png",
+      "bytes": 963214,
+      "sha256": "ea73a1df16f0cc4c5420db8813a69f5cbbd59a3a4e64dc0938be088d6f15024f"
+    },
+    {
+      "name": "ENV_house_B_BrickWorkshop_side.png",
+      "bytes": 881091,
+      "sha256": "be28a4cd06fbd0fa0c76fb064f07e9fc91c80fce595c86ad9231aae84473b5ea"
+    },
+    {
+      "name": "ENV_house_C_StoneTownhouse_elevated.png",
+      "bytes": 878198,
+      "sha256": "9acfe664487f8cfc4b01e4fdf923bf34231588b80976fff77479e4d0ff9b8ebe"
+    },
+    {
+      "name": "ENV_house_C_StoneTownhouse_front.png",
+      "bytes": 880342,
+      "sha256": "ddafabd24869692d7eb9a481ffc1baf7d7ccff36768a08e189a7ee44bd30706b"
+    },
+    {
+      "name": "ENV_house_C_StoneTownhouse_rts.png",
+      "bytes": 927039,
+      "sha256": "c04da55a12dfb32e8678a2ed20f0a51e3e588c867f058d37dec213725e9d69e8"
+    },
+    {
+      "name": "ENV_house_C_StoneTownhouse_side.png",
+      "bytes": 872402,
+      "sha256": "60b19b8c6fc5ff6d412b398ef6daffc92ced4dde1c2c6f2ab8c67bc46924d72b"
+    },
+    {
+      "name": "ENV_houses_north_row.png",
+      "bytes": 1369740,
+      "sha256": "0edb64e3fe729663c8cca65ec50c8b25869d1cc55fe33d39c4f486a778ade1a3"
+    },
+    {
+      "name": "ENV_houses_south_row.png",
+      "bytes": 1287718,
+      "sha256": "0e864fb29e167f35fecd7f8141a3dd1ad0cd3f52ab0613898629e15e29cc5f1c"
+    },
+    {
+      "name": "ENV_material_concrete_pad.png",
+      "bytes": 1245409,
+      "sha256": "bd2d6ef8fc510abf850d3b73916eaa771a4bd31edf2e7f48d2ddca7aca3c7513"
+    },
+    {
+      "name": "ENV_material_grass.png",
+      "bytes": 1277310,
+      "sha256": "f0c5368047e7184714487c2bacc038157a728485ec7c80da177e8f1677daaee9"
+    },
+    {
+      "name": "ENV_material_mud_crater_soil.png",
+      "bytes": 1040555,
+      "sha256": "7baeb6d7f93666bb3673ce34db831c65ca6b083df0b740a4f24771ca388fa548"
+    },
+    {
+      "name": "ENV_material_plaza.png",
+      "bytes": 1390279,
+      "sha256": "45206a2bf73f1b0b0584a45f14a470ae89bfaac2fbe770885fa6776363229bb8"
+    },
+    {
+      "name": "ENV_road_loop_mid.png",
+      "bytes": 1293577,
+      "sha256": "72369af6bb98b0928da0f3e29062d568990c4a2b2711e75ea8bdc97fdf992bd5"
+    },
+    {
+      "name": "ENV_road_mid.png",
+      "bytes": 1499488,
+      "sha256": "cbd31cd5a9608125d7398508a7ebf3f904e9669120fd937557b6c85112d05bf7"
+    },
+    {
+      "name": "ENV_road_near.png",
+      "bytes": 1032823,
+      "sha256": "c960f9bd84b3af41a6cfcd968c63d37d78fbfe4af50366da48d209332bf1e360"
+    },
+    {
+      "name": "ENV_road_rts.png",
+      "bytes": 1388038,
+      "sha256": "98f4c3624bf412c836b555b315f678e29e2aa0fbca52bb751cc415ead228793e"
+    },
+    {
+      "name": "ENV_ruin_East_rts.png",
+      "bytes": 1142156,
+      "sha256": "5df49b24c5e12a5058f6da5ef6be34d2eea7e6248edf135454bf67b19efda999"
+    },
+    {
+      "name": "ENV_ruin_North_near.png",
+      "bytes": 1131631,
+      "sha256": "856cd35831cda436392447ad8ab4242ec0eeb953c33cf9a0d382b2f69c70427f"
+    },
+    {
+      "name": "ENV_ruin_North_rts.png",
+      "bytes": 1132426,
+      "sha256": "056702e11127da38991f526be5773ea0cb8701f361128d64ef38cbb0d98c5a9f"
+    },
+    {
+      "name": "ENV_ruin_South_near.png",
+      "bytes": 1095193,
+      "sha256": "f8b9816b3c56a79730badc0cff604debc83309ed457945e56644786f1cc33c1e"
+    },
+    {
+      "name": "ENV_ruin_West_near.png",
+      "bytes": 1056834,
+      "sha256": "4c8275fa086de7c743358097fedd464dec9260fc4b46d40bbdc13380ed8c6000"
+    },
+    {
+      "name": "ENV_vegetation_north_near.png",
+      "bytes": 1001089,
+      "sha256": "230dd544597894acbbe536d5b18f09d688740561f1e314a08cf093869ee43c9f"
+    },
+    {
+      "name": "ENV_vegetation_north_rts.png",
+      "bytes": 1092676,
+      "sha256": "308c7b0e462ac095f7cba0af9a384ce8dba35e32865c8334404955674ac6b7a6"
+    },
+    {
+      "name": "ENV_vegetation_northbelt_rts.png",
+      "bytes": 1208035,
+      "sha256": "8336701a751a670d5b5b130ca8ffa6d471e782227729d8d6197a26fcd82f9f6d"
+    },
+    {
+      "name": "ENV_vegetation_west_near.png",
+      "bytes": 1086935,
+      "sha256": "10be2c7ae08baa016ba450e7239f4d62316381a80c914b350b025d42174c961c"
+    },
+    {
+      "name": "ENV_vegetation_west_rts.png",
+      "bytes": 1181997,
+      "sha256": "564f74346aea5799593ba4de61445000f6c73464cfa243802cb997894e8a9508"
+    },
+    {
+      "name": "PC_run_1280x720_battle_R4_scene.png",
+      "bytes": 1241684,
+      "sha256": "e4118eaed06c5d303a62e3014f5993159ca9a2906a026cc083203a1f2d06ed94"
+    },
+    {
+      "name": "PC_run_1280x720_battle.png",
+      "bytes": 1217139,
+      "sha256": "8d1903bffbce7ae4511a29bd5451bf8fb73029712e82fc8f89d2e9c4f1711d66"
+    },
+    {
+      "name": "PC_run_1280x720_settlement.png",
+      "bytes": 1172335,
+      "sha256": "da0477dbf7887d821cb5e5ab723bbe2a5887bd23337af60be24c69c4b760dddb"
+    },
+    {
+      "name": "PC_run_1280x720_tech_expanded.png",
+      "bytes": 1245020,
+      "sha256": "e669610788dce266a9e992ee8a8d1f4a9c405f5378dd65c37abe9d47235c654b"
+    },
+    {
+      "name": "PC_run_1600x900_battle.png",
+      "bytes": 1856902,
+      "sha256": "57c46e67d2654aa124f46c8882472b7ecf527c95a6b64a5b7321789483e62e19"
+    },
+    {
+      "name": "PC_run_1600x900_tech_expanded.png",
+      "bytes": 1860192,
+      "sha256": "287b0e86da7827357b8bb18c2d3085386c54ac1f35072bcebf0d28b246de479a"
+    },
+    {
+      "name": "V14_R4_BlueRed_same_frame.png",
+      "bytes": 415648,
+      "sha256": "b7a4826c43c0972c3eeaf85e4e45a2f73c0af19d4ba97715a77673303c1a0eda"
+    },
+    {
+      "name": "V14_R4_elevated_Blue.png",
+      "bytes": 352730,
+      "sha256": "4c2627e9cb1051bd628463a380c096df5a98910e5ac66788eb7940a6dec92728"
+    },
+    {
+      "name": "V14_R4_elevated_Red.png",
+      "bytes": 352683,
+      "sha256": "27d3a867ea7acfb6bfa7178b0a3a2a55691be01e7a0835153aae9a9d6b94352d"
+    },
+    {
+      "name": "V14_R4_front_Blue.png",
+      "bytes": 289914,
+      "sha256": "7ce33e40df2284c79802474e9a4f85157304c3651d370319a9ae99a79ecbc18b"
+    },
+    {
+      "name": "V14_R4_front_Red.png",
+      "bytes": 289437,
+      "sha256": "5bbd6c1518e40dd47ca96021405a99f56217054f6eab3eadeae4f78a352456ea"
+    },
+    {
+      "name": "V14_R4_game_rts_Blue.png",
+      "bytes": 355278,
+      "sha256": "3f51bfa9e3d4fc3eae898f5db6ee2d5844df27bcf7b5f3bc3db621f0fbb3d826"
+    },
+    {
+      "name": "V14_R4_side_Blue.png",
+      "bytes": 202965,
+      "sha256": "4bf6691900c361f70f5c726b0ee185e3707ca30ad2c29ab720d656ecf2423d81"
+    },
+    {
+      "name": "V15A_R4_BlueRed_same_frame.png",
+      "bytes": 416329,
+      "sha256": "10f51c7b12745afce357abfaf9a3c761e1746635804967eff495bd1a93074062"
+    },
+    {
+      "name": "V15A_R4_elevated_Blue.png",
+      "bytes": 335668,
+      "sha256": "d17d444ce7f32aa17bc8177dd4819c0f2f3e9ee973492fce7824172a0f426cc9"
+    },
+    {
+      "name": "V15A_R4_elevated_Red.png",
+      "bytes": 335835,
+      "sha256": "cda745babf1c4b771c926fa8e50f9ba141ed4572fa2538993daa5134d25ad162"
+    },
+    {
+      "name": "V15A_R4_front_Blue.png",
+      "bytes": 278922,
+      "sha256": "0a6cbe6928defe73d12249acacde4d27270b831f8324a091231ecb2a45c523d5"
+    },
+    {
+      "name": "V15A_R4_front_Red.png",
+      "bytes": 280160,
+      "sha256": "d66160c418ee649847ac94d013d547ec8942de91265194aacf8b87dce692947c"
+    },
+    {
+      "name": "V15A_R4_game_rts_Blue.png",
+      "bytes": 361835,
+      "sha256": "e87086ba1241996814e243da4781374d261ba680b68185d85b01e06caa1509e4"
+    },
+    {
+      "name": "V15A_R4_side_Blue.png",
+      "bytes": 221784,
+      "sha256": "aaad1392409786648801988af73cc5803ff95ec37390bc1c8f800bbe343804e8"
+    },
+    {
+      "name": "V15B_R4_BlueRed_same_frame.png",
+      "bytes": 351302,
+      "sha256": "5f969dfbbf073f9c5740f2d1125562e6024a5a3475cd8bcb29c5f9fc5bbdfd90"
+    },
+    {
+      "name": "V15B_R4_elevated_Blue.png",
+      "bytes": 273483,
+      "sha256": "cf546b3275234e323fec7e3a3a94c8d9f1f8be33924107347cb1a363ab580124"
+    },
+    {
+      "name": "V15B_R4_elevated_Red.png",
+      "bytes": 273269,
+      "sha256": "665900694b419e414f5a2e1d69f95fe3324edb8c52c73b4c5bece69183ff13f1"
+    },
+    {
+      "name": "V15B_R4_front_Blue.png",
+      "bytes": 234466,
+      "sha256": "44c534d9453a2cd5af152e74552ca89fe85e6fb132529983c9f2fcb6aeb7c8fb"
+    },
+    {
+      "name": "V15B_R4_front_Red.png",
+      "bytes": 233166,
+      "sha256": "ab159b582aa39ba4360d57446987fc53a44e1aa96a0c283ef5dcb8a125548352"
+    },
+    {
+      "name": "V15B_R4_game_rts_Blue.png",
+      "bytes": 301263,
+      "sha256": "d71fd1e41e8f21f950078aa11e587d54324d4b18b628b8d133b320bf9ceb82c7"
+    },
+    {
+      "name": "V15B_R4_side_Blue.png",
+      "bytes": 148086,
+      "sha256": "6c1af31c996478d67cfc9eff174f74aa74634d8a9f8ed66703c6821462458a59"
+    },
+    {
+      "name": "verify.json",
+      "bytes": 68637,
+      "sha256": "cc42fa661b28d5698614986fd64a1b5184fa30d9ff2b57dd61b4ad6a7f6a5030"
+    },
+    {
+      "name": "verify.log",
+      "bytes": 42747,
+      "sha256": "6a58ab999869a57f452861498e21b5a6220b114cfd9af802b371df8cd21ac708"
+    }
+  ],
+  "leftoverProcessesKilled": [],
+  "postPlayerProcessCount": 0
+}
