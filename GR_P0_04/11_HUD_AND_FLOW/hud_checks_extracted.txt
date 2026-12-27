@@ -1,0 +1,22 @@
+BOOT unity=6000.7.0f1 version=0.43-p0-04-pc-verify platform=WindowsPlayer gfx=NVIDIA Quadro K4100M api=Direct3D11 quality=PC rp=PC_RPAsset startScene=00_MainMenu screen=1280x720
+R3_BUILDING id=V14 title=ArmorFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=14012 redTris=14012 singleBounds=(9.22, 6.38, 6.40) pairBounds=(19.22, 6.38, 6.40) images=True/True/True/True/True/True/True
+R3_BUILDING id=V15A title=ArtilleryFactory ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=15180 redTris=15180 singleBounds=(9.35, 8.22, 6.83) pairBounds=(19.35, 8.22, 6.83) images=True/True/True/True/True/True/True
+R3_BUILDING id=V15B title=ResearchCenter ok=True blueSlots=8 redSlots=8 bluePbr=8 redPbr=8 blueTex3=8 redTex3=8 fallback=0/0 blueTris=16132 redTris=16132 singleBounds=(9.10, 5.95, 5.86) pairBounds=(19.10, 5.95, 5.86) images=True/True/True/True/True/True/True
+SCREEN file=PC_run_1280x720_battle.png dims=1280x720 bytes=990594 lum=1..255 ok=True
+HUD_LAYOUT 1280x720 logicalW=1920.0 top=(x:0.00, y:0.00, width:1920.00, height:72.00) dock=(x:1466.00, y:84.00, width:440.00, height:982.00) bottom=(x:346.00, y:972.00, width:1108.00, height:92.00) card0=(x:14.00, y:86.00, width:320.00, height:70.00) card5=(x:14.00, y:466.00, width:320.00, height:70.00) overlaps=0 outOfBounds=0 rightWide=True cardsLeft=True
+BF_BUILDING id=V14 kind=3 team=0 variant=R3 model=True slots=8 r3Slots=8 fallbackOrMissingTex=0 tris=14012 pos=(22.0, 0.0, 50.0) ok=True
+BF_BUILDING id=V14 kind=3 team=1 variant=R3 model=True slots=8 r3Slots=8 fallbackOrMissingTex=0 tris=14012 pos=(86.0, 0.0, 66.0) ok=True
+BF_BUILDING id=V15A kind=4 team=0 variant=R3 model=True slots=8 r3Slots=8 fallbackOrMissingTex=0 tris=15180 pos=(42.0, 0.0, 50.0) ok=True
+BF_BUILDING id=V15A kind=4 team=1 variant=R3 model=True slots=8 r3Slots=8 fallbackOrMissingTex=0 tris=15180 pos=(93.0, 0.0, 67.0) ok=True
+BF_BUILDING id=V15B kind=5 team=0 variant=R3 model=True slots=8 r3Slots=8 fallbackOrMissingTex=0 tris=16132 pos=(22.0, 1.0, 60.0) ok=True
+BF_BUILDING id=V15B kind=5 team=1 variant=R3 model=True slots=8 r3Slots=8 fallbackOrMissingTex=0 tris=16132 pos=(96.0, 0.0, 58.0) ok=True
+TECH_PANEL expanded=True via=header_click
+SCREEN file=PC_run_1280x720_tech_expanded.png dims=1280x720 bytes=1028406 lum=1..255 ok=True
+RESOLUTION_HI request=1600x900 actual=1600x900 dimsOk=True
+HUD_LAYOUT 1600x900 logicalW=1920.0 top=(x:0.00, y:0.00, width:1920.00, height:72.00) dock=(x:1466.00, y:84.00, width:440.00, height:982.00) bottom=(x:346.00, y:972.00, width:1108.00, height:92.00) card0=(x:14.00, y:86.00, width:320.00, height:70.00) card5=(x:14.00, y:466.00, width:320.00, height:70.00) overlaps=0 outOfBounds=0 rightWide=True cardsLeft=True
+SCREEN file=PC_run_1600x900_battle.png dims=1600x900 bytes=1525460 lum=1..255 ok=True
+TECH_PANEL_HI 1600x900 expanded=True tech0=(x:1478.00, y:726.00, width:134.67, height:40.00) tech4=(x:1618.67, y:772.00, width:134.67, height:40.00) cancel=(x:1478.00, y:820.00, width:416.00, height:38.00) legend=(x:1478.00, y:934.00, width:416.00, height:124.00) overlaps=0 outsideOrLegend=0 insideDock=True
+SCREEN file=PC_run_1600x900_tech_expanded.png dims=1600x900 bytes=1528105 lum=1..255 ok=True
+RESOLUTION_RESTORE actual=1280x720 (resolved=True)
+SETTLEMENT gameOver=True reason=tickets result=DEFEAT - RED WINS
+SCREEN file=PC_run_1280x720_settlement.png dims=1280x720 bytes=974221 lum=1..255 ok=True
