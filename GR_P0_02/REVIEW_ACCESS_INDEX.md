@@ -12,9 +12,10 @@
 
 | 项目 | 值 |
 |---|---|
-| 镜像文件数（含 README/INDEX/SUMS） | 101 |
-| 镜像总字节 | 25991975 |
-| 原样复制（未转换）文件数 | 101 |
+| 镜像文件数（含 README/INDEX/SUMS/12_HASHES 说明） | 103 |
+| 镜像总字节 | 26024486 |
+| 从本地原始证据目录逐字节复制文件数 | 99 |
+| 镜像新增说明文件数（README/INDEX/SUMS/12_HASHES README） | 4 |
 | 发生格式转换文件数 | 0 |
 | 无法公开文件 | PlayMode attempt6/7 完整 unity.log（约 40 MB/个，保留本地；镜像保留 job_result 与失败摘要）；PC build 目录（约 429 MB）与 APK（约 122 MB）二进制未推入 GitHub（保留本地，哈希与构建记录已公开） |
 
@@ -133,5 +134,15 @@
 
 ## 4. 匿名访问验证结果
 
-VERIFICATION_PENDING
+- 验证时间：2026-12-27（UTC+8）。
+- 匿名 Raw URL 实际读取：对发布快照全部镜像文件执行匿名 HTTP GET，并逐个核对响应体 SHA-256 与本地文件：**103/103 一致，HTTP 全部 200，失败 0**（结果留存本地 P0_02_EVIDENCE/github_verify/raw_verify_all.csv）。
+- 核心文件实际读取（8 份）：README.md、GR_P0_02_CLOSEOUT_REPORT.md、GR_P0_02_DEFECT_REGISTER.md、GR_P0_02_TEST_REPORT.md、GR_P0_02_VISUAL_REPORT.md、GR_P0_02_GIT_PROTECTION_REPORT.md、REVIEW_ACCESS_INDEX.md、REVIEW_ACCESS_SHA256SUMS.txt。
+  - GitHub 文件页面：8/8 HTTP 200，页面内容包含 GR_P0_02 标记。
+  - Raw URL：8/8 HTTP 200，响应体 SHA-256 与本地一致。
+  - GitHub Contents API：8/8 HTTP 200，base64 解码后 SHA-256 与本地一致。
+  - 结果留存本地 P0_02_EVIDENCE/github_verify/core_pages_api_verify.csv。
+- 目录页：https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/tree/main/GR_P0_02 HTTP 200。
+- 无法访问文件数：0；未发现凭据、令牌、私钥或签名密钥泄露。
+- 说明：INDEX 与 SUMS 自身在验证后有一次元数据更新（补录本节验证结果及更新 SUMS），随后再次推送并匿名复核最终快照；文件清单以 REVIEW_ACCESS_SHA256SUMS.txt 为准。
+
 
