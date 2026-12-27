@@ -1,0 +1,124 @@
+diff --git a/Assets/Tests/PlayMode/P1ArtilleryFactoryV15APlayModeTests.cs b/Assets/Tests/PlayMode/P1ArtilleryFactoryV15APlayModeTests.cs
+index 2126e74..5f4c030 100644
+--- a/Assets/Tests/PlayMode/P1ArtilleryFactoryV15APlayModeTests.cs
++++ b/Assets/Tests/PlayMode/P1ArtilleryFactoryV15APlayModeTests.cs
+@@ -19,16 +19,17 @@ namespace GreyRidge.P1.Tests.PlayMode
+ {
+     public class P1ArtilleryFactoryV15APlayModeTests
+     {
+-        private const string MatRoot = "P1Buildings/Materials/V15A/";
++        // GR-P0-04：正式战场默认加载 P0-04 R3 返工资产（8 槽，无旧版 Canvas 槽）；旧版 V15A/R2 资产仍保留可回退。
++        private const string MatRoot = "P1Buildings/Materials/R3/V15A/";
+         private static readonly string[] SlotsBlue =
+         {
+-            "M_BldConcrete", "M_BldDark", "M_BldMetal", "M_BldBody_Blue", "M_BldGlass",
+-            "M_BldStripe_Blue", "M_BldRoof_Blue", "M_BldWood", "M_BldCanvas"
++            "M_BldConcrete", "M_BldStripe_Blue", "M_BldBody_Blue", "M_BldMetal",
++            "M_BldRoof_Blue", "M_BldGlass", "M_BldDark", "M_BldWood"
+         };
+         private static readonly string[] SlotsRed =
+         {
+-            "M_BldConcrete_Red", "M_BldDark", "M_BldMetal", "M_BldBody_Red", "M_BldGlass",
+-            "M_BldStripe_Red", "M_BldRoof_Red", "M_BldWood", "M_BldCanvas"
++            "M_BldConcrete_Red", "M_BldStripe_Red", "M_BldBody_Red", "M_BldMetal",
++            "M_BldRoof_Red", "M_BldGlass", "M_BldDark", "M_BldWood"
+         };
+ 
+         private GameObject _go;
+@@ -69,7 +70,7 @@ namespace GreyRidge.P1.Tests.PlayMode
+             Assert.AreEqual(1, mrs.Length, "ArtilleryFactory 应为单一网格渲染器");
+             MeshFilter[] mfs = mm.GetComponentsInChildren<MeshFilter>(true);
+             Assert.AreEqual(1, mfs.Length, "ArtilleryFactory 应为单一连续网格");
+-            Assert.AreEqual(28212, mfs[0].sharedMesh.triangles.Length / 3, "运行时网格应为 V15A 28,212 tris");
++            Assert.AreEqual(15180, mfs[0].sharedMesh.triangles.Length / 3, "运行时网格应为 V15A-R3 15,180 tris（Unity 导入后）");
+             Assert.AreEqual(0, mm.GetComponentsInChildren<Collider>(true).Length, "不应引入物理 Collider（保持 2D footprint 契约）");
+             return mrs[0];
+         }
+@@ -84,14 +85,14 @@ namespace GreyRidge.P1.Tests.PlayMode
+                 Material exp = Resources.Load<Material>(MatRoot + expectedSlots[i]);
+                 Assert.IsNotNull(exp, label + " 资源缺失: " + MatRoot + expectedSlots[i]);
+                 Assert.IsNotNull(ms[i], label + " slot " + i + " 为空");
+-                Assert.AreSame(exp, ms[i], label + " slot " + i + " 必须命中 V15A/" + expectedSlots[i] + "，实际=" + ms[i].name);
++                Assert.AreSame(exp, ms[i], label + " slot " + i + " 必须命中 R3/V15A/" + expectedSlots[i] + "，实际=" + ms[i].name);
+                 Assert.AreEqual("Universal Render Pipeline/Lit", ms[i].shader.name, label + " slot " + i + " shader");
+                 Assert.IsNotNull(ms[i].GetTexture("_BaseMap"), label + " slot " + i + " 缺 _BaseMap");
+                 Assert.IsNotNull(ms[i].GetTexture("_BumpMap"), label + " slot " + i + " 缺 _BumpMap");
+                 Assert.IsNotNull(ms[i].GetTexture("_MetallicGlossMap"), label + " slot " + i + " 缺 _MetallicGlossMap");
+                 if (expectedSlots[i] != "M_BldGlass")
+                     Assert.IsNotNull(ms[i].GetTexture("_OcclusionMap"), label + " slot " + i + " 缺 _OcclusionMap");
+-                Assert.AreEqual(1024, ms[i].GetTexture("_BaseMap").width, label + " slot " + i + " BaseMap 应为 1024");
++                Assert.AreEqual(512, ms[i].GetTexture("_BaseMap").width, label + " slot " + i + " R3 BaseMap 应为 512");
+             }
+         }
+ 
+@@ -231,7 +232,7 @@ namespace GreyRidge.P1.Tests.PlayMode
+             Assert.IsNotNull(rcRed); Assert.IsNotNull(rcBase);
+             Assert.AreNotSame(rcRed, rcBase, "红方混凝土为独立材质（暖色 BaseColor 派生资产）");
+             Assert.Greater(rcRed.GetColor("_BaseColor").r, rcRed.GetColor("_BaseColor").b, "红方混凝土 BaseColor 必须偏暖/偏红");
+-            Assert.Greater(rcRed.GetColor("_BaseColor").r, rcBase.GetColor("_BaseColor").r, "红方混凝土 BaseColor 应比中性蓝方更暖");
++            Assert.Greater(rcRed.GetColor("_BaseColor").r / rcRed.GetColor("_BaseColor").b, rcBase.GetColor("_BaseColor").r / rcBase.GetColor("_BaseColor").b, "红方混凝土 BaseColor 暖度 (r/b) 应高于中性蓝方");
+         }
+     }
+ }
+diff --git a/Assets/Tests/PlayMode/P1ResearchCenterV15BPlayModeTests.cs b/Assets/Tests/PlayMode/P1ResearchCenterV15BPlayModeTests.cs
+index 08cc310..010b602 100644
+--- a/Assets/Tests/PlayMode/P1ResearchCenterV15BPlayModeTests.cs
++++ b/Assets/Tests/PlayMode/P1ResearchCenterV15BPlayModeTests.cs
+@@ -21,16 +21,17 @@ namespace GreyRidge.P1.Tests.PlayMode
+ {
+     public class P1ResearchCenterV15BPlayModeTests
+     {
+-        private const string MatRoot = "P1Buildings/Materials/V15B/";
++        // GR-P0-04：正式战场默认加载 P0-04 R3 返工资产（8 槽，FBX 材质槽顺序）。
++        private const string MatRoot = "P1Buildings/Materials/R3/V15B/";
+         private static readonly string[] SlotsBlue =
+         {
+-            "M_BldConcrete", "M_BldDark", "M_BldMetal", "M_BldBody_Blue", "M_BldGlass",
+-            "M_BldStripe_Blue", "M_BldRoof_Blue", "M_BldWood"
++            "M_BldConcrete", "M_BldDark", "M_BldBody_Blue", "M_BldMetal",
++            "M_BldGlass", "M_BldStripe_Blue", "M_BldRoof_Blue", "M_BldWood"
+         };
+         private static readonly string[] SlotsRed =
+         {
+-            "M_BldConcrete_Red", "M_BldDark", "M_BldMetal", "M_BldBody_Red", "M_BldGlass",
+-            "M_BldStripe_Red", "M_BldRoof_Red", "M_BldWood"
++            "M_BldConcrete_Red", "M_BldDark", "M_BldBody_Red", "M_BldMetal",
++            "M_BldGlass", "M_BldStripe_Red", "M_BldRoof_Red", "M_BldWood"
+         };
+ 
+         private GameObject _go;
+@@ -71,7 +72,7 @@ namespace GreyRidge.P1.Tests.PlayMode
+             Assert.AreEqual(1, mrs.Length, "ResearchCenter 应为单一网格渲染器");
+             MeshFilter[] mfs = mm.GetComponentsInChildren<MeshFilter>(true);
+             Assert.AreEqual(1, mfs.Length, "ResearchCenter 应为单一连续网格");
+-            Assert.AreEqual(35204, mfs[0].sharedMesh.triangles.Length / 3, "运行时网格应为 V15B 35,204 tris");
++            Assert.AreEqual(16132, mfs[0].sharedMesh.triangles.Length / 3, "运行时网格应为 V15B-R3 16,132 tris");
+             Assert.AreEqual(0, mm.GetComponentsInChildren<Collider>(true).Length, "不应引入物理 Collider（保持 2D footprint 契约）");
+             return mrs[0];
+         }
+@@ -86,14 +87,14 @@ namespace GreyRidge.P1.Tests.PlayMode
+                 Material exp = Resources.Load<Material>(MatRoot + expectedSlots[i]);
+                 Assert.IsNotNull(exp, label + " 资源缺失: " + MatRoot + expectedSlots[i]);
+                 Assert.IsNotNull(ms[i], label + " slot " + i + " 为空");
+-                Assert.AreSame(exp, ms[i], label + " slot " + i + " 必须命中 V15B/" + expectedSlots[i] + "，实际=" + ms[i].name);
++                Assert.AreSame(exp, ms[i], label + " slot " + i + " 必须命中 R3/V15B/" + expectedSlots[i] + "，实际=" + ms[i].name);
+                 Assert.AreEqual("Universal Render Pipeline/Lit", ms[i].shader.name, label + " slot " + i + " shader");
+                 Assert.IsNotNull(ms[i].GetTexture("_BaseMap"), label + " slot " + i + " 缺 _BaseMap");
+                 Assert.IsNotNull(ms[i].GetTexture("_BumpMap"), label + " slot " + i + " 缺 _BumpMap");
+                 Assert.IsNotNull(ms[i].GetTexture("_MetallicGlossMap"), label + " slot " + i + " 缺 _MetallicGlossMap");
+                 if (expectedSlots[i] != "M_BldGlass")
+                     Assert.IsNotNull(ms[i].GetTexture("_OcclusionMap"), label + " slot " + i + " 缺 _OcclusionMap");
+-                Assert.AreEqual(1024, ms[i].GetTexture("_BaseMap").width, label + " slot " + i + " BaseMap 应为 1024");
++                Assert.AreEqual(512, ms[i].GetTexture("_BaseMap").width, label + " slot " + i + " R3 BaseMap 应为 512");
+             }
+         }
+ 
+@@ -231,7 +232,7 @@ namespace GreyRidge.P1.Tests.PlayMode
+             Assert.IsNotNull(rcRed); Assert.IsNotNull(rcBase);
+             Assert.AreNotSame(rcRed, rcBase, "红方混凝土为独立材质（暖色 BaseColor 派生资产）");
+             Assert.Greater(rcRed.GetColor("_BaseColor").r, rcRed.GetColor("_BaseColor").b, "红方混凝土 BaseColor 必须偏暖/偏红");
+-            Assert.Greater(rcRed.GetColor("_BaseColor").r, rcBase.GetColor("_BaseColor").r, "红方混凝土 BaseColor 应比中性蓝方更暖");
++            Assert.Greater(rcRed.GetColor("_BaseColor").r / rcRed.GetColor("_BaseColor").b, rcBase.GetColor("_BaseColor").r / rcBase.GetColor("_BaseColor").b, "红方混凝土 BaseColor 暖度 (r/b) 应高于中性蓝方");
+         }
+     }
+ }
