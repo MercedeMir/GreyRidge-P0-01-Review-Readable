@@ -1,0 +1,38 @@
+BOOT unity=6000.7.0f1 version=0.41-dev-round2 platform=WindowsPlayer gfx=NVIDIA Quadro K4100M api=Direct3D11 quality=PC rp=PC_RPAsset screen=1920x1080 scene=00_MainMenu
+SHOT pc_r2_01_mainmenu ok=True bytes=65567
+MAINMENU scene=00_MainMenu
+CHECK scene_loaded=ok activeScene=01_GreyboxBattle
+CHECK ugui_active=ok layout=pc screen=1920x1080
+INITIAL_BUILDINGS Blue_HQ:总部:state=2:variant=@32,58 | Red_HQ:总部:state=2:variant=@88,58
+PERF {"scenario":"idle_base","frames":179,"wallSec":3.0014,"fps":59.6382,"frameAvgMs":16.7678,"frameMaxMs":25.7938,"frameMinMs":15.9763,"mainThreadMs":16.8248,"cpuFrameTimeMs":-1,"gpuFrameTimeMs":-1,"drawCalls":563.486,"setPassCalls":69.6927,"triangles":1561518.352,"textureMemoryBytes":-1,"totalReservedBytes":568131584,"activeRenderers":670,"distinctMaterials":180,"screen":"1920x1080","lodBias":2}
+SHOT pc_r2_02_battle_initial ok=True bytes=2859232
+TEST_SUPPLY_INJECTED blue=1500 red=1500 (test-only)
+PLACE fob at=48,47 target=48,47 ring=0 state=2
+PLACE armor_factory at=34.75,65.5 target=34.75,65.5 ring=0 state=2
+PLACE artillery_factory at=48,58 target=48,58 ring=0 state=2
+PLACE research_center at=25.87,52.86 target=25.87,52.86 ring=0 state=2
+CHECK armor_factory_built=ok Blue_ArmorFactory state=2
+CHECK armor_r51_variant=ok variant=R5_1
+CHECK old_capture_spot_blocked=ok 40,64 valid=False reason=overlaps_env_prop
+PERF {"scenario":"multi_building","frames":178,"wallSec":3.0107,"fps":59.1232,"frameAvgMs":16.9138,"frameMaxMs":27.9452,"frameMinMs":14.0001,"mainThreadMs":16.9229,"cpuFrameTimeMs":-1,"gpuFrameTimeMs":-1,"drawCalls":873.6517,"setPassCalls":109.6517,"triangles":1838472.3034,"textureMemoryBytes":-1,"totalReservedBytes":568131584,"activeRenderers":694,"distinctMaterials":204,"screen":"1920x1080","lodBias":2}
+SHOT pc_r2_03_multi_building ok=True bytes=2975288
+CLICK pc_squad_btn handled=True
+CHECK ui_select_squad=ok handled=True selectedSquad=0
+CLICK pc_cmd_4 handled=True
+UI_BUILDING_AFTER_CMD4 Blue_HQ
+CLICK pc_bld_cycle handled=True
+CLICK pc_bld_cycle handled=True
+CHECK ui_select_armor_factory=ok selected=Blue_ArmorFactory
+CLICK pc_bld_build handled=True
+CHECK ui_production_panel_open=ok handled=True pcPanelOpen=True
+CLICK pc_prod_tank handled=True
+CHECK ui_queue_tank=ok handled=True queue=1 head=101 supply 1110->960
+PERF {"scenario":"production","frames":176,"wallSec":3.0006,"fps":58.6555,"frameAvgMs":17.0487,"frameMaxMs":38.8629,"frameMinMs":14.2395,"mainThreadMs":17.0778,"cpuFrameTimeMs":-1,"gpuFrameTimeMs":-1,"drawCalls":916.8295,"setPassCalls":150.3182,"triangles":1839739.5682,"textureMemoryBytes":-1,"totalReservedBytes":570228736,"activeRenderers":751,"distinctMaterials":258,"screen":"1920x1080","lodBias":2}
+SHOT pc_r2_04_production_queue ok=True bytes=2739951
+CHECK production_tank_rolled_out=ok producedTanks 0->1 elapsed=6.7694s queue=0
+SHOT pc_r2_05_tank_produced ok=True bytes=2741554
+COMBAT_ORDER blueSquad0=4 target=Red_S0_U2 dist=47.4829 redTotalHp=560 ordered=True
+COMBAT_RESULT engaged=True redTotalHp 560->540 elapsed=0.6269s
+CHECK basic_combat_damage_observed=ok redTotalHp 560->540 elapsed=0.627s
+PERF {"scenario":"combat","frames":179,"wallSec":3.005,"fps":59.5681,"frameAvgMs":16.7875,"frameMaxMs":24.6495,"frameMinMs":15.314,"mainThreadMs":16.8182,"cpuFrameTimeMs":-1,"gpuFrameTimeMs":-1,"drawCalls":872.4246,"setPassCalls":136.7095,"triangles":1894402.0503,"textureMemoryBytes":-1,"totalReservedBytes":570228736,"activeRenderers":750,"distinctMaterials":257,"screen":"1920x1080","lodBias":2}
+SHOT pc_r2_06_combat ok=True bytes=2740983

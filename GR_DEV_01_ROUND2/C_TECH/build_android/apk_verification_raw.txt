@@ -1,0 +1,38 @@
+apk=E:\Game_AI_Agent\GreyRidgeGame_DEV01\Builds\Round2\Android\GreyRidgeFrontline_R2_v0.41-dev_arm64_release.apk
+sha256=44384b1a5b3081fccdbb667a9f6d00f9f4be8d37b20008e7c83937bfafd7fb3f
+bytes=186226460
+=== aapt2 dump badging (filtered) ===
+package: name='com.greyridge.frontline' versionCode='41' versionName='0.41-dev-round2' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'29'
+targetSdkVersion:'36'
+application-label:'灰脊战线'
+launchable-activity: name='com.unity3d.player.UnityPlayerActivity'  label='' icon=''
+native-code: 'arm64-v8a'
+=== apksigner verify --verbose --print-certs ===
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: d86e7406e84a1ee44ae5c77c3f3033c3e6a31f2532dc02dbb6b9c5d26cb8a570
+Signer #1 certificate SHA-1 digest: bb5054ded0de255a0fa474bee801202dc8bf7182
+Signer #1 certificate MD5 digest: f7cef76989c07008cc6b96e8acc395fb
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 18ba41de35f42fffc9269c229a729983cc2a98dc78fd791ce99aa7d33caf5154
+Signer #1 public key SHA-1 digest: a9b02105570a459245e6cdd4ffcd6dcc59cee9eb
+=== zipalign -c -P 16 -v 4 (head+tail) ===
+Verifying alignment of E:\Game_AI_Agent\GreyRidgeGame_DEV01\Builds\Round2\Android\GreyRidgeFrontline_R2_v0.41-dev_arm64_release.apk (4)...
+      87 META-INF/com/android/build/gradle/app-metadata.properties (OK - compressed)
+     206 META-INF/version-control-info.textproto (OK - compressed)
+...
+186121924 res/W5.png (OK)
+186122872 resources.arsc (OK)
+Verification successful
+zipalign_exit=0
+=== build log subtarget ===
+[GRR2Build] ANDROID_BUILD_START apk=E:\Game_AI_Agent\GreyRidgeGame_DEV01\Builds\Round2\Android\GreyRidgeFrontline_R2_v0.41-dev_arm64_release.apk scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=IL2CPP abi=ARM64 gfx=OpenGLES3,Vulkan subtarget=ASTC options=None(Release)

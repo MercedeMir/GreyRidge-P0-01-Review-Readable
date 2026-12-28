@@ -1,0 +1,37 @@
+START 2026-12-28T01:28:25.4557379Z unity=6000.7.0f1 out=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r51 quality=PC gpu=NVIDIA Quadro K4100M api=Direct3D12
+SETTINGS quality=PC pipeline=PC_RPAsset colorSpace=Linear
+LIGHTING_STANDARD sunEuler=38,-42,0 sunI=1.35 shadowStrength=0.75 fillEuler=32,142,0 fillI=0.42 opposite-side fill ambient=0.46,0.50,0.55 fog=48..170
+POSTFX profile=P1PostFx_Profile components=4
+MAT_SUMMARY team=0 renderers=3 slots=24 mapped=24 missing=0
+LODGROUP team=0 count=3 thresholds=0.14/0.065/0.01 collider=(8.02, 5.08, 5.02)
+LOD_RENDERER team=0 path=LOD0 tris=11610 mats=9
+LOD_RENDERER team=0 path=LOD1 tris=6732 mats=7
+LOD_RENDERER team=0 path=LOD2 tris=640 mats=8
+MAT_SUMMARY team=1 renderers=3 slots=24 mapped=24 missing=0
+LODGROUP team=1 count=3 thresholds=0.14/0.065/0.01 collider=(8.02, 5.08, 5.02)
+LOD_RENDERER team=1 path=LOD0 tris=11610 mats=9
+LOD_RENDERER team=1 path=LOD1 tris=6732 mats=7
+LOD_RENDERER team=1 path=LOD2 tris=640 mats=8
+BLUE_BOUNDS min=(-8.92, 0.00, -2.37) max=(-1.54, 4.62, 2.30) size=(7.38, 4.62, 4.67)
+RED_BOUNDS min=(1.48, 0.00, -2.37) max=(8.86, 4.62, 2.30) size=(7.38, 4.62, 4.67)
+LAB_SCENE_SAVED Assets/GreyRidge/Art/Scenes/GRDev01_R51_Lab.unity
+SHOT 01_blue_hero_quarter bytes=1630989 check=PASS std=19.5394 relH=0.6238 relW=0.4536 activeLod=null isoMad=null sha256=E1D92657FE90CB7A
+SHOT 02_blue_rts_standard bytes=1722587 check=PASS std=14.4737 relH=0.2038 relW=0.1297 activeLod=0 isoMad=[0.0000,0.1126,0.3422] sha256=07818E53BDCE2656
+SHOT 03_blue_rts_mid_oblique bytes=1933485 check=PASS std=15.5154 relH=0.3857 relW=0.2233 activeLod=null isoMad=null sha256=2FEB89951F4B16DB
+SHOT 04_blue_front_closeup bytes=1236312 check=PASS std=25.4597 relH=1.0369 relW=0.8739 activeLod=null isoMad=null sha256=0046CCB58A10276C
+SHOT 05_blue_left_gable_closeup bytes=1466762 check=PASS std=21.0325 relH=1.0668 relW=0.72 activeLod=null isoMad=null sha256=172A3C8D0DEEC38D
+SHOT 06_blue_annex_right_closeup bytes=1217118 check=PASS std=26.2425 relH=1.0534 relW=0.727 activeLod=null isoMad=null sha256=0218B8EFC8331AB9
+SHOT 07_blue_rear_boiler_closeup bytes=1293034 check=PASS std=30.1127 relH=1.0432 relW=0.8121 activeLod=null isoMad=null sha256=691CFEF2B50D002B
+SHOT 08_blue_roof_hvac_closeup bytes=1364075 check=PASS std=24.401 relH=1.344 relW=0.7595 activeLod=null isoMad=null sha256=CB695E14AD2388BA
+SHOT 09_blue_ground_low_angle bytes=1337001 check=PASS std=28.7084 relH=0.5219 relW=0.4833 activeLod=null isoMad=null sha256=8546C287B16B371C
+SHOT 10_blue_lod1_far_rts bytes=2270643 check=PASS std=10.535 relH=0.0584 relW=0.0355 activeLod=1 isoMad=[0.0086,0.0000,0.0214] sha256=CA7683997C14B84A
+SHOT 11_blue_lod2_vfar bytes=2236128 check=PASS std=9.431 relH=0.0287 relW=0.0175 activeLod=2 isoMad=[0.0052,0.0047,0.0000] sha256=F58F04EB6F8F199F
+SHOT 12_blue_lod2_forced_near bytes=2118939 check=PASS std=11.708 relH=0.1168 relW=0.071 activeLod=forced2 isoMad=null sha256=1442B877E48EE89A
+SHOT 13_blue_neutral_front bytes=1138443 check=PASS std=22.5875 relH=1.0369 relW=0.8739 activeLod=null isoMad=null sha256=DF282F507DF30B3E
+SHOT 14_blue_neutral_rear_shadow bytes=1228334 check=PASS std=23.0982 relH=1.0432 relW=0.8121 activeLod=null isoMad=null sha256=70DE651879769E6D
+SHOT 15_blue_red_rts_comparison bytes=1826470 check=PASS std=14.3118 relH=0.2891 relW=0.1737 activeLod=null isoMad=null sha256=4248879CA4FCBA19
+SHOT 16_red_hero_quarter bytes=1653457 check=PASS std=19.4212 relH=0.6238 relW=0.4536 activeLod=null isoMad=null sha256=74A6A61B4B1D9B7D
+SHOT 17_red_rts_standard bytes=1722725 check=PASS std=14.457 relH=0.2038 relW=0.1297 activeLod=0 isoMad=[0.0000,0.1059,0.3229] sha256=0BA698483177B4E4
+SHOT 18_red_front_dock_closeup bytes=1233995 check=PASS std=23.7353 relH=1.0369 relW=0.8739 activeLod=null isoMad=null sha256=8E5B318BDEE79309
+SHOT 19_red_rear_boiler_chimney bytes=1295277 check=PASS std=30.4829 relH=1.0432 relW=0.8121 activeLod=null isoMad=null sha256=D40A74B01C63CE67
+SHOT 20_blue_overcast_lighting bytes=1545554 check=PASS std=15.505 relH=0.6238 relW=0.4536 activeLod=null isoMad=null sha256=F659ADC7257AE394

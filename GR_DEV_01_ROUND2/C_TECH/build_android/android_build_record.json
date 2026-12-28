@@ -1,0 +1,21 @@
+{
+  "target": "Android",
+  "unityVersion": "6000.7.0f1",
+  "builtAtUtc": "2026-12-28T06:49:11.5110868Z",
+  "buildOptions": "None (Release)",
+  "scriptingBackend": "IL2CPP",
+  "targetArchitecture": "ARM64",
+  "graphicsApis": "OpenGLES3;Vulkan",
+  "minSdk": 29,
+  "targetSdk": 36,
+  "androidBuildSubtarget": "Generic",
+  "signing": "debug keystore (useCustomKeystore=false, development QA only)",
+  "scenes": "Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity",
+  "apk": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round2/Android/GreyRidgeFrontline_R2_v0.41-dev_arm64_release.apk",
+  "apkBytes": 186226460,
+  "apkSha256": "44384b1a5b3081fccdbb667a9f6d00f9f4be8d37b20008e7c83937bfafd7fb3f",
+  "result": "Succeeded",
+  "totalErrors": 0,
+  "totalWarnings": 14,
+  "buildSeconds": 3793.9
+}
