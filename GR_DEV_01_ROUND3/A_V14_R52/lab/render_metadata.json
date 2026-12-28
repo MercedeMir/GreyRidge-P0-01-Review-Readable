@@ -1,0 +1,173 @@
+{
+  "tool": "GRDev01V14R52Lab",
+  "unity_version": "6000.7.0f1",
+  "gpu": "NVIDIA Quadro K4100M",
+  "graphics_api": "Direct3D11",
+  "quality": "PC",
+  "pipeline": "PC_RPAsset",
+  "prefab": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_2/ArmorFactory_R5_2.prefab",
+  "width": 1600, "height": 900,
+  "shot_count": 20,
+  "shots": [
+  {
+    "name": "01_blue_hero_quarter", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/01_blue_hero_quarter.png", "width": 1600, "height": 900, "bytes": 1618246, "sha256": "F48DD624E904DDACC23A294D6ECF6698F75C6FECCB3C95C8B2618204CCD7C339",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.23, 2.31, -0.04)", "pitch": 18, "yaw": 28, "ortho": 5.4, "dist": 30, "pos": "(-18.63, 11.58, -25.23)", "euler": "(18.0, 28.0, 0.0)", "heightAboveGround": 11.5797, "heightAboveTarget": 9.2705},
+    "relativeHeight": 0.6238, "relativeWidth": 0.4536, "relativeHeightSimple": 0.4276, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.8553, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 76.1229, "meanG": 59.3735, "meanB": 37.2045, "lumStd": 20.2754, "minLum": 2.0722, "maxLum": 220.4814, "uniqueQ12": 164}
+  },
+  {
+    "name": "02_blue_rts_standard", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/02_blue_rts_standard.png", "width": 1600, "height": 900, "bytes": 1720704, "sha256": "F1D777F5682DFB263E2D8E031C17615F2ECD47D504B46B4DA2AF2C6B1DB508A8",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.23, 2.11, -0.04)", "pitch": 52, "yaw": 0, "ortho": 16, "dist": 51.2, "pos": "(-5.23, 42.46, -31.56)", "euler": "(52.0, 0.0, 0.0)", "heightAboveGround": 42.4554, "heightAboveTarget": 40.3462},
+    "relativeHeight": 0.2038, "relativeWidth": 0.1297, "relativeHeightSimple": 0.1443, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.2886, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":688}], "activeLodByRenderDiff": 0, "isolationMad": [0.0000,0.0975,0.4028]},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 91.7104, "meanG": 70.7149, "meanB": 42.8419, "lumStd": 14.5956, "minLum": 12.2848, "maxLum": 221.2688, "uniqueQ12": 113}
+  },
+  {
+    "name": "03_blue_rts_mid_oblique", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/03_blue_rts_mid_oblique.png", "width": 1600, "height": 900, "bytes": 1928914, "sha256": "4B08A5CB7237FA42881DD384422C6B1D466A24244111019347A50DD3FA44FD0A",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.23, 2.31, -0.04)", "pitch": 38, "yaw": -32, "ortho": 11, "dist": 35.2, "pos": "(9.47, 23.98, -23.56)", "euler": "(38.0, 328.0, 0.0)", "heightAboveGround": 23.9805, "heightAboveTarget": 21.6713},
+    "relativeHeight": 0.3857, "relativeWidth": 0.2233, "relativeHeightSimple": 0.2099, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.4199, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 86.3403, "meanG": 63.9176, "meanB": 34.5994, "lumStd": 15.1248, "minLum": 5.0722, "maxLum": 221.2688, "uniqueQ12": 133}
+  },
+  {
+    "name": "04_blue_front_closeup", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/04_blue_front_closeup.png", "width": 1600, "height": 900, "bytes": 1194390, "sha256": "ACD7EBAA1F356EBA127DA4F85D359B82947B981EEF94FB5850273F8CA0C11D6F",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.38, 1.16, -1.84)", "pitch": 8, "yaw": 10, "ortho": 2.6, "dist": 30, "pos": "(-10.54, 5.33, -31.10)", "euler": "(8.0, 10.0, 0.0)", "heightAboveGround": 5.3344, "heightAboveTarget": 4.1752},
+    "relativeHeight": 1.0369, "relativeWidth": 0.8739, "relativeHeightSimple": 0.8882, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.7763, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 63.8206, "meanG": 57.3168, "meanB": 46.2944, "lumStd": 25.8554, "minLum": 1.8596, "maxLum": 208.4814, "uniqueQ12": 157}
+  },
+  {
+    "name": "05_blue_left_gable_closeup", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/05_blue_left_gable_closeup.png", "width": 1600, "height": 900, "bytes": 1430155, "sha256": "7EC1BCE5DDD3AC59006BA3755E3700EF9F57D43C17F01CE290EC1C85CB1359DA",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-2.78, 1.96, -0.69)", "pitch": 8, "yaw": -70, "ortho": 2.7, "dist": 30, "pos": "(25.13, 6.13, -10.85)", "euler": "(8.0, 290.0, 0.0)", "heightAboveGround": 6.1344, "heightAboveTarget": 4.1752},
+    "relativeHeight": 1.0668, "relativeWidth": 0.72, "relativeHeightSimple": 0.8553, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.7105, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 67.1569, "meanG": 58.8269, "meanB": 48.5768, "lumStd": 23.3407, "minLum": 2, "maxLum": 214.4814, "uniqueQ12": 185}
+  },
+  {
+    "name": "06_blue_annex_right_closeup", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/06_blue_annex_right_closeup.png", "width": 1600, "height": 900, "bytes": 1173701, "sha256": "C11EAA85A6CDE7EEBD425E97A07AF1511956E4C0B1A16759AA04A13FDBA71A85",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-7.78, 1.86, -0.79)", "pitch": 6, "yaw": 72, "ortho": 2.6, "dist": 30, "pos": "(-36.16, 5.00, -10.01)", "euler": "(6.0, 72.0, 0.0)", "heightAboveGround": 4.9951, "heightAboveTarget": 3.1359},
+    "relativeHeight": 1.0534, "relativeWidth": 0.727, "relativeHeightSimple": 0.8882, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.7763, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 55.8296, "meanG": 51.3505, "meanB": 45.2138, "lumStd": 27.7789, "minLum": 1.2848, "maxLum": 213.6258, "uniqueQ12": 185}
+  },
+  {
+    "name": "07_blue_rear_boiler_closeup", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/07_blue_rear_boiler_closeup.png", "width": 1600, "height": 900, "bytes": 1238494, "sha256": "D63CEFA58E476F28A8A66671A588417F2411C7FB8A29314178C96D66B22C5677",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-4.03, 1.96, 1.86)", "pitch": 14, "yaw": 155, "ortho": 3, "dist": 30, "pos": "(-16.34, 9.22, 28.24)", "euler": "(14.0, 155.0, 0.0)", "heightAboveGround": 9.2169, "heightAboveTarget": 7.2577},
+    "relativeHeight": 1.0432, "relativeWidth": 0.8121, "relativeHeightSimple": 0.7697, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.5395, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 55.7292, "meanG": 50.5959, "meanB": 43.1798, "lumStd": 28.8092, "minLum": 2.0722, "maxLum": 211.2768, "uniqueQ12": 130}
+  },
+  {
+    "name": "08_blue_roof_hvac_closeup", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/08_blue_roof_hvac_closeup.png", "width": 1600, "height": 900, "bytes": 1343670, "sha256": "AADCD80EBDEF7A2CB90A3114577E3D2BEC3E46412BC32E1B6C526E9B9A144E49",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.23, 3.86, 0.11)", "pitch": 55, "yaw": 24, "ortho": 3.2, "dist": 30, "pos": "(-12.23, 28.43, -15.61)", "euler": "(55.0, 24.0, 0.0)", "heightAboveGround": 28.4338, "heightAboveTarget": 24.5746},
+    "relativeHeight": 1.344, "relativeWidth": 0.7595, "relativeHeightSimple": 0.7216, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.4432, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 54.0084, "meanG": 45.4869, "meanB": 34.0837, "lumStd": 24.6929, "minLum": 2, "maxLum": 220.4814, "uniqueQ12": 119}
+  },
+  {
+    "name": "09_blue_ground_low_angle", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/09_blue_ground_low_angle.png", "width": 1600, "height": 900, "bytes": 1324445, "sha256": "95CA6C7B833A7894988C9562945D70F917071CEB9D5704ECCA6914E59CE95326",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.23, 1.96, -0.04)", "pitch": 5, "yaw": 22, "ortho": 5, "dist": 30, "pos": "(-16.43, 4.57, -27.75)", "euler": "(5.0, 22.0, 0.0)", "heightAboveGround": 4.5739, "heightAboveTarget": 2.6147},
+    "relativeHeight": 0.5219, "relativeWidth": 0.4833, "relativeHeightSimple": 0.4618, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.9237, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 88.3728, "meanG": 78.3361, "meanB": 63.8567, "lumStd": 29.026, "minLum": 2.0722, "maxLum": 218.5536, "uniqueQ12": 168}
+  },
+  {
+    "name": "10_blue_lod1_far_rts", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/10_blue_lod1_far_rts.png", "width": 1600, "height": 900, "bytes": 2271046, "sha256": "320DE6A44C204B725C268C396A198617FABA77BD5744E0E49D189CEEC207CE07",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": true,
+    "camera": {"target": "(-5.23, 2.21, -0.04)", "pitch": 50, "yaw": 10, "ortho": 64, "dist": 204.8, "pos": "(-28.09, 159.10, -129.68)", "euler": "(50.0, 10.0, 0.0)", "heightAboveGround": 159.0951, "heightAboveTarget": 156.8859},
+    "relativeHeight": 0.0584, "relativeWidth": 0.0355, "relativeHeightSimple": 0.0361, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.0722, "expectedLodByUnityHeightRule": 1,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": 1, "isolationMad": [0.0071,0.0000,0.0264]},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 90.2053, "meanG": 64.8892, "meanB": 32.1241, "lumStd": 10.557, "minLum": 13.6562, "maxLum": 204.2046, "uniqueQ12": 62}
+  },
+  {
+    "name": "11_blue_lod2_vfar", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/11_blue_lod2_vfar.png", "width": 1600, "height": 900, "bytes": 2236488, "sha256": "CCED721A2F0ED937BAAD9B67AB99A8296284A1DAF37D730342276E14C283EE32",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": true,
+    "camera": {"target": "(-5.23, 2.31, -0.04)", "pitch": 50, "yaw": 10, "ortho": 130, "dist": 416, "pos": "(-51.67, 320.98, -263.38)", "euler": "(50.0, 10.0, 0.0)", "heightAboveGround": 320.9837, "heightAboveTarget": 318.6745},
+    "relativeHeight": 0.0287, "relativeWidth": 0.0175, "relativeHeightSimple": 0.0178, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.0355, "expectedLodByUnityHeightRule": 2,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": 2, "isolationMad": [0.0066,0.0061,0.0000]},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 90.2611, "meanG": 65.1517, "meanB": 32.1421, "lumStd": 9.4371, "minLum": 14.2126, "maxLum": 203.2046, "uniqueQ12": 47}
+  },
+  {
+    "name": "12_blue_lod2_forced_near", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/12_blue_lod2_forced_near.png", "width": 1600, "height": 900, "bytes": 2118452, "sha256": "F83639D808705A75F03B38E40AEB7E9A3381881CDB1D41B9E50C2C5D2478EE09",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": true,
+    "camera": {"target": "(-5.23, 2.31, -0.04)", "pitch": 50, "yaw": 10, "ortho": 32, "dist": 102.4, "pos": "(-16.66, 80.75, -64.86)", "euler": "(50.0, 10.0, 0.0)", "heightAboveGround": 80.7522, "heightAboveTarget": 78.443},
+    "relativeHeight": 0.1168, "relativeWidth": 0.071, "relativeHeightSimple": 0.0722, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.1443, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": 2, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 89.5106, "meanG": 64.7622, "meanB": 32.3377, "lumStd": 11.8277, "minLum": 5, "maxLum": 205.6258, "uniqueQ12": 83}
+  },
+  {
+    "name": "13_blue_neutral_front", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/13_blue_neutral_front.png", "width": 1600, "height": 900, "bytes": 1109735, "sha256": "2E64A0EB73481300931BBBFC4D8FF8DAA8122583895729CE08AA5EB84702DBA8",
+    "team": "blue", "lighting": "neutral", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.38, 1.16, -1.84)", "pitch": 8, "yaw": 10, "ortho": 2.6, "dist": 30, "pos": "(-10.54, 5.33, -31.10)", "euler": "(8.0, 10.0, 0.0)", "heightAboveGround": 5.3344, "heightAboveTarget": 4.1752},
+    "relativeHeight": 1.0369, "relativeWidth": 0.8739, "relativeHeightSimple": 0.8882, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.7763, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 92.6331, "meanG": 90.6485, "meanB": 83.1944, "lumStd": 22.2601, "minLum": 24.294, "maxLum": 190.647, "uniqueQ12": 95}
+  },
+  {
+    "name": "14_blue_neutral_rear_shadow", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/14_blue_neutral_rear_shadow.png", "width": 1600, "height": 900, "bytes": 1180079, "sha256": "1AB5AC6F5484781674EA7E38E9E24BAA31B274E8191DDCDA953777FA06C4113C",
+    "team": "blue", "lighting": "neutral", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-4.03, 1.96, 1.86)", "pitch": 14, "yaw": 155, "ortho": 3, "dist": 30, "pos": "(-16.34, 9.22, 28.24)", "euler": "(14.0, 155.0, 0.0)", "heightAboveGround": 9.2169, "heightAboveTarget": 7.2577},
+    "relativeHeight": 1.0432, "relativeWidth": 0.8121, "relativeHeightSimple": 0.7697, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.5395, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 92.0862, "meanG": 89.1718, "meanB": 82.6509, "lumStd": 23.4839, "minLum": 25.4344, "maxLum": 194.7192, "uniqueQ12": 81}
+  },
+  {
+    "name": "15_blue_red_rts_comparison", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/15_blue_red_rts_comparison.png", "width": 1600, "height": 900, "bytes": 1823925, "sha256": "F53FF6F1922C2A005F3AF0D483291FB482969805E1D4D2915156F3FA87312090",
+    "team": "blue", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-0.08, 2.31, -0.04)", "pitch": 45, "yaw": 15, "ortho": 13.5, "dist": 43.2, "pos": "(-7.99, 32.86, -29.55)", "euler": "(45.0, 15.0, 0.0)", "heightAboveGround": 32.8562, "heightAboveTarget": 30.547},
+    "relativeHeight": 0.2891, "relativeWidth": 0.1737, "relativeHeightSimple": 0.1711, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.3421, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 88.0966, "meanG": 65.884, "meanB": 36.5257, "lumStd": 14.4008, "minLum": 3.0722, "maxLum": 218.5536, "uniqueQ12": 134}
+  },
+  {
+    "name": "16_red_hero_quarter", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/16_red_hero_quarter.png", "width": 1600, "height": 900, "bytes": 1642192, "sha256": "79D8197E6AA27A38D0447D03726B6A456DB0659AB487BE63A3EAE6DDA7709F28",
+    "team": "red", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(5.17, 2.31, -0.04)", "pitch": 18, "yaw": 28, "ortho": 5.4, "dist": 30, "pos": "(-8.23, 11.58, -25.23)", "euler": "(18.0, 28.0, 0.0)", "heightAboveGround": 11.5797, "heightAboveTarget": 9.2705},
+    "relativeHeight": 0.6238, "relativeWidth": 0.4536, "relativeHeightSimple": 0.4276, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.8553, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 78.1818, "meanG": 59.5535, "meanB": 36.2138, "lumStd": 19.612, "minLum": 1.7874, "maxLum": 220.5536, "uniqueQ12": 163}
+  },
+  {
+    "name": "17_red_rts_standard", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/17_red_rts_standard.png", "width": 1600, "height": 900, "bytes": 1720841, "sha256": "8B851C8074F2C59FB2A696A48D521AF1ED01AEA6DAAFD3F01760BE39BD14DB5E",
+    "team": "red", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(5.17, 2.11, -0.04)", "pitch": 52, "yaw": 0, "ortho": 16, "dist": 51.2, "pos": "(5.17, 42.46, -31.56)", "euler": "(52.0, 0.0, 0.0)", "heightAboveGround": 42.4554, "heightAboveTarget": 40.3462},
+    "relativeHeight": 0.2038, "relativeWidth": 0.1297, "relativeHeightSimple": 0.1443, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.2886, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": 0, "isolationMad": [0.0000,0.0894,0.3797]},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 91.7109, "meanG": 70.7016, "meanB": 42.829, "lumStd": 14.5729, "minLum": 12.2848, "maxLum": 221.2688, "uniqueQ12": 111}
+  },
+  {
+    "name": "18_red_front_dock_closeup", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/18_red_front_dock_closeup.png", "width": 1600, "height": 900, "bytes": 1192134, "sha256": "BCF23C353C5E814E86BF777626A9DDA57AC961185072E881350B8B2D99CCEA2D",
+    "team": "red", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(5.02, 1.16, -1.84)", "pitch": 8, "yaw": 10, "ortho": 2.6, "dist": 30, "pos": "(-0.14, 5.33, -31.10)", "euler": "(8.0, 10.0, 0.0)", "heightAboveGround": 5.3344, "heightAboveTarget": 4.1752},
+    "relativeHeight": 1.0369, "relativeWidth": 0.8739, "relativeHeightSimple": 0.8882, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.7763, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 71.0583, "meanG": 54.0073, "meanB": 39.4125, "lumStd": 24.0804, "minLum": 1.8596, "maxLum": 208.4814, "uniqueQ12": 168}
+  },
+  {
+    "name": "19_red_rear_boiler_chimney", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/19_red_rear_boiler_chimney.png", "width": 1600, "height": 900, "bytes": 1246254, "sha256": "E61ED189D6F4C5F6FD2235BE830F4AF15A48F0A3067E9C39C2FEE1BC03E757F9",
+    "team": "red", "lighting": "standard", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(6.37, 1.96, 1.86)", "pitch": 14, "yaw": 155, "ortho": 3, "dist": 30, "pos": "(-5.94, 9.22, 28.24)", "euler": "(14.0, 155.0, 0.0)", "heightAboveGround": 9.2169, "heightAboveTarget": 7.2577},
+    "relativeHeight": 1.0432, "relativeWidth": 0.8121, "relativeHeightSimple": 0.7697, "lodBias": 2, "unityRelativeHeightByBoundsY": 1.5395, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 66.2754, "meanG": 52.7147, "meanB": 38.861, "lumStd": 28.7056, "minLum": 2.1444, "maxLum": 211.4894, "uniqueQ12": 126}
+  },
+  {
+    "name": "20_blue_overcast_lighting", "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/round3_lab_r52/20_blue_overcast_lighting.png", "width": 1600, "height": 900, "bytes": 1537339, "sha256": "67ADEEEF1F7B85019A870BBCCEA4A73508253DA659CB90D974022C6474FB5D5F",
+    "team": "blue", "lighting": "overcast", "fogDisabledForDiagnostic": false,
+    "camera": {"target": "(-5.23, 2.31, -0.04)", "pitch": 18, "yaw": 28, "ortho": 5.4, "dist": 30, "pos": "(-18.63, 11.58, -25.23)", "euler": "(18.0, 28.0, 0.0)", "heightAboveGround": 11.5797, "heightAboveTarget": 9.2705},
+    "relativeHeight": 0.6238, "relativeWidth": 0.4536, "relativeHeightSimple": 0.4276, "lodBias": 2, "unityRelativeHeightByBoundsY": 0.8553, "expectedLodByUnityHeightRule": 0,
+    "lod": {"forceLodRequested": -1, "thresholds": [0.14,0.065,0.01], "renderers": [{"lod":0,"renderer":"LOD0","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":13018},{"lod":1,"renderer":"LOD1","enabled":true,"activeInHierarchy":true,"isVisible":false,"meshTris":7820},{"lod":2,"renderer":"LOD2","enabled":true,"activeInHierarchy":true,"isVisible":true,"meshTris":688}], "activeLodByRenderDiff": null, "isolationMad": null},
+    "imageCheck": {"decode": true, "pass": true, "meanR": 56.0877, "meanG": 49.9275, "meanB": 37.6159, "lumStd": 16.9301, "minLum": 2.0722, "maxLum": 188.4556, "uniqueQ12": 105}
+  }
+  ]
+}

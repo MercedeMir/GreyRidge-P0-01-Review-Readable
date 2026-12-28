@@ -1,0 +1,1417 @@
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+index 79ffc67..24320ab 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+@@ -447,11 +447,16 @@ namespace GreyRidge.P1
+             bool coreFactory = kind == P1BaseRules.KindArmorFactory || kind == P1BaseRules.KindArtilleryFactory || kind == P1BaseRules.KindResearchCenter;
+             if (coreFactory)
+             {
+-                // GR-DEV-01 ROUND 2：装甲工厂优先加载 R5.1 候选版（独立资源目录 P1Buildings/R5_1/，不改动 R5/R4/R3/R2 原资产）；缺失时逐级回退 R5 -> R4 -> R3 -> R2。
++                // GR-DEV-01 ROUND 3：装甲工厂优先加载 R5.2（独立目录 P1Buildings/R5_2/，不改动 R5.1/R5/R4/R3/R2 原资产）；缺失时逐级回退 R5.1 -> R5 -> R4 -> R3 -> R2。
+                 if (kind == P1BaseRules.KindArmorFactory)
+                 {
+-                    bldPrefab = Resources.Load<GameObject>("P1Buildings/R5_1/ArmorFactory_R5_1");
+-                    if (bldPrefab != null) variant = "R5_1";
++                    bldPrefab = Resources.Load<GameObject>("P1Buildings/R5_2/ArmorFactory_R5_2");
++                    if (bldPrefab != null) variant = "R5_2";
++                    if (bldPrefab == null)
++                    {
++                        bldPrefab = Resources.Load<GameObject>("P1Buildings/R5_1/ArmorFactory_R5_1");
++                        if (bldPrefab != null) variant = "R5_1";
++                    }
+                     if (bldPrefab == null)
+                     {
+                         bldPrefab = Resources.Load<GameObject>("P1Buildings/R5/ArmorFactory_R5");
+@@ -484,7 +489,7 @@ namespace GreyRidge.P1
+                 // 保留 prefab 根节点的导入轴向旋转（Blender 直出单网格 FBX 根为 (270,0,0) 做 Z-up→Y-up），清成 identity 会让模型横躺。
+                 binst.transform.localRotation = bldPrefab.transform.localRotation;
+                 // R3/R4/R5/R5_1 统一收敛到 0.92 倍，与 8m 格网、单位体量和 6.4m 场地底板保持合理比例（R5.1 装甲工厂成品包围盒约 8.02×5.02×5.07m，0.92 后约 7.38×4.62×4.67m，占地与 R5 一致）。
+-                binst.transform.localScale = (variant == "R5_1" || variant == "R5" || variant == "R4" || variant == "R3") ? Vector3.one * 0.92f : Vector3.one;
++                binst.transform.localScale = (variant == "R5_2" || variant == "R5_1" || variant == "R5" || variant == "R4" || variant == "R3") ? Vector3.one * 0.92f : Vector3.one;
+                 return;
+             }
+             if (kind == P1BaseRules.KindHq)
+@@ -608,7 +613,7 @@ namespace GreyRidge.P1
+             if (kind == P1BaseRules.KindArmorFactory)
+             {
+                 // GR-DEV-01 R5/R5.1：主烟囱顶 Blender(-3.15,-2.05,5.00) → Unity 本地 (-bx,bz,-by)×0.92 = (2.898,4.600,1.886)。
+-                if (variant == "R5_1" || variant == "R5") return new Vector3(2.898f, 4.600f, 1.886f);
++                if (variant == "R5_2" || variant == "R5_1" || variant == "R5") return new Vector3(2.898f, 4.600f, 1.886f);
+                 return new Vector3(2.30f, 4.31f, 1.30f);
+             }
+             if (kind == P1BaseRules.KindArtilleryFactory) return new Vector3(-1.80f, 2.86f, 1.00f);
+@@ -637,7 +642,7 @@ namespace GreyRidge.P1
+             if (kind == P1BaseRules.KindArmorFactory)
+             {
+                 // GR-DEV-01 R5/R5.1：屋脊/通风天窗上方 Blender(-0.80, 0.0, 4.42) → Unity 本地 (0.736, 4.066, 0.0)。
+-                if (variant == "R5_1" || variant == "R5") return new Vector3(0.736f, 4.066f, 0.0f);
++                if (variant == "R5_2" || variant == "R5_1" || variant == "R5") return new Vector3(0.736f, 4.066f, 0.0f);
+                 return new Vector3(-0.9f, 3.50f, -0.1f);
+             }
+             if (kind == P1BaseRules.KindArtilleryFactory) return new Vector3(0.9f, 2.80f, 0.1f);
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
+index 4bd48ac..55ec9ec 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
+@@ -472,7 +472,8 @@ namespace GreyRidge.P1
+                     string varDir = (kind == P1BaseRules.KindArmorFactory) ? "V14/"
+                               : (kind == P1BaseRules.KindArtilleryFactory) ? "V15A/"
+                               : (kind == P1BaseRules.KindResearchCenter) ? "V15B/" : "";
+-                    if (b.modelVariant == "R5_1") bldMatSub = "R5_1/" + varDir;
++                    if (b.modelVariant == "R5_2") bldMatSub = "R5_2/" + varDir;
++                    else if (b.modelVariant == "R5_1") bldMatSub = "R5_1/" + varDir;
+                     else if (b.modelVariant == "R5") bldMatSub = "R5/" + varDir;
+                     else if (b.modelVariant == "R4") bldMatSub = "R4/" + varDir;
+                     else if (b.modelVariant == "R3") bldMatSub = "R3/" + varDir;
+@@ -563,6 +564,7 @@ namespace GreyRidge.P1
+                         // VISUAL-07（关 V06-D7）：红方建筑（FOB 主体墙等）取土红派生 M_BldConcrete_Red（team tint）；蓝方/中性仍用 M_BldConcrete 不变。
+                         case "M_BldConcrete": m = (team == 1) ? PbrBldEx("M_BldConcrete_Red", mats[P1BaseArtRules.MatConcrete], out isPbr) : PbrBldEx("M_BldConcrete", mats[P1BaseArtRules.MatConcrete], out isPbr); break;
+                         case "M_BldMetal": m = PbrBldEx("M_BldMetal", mats[P1BaseArtRules.MatMetal], out isPbr); break;
++                        case "M_BldGalv": m = PbrBldEx("M_BldGalv", mats[P1BaseArtRules.MatMetal], out isPbr); break;
+                         case "M_BldWood": m = PbrBldEx("M_BldWood", mats[P1BaseArtRules.MatWood], out isPbr); break;
+                         case "M_BldCanvas": m = PbrBldEx("M_BldCanvas", mats[P1BaseArtRules.MatCanvas], out isPbr); break;
+                         case "M_BldSandbag": m = PbrBldEx("M_BldSandbag", mats[P1BaseArtRules.MatSandbag], out isPbr); break;
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs
+index a43df04..31ff7a3 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs
+@@ -776,8 +776,11 @@ namespace GreyRidge.P1
+             int iGrassB = M("envGrassB", new Color(0.24f, 0.25f, 0.12f), "P:grass", 0.04f);      // 偏枯/暖黄
+             int iGrassDry = M("envGrassDry", new Color(0.28f, 0.26f, 0.14f), "P:grass", 0.04f);  // 路侧杂草
+             int iSand = M("envSandbag", new Color(0.72f, 0.66f, 0.52f), "P:dirt", 0.05f);
+-            int iIron = M("envIron", new Color(0.34f, 0.37f, 0.38f), null, 0.30f);
+-            int iRust = M("envRust", new Color(0.50f, 0.36f, 0.28f), null, 0.2f);
++            // GR-DEV-01 R3 (A6): the two base-entrance containers are no longer untextured orange/grey slabs.
++            // Muted olive-grey / oxide-brown painted steel shells plus a dedicated dark frame/steel material.
++            int iIron = M("envContainerOlive", new Color(0.285f, 0.315f, 0.295f), null, 0.26f);
++            int iRust = M("envContainerOxide", new Color(0.405f, 0.285f, 0.225f), null, 0.20f);
++            int iSteel = M("envContainerSteel", new Color(0.155f, 0.175f, 0.185f), null, 0.34f);
+             int iCrate = M("envCrate", new Color(0.62f, 0.52f, 0.36f), "R:Tex_Wood", 0.1f);
+             int iDrum = M("envDrum", new Color(0.38f, 0.44f, 0.36f), null, 0.35f);
+ 
+@@ -792,7 +795,7 @@ namespace GreyRidge.P1
+             // BuildMuds(plan, iMud, iWet);
+             // BuildPuddles(plan, iWet, iWater);
+             // BuildGrass(plan, iGrassA, iGrassB, iGrassDry); // GR-P0-05 第三轮：交叉三角草卡在近景读作深色“小三角/纸片”，停用；植被层次由 V4 地表纹理 + 灌木/树木承担。
+-            BuildBaseProps(iSand, iIron, iRust, iCrate, iDrum);
++            BuildBaseProps(iSand, iIron, iRust, iSteel, iCrate, iDrum);
+ 
+             Shader lit = Shader.Find("Universal Render Pipeline/Lit");
+             if (lit == null) lit = Shader.Find("Standard");
+@@ -1086,13 +1089,80 @@ namespace GreyRidge.P1
+         }
+ 
+         // ---------- 基地入口杂物：蓝 (32,58) / 红 (88,58) ----------
+-        private void BuildBaseProps(int iSand, int iIron, int iRust, int iCrate, int iDrum)
++        // GR-DEV-01 R3 A6: 原两处无贴图平色盒体（P1EnvArt.cs 旧 1107-1110 行）来源已查明为基地入口集装箱占位物。
++        // 保留 container_iron_* / container_rust_* OBB 障碍、位置、朝向、体量和历史资产引用；仅把渲染网格替换为
++        // 有波纹钢板、角柱/上下框、锁杆/铰链/双开门、顶筋、角件、叉车槽的结构化集装箱（每箱约 87 盒体段）。
++        private void ContainerPart(Geo g, float cx, float cz, float yaw, float lx, float ly, float lz,
++                                   float w, float h, float d, float baseY, float uvScale)
+         {
+-            BuildBase(32f, 58f, 1f, iSand, iIron, iRust, iCrate, iDrum);
+-            BuildBase(88f, 58f, -1f, iSand, iIron, iRust, iCrate, iDrum);
++            float r = yaw * Mathf.Deg2Rad; float cs = Mathf.Cos(r), sn = Mathf.Sin(r);
++            float x = lx * cs + lz * sn, z = -lx * sn + lz * cs;
++            g.Box(cx + x, cz + z, w, h, d, yaw, baseY + ly, uvScale);
+         }
+ 
+-        private void BuildBase(float hx, float hz, float side, int iSand, int iIron, int iRust, int iCrate, int iDrum)
++        private void BuildDetailedContainer(int matBodyId, int matSteelId, float cx, float cz, float yaw, float baseY, float uvScale)
++        {
++            Geo body = geos[matBodyId], steel = geos[matSteelId];
++            const float W = 2.50f, L = 5.20f, H = 2.55f;
++            // Main painted steel shell (slightly inset from frame so frame edges cast real shadow lines)
++            ContainerPart(body, cx, cz, yaw, 0f, 0.13f, 0f, 2.30f, 2.28f, 4.92f, baseY, uvScale);
++            // Corner posts + top/bottom rails (continuous structural frame)
++            for (int ix = -1; ix <= 1; ix += 2)
++                for (int iz = -1; iz <= 1; iz += 2)
++                    ContainerPart(body, cx, cz, yaw, ix * 1.17f, 0f, iz * 2.52f, 0.16f, H, 0.16f, baseY, uvScale);
++            for (int ix = -1; ix <= 1; ix += 2)
++            {
++                ContainerPart(body, cx, cz, yaw, ix * 1.18f, 0f, 0f, 0.14f, 0.16f, L, baseY, uvScale);
++                ContainerPart(body, cx, cz, yaw, ix * 1.18f, H - 0.16f, 0f, 0.14f, 0.16f, L, baseY, uvScale);
++                // forklift pockets on each long side
++                ContainerPart(steel, cx, cz, yaw, ix * 1.195f, 0.27f, -1.05f, 0.05f, 0.12f, 0.34f, baseY, uvScale);
++                ContainerPart(steel, cx, cz, yaw, ix * 1.195f, 0.27f, 1.05f, 0.05f, 0.12f, 0.34f, baseY, uvScale);
++            }
++            for (int iz = -1; iz <= 1; iz += 2)
++            {
++                ContainerPart(body, cx, cz, yaw, 0f, 0f, iz * 2.53f, W, 0.16f, 0.14f, baseY, uvScale);
++                ContainerPart(body, cx, cz, yaw, 0f, H - 0.16f, iz * 2.53f, W, 0.16f, 0.14f, baseY, uvScale);
++            }
++            // Corrugated side ribs (painted body material, geometry-driven shadow lines instead of noisy texture)
++            for (int ix = -1; ix <= 1; ix += 2)
++                for (float lz = -2.10f; lz <= 2.101f; lz += 0.30f)
++                    ContainerPart(body, cx, cz, yaw, ix * 1.18f, 0.20f, lz, 0.09f, 2.12f, 0.10f, baseY, uvScale);
++            // Closed corrugated end (local -Z)
++            for (float lx = -1.00f; lx <= 1.001f; lx += 0.25f)
++                ContainerPart(body, cx, cz, yaw, lx, 0.20f, -2.49f, 0.10f, 2.12f, 0.08f, baseY, uvScale);
++            // Double door end (local +Z): leaves, seam, 4 lock rods, handles, hinges
++            for (int ix = -1; ix <= 1; ix += 2)
++                ContainerPart(body, cx, cz, yaw, ix * 0.56f, 0.19f, 2.505f, 1.06f, 2.08f, 0.06f, baseY, uvScale);
++            ContainerPart(steel, cx, cz, yaw, 0f, 0.17f, 2.535f, 0.035f, 2.12f, 0.05f, baseY, uvScale);
++            for (int ix = -1; ix <= 1; ix += 2)
++                for (int rod = 0; rod < 2; rod++)
++                {
++                    float lx = ix * (rod == 0 ? 0.92f : 0.22f);
++                    ContainerPart(steel, cx, cz, yaw, lx, 0.16f, 2.565f, 0.045f, 2.16f, 0.045f, baseY, uvScale);
++                    ContainerPart(steel, cx, cz, yaw, lx - ix * 0.10f, 1.10f, 2.60f, 0.24f, 0.055f, 0.06f, baseY, uvScale);
++                }
++            for (int ix = -1; ix <= 1; ix += 2)
++                for (int k = 0; k < 4; k++)
++                    ContainerPart(steel, cx, cz, yaw, ix * 1.085f, 0.24f + k * 0.66f, 2.56f, 0.06f, 0.14f, 0.08f, baseY, uvScale);
++            // Roof transverse ribs (kept below top rail plane)
++            for (float lz = -1.70f; lz <= 1.701f; lz += 0.85f)
++                ContainerPart(steel, cx, cz, yaw, 0f, 2.40f, lz, 2.18f, 0.05f, 0.08f, baseY, uvScale);
++            // Corner castings
++            for (int ix = -1; ix <= 1; ix += 2)
++                for (int iz = -1; iz <= 1; iz += 2)
++                {
++                    ContainerPart(steel, cx, cz, yaw, ix * 1.15f, 0.01f, iz * 2.50f, 0.24f, 0.18f, 0.24f, baseY, uvScale);
++                    ContainerPart(steel, cx, cz, yaw, ix * 1.15f, H - 0.18f, iz * 2.50f, 0.24f, 0.18f, 0.24f, baseY, uvScale);
++                }
++            }
++
++        private void BuildBaseProps(int iSand, int iIron, int iRust, int iSteel, int iCrate, int iDrum)
++        {
++            BuildBase(32f, 58f, 1f, iSand, iIron, iRust, iSteel, iCrate, iDrum);
++            BuildBase(88f, 58f, -1f, iSand, iIron, iRust, iSteel, iCrate, iDrum);
++        }
++
++        private void BuildBase(float hx, float hz, float side, int iSand, int iIron, int iRust, int iSteel, int iCrate, int iDrum)
+         {
+             float sx = side;
+             // 入口沙袋墙：2 段，留 3 m 通道
+@@ -1103,9 +1173,9 @@ namespace GreyRidge.P1
+                 geos[iSand].Box(px + 0.1f, pz, 2.2f, 0.36f, 0.5f, (i == 0 ? 4f : -3f) * sx, 0.46f, 0.6f); cntProp++;
+                 AddBaseObstacle(px, pz, 3.0f, 0.55f, (i == 0 ? 8f : -6f) * sx, "sandbag_" + (side > 0 ? "blue" : "red") + "_" + i);
+             }
+-            // 集装箱 2 个（错位，铁锈/军绿）
+-            geos[iIron].Box(hx + sx * 9.5f, hz + 5.6f, 2.5f, 2.55f, 5.2f, 90f, 0.04f, 0.35f); cntProp++;
+-            geos[iRust].Box(hx + sx * 12.4f, hz + 5.2f, 2.5f, 2.55f, 5.2f, 84f, 0.04f, 0.35f); cntProp++;
++            // 集装箱 2 个（错位，军绿/铁锈）— R3 A6 结构化网格替换旧无贴图盒体，位置/朝向/障碍名不变
++            BuildDetailedContainer(iIron, iSteel, hx + sx * 9.5f, hz + 5.6f, 90f, 0.04f, 0.35f); cntProp++;
++            BuildDetailedContainer(iRust, iSteel, hx + sx * 12.4f, hz + 5.2f, 84f, 0.04f, 0.35f); cntProp++;
+             AddBaseObstacle(hx + sx * 9.5f, hz + 5.6f, 2.5f, 5.2f, 90f, "container_iron_" + (side > 0 ? "blue" : "red"));
+             AddBaseObstacle(hx + sx * 12.4f, hz + 5.2f, 2.5f, 5.2f, 84f, "container_rust_" + (side > 0 ? "blue" : "red"));
+             // 油桶 4 个（两两成组，稍歪）
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs b/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs
+index f2954a0..4e54e01 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs
+@@ -39,9 +39,10 @@ namespace GreyRidge.P1
+         public const float TunedSunYaw = -38f;
+         public const float TunedSunIntensity = 1.34f;
+         public static readonly Color TunedSunColor = new Color(1f, 0.955f, 0.88f);
+-        public static readonly Color TunedAmbient = new Color(0.55f, 0.585f, 0.62f);
++        // GR-DEV-01 R3: reduced blue-to-red gap in ambient (was 0.55/0.585/0.62; delta 0.070) to fix cold-blue shadow faces.
++    public static readonly Color TunedAmbient = new Color(0.575f, 0.595f, 0.610f);
+         public const float TunedFillIntensity = 0.38f;
+-        public static readonly Color TunedFillColor = new Color(0.74f, 0.82f, 0.93f);
++        public static readonly Color TunedFillColor = new Color(0.86f, 0.885f, 0.905f);
+         public const float TunedShadowStrength = 0.62f;
+         public const float TunedShadowDistance = 60f;
+ 
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs b/Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs
+index ce66b36..e2913b9 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs
+@@ -13,7 +13,7 @@ namespace GreyRidge.P1
+     /// GR-DEV-01 ROUND 2 (B track) — formal uGUI HUD prototype for PC (1920x1080) and Android (800x360dp).
+     /// Code-built, no third-party assets, readable by P1BattleManager via a narrow bridge. It drives the SAME
+     /// BaseSystem/command state as legacy IMGUI (QueueUnit, BeginPlacement, TryPlaceAt, StartResearch, squad/tank selection).
+-    /// Opt-in: CLI -p1ugui / -p1ugui-android, or Android runtime. Legacy IMGUI remains the default on PC unless requested.
++    /// GR-DEV-01 ROUND 3: formal default HUD on PC and Android (no CLI switch needed). Legacy IMGUI is retained only as a controlled fallback via -p1imgui.
+     /// </summary>
+     public class P1UgUiLayer : MonoBehaviour
+     {
+@@ -40,6 +40,7 @@ namespace GreyRidge.P1
+ 
+         private P1BattleManager mgr;
+         private Canvas canvas;
++        private GameObject esGo;
+         private CanvasScaler scaler;
+         private RectTransform root;
+         private Camera cam;
+@@ -63,6 +64,7 @@ namespace GreyRidge.P1
+         // Android refs
+         private GameObject aFabRoot, aSquadBar, aBuildingBar, aSheet, aPlaceBar, aBuildSheet, aProdSheet, aTechSheet, aMinimapPanel;
+         private Text aResText, aStatusText, aSheetTitle, aQueueText, aTechInfo, aPlaceText, aToast, aSquadSummary, aBuildingSummary;
++        private GameObject aToastRoot;
+         private RectTransform aProgFill, aTechFill;
+         private bool mapOverlayOpen;
+         private Text[] aTechStatus = new Text[P1TechRules.Count];
+@@ -75,12 +77,31 @@ namespace GreyRidge.P1
+         private float toastUntil;
+ 
+         // ------------------------------------------------------------------ lifecycle
+-        public static bool RequestedByRuntime()
++        /// <summary>R3 B1: uGUI is the default UI on PC and Android; legacy IMGUI runs only when -p1imgui is passed explicitly.</summary>
++        public static bool RequestedByRuntime(string[] args = null)
+         {
+-            string[] args = Environment.GetCommandLineArgs();
++            if (args == null) args = Environment.GetCommandLineArgs();
++            bool forceUgui = false, forceLegacy = false;
++            for (int i = 0; i < args.Length; i++)
++            {
++                if (args[i] == "-p1ugui" || args[i] == "-p1ugui-android") forceUgui = true;
++                if (args[i] == "-p1imgui" || args[i] == "-p1imgui-legacy") forceLegacy = true;
++            }
++            if (forceUgui) return true;
++            if (forceLegacy) return false;
++            return true;
++        }
++
++        public static bool IsLegacyImguiRequested(string[] args)
++        {
++            if (args == null) args = Environment.GetCommandLineArgs();
++            bool forceUgui = false, forceLegacy = false;
+             for (int i = 0; i < args.Length; i++)
+-                if (args[i] == "-p1ugui" || args[i] == "-p1ugui-android") return true;
+-            return Application.platform == RuntimePlatform.Android;
++            {
++                if (args[i] == "-p1ugui" || args[i] == "-p1ugui-android") forceUgui = true;
++                if (args[i] == "-p1imgui" || args[i] == "-p1imgui-legacy") forceLegacy = true;
++            }
++            return forceLegacy && !forceUgui;
+         }
+ 
+         public static P1UgUiLayer Ensure(P1BattleManager manager)
+@@ -112,6 +133,7 @@ namespace GreyRidge.P1
+                 GameObject es = new GameObject("P1UgUiEventSystem");
+                 es.AddComponent<EventSystem>();
+                 es.AddComponent<StandaloneInputModule>();
++                esGo = es;
+             }
+ 
+             GameObject cgo = new GameObject("P1UgUiCanvas", typeof(RectTransform));
+@@ -142,6 +164,10 @@ namespace GreyRidge.P1
+         private void OnDestroy()
+         {
+             if (Instance == this) { Instance = null; ActiveOverlay = false; }
++            // Canvas and EventSystem are root objects created by Init; destroy them with the layer so scene reloads
++            // and repeated PlayMode battle harness instances never accumulate orphan uGUI canvases.
++            if (canvas != null) Destroy(canvas.gameObject);
++            if (esGo != null) Destroy(esGo);
+         }
+ 
+         private Sprite WhiteSprite()
+@@ -183,7 +209,7 @@ namespace GreyRidge.P1
+             return t;
+         }
+ 
+-        private Button MakeButton(string key, Transform parent, string label, float x, float y, float w, float h, int size, Action onClick, Color? bg = null, Color? fg = null)
++        private Button MakeButton(string key, Transform parent, string label, float x, float y, float w, float h, int size, Action onClick, Color? bg = null, Color? fg = null, string icon = null)
+         {
+             RectTransform rt = MakeRect("Btn_" + key, parent, x, y, w, h);
+             Image img = rt.gameObject.AddComponent<Image>();
+@@ -200,12 +226,53 @@ namespace GreyRidge.P1
+             Text t = MakeText(rt, "Label", label, 0, 0, w, h, size, fg ?? TextMain, TextAnchor.MiddleCenter, true);
+             t.rectTransform.anchorMin = Vector2.zero; t.rectTransform.anchorMax = Vector2.one; t.rectTransform.offsetMin = Vector2.zero; t.rectTransform.offsetMax = Vector2.zero;
+             buttons[key] = b; btnImgs[key] = img; btnTexts[key] = t;
++            if (!string.IsNullOrEmpty(icon)) AttachIcon(rt, t, icon, w, h);
+             // 2px top accent line (restrained military panel language)
+             RectTransform line = MakeRect("TopLine", rt, 0, 0, w, 2);
+             Image li = line.gameObject.AddComponent<Image>(); li.sprite = white; li.color = new Color(LineCol.r / 255f, LineCol.g / 255f, LineCol.b / 255f, 0.9f); li.raycastTarget = false;
+             return b;
+         }
+ 
++        /// <summary>R3 B2: places a dedicated P1UiIconSet sprite inside a button; square buttons stack icon above label,
++        /// wide buttons lead with the icon, icon-only buttons centre the glyph. Labels stay real text for readability.</summary>
++        private void AttachIcon(RectTransform rt, Text label, string iconKey, float w, float h)
++        {
++            Sprite sp = P1UiIconSet.Get(iconKey);
++            if (sp == null) return;
++            bool iconOnly = label == null || string.IsNullOrEmpty(label.text);
++            float s;
++            if (iconOnly)
++            {
++                s = Mathf.Min(26f, Mathf.Min(w, h) - 10f);
++                RectTransform ir0 = MakeRect("Icon", rt, (w - s) * 0.5f, (h - s) * 0.5f, s, s);
++                Image ii0 = ir0.gameObject.AddComponent<Image>();
++                ii0.sprite = sp; ii0.color = TextMain; ii0.raycastTarget = false; ii0.preserveAspect = true;
++                return;
++            }
++            if (w <= 72f && h <= 72f)
++            {
++                s = Mathf.Min(24f, Mathf.Min(w - 10f, h * 0.42f));
++                RectTransform ir = MakeRect("Icon", rt, (w - s) * 0.5f, 2f, s, s);
++                Image ii = ir.gameObject.AddComponent<Image>();
++                ii.sprite = sp; ii.color = label.color; ii.raycastTarget = false; ii.preserveAspect = true;
++                float top = s + 3f;
++                label.rectTransform.anchorMin = Vector2.zero; label.rectTransform.anchorMax = Vector2.one;
++                label.rectTransform.offsetMin = new Vector2(0f, 0f); label.rectTransform.offsetMax = new Vector2(0f, -top);
++                label.fontSize = Mathf.Min(label.fontSize, h >= 56 ? 16 : 12);
++                label.alignment = TextAnchor.MiddleCenter;
++            }
++            else
++            {
++                s = Mathf.Min(24f, h - 10f);
++                RectTransform ir = MakeRect("Icon", rt, 8f, (h - s) * 0.5f, s, s);
++                Image ii = ir.gameObject.AddComponent<Image>();
++                ii.sprite = sp; ii.color = label.color; ii.raycastTarget = false; ii.preserveAspect = true;
++                label.rectTransform.anchorMin = Vector2.zero; label.rectTransform.anchorMax = Vector2.one;
++                label.rectTransform.offsetMin = new Vector2(s + 12f, 0f); label.rectTransform.offsetMax = new Vector2(-4f, 0f);
++                label.alignment = TextAnchor.MiddleCenter;
++            }
++        }
++
+         private RectTransform MakeBar(string name, Transform parent, float x, float y, float w, float h)
+         {
+             RectTransform bg = MakeRect(name, parent, x, y, w, h);
+@@ -234,7 +301,48 @@ namespace GreyRidge.P1
+ 
+         private static string Esc(string s) { return (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\"").Replace("\n", " "); }
+ 
+-        private void Toast(string s) { toastMsg = s; toastUntil = Time.unscaledTime + 3.5f; LogUi("toast", "hud", s); }
++        /// <summary>R3 C1: Android transient toast is bounded to 208x20dp (4,160dp2) and 1.8s; copy is compacted
++        /// to <= 12 display columns so all A0/A1/A2/A3/A2-placement states stay under their GR-A-01 area ceilings.
++        /// PC keeps a wider 720x40 strip and 3.0s duration because it has no 20% area ceiling.</summary>
++        private void Toast(string s)
++        {
++            string shown = AndroidLayout ? CompactAndroidToast(s) : (s ?? "");
++            toastMsg = shown;
++            toastUntil = Time.unscaledTime + (AndroidLayout ? 1.8f : 3.0f);
++            LogUi("toast", "hud", "raw=" + (s ?? "") + "|shown=" + shown + "|dur=" + (AndroidLayout ? "1.8" : "3.0"));
++        }
++
++        public static string CompactAndroidToast(string s)
++        {
++            if (string.IsNullOrEmpty(s)) return "";
++            string c = s;
++            c = c.Replace("已下达建造蓝图，工程单位前往施工", "蓝图已下达");
++            c = c.Replace("已取消队首生产并全额退还", "已取消生产");
++            c = c.Replace("已取消研究并全额退还", "已取消研究");
++            c = c.Replace("已切换步兵班交战规则", "已切换交战规则");
++            c = c.Replace("先选中步兵班再切换交战规则", "先选步兵班");
++            c = c.Replace("当前没有可选择的蓝方单位", "无可用蓝方单位");
++            c = c.Replace("当前没有可选择的蓝方建筑", "无可用蓝方建筑");
++            c = c.Replace("当前没有可取消的生产", "无可取消生产");
++            c = c.Replace("当前没有进行中的研究", "无进行中研究");
++            c = c.Replace("已选中：主战坦克", "已选主战坦克");
++            c = c.Replace("已选中：", "已选：");
++            c = c.Replace("已入队：", "入队：");
++            c = c.Replace("命令模式：", "指令：");
++            c = c.Replace("进入放置：", "放置：");
++            c = c.Replace("无法生产", "无法造");
++            c = c.Replace("（队列 ", " ").Replace("/4）", "");
++            const float MaxCols = 12.0f;
++            float cols = 0f; int cut = 0;
++            for (int i = 0; i < c.Length; i++)
++            {
++                float cw = c[i] > 0x7F ? 1.0f : 0.55f;
++                if (cols + cw > MaxCols - (i < c.Length - 1 ? 1.0f : 0f)) break;
++                cols += cw; cut = i + 1;
++            }
++            if (cut < c.Length) return c.Substring(0, Mathf.Max(1, cut)) + "…";
++            return c;
++        }
+ 
+         private static string FormatTime(float sec)
+         {
+@@ -258,7 +366,7 @@ namespace GreyRidge.P1
+         {
+             // top-left cluster
+             MakePanel("pc_menu_bg", root, 16, 12, 44, 44, PanelBg);
+-            MakeButton("pc_menu", root, "≡", 16, 12, 44, 44, 20, () => { ClosePcPanel(); sheetMode = "none"; Toast("菜单（原型占位）"); });
++            MakeButton("pc_menu", root, "", 16, 12, 44, 44, 20, () => { ClosePcPanel(); sheetMode = "none"; Toast("菜单（原型占位）"); }, null, null, "menu");
+             MakePanel("pc_res_bg", root, 68, 12, 384, 44, PanelBg);
+             pcResText = MakeText(root, "pc_res", "补给 --  人力 --", 82, 12, 360, 44, 18, TextMain, TextAnchor.MiddleLeft, true);
+             MakeButton("pc_squad_btn", root, "部队", 460, 12, 44, 44, 14, () =>
+@@ -269,13 +377,13 @@ namespace GreyRidge.P1
+                     else Toast("当前没有可选择的蓝方单位");
+                 }
+                 else Toast("已选中：蓝方步兵 " + (mgr.UgUiSelectedSquad + 1) + "班");
+-            }, BtnIdle, BlueHi);
++            }, BtnIdle, BlueHi, "infantry");
+             // top-center match state
+             MakePanel("pc_status_bg", root, 680, 12, 560, 48, PanelBg);
+             pcStatusText = MakeText(root, "pc_status", "对局 --:--  蓝 120 : 120 红", 696, 12, 528, 48, 19, TextMain, TextAnchor.MiddleCenter, true);
+             // top-right build / tech entries
+-            MakeButton("pc_build_btn", root, "建造", 1752, 12, 44, 44, 14, () => TogglePcPanel(1));
+-            MakeButton("pc_tech_btn", root, "科技", 1808, 12, 44, 44, 14, () => TogglePcPanel(2));
++            MakeButton("pc_build_btn", root, "建造", 1752, 12, 44, 44, 14, () => TogglePcPanel(1), null, null, "build");
++            MakeButton("pc_tech_btn", root, "科技", 1808, 12, 44, 44, 14, () => TogglePcPanel(2), null, null, "tech");
+ 
+             // minimap
+             RectTransform mm = MakePanel("pc_minimap", root, 1684, 914, 220, 150, PanelBg);
+@@ -286,7 +394,7 @@ namespace GreyRidge.P1
+             RectTransform panel = MakePanel("pc_side_panel", root, 1536, 72, 368, 824, PanelBg);
+             pcSidePanel = panel.gameObject;
+             MakeText(panel, "Title", "生产与建造", 16, 12, 280, 32, 22, TextMain, TextAnchor.MiddleLeft, true);
+-            MakeButton("pc_panel_close", panel, "×", 320, 8, 36, 36, 20, ClosePcPanel);
++            MakeButton("pc_panel_close", panel, "", 320, 8, 36, 36, 20, ClosePcPanel, null, null, "close");
+             pcProdContent = BuildPcProdContent(panel).gameObject;
+             pcTechContent = BuildPcTechContent(panel).gameObject;
+ 
+@@ -296,6 +404,7 @@ namespace GreyRidge.P1
+             pcUnitText = MakeText(ud, "UnitText", "未选中单位", 12, 8, 276, 80, 16, TextMain, TextAnchor.UpperLeft, true);
+             RectTransform cb = MakePanel("pc_cmd_bar", pcSquadRoot.transform, 570, 988, 780, 76, PanelBg);
+             string[] cmdNames = { "移动", "攻击", "防守", "交战规则", "选中建筑" };
++            string[] cmdIcons = { "move", "attack", "defend", "command", "building" };
+             for (int i = 0; i < cmdNames.Length; i++)
+             {
+                 int idx = i;
+@@ -312,7 +421,7 @@ namespace GreyRidge.P1
+                         if (mgr.UgUiCycleBuilding()) Toast("已选中建筑：" + mgr.UgUiSelectedBuilding.displayName);
+                         else Toast("当前没有可选择的蓝方建筑");
+                     }
+-                });
++                }, null, null, cmdIcons[i]);
+             }
+ 
+             // P2 bottom: building detail + building/production bar
+@@ -320,19 +429,19 @@ namespace GreyRidge.P1
+             RectTransform bd = MakePanel("pc_building_detail", pcBuildingRoot.transform, 16, 952, 320, 96, PanelBg);
+             pcBuildingText = MakeText(bd, "BldText", "未选中建筑", 12, 8, 296, 80, 16, TextMain, TextAnchor.UpperLeft, true);
+             RectTransform bb = MakePanel("pc_building_bar", pcBuildingRoot.transform, 580, 992, 760, 72, PanelBg);
+-            MakeButton("pc_bld_cycle", bb, "选择建筑", 14, 12, 136, 48, 16, () => { if (mgr.UgUiCycleBuilding()) Toast("已选中：" + mgr.UgUiSelectedBuilding.displayName); });
+-            MakeButton("pc_bld_tank", bb, "生产坦克 150", 158, 12, 144, 48, 15, () => CmdQueue(P1BaseRules.UnitTank));
+-            MakeButton("pc_bld_gun", bb, "生产野战炮 120", 310, 12, 152, 48, 15, () => CmdQueue(P1BaseRules.UnitFieldGun));
+-            MakeButton("pc_bld_build", bb, "打开生产面板", 470, 12, 138, 48, 15, () => { pcPanelOpen = true; pcPanelMode = 1; sheetMode = "none"; });
+-            MakeButton("pc_bld_back", bb, "返回单位", 616, 12, 130, 48, 15, () => { mgr.UgUiSelectBuilding(null); Toast("返回单位视图"); });
++            MakeButton("pc_bld_cycle", bb, "选择建筑", 14, 12, 136, 48, 16, () => { if (mgr.UgUiCycleBuilding()) Toast("已选中：" + mgr.UgUiSelectedBuilding.displayName); }, null, null, "building");
++            MakeButton("pc_bld_tank", bb, "生产坦克 150", 158, 12, 144, 48, 15, () => CmdQueue(P1BaseRules.UnitTank), null, null, "tank");
++            MakeButton("pc_bld_gun", bb, "生产野战炮 120", 310, 12, 152, 48, 15, () => CmdQueue(P1BaseRules.UnitFieldGun), null, null, "fieldgun");
++            MakeButton("pc_bld_build", bb, "打开生产面板", 470, 12, 138, 48, 15, () => { pcPanelOpen = true; pcPanelMode = 1; sheetMode = "none"; }, null, null, "production");
++            MakeButton("pc_bld_back", bb, "返回单位", 616, 12, 130, 48, 15, () => { mgr.UgUiSelectBuilding(null); Toast("返回单位视图"); }, null, null, "infantry");
+ 
+             // P4 placement bar
+             pcPlaceRoot = MakeRect("pc_place_root", root, 0, 0, 0, 0).gameObject;
+             RectTransform pb = MakePanel("pc_place_bar", pcPlaceRoot.transform, 640, 1000, 640, 64, PanelBg2);
+             pcPlaceText = MakeText(pb, "PlaceText", "放置：--", 12, 8, 296, 48, 16, BlueHi, TextAnchor.MiddleLeft, true);
+-            MakeButton("pc_place_rotate", pb, "旋转 R", 310, 8, 100, 48, 15, () => { mgr.UgUiBase.RotatePlacement(); Toast("已旋转至 " + mgr.UgUiBase.PlaceYaw.ToString("0") + "°"); });
+-            MakeButton("pc_place_ok", pb, "确认放置", 416, 8, 128, 48, 15, () => CmdConfirmPlacement(), BtnSel);
+-            MakeButton("pc_place_cancel", pb, "取消 Esc", 550, 8, 80, 48, 15, () => { mgr.UgUiBase.CancelPlacement("ugui"); Toast("已取消放置"); }, BtnWarn);
++            MakeButton("pc_place_rotate", pb, "旋转 R", 310, 8, 100, 48, 15, () => { mgr.UgUiBase.RotatePlacement(); Toast("已旋转至 " + mgr.UgUiBase.PlaceYaw.ToString("0") + "°"); }, null, null, "rotate");
++            MakeButton("pc_place_ok", pb, "确认放置", 416, 8, 128, 48, 15, () => CmdConfirmPlacement(), BtnSel, null, "confirm");
++            MakeButton("pc_place_cancel", pb, "取消 Esc", 550, 8, 80, 48, 15, () => { mgr.UgUiBase.CancelPlacement("ugui"); Toast("已取消放置"); }, BtnWarn, null, "close");
+ 
+             // toast
+             pcToast = MakeText(root, "pc_toast", "", 600, 900, 720, 40, 18, Amber, TextAnchor.MiddleCenter, true);
+@@ -344,6 +453,7 @@ namespace GreyRidge.P1
+             RectTransform c = MakeRect("pc_prod_content", panel, 0, 56, 368, 768);
+             MakeText(c, "BuildHdr", "建造（点击进入地图放置）", 16, 4, 336, 24, 15, TextMuted, TextAnchor.MiddleLeft);
+             string[] names = { "兵营 90", "前线基地 120", "装甲工厂 120", "炮兵工厂 110", "研究中心 100" };
++            string[] icons = { "infantry", "supply", "tank", "fieldgun", "tech" };
+             int[] kinds = { P1BaseRules.KindBarracks, P1BaseRules.KindFob, P1BaseRules.KindArmorFactory, P1BaseRules.KindArtilleryFactory, P1BaseRules.KindResearchCenter };
+             for (int i = 0; i < names.Length; i++)
+             {
+@@ -352,18 +462,18 @@ namespace GreyRidge.P1
+                 {
+                     if (mgr.UgUiBase.Supply[0] < P1BaseRules.CostOf(kind)) { Toast("补给不足：" + P1BaseRules.KindLabel(kind) + " 需要 " + P1BaseRules.CostOf(kind)); return; }
+                     mgr.UgUiBase.BeginPlacement(kind); Toast("进入放置：" + P1BaseRules.KindLabel(kind));
+-                });
++                }, null, null, icons[i]);
+             }
+             MakeText(c, "ProdHdr", "生产（需对应工厂 + 前线基地 FOB）", 16, 270, 336, 24, 15, TextMuted, TextAnchor.MiddleLeft);
+-            MakeButton("pc_prod_inf", c, "步兵班  50补给 / 4人力", 16, 298, 336, 42, 16, () => CmdQueue(P1BaseRules.UnitInfantry));
+-            MakeButton("pc_prod_tank", c, "主战坦克  150补给", 16, 346, 336, 42, 16, () => CmdQueue(P1BaseRules.UnitTank));
+-            MakeButton("pc_prod_gun", c, "野战炮  120补给", 16, 394, 336, 42, 16, () => CmdQueue(P1BaseRules.UnitFieldGun));
+-            MakeButton("pc_prod_cancel", c, "取消队首生产", 16, 442, 336, 40, 15, () => CmdCancelProd(), BtnWarn);
++            MakeButton("pc_prod_inf", c, "步兵班  50补给 / 4人力", 16, 298, 336, 42, 16, () => CmdQueue(P1BaseRules.UnitInfantry), null, null, "infantry");
++            MakeButton("pc_prod_tank", c, "主战坦克  150补给", 16, 346, 336, 42, 16, () => CmdQueue(P1BaseRules.UnitTank), null, null, "tank");
++            MakeButton("pc_prod_gun", c, "野战炮  120补给", 16, 394, 336, 42, 16, () => CmdQueue(P1BaseRules.UnitFieldGun), null, null, "fieldgun");
++            MakeButton("pc_prod_cancel", c, "取消队首生产", 16, 442, 336, 40, 15, () => CmdCancelProd(), BtnWarn, null, "close");
+             pcQueueText = MakeText(c, "QueueText", "生产队列：空闲（0/4）", 16, 496, 336, 48, 15, TextMain, TextAnchor.UpperLeft, true);
+             MakeText(c, "ProgLbl", "队首进度", 16, 548, 200, 20, 13, TextMuted, TextAnchor.MiddleLeft);
+             pcProgFill = MakeBar("ProdProg", c, 16, 570, 336, 8);
+             pcResearchText = MakeText(c, "ResearchText", "研究：空闲", 16, 596, 336, 64, 15, TextMain, TextAnchor.UpperLeft, true);
+-            MakeButton("pc_open_tech", c, "打开科技面板", 16, 676, 336, 40, 15, () => { pcPanelOpen = true; pcPanelMode = 2; });
++            MakeButton("pc_open_tech", c, "打开科技面板", 16, 676, 336, 40, 15, () => { pcPanelOpen = true; pcPanelMode = 2; }, null, null, "tech");
+             return c;
+         }
+ 
+@@ -374,13 +484,13 @@ namespace GreyRidge.P1
+             for (int i = 0; i < P1TechRules.Count; i++)
+             {
+                 int tech = i;
+-                MakeButton("pc_tech_" + i, c, P1TechRules.Name(i) + "  " + P1TechRules.Cost(i) + "补给", 16, 34 + i * 78, 336, 44, 16, () => CmdResearch(tech));
++                MakeButton("pc_tech_" + i, c, P1TechRules.Name(i) + "  " + P1TechRules.Cost(i) + "补给", 16, 34 + i * 78, 336, 44, 16, () => CmdResearch(tech), null, null, "tech");
+                 pcTechStatus[i] = MakeText(c, "TechSt" + i, "--", 24, 80 + i * 78, 320, 24, 13, TextMuted, TextAnchor.MiddleLeft);
+             }
+             pcTechProgText = MakeText(c, "TechProgText", "研究槽：空闲", 16, 434, 336, 44, 15, TextMain, TextAnchor.UpperLeft, true);
+             pcTechFill = MakeBar("TechProg", c, 16, 486, 336, 8);
+-            MakeButton("pc_tech_cancel", c, "取消当前研究", 16, 510, 336, 40, 15, () => { if (mgr.UgUiBase.researchActive[0]) { mgr.UgUiBase.CancelResearch(0, "ugui"); Toast("已取消研究并全额退还"); } else Toast("当前没有进行中的研究"); }, BtnWarn);
+-            MakeButton("pc_open_prod", c, "返回生产与建造", 16, 560, 336, 40, 15, () => { pcPanelOpen = true; pcPanelMode = 1; });
++            MakeButton("pc_tech_cancel", c, "取消当前研究", 16, 510, 336, 40, 15, () => { if (mgr.UgUiBase.researchActive[0]) { mgr.UgUiBase.CancelResearch(0, "ugui"); Toast("已取消研究并全额退还"); } else Toast("当前没有进行中的研究"); }, BtnWarn, null, "close");
++            MakeButton("pc_open_prod", c, "返回生产与建造", 16, 560, 336, 40, 15, () => { pcPanelOpen = true; pcPanelMode = 1; }, null, null, "production");
+             return c;
+         }
+ 
+@@ -407,38 +517,38 @@ namespace GreyRidge.P1
+ 
+             // A0 FABs: 56x56dp at y=280..336 (bottom 24dp reserved for the system gesture zone)
+             aFabRoot = MakeRect("a_fab_root", root, 0, 0, 0, 0).gameObject;
+-            MakeButton("a_fab_squad", aFabRoot.transform, "部队", 8, 280, 56, 56, 16, () => OpenSheet(sheetMode == "squad" ? "none" : "squad"), BtnSel);
+-            MakeButton("a_fab_tech", aFabRoot.transform, "科技", 608, 280, 56, 56, 16, () => OpenSheet("tech"));
+-            MakeButton("a_fab_build", aFabRoot.transform, "建造", 672, 280, 56, 56, 16, () => OpenSheet("build"), BtnSel);
+-            MakeButton("a_fab_menu", aFabRoot.transform, "≡", 736, 280, 56, 56, 24, () => { OpenSheet("none"); Toast("菜单（原型占位）"); });
++            MakeButton("a_fab_squad", aFabRoot.transform, "部队", 8, 280, 56, 56, 16, () => OpenSheet(sheetMode == "squad" ? "none" : "squad"), BtnSel, null, "infantry");
++            MakeButton("a_fab_tech", aFabRoot.transform, "科技", 608, 280, 56, 56, 16, () => OpenSheet("tech"), null, null, "tech");
++            MakeButton("a_fab_build", aFabRoot.transform, "建造", 672, 280, 56, 56, 16, () => OpenSheet("build"), BtnSel, null, "build");
++            MakeButton("a_fab_menu", aFabRoot.transform, "", 736, 280, 56, 56, 24, () => { OpenSheet("none"); Toast("菜单（原型占位）"); }, null, null, "menu");
+ 
+             // A1 squad/command bottom bar 632x64 @(8,272): live summary + six 56x56dp actions
+             RectTransform sq = MakePanel("a_squad_bar", root, 8, 272, 632, 64, PanelBg);
+             aSquadBar = sq.gameObject;
+             aSquadSummary = MakeText(sq, "aSquadSummary", "未选中单位", 10, 4, 224, 56, 14, TextMain, TextAnchor.MiddleLeft, true);
+-            MakeButton("a_sq_0", sq, "1班", 244, 4, 56, 56, 16, () => { mgr.UgUiSelectSquad(0); Toast("已选中：蓝方步兵 1班"); });
+-            MakeButton("a_sq_1", sq, "2班", 308, 4, 56, 56, 16, () => { mgr.UgUiSelectSquad(1); Toast("已选中：蓝方步兵 2班"); });
+-            MakeButton("a_sq_move", sq, "移动", 372, 4, 56, 56, 16, () => { mgr.UgUiSetCommandMode(0); Toast("命令模式：移动"); });
+-            MakeButton("a_sq_atk", sq, "攻击", 436, 4, 56, 56, 16, () => { mgr.UgUiSetCommandMode(1); Toast("命令模式：攻击"); });
+-            MakeButton("a_sq_def", sq, "防守", 500, 4, 56, 56, 16, () => { mgr.UgUiSetCommandMode(2); Toast("命令模式：防守"); });
+-            MakeButton("a_sq_bld", sq, "建筑", 564, 4, 56, 56, 16, () => OpenSheet("building"));
++            MakeButton("a_sq_0", sq, "1班", 244, 4, 56, 56, 16, () => { mgr.UgUiSelectSquad(0); Toast("已选中：蓝方步兵 1班"); }, null, null, "infantry");
++            MakeButton("a_sq_1", sq, "2班", 308, 4, 56, 56, 16, () => { mgr.UgUiSelectSquad(1); Toast("已选中：蓝方步兵 2班"); }, null, null, "infantry");
++            MakeButton("a_sq_move", sq, "移动", 372, 4, 56, 56, 16, () => { mgr.UgUiSetCommandMode(0); Toast("命令模式：移动"); }, null, null, "move");
++            MakeButton("a_sq_atk", sq, "攻击", 436, 4, 56, 56, 16, () => { mgr.UgUiSetCommandMode(1); Toast("命令模式：攻击"); }, null, null, "attack");
++            MakeButton("a_sq_def", sq, "防守", 500, 4, 56, 56, 16, () => { mgr.UgUiSetCommandMode(2); Toast("命令模式：防守"); }, null, null, "defend");
++            MakeButton("a_sq_bld", sq, "建筑", 564, 4, 56, 56, 16, () => OpenSheet("building"), null, null, "building");
+ 
+             // A2 building bottom bar 576x64 @(8,272): live building summary + four 56x56dp actions
+             RectTransform bb = MakePanel("a_building_bar", root, 8, 272, 576, 64, PanelBg);
+             aBuildingBar = bb.gameObject;
+             aBuildingSummary = MakeText(bb, "aBuildingSummary", "未选中建筑", 8, 4, 212, 56, 14, TextMain, TextAnchor.MiddleLeft, true);
+-            MakeButton("a_bld_cycle", bb, "选建筑", 228, 4, 56, 56, 15, () => { if (mgr.UgUiCycleBuilding()) Toast("已选中：" + mgr.UgUiSelectedBuilding.displayName); });
+-            MakeButton("a_bld_tank", bb, "坦克", 292, 4, 56, 56, 16, () => CmdQueue(P1BaseRules.UnitTank));
+-            MakeButton("a_bld_prod", bb, "生产", 356, 4, 56, 56, 16, () => OpenSheet("prod"));
+-            MakeButton("a_bld_close", bb, "关闭", 420, 4, 56, 56, 16, () => OpenSheet("none"));
++            MakeButton("a_bld_cycle", bb, "选建筑", 228, 4, 56, 56, 15, () => { if (mgr.UgUiCycleBuilding()) Toast("已选中：" + mgr.UgUiSelectedBuilding.displayName); }, null, null, "building");
++            MakeButton("a_bld_tank", bb, "坦克", 292, 4, 56, 56, 16, () => CmdQueue(P1BaseRules.UnitTank), null, null, "tank");
++            MakeButton("a_bld_prod", bb, "生产", 356, 4, 56, 56, 16, () => OpenSheet("prod"), null, null, "production");
++            MakeButton("a_bld_close", bb, "关闭", 420, 4, 56, 56, 16, () => OpenSheet("none"), null, null, "close");
+ 
+             // A3 sheet 336x272 @(456,64): tabbed build / prod / tech pages, single page at a time
+             RectTransform sh = MakePanel("a_sheet", root, 456, 64, 336, 272, PanelBg2);
+             aSheet = sh.gameObject;
+-            MakeButton("a_tab_build", sh, "建造", 8, 4, 84, 48, 16, () => OpenSheet("build"), BtnSel);
+-            MakeButton("a_tab_prod", sh, "生产", 100, 4, 84, 48, 16, () => OpenSheet("prod"), BtnSel);
+-            MakeButton("a_tab_tech", sh, "科技", 192, 4, 76, 48, 16, () => OpenSheet("tech"), BtnSel);
+-            MakeButton("a_sheet_close", sh, "×", 280, 4, 48, 48, 22, () => OpenSheet("none"));
++            MakeButton("a_tab_build", sh, "建造", 8, 4, 84, 48, 16, () => OpenSheet("build"), BtnSel, null, "build");
++            MakeButton("a_tab_prod", sh, "生产", 100, 4, 84, 48, 16, () => OpenSheet("prod"), BtnSel, null, "production");
++            MakeButton("a_tab_tech", sh, "科技", 192, 4, 76, 48, 16, () => OpenSheet("tech"), BtnSel, null, "tech");
++            MakeButton("a_sheet_close", sh, "", 280, 4, 48, 48, 22, () => OpenSheet("none"), null, null, "close");
+ 
+             aBuildSheet = BuildAndroidBuildSheet(sh).gameObject;
+             aProdSheet = BuildAndroidProdSheet(sh).gameObject;
+@@ -452,13 +562,16 @@ namespace GreyRidge.P1
+             RectTransform pb = MakePanel("a_place_bar", root, 8, 272, 632, 64, PanelBg2);
+             aPlaceBar = pb.gameObject;
+             aPlaceText = MakeText(pb, "APlaceText", "放置：--", 10, 0, 190, 64, 14, BlueHi, TextAnchor.MiddleLeft, true);
+-            MakeButton("a_place_rot", pb, "旋转", 204, 0, 120, 64, 16, () => { mgr.UgUiBase.RotatePlacement(); Toast("已旋转至 " + mgr.UgUiBase.PlaceYaw.ToString("0") + "°"); });
+-            MakeButton("a_place_ok", pb, "确认放置", 332, 0, 170, 64, 16, () => CmdConfirmPlacement(), BtnSel);
+-            MakeButton("a_place_cancel", pb, "取消", 510, 0, 112, 64, 16, () => { mgr.UgUiBase.CancelPlacement("ugui"); Toast("已取消放置"); }, BtnWarn);
++            MakeButton("a_place_rot", pb, "旋转", 204, 0, 120, 64, 16, () => { mgr.UgUiBase.RotatePlacement(); Toast("已旋转至 " + mgr.UgUiBase.PlaceYaw.ToString("0") + "°"); }, null, null, "rotate");
++            MakeButton("a_place_ok", pb, "确认放置", 332, 0, 170, 64, 16, () => CmdConfirmPlacement(), BtnSel, null, "confirm");
++            MakeButton("a_place_cancel", pb, "取消", 510, 0, 112, 64, 16, () => { mgr.UgUiBase.CancelPlacement("ugui"); Toast("已取消放置"); }, BtnWarn, null, "close");
+ 
+-            // toast sits on the left battlefield strip so it never collides with the right-hand sheet
+-            aToast = MakeText(root, "a_toast", "", 8, 232, 440, 28, 14, Amber, TextAnchor.MiddleLeft, true);
+-            aToast.gameObject.SetActive(false);
++            // R3 C1: compact toast 208x20dp @(8,244) = 4,160dp2 on the left strip (no collision with right sheet/left bars),
++            // font stays 14sp; wrapper + label both toggle so steady-state metrics contain no residual transparent text rect.
++            RectTransform atr = MakePanel("a_toast_bg", root, 8, 244, 208, 20, PanelBg2);
++            aToastRoot = atr.gameObject;
++            aToast = MakeText(atr, "a_toast", "", 4, 0, 200, 20, 14, Amber, TextAnchor.MiddleLeft, true);
++            aToastRoot.SetActive(false);
+ 
+             // minimap is the last sibling: expanded 128x80 @(664,8) in A0, collapsible 56x56 @(736,8) in A1/A2/A3
+             aMinimapPanel = MakePanel("a_minimap", root, 664, 8, 128, 80, PanelBg).gameObject;
+@@ -466,7 +579,7 @@ namespace GreyRidge.P1
+             minimapImg = MakeMinimap(aMinimapPanel.transform, 4, 16, 120, 60);
+             Button mmBtn = aMinimapPanel.AddComponent<Button>(); mmBtn.transition = Selectable.Transition.None;
+             mmBtn.onClick.AddListener(() => { if (IsAndroidCompact()) { mapOverlayOpen = !mapOverlayOpen; LogUi("click", "a_minimap", mapOverlayOpen ? "展开" : "折叠"); UpdateVisuals(); } });
+-            MakeButton("a_mm_toggle", root, "地图", 736, 8, 56, 56, 16, () => { mapOverlayOpen = true; LogUi("click", "a_mm_toggle", "展开"); UpdateVisuals(); }, BtnIdle);
++            MakeButton("a_mm_toggle", root, "地图", 736, 8, 56, 56, 16, () => { mapOverlayOpen = true; LogUi("click", "a_mm_toggle", "展开"); UpdateVisuals(); }, BtnIdle, null, "minimap");
+         }
+ 
+         private bool IsAndroidCompact()
+@@ -480,6 +593,7 @@ namespace GreyRidge.P1
+         {
+             RectTransform c = MakeRect("a_build_content", sheet, 0, 56, 336, 176);
+             string[] names = { "兵营 90", "前线基地 120", "装甲工厂 120", "炮兵工厂 110", "研究中心 100" };
++            string[] icons = { "infantry", "supply", "tank", "fieldgun", "tech" };
+             int[] kinds = { P1BaseRules.KindBarracks, P1BaseRules.KindFob, P1BaseRules.KindArmorFactory, P1BaseRules.KindArtilleryFactory, P1BaseRules.KindResearchCenter };
+             for (int i = 0; i < kinds.Length; i++)
+             {
+@@ -489,7 +603,7 @@ namespace GreyRidge.P1
+                 {
+                     if (mgr.UgUiBase.Supply[0] < P1BaseRules.CostOf(kind)) { Toast("补给不足：" + P1BaseRules.KindLabel(kind)); return; }
+                     mgr.UgUiBase.BeginPlacement(kind); Toast("进入放置：" + P1BaseRules.KindLabel(kind));
+-                });
++                }, null, null, icons[i]);
+             }
+             return c;
+         }
+@@ -497,11 +611,11 @@ namespace GreyRidge.P1
+         private RectTransform BuildAndroidProdSheet(Transform sheet)
+         {
+             RectTransform c = MakeRect("a_prod_content", sheet, 0, 56, 336, 176);
+-            MakeButton("a_prod_inf", c, "步兵 50", 8, 2, 100, 56, 16, () => CmdQueue(P1BaseRules.UnitInfantry));
+-            MakeButton("a_prod_tank", c, "坦克 150", 116, 2, 100, 56, 16, () => CmdQueue(P1BaseRules.UnitTank));
+-            MakeButton("a_prod_gun", c, "火炮 120", 224, 2, 100, 56, 16, () => CmdQueue(P1BaseRules.UnitFieldGun));
+-            MakeButton("a_prod_cancel", c, "取消队首", 8, 60, 152, 56, 16, () => CmdCancelProd(), BtnWarn);
+-            MakeButton("a_prod_bldsheet", c, "选建筑", 176, 60, 152, 56, 16, () => OpenSheet("building"));
++            MakeButton("a_prod_inf", c, "步兵 50", 8, 2, 100, 56, 16, () => CmdQueue(P1BaseRules.UnitInfantry), null, null, "infantry");
++            MakeButton("a_prod_tank", c, "坦克 150", 116, 2, 100, 56, 16, () => CmdQueue(P1BaseRules.UnitTank), null, null, "tank");
++            MakeButton("a_prod_gun", c, "火炮 120", 224, 2, 100, 56, 16, () => CmdQueue(P1BaseRules.UnitFieldGun), null, null, "fieldgun");
++            MakeButton("a_prod_cancel", c, "取消队首", 8, 60, 152, 56, 16, () => CmdCancelProd(), BtnWarn, null, "close");
++            MakeButton("a_prod_bldsheet", c, "选建筑", 176, 60, 152, 56, 16, () => OpenSheet("building"), null, null, "building");
+             return c;
+         }
+ 
+@@ -514,10 +628,10 @@ namespace GreyRidge.P1
+             for (int i = 0; i < P1TechRules.Count; i++)
+             {
+                 int tech = i;
+-                MakeButton("a_tech_" + i, c, P1TechRules.Name(i) + " " + P1TechRules.Cost(i), 8, 2 + i * 56, 148, 50, 14, () => CmdResearch(tech));
++                MakeButton("a_tech_" + i, c, P1TechRules.Name(i) + " " + P1TechRules.Cost(i), 8, 2 + i * 56, 148, 50, 14, () => CmdResearch(tech), null, null, "tech");
+                 aTechStatus[i] = MakeText(c, "ATechSt" + i, "--", 162, 2 + i * 56, 168, 50, 13, TextMuted, TextAnchor.MiddleLeft);
+             }
+-            MakeButton("a_tech_cancel", c, "取消当前研究", 8, 282, 154, 48, 14, () => { if (mgr.UgUiBase.researchActive[0]) { mgr.UgUiBase.CancelResearch(0, "ugui"); Toast("已取消研究并全额退还"); } else Toast("当前没有进行中的研究"); }, BtnWarn);
++            MakeButton("a_tech_cancel", c, "取消当前研究", 8, 282, 154, 48, 14, () => { if (mgr.UgUiBase.researchActive[0]) { mgr.UgUiBase.CancelResearch(0, "ugui"); Toast("已取消研究并全额退还"); } else Toast("当前没有进行中的研究"); }, BtnWarn, null, "close");
+             ScrollRect sr = vp.gameObject.AddComponent<ScrollRect>();
+             sr.viewport = vp; sr.content = c; sr.horizontal = false; sr.vertical = true;
+             sr.movementType = ScrollRect.MovementType.Clamped; sr.scrollSensitivity = 24f;
+@@ -778,6 +892,7 @@ namespace GreyRidge.P1
+ 
+             float now = Time.unscaledTime;
+             bool showToast = !string.IsNullOrEmpty(toastMsg) && now < toastUntil;
++            if (aToastRoot != null) aToastRoot.SetActive(showToast);
+             aToast.gameObject.SetActive(showToast);
+             if (showToast) aToast.text = toastMsg;
+             // highlight selection/command on Android
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs b/Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs
+new file mode 100644
+index 0000000..a20f546
+--- /dev/null
++++ b/Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs
+@@ -0,0 +1,270 @@
++using System;
++using System.Collections.Generic;
++using UnityEngine;
++
++namespace GreyRidge.P1
++{
++    /// <summary>
++    /// GR-DEV-01 ROUND 3 (B2) — dedicated, consistent 32x32 RGBA military UI icon set.
++    /// No third-party art, no font glyph substitution and no ad-hoc Unicode symbols: every icon is a
++    /// deterministic vector-like silhouette rasterised from primitives into a crisp bilinear sprite.
++    /// </summary>
++    public static class P1UiIconSet
++    {
++        public const int Version = 1;
++        public const int PixelSize = 32;
++        private const int G = 64; // supersampled design grid
++
++        public static readonly string[] RequiredKeys =
++        {
++            "infantry", "tank", "antitank", "fieldgun", "engineer", "supply",
++            "building", "production", "build", "tech", "command", "minimap"
++        };
++
++        public static readonly string[] ExtraKeys = { "menu", "close", "move", "attack", "defend", "squad", "rotate", "confirm" };
++
++        private static readonly Dictionary<string, Sprite> cache = new Dictionary<string, Sprite>();
++
++        public static bool HasIcon(string key)
++        {
++            return key != null && Array.IndexOf(RequiredKeys, key) >= 0 || key != null && Array.IndexOf(ExtraKeys, key) >= 0;
++        }
++
++        public static Sprite Get(string key)
++        {
++            if (string.IsNullOrEmpty(key)) return null;
++            Sprite sp;
++            if (cache.TryGetValue(key, out sp) && sp != null) return sp;
++            bool[,] bmp = BuildBitmap(key);
++            if (bmp == null) return null;
++            sp = Rasterise(bmp);
++            sp.name = "Icon_" + key;
++            cache[key] = sp;
++            return sp;
++        }
++
++        public static void ClearCache()
++        {
++            cache.Clear();
++        }
++
++        private sealed class Bmp
++        {
++            public readonly bool[,] p = new bool[G, G];
++            public void Rect(float x0, float y0, float x1, float y1) { ForEach((x, y) => x >= x0 && x <= x1 && y >= y0 && y <= y1); }
++            public void ClearRect(float x0, float y0, float x1, float y1) { ForEachClear((x, y) => x >= x0 && x <= x1 && y >= y0 && y <= y1); }
++            public void Circle(float cx, float cy, float r) { float r2 = r * r; ForEach((x, y) => { float dx = x - cx, dy = y - cy; return dx * dx + dy * dy <= r2; }); }
++            public void ClearCircle(float cx, float cy, float r) { float r2 = r * r; ForEachClear((x, y) => { float dx = x - cx, dy = y - cy; return dx * dx + dy * dy <= r2; }); }
++            public void Ring(float cx, float cy, float ro, float ri) { float ro2 = ro * ro, ri2 = ri * ri; ForEach((x, y) => { float dx = x - cx, dy = y - cy, d = dx * dx + dy * dy; return d <= ro2 && d >= ri2; }); }
++            public void Line(float x0, float y0, float x1, float y1, float th)
++            {
++                float h = th * 0.5f; float vx = x1 - x0, vy = y1 - y0; float l2 = vx * vx + vy * vy;
++                ForEach((x, y) =>
++                {
++                    float t = l2 > 0.0001f ? Mathf.Clamp01(((x - x0) * vx + (y - y0) * vy) / l2) : 0f;
++                    float px = x0 + vx * t, py = y0 + vy * t; float dx = x - px, dy = y - py;
++                    return dx * dx + dy * dy <= h * h;
++                });
++            }
++            public void ClearLine(float x0, float y0, float x1, float y1, float th)
++            {
++                float h = th * 0.5f; float vx = x1 - x0, vy = y1 - y0; float l2 = vx * vx + vy * vy;
++                ForEachClear((x, y) =>
++                {
++                    float t = l2 > 0.0001f ? Mathf.Clamp01(((x - x0) * vx + (y - y0) * vy) / l2) : 0f;
++                    float px = x0 + vx * t, py = y0 + vy * t; float dx = x - px, dy = y - py;
++                    return dx * dx + dy * dy <= h * h;
++                });
++            }
++            public void Tri(float ax, float ay, float bx, float by, float cx, float cy)
++            {
++                ForEach((x, y) => PointInTri(x, y, ax, ay, bx, by, cx, cy));
++            }
++            public void ClearTri(float ax, float ay, float bx, float by, float cx, float cy)
++            {
++                ForEachClear((x, y) => PointInTri(x, y, ax, ay, bx, by, cx, cy));
++            }
++            public void RotRect(float cx, float cy, float hw, float hh, float deg)
++            {
++                float r = deg * Mathf.Deg2Rad, c = Mathf.Cos(r), s = Mathf.Sin(r);
++                ForEach((x, y) =>
++                {
++                    float dx = x - cx, dy = y - cy; float lx = dx * c + dy * s, ly = -dx * s + dy * c;
++                    return Mathf.Abs(lx) <= hw && Mathf.Abs(ly) <= hh;
++                });
++            }
++            public void ClearRotRect(float cx, float cy, float hw, float hh, float deg)
++            {
++                float r = deg * Mathf.Deg2Rad, c = Mathf.Cos(r), s = Mathf.Sin(r);
++                ForEachClear((x, y) =>
++                {
++                    float dx = x - cx, dy = y - cy; float lx = dx * c + dy * s, ly = -dx * s + dy * c;
++                    return Mathf.Abs(lx) <= hw && Mathf.Abs(ly) <= hh;
++                });
++            }
++            public void EllipseRing(float cx, float cy, float a, float b, float deg, float th)
++            {
++                float r = deg * Mathf.Deg2Rad, c = Mathf.Cos(r), s = Mathf.Sin(r);
++                ForEach((x, y) =>
++                {
++                    float dx = x - cx, dy = y - cy; float lx = dx * c + dy * s, ly = -dx * s + dy * c;
++                    float e = Mathf.Sqrt((lx * lx) / (a * a) + (ly * ly) / (b * b));
++                    return Mathf.Abs(e - 1f) <= th;
++                });
++            }
++            private void ForEach(Func<float, float, bool> f)
++            {
++                for (int y = 0; y < G; y++) for (int x = 0; x < G; x++) if (f(x + 0.5f, y + 0.5f)) p[x, y] = true;
++            }
++            private void ForEachClear(Func<float, float, bool> f)
++            {
++                for (int y = 0; y < G; y++) for (int x = 0; x < G; x++) if (f(x + 0.5f, y + 0.5f)) p[x, y] = false;
++            }
++            private static bool PointInTri(float px, float py, float ax, float ay, float bx, float by, float cx, float cy)
++            {
++                float d1 = (px - bx) * (ay - by) - (ax - bx) * (py - by);
++                float d2 = (px - cx) * (by - cy) - (bx - cx) * (py - cy);
++                float d3 = (px - ax) * (cy - ay) - (cx - ax) * (py - ay);
++                bool neg = d1 < 0 || d2 < 0 || d3 < 0; bool pos = d1 > 0 || d2 > 0 || d3 > 0;
++                return !(neg && pos);
++            }
++        }
++
++        private static bool[,] BuildBitmap(string key)
++        {
++            Bmp b = new Bmp();
++            switch (key)
++            {
++                case "infantry":
++                    b.Circle(32, 20, 8);
++                    b.Rect(21, 16, 43, 21);                       // helmet brim
++                    b.Tri(10, 58, 22, 31, 42, 31); b.Tri(54, 58, 22, 31, 42, 31);
++                    b.Line(42, 49, 54, 15, 4); b.Rect(47, 50, 56, 58);  // rifle
++                    break;
++                case "tank":
++                    b.Rect(10, 33, 52, 43); b.Rect(8, 43, 56, 52);
++                    b.ClearCircle(15, 47.5f, 2.5f); b.ClearCircle(25, 47.5f, 2.5f); b.ClearCircle(35, 47.5f, 2.5f); b.ClearCircle(45, 47.5f, 2.5f);
++                    b.Rect(22, 23, 40, 33); b.Circle(31, 27, 8);
++                    b.Rect(38, 25, 60, 29); b.Rect(56, 23.5f, 61, 30.5f);
++                    break;
++                case "antitank":
++                    // corner tracking brackets + anti-tank rocket
++                    b.Line(6, 16, 6, 6, 4); b.Line(6, 6, 16, 6, 4); b.Line(58, 16, 58, 6, 4); b.Line(58, 6, 48, 6, 4);
++                    b.Line(6, 48, 6, 58, 4); b.Line(6, 58, 16, 58, 4); b.Line(58, 48, 58, 58, 4); b.Line(58, 58, 48, 58, 4);
++                    b.Line(17, 47, 41, 23, 7); b.Tri(36, 18, 52, 12, 52, 28);
++                    b.Line(15, 49, 22, 56, 4); b.Line(13, 42, 15, 49, 4); b.Line(22, 56, 29, 58, 4);
++                    break;
++                case "fieldgun":
++                    b.Ring(21, 44, 11, 4.5f); b.Circle(21, 44, 3);
++                    b.Line(27, 39, 58, 14, 6); b.Rect(54, 11, 60, 17);
++                    b.RotRect(32, 34, 5, 13, -24);
++                    b.Line(21, 45, 57, 56, 4); b.Line(57, 56, 57, 48, 4);
++                    break;
++                case "engineer":
++                    // open-end wrench
++                    b.Line(18, 49, 44, 23, 8); b.Circle(47, 20, 12); b.ClearCircle(47, 20, 6.5f); b.ClearCircle(58, 8, 8);
++                    break;
++                case "supply":
++                    b.Rect(10, 14, 54, 54); b.ClearRect(14, 18, 50, 22); b.ClearRect(14, 46, 50, 50); b.ClearRect(14, 18, 18, 50); b.ClearRect(46, 18, 50, 50);
++                    b.Line(15, 21, 49, 49, 3.2f); b.Line(49, 21, 15, 49, 3.2f); b.Rect(28, 14, 36, 54);
++                    break;
++                case "building":
++                    b.Rect(7, 25, 57, 57); b.Tri(7, 25, 7, 12, 24, 25); b.Tri(24, 25, 24, 12, 41, 25); b.Tri(41, 25, 41, 12, 57, 25);
++                    b.Rect(46, 7, 53, 26);
++                    b.ClearRect(14, 35, 22, 43); b.ClearRect(27, 35, 35, 43); b.ClearRect(40, 35, 48, 43);
++                    b.ClearRect(26, 46, 38, 57);
++                    break;
++                case "production":
++                    b.Ring(32, 32, 18, 8);
++                    for (int k = 0; k < 8; k++)
++                    {
++                        float a = k * 45f * Mathf.Deg2Rad; float cx = 32 + Mathf.Cos(a) * 20f, cy = 32 + Mathf.Sin(a) * 20f;
++                        b.RotRect(cx, cy, 4.8f, 4.8f, k * 45f);
++                    }
++                    b.ClearCircle(32, 32, 7);
++                    break;
++                case "build":
++                    // blueprint sheet + add / build cross
++                    b.Rect(8, 10, 56, 54); b.ClearRect(12, 14, 52, 50);
++                    b.Rect(29, 20, 35, 44); b.Rect(21, 29, 43, 35);
++                    b.Line(14, 50, 22, 50, 3);
++                    break;
++                case "tech":
++                    b.Circle(32, 32, 4.2f);
++                    b.EllipseRing(32, 32, 26, 10, 0, 0.17f);
++                    b.EllipseRing(32, 32, 26, 10, 60, 0.17f);
++                    b.EllipseRing(32, 32, 26, 10, 120, 0.17f);
++                    break;
++                case "command":
++                    b.Line(16, 9, 16, 57, 5);
++                    b.Rect(16, 12, 50, 27); b.ClearTri(50, 12, 39, 19.5f, 50, 27);
++                    b.Line(25, 40, 42, 48, 4.5f); b.Line(42, 48, 25, 56, 4.5f);
++                    break;
++                case "minimap":
++                    b.Line(8, 15, 24, 10, 4); b.Line(24, 10, 40, 16, 4); b.Line(40, 16, 56, 10, 4);
++                    b.Line(8, 49, 24, 44, 4); b.Line(24, 44, 40, 50, 4); b.Line(40, 50, 56, 44, 4);
++                    b.Line(8, 15, 8, 49, 4); b.Line(24, 10, 24, 44, 4); b.Line(40, 16, 40, 50, 4); b.Line(56, 10, 56, 44, 4);
++                    b.Circle(32, 25, 5.5f); b.Tri(27, 28, 37, 28, 32, 42);
++                    break;
++                case "menu":
++                    b.Rect(12, 15, 52, 21); b.Rect(12, 29, 52, 35); b.Rect(12, 43, 52, 49);
++                    break;
++                case "close":
++                    b.Line(15, 15, 49, 49, 6.5f); b.Line(49, 15, 15, 49, 6.5f);
++                    break;
++                case "move":
++                    b.Rect(28, 16, 36, 48); b.Rect(16, 28, 48, 36);
++                    b.Tri(32, 5, 23, 18, 41, 18); b.Tri(32, 59, 23, 46, 41, 46);
++                    b.Tri(5, 32, 18, 23, 18, 41); b.Tri(59, 32, 46, 23, 46, 41);
++                    break;
++                case "attack":
++                    b.Ring(32, 32, 22, 17); b.Circle(32, 32, 4.5f);
++                    b.Rect(30, 4, 34, 16); b.Rect(30, 48, 34, 60); b.Rect(4, 30, 16, 34); b.Rect(48, 30, 60, 34);
++                    break;
++                case "defend":
++                    b.Tri(32, 6, 8, 16, 14, 42); b.Tri(32, 6, 8, 16, 32, 58); b.Tri(32, 6, 56, 16, 50, 42);
++                    b.Tri(32, 6, 56, 16, 32, 58); b.Tri(8, 16, 14, 42, 32, 58); b.Tri(56, 16, 50, 42, 32, 58); b.Rect(14, 16, 50, 42);
++                    b.Line(22, 30, 30, 39, 4); b.Line(30, 39, 43, 23, 4);
++                    break;
++                case "squad":
++                    for (int i = -1; i <= 1; i++)
++                    {
++                        float cx = 32 + i * 17f; float cy = 22 + (i == 0 ? -2 : 2);
++                        b.Circle(cx, cy, 5.5f); b.Tri(cx - 10, 56, cx - 6, cy + 8, cx + 6, cy + 8); b.Tri(cx + 10, 56, cx - 6, cy + 8, cx + 6, cy + 8);
++                    }
++                    break;
++                case "rotate":
++                    b.Ring(32, 32, 21, 15); b.ClearRotRect(48, 16, 20, 13, 45); b.Tri(37, 3, 55, 11, 39, 21);
++                    break;
++                case "confirm":
++                    b.Line(12, 34, 26, 48, 7); b.Line(26, 48, 53, 16, 7);
++                    break;
++                default:
++                    return null;
++            }
++            return b.p;
++        }
++
++        private static Sprite Rasterise(bool[,] bmp)
++        {
++            Texture2D tex = new Texture2D(PixelSize, PixelSize, TextureFormat.RGBA32, false, false);
++            tex.name = "P1UiIcon";
++            tex.wrapMode = TextureWrapMode.Clamp;
++            tex.filterMode = FilterMode.Bilinear;
++            Color32[] px = new Color32[PixelSize * PixelSize];
++            for (int y = 0; y < PixelSize; y++)
++            {
++                for (int x = 0; x < PixelSize; x++)
++                {
++                    int count = 0;
++                    for (int dy = 0; dy < 2; dy++) for (int dx = 0; dx < 2; dx++)
++                        if (bmp[x * 2 + dx, (PixelSize - 1 - y) * 2 + dy]) count++;
++                    byte a = (byte)(count * 255 / 4);
++                    px[y * PixelSize + x] = new Color32(255, 255, 255, a);
++                }
++            }
++            tex.SetPixels32(px); tex.Apply(false, true);
++            return Sprite.Create(tex, new Rect(0, 0, PixelSize, PixelSize), new Vector2(0.5f, 0.5f), 100f, 0, SpriteMeshType.FullRect);
++        }
++    }
++}
+\ No newline at end of file
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs.meta b/Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs.meta
+new file mode 100644
+index 0000000..02842bf
+--- /dev/null
++++ b/Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs.meta
+@@ -0,0 +1,2 @@
++fileFormatVersion: 2
++guid: fafca8a5ddd5d9347be0b922242d3f09
+\ No newline at end of file
+diff --git a/Assets/_Project/Scripts/Runtime/QA/GRDev01Round3Verify.cs b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round3Verify.cs
+new file mode 100644
+index 0000000..fd55709
+--- /dev/null
++++ b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round3Verify.cs
+@@ -0,0 +1,389 @@
++#if GR_DEV01_ROUND3_VERIFY
++using System;
++using System.Collections;
++using System.Collections.Generic;
++using System.Globalization;
++using System.IO;
++using System.Text;
++using Unity.Profiling;
++using UnityEngine;
++using UnityEngine.Profiling;
++using UnityEngine.SceneManagement;
++using GreyRidge.P1;
++
++namespace GreyRidge.P1.Verify
++{
++    /// <summary>
++    /// GR-DEV-01 ROUND 3 — built Development Windows player verification + reliable PC performance sampler.
++    /// Compiled ONLY into the Round3 Development verification build (define GR_DEV01_ROUND3_VERIFY).
++    /// Inert unless launched with "-grr3VerifyOut &lt;dir&gt;" (plus "-p1ugui" to enable the PC uGUI layer).
++    /// It runs inside the real built game on the real 01_GreyboxBattle scene:
++    ///   boot screenshot -> uGUI active -> initial idle perf + screenshot -> place FOB/ArmorFactory/Artillery/Research
++    ///   via the real placement rules (test supply injected, logged) -> multi-building perf + screenshot ->
++    ///   real UI button clicks (squad / building cycle / production panel / queue tank) -> production perf + wait for
++    ///   the tank to roll out -> order squad 0 to attack the nearest red unit -> combat perf when damage is observed ->
++    ///   write pc_verify.json / pc_verify.log and exit 0 (all checks true) or 3.
++    /// </summary>
++    public static class GRDev01Round3Verify
++    {
++        private static string s_outDir;
++        private static bool s_started;
++
++        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
++        private static void Boot()
++        {
++            if (s_started) return;
++            string[] args = Environment.GetCommandLineArgs();
++            for (int i = 0; i < args.Length - 1; i++)
++                if (args[i] == "-grr3VerifyOut") s_outDir = args[i + 1];
++            if (string.IsNullOrEmpty(s_outDir)) return;
++            s_started = true;
++            try { Directory.CreateDirectory(s_outDir); } catch { }
++            GameObject host = new GameObject("GRR3_VerifyHost");
++            UnityEngine.Object.DontDestroyOnLoad(host);
++            host.AddComponent<Runner>();
++        }
++
++        private sealed class Runner : MonoBehaviour
++        {
++            private readonly StringBuilder _log = new StringBuilder();
++            private readonly List<string> _lines = new List<string>();
++            private readonly List<string> _perfJson = new List<string>();
++            private readonly List<string> _shotsJson = new List<string>();
++            private readonly List<string> _checksJson = new List<string>();
++            private readonly List<string> _clickLog = new List<string>();
++            private bool _allOk = true;
++            private P1BattleManager _mgr;
++            private P1BaseSystem _sys;
++            private P1UgUiLayer _ui;
++            private ProfilerRecorder _draw, _setPass, _tris, _mainThread, _texMem;
++            private readonly string _ci = "0.####";
++
++            private void L(string s)
++            {
++                _lines.Add(s);
++                _log.AppendLine(s);
++                Debug.Log("[GRR3-VERIFY] " + s);
++            }
++
++            private void Check(string key, bool ok, string detail)
++            {
++                if (!ok) _allOk = false;
++                _checksJson.Add("{\"key\":\"" + key + "\",\"ok\":" + (ok ? "true" : "false") + ",\"detail\":\"" + Esc(detail) + "\"}");
++                L("CHECK " + key + "=" + (ok ? "ok" : "FAIL") + " " + detail);
++            }
++
++            private static string Esc(string s) { return (s ?? "").Replace("\\", "/").Replace("\"", "'").Replace("\n", " ").Replace("\r", " "); }
++            private string F(float v) { return v.ToString(_ci, CultureInfo.InvariantCulture); }
++            private string D(double v) { return v.ToString("0.####", CultureInfo.InvariantCulture); }
++
++            private IEnumerator Start()
++            {
++                int pcLevel = 0;
++                string[] qn = QualitySettings.names;
++                for (int i = 0; i < qn.Length; i++) if (qn[i] == "PC") pcLevel = i;
++                if (qn.Length > 0) QualitySettings.SetQualityLevel(pcLevel);
++                string rpName = UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline != null ? UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline.name : "NULL";
++                L("BOOT unity=" + Application.unityVersion + " version=" + Application.version + " platform=" + Application.platform +
++                  " gfx=" + SystemInfo.graphicsDeviceName + " api=" + SystemInfo.graphicsDeviceType + " quality=" + (qn.Length > 0 ? qn[pcLevel] : "none") +
++                  " rp=" + rpName + " screen=" + Screen.width + "x" + Screen.height + " scene=" + SceneManager.GetActiveScene().name);
++
++                _draw = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Draw Calls Count");
++                _setPass = ProfilerRecorder.StartNew(ProfilerCategory.Render, "SetPass Calls Count");
++                _tris = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Triangles Count");
++                _mainThread = ProfilerRecorder.StartNew(ProfilerCategory.Internal, "Main Thread", 15);
++                _texMem = ProfilerRecorder.StartNew(ProfilerCategory.Memory, "Texture Memory");
++
++                yield return new WaitForSecondsRealtime(0.8f);
++                yield return Capture("pc_r2_01_mainmenu");
++                L("MAINMENU scene=" + SceneManager.GetActiveScene().name);
++
++                SceneManager.LoadScene("01_GreyboxBattle", LoadSceneMode.Single);
++                float deadline = Time.realtimeSinceStartup + 15f;
++                while (Time.realtimeSinceStartup < deadline)
++                {
++                    _mgr = UnityEngine.Object.FindFirstObjectByType<P1BattleManager>();
++                    _ui = P1UgUiLayer.Instance;
++                    if (_mgr != null && _mgr.BaseSystem != null && Camera.main != null && _ui != null) break;
++                    yield return null;
++                }
++                if (_mgr == null || _mgr.BaseSystem == null) { Check("scene_loaded", false, "P1BattleManager/BaseSystem missing"); Finish(); yield break; }
++                _sys = _mgr.BaseSystem;
++                Check("scene_loaded", SceneManager.GetActiveScene().name == "01_GreyboxBattle", "activeScene=" + SceneManager.GetActiveScene().name);
++                Check("ugui_active_default", _ui != null && !_ui.AndroidLayout, _ui == null ? "ui=null" : ("layout=" + (_ui.AndroidLayout ? "android" : "pc") + " screen=" + Screen.width + "x" + Screen.height + " (no -p1ugui arg required)"));
++                Check("icon_set_12_required", P1UiIconSet.RequiredKeys.Length == 12 && P1UiIconSet.Get("infantry") != null && P1UiIconSet.Get("tank") != null && P1UiIconSet.Get("antitank") != null && P1UiIconSet.Get("fieldgun") != null && P1UiIconSet.Get("engineer") != null && P1UiIconSet.Get("supply") != null && P1UiIconSet.Get("building") != null && P1UiIconSet.Get("production") != null && P1UiIconSet.Get("build") != null && P1UiIconSet.Get("tech") != null && P1UiIconSet.Get("command") != null && P1UiIconSet.Get("minimap") != null, "required=12 version=" + P1UiIconSet.Version);
++                Check("pc_ui_default_without_p1ugui_arg", Environment.CommandLine.IndexOf("-p1ugui", StringComparison.Ordinal) < 0 && _ui != null, "commandLineHasP1ugui=False");
++
++                yield return new WaitForSecondsRealtime(1.2f);
++                var initB = new StringBuilder();
++                for (int i = 0; i < _sys.Buildings.Count; i++)
++                {
++                    P1Building b = _sys.Buildings[i];
++                    if (b == null) continue;
++                    if (initB.Length > 0) initB.Append(" | ");
++                    initB.Append(b.displayName + ":" + b.KindLabel + ":state=" + b.state + ":variant=" + (b.modelVariant ?? "") + "@" + F(b.transform.position.x) + "," + F(b.transform.position.z));
++                }
++                L("INITIAL_BUILDINGS " + initB);
++
++                // S0: idle base
++                yield return SampleWindow("idle_base", 10.0f);
++                yield return Capture("pc_r2_02_battle_initial");
++
++                // test-only supply injection (logged, same practice as editor evidence capture)
++                _sys.Supply[0] = 1500; _sys.Supply[1] = 1500;
++                L("TEST_SUPPLY_INJECTED blue=1500 red=1500 (test-only)");
++
++                P1Building fob = EnsureBuilding(0, P1BaseRules.KindFob, 48f, 47f, 0);
++                P1Building armor = EnsureBuilding(0, P1BaseRules.KindArmorFactory, 34.75f, 65.5f, 0);
++                P1Building arty = EnsureBuilding(0, P1BaseRules.KindArtilleryFactory, 48f, 58f, 0);
++                P1Building research = EnsureBuilding(0, P1BaseRules.KindResearchCenter, 25.87f, 52.86f, 0);
++                Check("armor_factory_built", armor != null && armor.alive && armor.state == 2, armor == null ? "null" : (armor.displayName + " state=" + armor.state));
++                Check("armor_r52_variant", armor != null && armor.modelVariant == "R5_2", "variant=" + (armor != null ? armor.modelVariant : "null"));
++                string whyOld = "";
++                bool oldOk = _sys.CheckPlaceFor(0, P1BaseRules.KindArmorFactory, new Vector3(40f, 0f, 64f), out whyOld);
++                Check("old_capture_spot_blocked", !oldOk, "40,64 valid=" + oldOk + " reason=" + whyOld);
++
++                yield return new WaitForSecondsRealtime(2.2f);
++                yield return SampleWindow("multi_building", 10.0f);
++                yield return Capture("pc_r2_03_multi_building");
++
++                // --- real UI interaction: select squad -> command bar -> building cycle -> production panel -> queue tank
++                bool c1 = Click("pc_squad_btn");
++                yield return new WaitForSecondsRealtime(0.25f);
++                Check("ui_select_squad", c1 && _mgr.UgUiSelectedSquad == 0, "handled=" + c1 + " selectedSquad=" + _mgr.UgUiSelectedSquad);
++
++                bool c2 = Click("pc_cmd_4");
++                yield return new WaitForSecondsRealtime(0.25f);
++                L("UI_BUILDING_AFTER_CMD4 " + (_mgr.UgUiSelectedBuilding != null ? _mgr.UgUiSelectedBuilding.displayName : "none"));
++                bool selectedArmor = false;
++                for (int i = 0; i < 10 && !selectedArmor; i++)
++                {
++                    if (_mgr.UgUiSelectedBuilding != null && _mgr.UgUiSelectedBuilding.kind == P1BaseRules.KindArmorFactory) { selectedArmor = true; break; }
++                    Click("pc_bld_cycle");
++                    yield return new WaitForSecondsRealtime(0.25f);
++                }
++                Check("ui_select_armor_factory", selectedArmor, "selected=" + (_mgr.UgUiSelectedBuilding != null ? _mgr.UgUiSelectedBuilding.displayName : "none"));
++
++                bool c3 = Click("pc_bld_build");
++                yield return new WaitForSecondsRealtime(0.3f);
++                Check("ui_production_panel_open", c3 && _ui.PcPanelOpen, "handled=" + c3 + " pcPanelOpen=" + _ui.PcPanelOpen);
++
++                int supplyBefore = _sys.Supply[0];
++                int tankBefore = _sys.ProducedTanks[0];
++                bool c4 = Click("pc_prod_tank");
++                yield return new WaitForSecondsRealtime(0.3f);
++                Check("ui_queue_tank", c4 && _sys.QueueCount(0) == 1 && _sys.Supply[0] < supplyBefore, "handled=" + c4 + " queue=" + _sys.QueueCount(0) + " head=" + _sys.QueueHead(0) + " supply " + supplyBefore + "->" + _sys.Supply[0]);
++
++                yield return new WaitForSecondsRealtime(1.6f);
++                yield return SampleWindow("production", 10.0f);
++                yield return Capture("pc_r2_04_production_queue");
++
++                float t0 = Time.realtimeSinceStartup;
++                while (_sys.ProducedTanks[0] <= tankBefore && Time.realtimeSinceStartup - t0 < 40f) yield return null;
++                float prodElapsed = Time.realtimeSinceStartup - t0;
++                Check("production_tank_rolled_out", _sys.ProducedTanks[0] > tankBefore, "producedTanks " + tankBefore + "->" + _sys.ProducedTanks[0] + " elapsed=" + F(prodElapsed) + "s queue=" + _sys.QueueCount(0));
++                yield return new WaitForSecondsRealtime(0.6f);
++                yield return Capture("pc_r2_05_tank_produced");
++
++                // --- basic combat: order blue squad 0 to attack the nearest red infantry unit
++                P1Unit target = null; float best = float.MaxValue; Vector3 blueC = Vector3.zero; int blueN = 0;
++                for (int i = 0; i < _mgr.Units.Count; i++)
++                {
++                    P1Unit u = _mgr.Units[i];
++                    if (u != null && u.alive && u.team == 0 && u.squadIndex == 0) { blueC += u.transform.position; blueN++; }
++                }
++                if (blueN > 0) blueC /= blueN;
++                for (int i = 0; i < _mgr.Units.Count; i++)
++                {
++                    P1Unit u = _mgr.Units[i];
++                    if (u == null || !u.alive || u.team != 1) continue;
++                    float d = Vector3.Distance(blueC, u.transform.position);
++                    if (d < best) { best = d; target = u; }
++                }
++                float redHpBefore = 0f;
++                for (int i = 0; i < _mgr.Units.Count; i++) { P1Unit u = _mgr.Units[i]; if (u != null && u.alive && u.team == 1) redHpBefore += u.hp; }
++                bool ordered = false;
++                if (blueN > 0 && target != null)
++                {
++                    for (int i = 0; i < _mgr.Units.Count; i++)
++                    {
++                        P1Unit u = _mgr.Units[i];
++                        if (u != null && u.alive && u.team == 0 && u.squadIndex == 0)
++                        { u.IssueOrder(P1UnitMode.Attack, target.transform.position, _mgr); ordered = true; }
++                    }
++                }
++                L("COMBAT_ORDER blueSquad0=" + blueN + " target=" + (target != null ? target.displayName : "none") + " dist=" + F(best) + " redTotalHp=" + F(redHpBefore) + " ordered=" + ordered);
++                bool engaged = false; float redHpNow = redHpBefore; float t1 = Time.realtimeSinceStartup;
++                while (Time.realtimeSinceStartup - t1 < 70f)
++                {
++                    redHpNow = 0f; int redAlive = 0;
++                    for (int i = 0; i < _mgr.Units.Count; i++) { P1Unit u = _mgr.Units[i]; if (u != null && u.team == 1 && u.alive) { redHpNow += u.hp; redAlive++; } }
++                    if (redHpNow < redHpBefore - 0.5f) { engaged = true; break; }
++                    yield return null;
++                }
++                L("COMBAT_RESULT engaged=" + engaged + " redTotalHp " + F(redHpBefore) + "->" + F(redHpNow) + " elapsed=" + F(Time.realtimeSinceStartup - t1) + "s");
++                Check("basic_combat_damage_observed", engaged, "redTotalHp " + F(redHpBefore) + "->" + F(redHpNow) + " elapsed=" + F(Time.realtimeSinceStartup - t1) + "s");
++                if (engaged) yield return SampleWindow("combat", 10.0f);
++                if (engaged) yield return SampleWindow("sustained_combat", 20.0f);
++                yield return Capture("pc_r2_06_combat");
++
++                Finish();
++            }
++
++            private bool Click(string key)
++            {
++                bool ok = _ui.ClickButton(key);
++                _clickLog.Add("{\"button\":\"" + key + "\",\"handled\":" + (ok ? "true" : "false") + "}");
++                L("CLICK " + key + " handled=" + ok);
++                if (!ok) _allOk = false;
++                return ok;
++            }
++
++            private P1Building EnsureBuilding(int team, int kind, float x, float z, int yaw)
++            {
++                for (int i = 0; i < _sys.Buildings.Count; i++)
++                {
++                    P1Building b = _sys.Buildings[i];
++                    if (b != null && b.alive && b.team == team && b.kind == kind && b.state == 2) return b;
++                }
++                string why = "";
++                float[] radii = { 0f, 1.5f, 3f, 4.5f, 6f, 8f, 10f };
++                for (int ri = 0; ri < radii.Length; ri++)
++                {
++                    float rad = radii[ri]; int n = rad <= 0f ? 1 : 24;
++                    for (int a = 0; a < n; a++)
++                    {
++                        float ang = a * 15f * Mathf.Deg2Rad;
++                        Vector3 p = new Vector3(x + Mathf.Cos(ang) * rad, 0f, z + Mathf.Sin(ang) * rad);
++                        if (!_sys.CheckPlaceFor(team, kind, p, out why)) continue;
++                        if (!_sys.AiPlace(team, kind, p, yaw, out why)) continue;
++                        P1Building nb = null;
++                        for (int i = _sys.Buildings.Count - 1; i >= 0; i--) { P1Building c = _sys.Buildings[i]; if (c != null && c.team == team && c.kind == kind) { nb = c; break; } }
++                        if (nb == null) continue;
++                        nb.AddProgress(100f);
++                        L("PLACE " + P1BaseRules.KindKey(kind) + " at=" + F(p.x) + "," + F(p.z) + " target=" + F(x) + "," + F(z) + " ring=" + F(rad) + " state=" + nb.state);
++                        return nb;
++                    }
++                }
++                L("PLACE_FAILED " + P1BaseRules.KindKey(kind) + " why=" + why);
++                return null;
++            }
++
++            private IEnumerator Capture(string name)
++            {
++                yield return new WaitForEndOfFrame();
++                string path = Path.Combine(s_outDir, name + ".png");
++                // Runtime asmdef does not surface UnityEngine.ScreenCapture in this Unity 6000.7 player build (CS0103);
++                // same backbuffer capture approach as the other runtime QA hooks (GRP0_04/05/15B): ReadPixels + EncodeToPNG.
++                int w = Screen.width, h = Screen.height;
++                Texture2D shot = new Texture2D(w, h, TextureFormat.RGB24, false);
++                shot.ReadPixels(new Rect(0, 0, w, h), 0, 0);
++                shot.Apply();
++                byte[] png = shot.EncodeToPNG();
++                UnityEngine.Object.Destroy(shot);
++                File.WriteAllBytes(path, png);
++                yield return null;
++                yield return null;
++                bool ok = File.Exists(path) && new FileInfo(path).Length > 5000;
++                _shotsJson.Add("{\"name\":\"" + name + "\",\"exists\":" + (ok ? "true" : "false") + ",\"bytes\":" + (ok ? new FileInfo(path).Length : 0) + "}");
++                L("SHOT " + name + " ok=" + ok + " bytes=" + (ok ? new FileInfo(path).Length : 0));
++            }
++
++            private IEnumerator SampleWindow(string name, float seconds)
++            {
++                yield return new WaitForEndOfFrame();
++                int frames = 0; float t0 = Time.realtimeSinceStartup; float maxMs = 0f; float minMs = 99999f;
++                double draw = 0, setPass = 0, tris = 0, main = 0; int validDraw = 0, validSetPass = 0, validTris = 0, validMain = 0;
++                double gpuSum = 0, cpuSum = 0; int gpuN = 0, cpuN = 0;
++                double texSum = 0; long texMin = long.MaxValue, texMax = 0; int texN = 0;
++                long memAllocMax = 0, memReservedMax = 0, monoMax = 0, gfxMax = 0;
++                FrameTiming[] timings = new FrameTiming[8];
++                while (Time.realtimeSinceStartup - t0 < seconds)
++                {
++                    float dt = Time.unscaledDeltaTime;
++                    float ms = dt * 1000f;
++                    if (ms > maxMs) maxMs = ms;
++                    if (ms < minMs && ms > 0f) minMs = ms;
++                    if (_draw.Valid) { draw += _draw.LastValue; validDraw++; }
++                    if (_setPass.Valid) { setPass += _setPass.LastValue; validSetPass++; }
++                    if (_tris.Valid) { tris += _tris.LastValue; validTris++; }
++                    if (_mainThread.Valid) { main += _mainThread.LastValue; validMain++; }
++                    if (_texMem.Valid && _texMem.LastValue > 0) { texSum += _texMem.LastValue; if (_texMem.LastValue < texMin) texMin = _texMem.LastValue; if (_texMem.LastValue > texMax) texMax = _texMem.LastValue; texN++; }
++                    long ma = Profiler.GetTotalAllocatedMemoryLong(); if (ma > memAllocMax) memAllocMax = ma;
++                    long mr = Profiler.GetTotalReservedMemoryLong(); if (mr > memReservedMax) memReservedMax = mr;
++                    long mm = Profiler.GetMonoUsedSizeLong(); if (mm > monoMax) monoMax = mm;
++                    long mg = Profiler.GetAllocatedMemoryForGraphicsDriver(); if (mg > gfxMax) gfxMax = mg;
++                    FrameTimingManager.CaptureFrameTimings();
++                    uint n = FrameTimingManager.GetLatestTimings((uint)timings.Length, timings);
++                    for (int i = 0; i < n; i++)
++                    {
++                        if (timings[i].gpuFrameTime > 0.0001) { gpuSum += timings[i].gpuFrameTime; gpuN++; }
++                        if (timings[i].cpuFrameTime > 0.0001) { cpuSum += timings[i].cpuFrameTime; cpuN++; }
++                    }
++                    frames++;
++                    yield return null;
++                }
++                float wall = Mathf.Max(0.001f, Time.realtimeSinceStartup - t0);
++                float fps = frames / wall;
++                float avgMs = wall / Mathf.Max(1, frames) * 1000f;
++                double mainMs = validMain > 0 ? (main / validMain) * 1e-6 : -1;
++                double gpuMs = gpuN > 0 ? gpuSum / gpuN : -1;
++                double cpuMs = cpuN > 0 ? cpuSum / cpuN : -1;
++                double texAvg = texN > 0 ? texSum / texN : -1;
++                int matCount = 0; int rendCount = 0;
++                var seen = new HashSet<int>();
++                Renderer[] rends = UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None);
++                for (int i = 0; i < rends.Length; i++)
++                {
++                    Renderer r = rends[i];
++                    if (r == null || !r.enabled || !r.gameObject.activeInHierarchy) continue;
++                    rendCount++;
++                    Material[] ms = r.sharedMaterials;
++                    for (int m = 0; m < ms.Length; m++) { Material mat = ms[m]; if (mat != null && seen.Add(mat.GetHashCode())) matCount++; }
++                }
++                string json = "{\"scenario\":\"" + name + "\",\"frames\":" + frames + ",\"wallSec\":" + F(wall) + ",\"fps\":" + D(fps) + ",\"frameAvgMs\":" + D(avgMs) +
++                              ",\"frameMaxMs\":" + D(maxMs) + ",\"frameMinMs\":" + D(minMs) +
++                              ",\"mainThreadMs\":" + D(mainMs) + ",\"mainThreadSamples\":" + validMain + ",\"mainThreadSource\":\"ProfilerRecorder:Internal/Main Thread (ns->ms)\",\"cpuFrameTimeMs\":" + D(cpuMs) + ",\"cpuFrameTimeSamples\":" + cpuN + ",\"cpuFrameTimeSource\":\"FrameTimingManager.GetLatestTimings.cpuFrameTime\",\"gpuFrameTimeMs\":" + D(gpuMs) + ",\"gpuFrameTimeSamples\":" + gpuN + ",\"gpuFrameTimeSource\":\"FrameTimingManager.GetLatestTimings.gpuFrameTime\"," +
++                              "\"drawCalls\":" + (validDraw > 0 ? D(draw / validDraw) : "-1") + ",\"drawCallsSamples\":" + validDraw + ",\"drawCallsSource\":\"ProfilerRecorder:Render/Draw Calls Count\"," +
++                              "\"setPassCalls\":" + (validSetPass > 0 ? D(setPass / validSetPass) : "-1") + ",\"setPassCallsSamples\":" + validSetPass + ",\"setPassCallsSource\":\"ProfilerRecorder:Render/SetPass Calls Count\"," +
++                              "\"triangles\":" + (validTris > 0 ? D(tris / validTris) : "-1") + ",\"trianglesSamples\":" + validTris + ",\"trianglesSource\":\"ProfilerRecorder:Render/Triangles Count\"," +
++                              "\"textureMemoryBytes\":" + (texN > 0 ? D(texAvg) : "-1") + ",\"textureMemoryMinBytes\":" + (texN > 0 ? texMin : -1) + ",\"textureMemoryMaxBytes\":" + (texN > 0 ? texMax : -1) + ",\"textureMemorySamples\":" + texN + ",\"textureMemorySource\":\"ProfilerRecorder:Memory/Texture Memory\"," +
++                              "\"totalAllocatedBytesMax\":" + memAllocMax + ",\"totalReservedBytesMax\":" + memReservedMax + ",\"monoUsedBytesMax\":" + monoMax + ",\"graphicsDriverAllocatedBytesMax\":" + gfxMax + ",\"memorySnapshotSource\":\"Profiler.GetTotalAllocatedMemoryLong/GetTotalReservedMemoryLong/GetMonoUsedSizeLong/GetAllocatedMemoryForGraphicsDriver (per-frame max)\",\"activeRenderers\":" + rendCount + ",\"distinctMaterials\":" + matCount +
++                              ",\"screen\":\"" + Screen.width + "x" + Screen.height + "\",\"lodBias\":" + F(QualitySettings.lodBias) + "}";
++                _perfJson.Add(json);
++                L("PERF " + json);
++            }
++
++            private void Finish()
++            {
++                var sb = new StringBuilder();
++                sb.AppendLine("{");
++                sb.AppendLine("  \"tool\": \"GRDev01Round3Verify\",");
++                sb.AppendLine("  \"developmentBuild\": " + (Debug.isDebugBuild ? "true" : "false") + ",");
++                sb.AppendLine("  \"frameTimingStatsEnabled\": \"PlayerSettings.enableFrameTimingStats=true in Round3 build\",");
++                sb.AppendLine("  \"unityVersion\": \"" + Application.unityVersion + "\",");
++                sb.AppendLine("  \"platform\": \"" + Application.platform + "\",");
++                sb.AppendLine("  \"graphicsDevice\": \"" + Esc(SystemInfo.graphicsDeviceName) + "\",");
++                sb.AppendLine("  \"graphicsApi\": \"" + SystemInfo.graphicsDeviceType + "\",");
++                sb.AppendLine("  \"screen\": \"" + Screen.width + "x" + Screen.height + "\",");
++                sb.AppendLine("  \"quality\": \"" + QualitySettings.names[QualitySettings.GetQualityLevel()] + "\",");
++                sb.AppendLine("  \"lodBias\": " + F(QualitySettings.lodBias) + ",");
++                sb.AppendLine("  \"allOk\": " + (_allOk ? "true" : "false") + ",");
++                sb.AppendLine("  \"checks\": [" + string.Join(",", _checksJson.ToArray()) + "],");
++                sb.AppendLine("  \"clicks\": [" + string.Join(",", _clickLog.ToArray()) + "],");
++                sb.AppendLine("  \"screenshots\": [" + string.Join(",", _shotsJson.ToArray()) + "],");
++                sb.AppendLine("  \"perf\": [" + string.Join(",", _perfJson.ToArray()) + "]");
++                sb.AppendLine("}");
++                try
++                {
++                    File.WriteAllText(Path.Combine(s_outDir, "r3_pc_verify.json"), sb.ToString(), new UTF8Encoding(false));
++                    File.WriteAllText(Path.Combine(s_outDir, "r3_pc_verify.log"), _log.ToString(), new UTF8Encoding(false));
++                }
++                catch (Exception e) { Debug.LogError("[GRR3-VERIFY] write failed " + e); }
++                L("EXIT allOk=" + _allOk);
++                Application.Quit(_allOk ? 0 : 3);
++            }
++        }
++    }
++}
++#endif
+\ No newline at end of file
+diff --git a/Assets/_Project/Scripts/Runtime/QA/GRDev01Round3Verify.cs.meta b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round3Verify.cs.meta
+new file mode 100644
+index 0000000..4ec4b28
+--- /dev/null
++++ b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round3Verify.cs.meta
+@@ -0,0 +1,2 @@
++fileFormatVersion: 2
++guid: 9be26566e96b6134e9360a4d138c6713
+\ No newline at end of file
+diff --git a/ProjectSettings/ProjectSettings.asset b/ProjectSettings/ProjectSettings.asset
+index 0676813..175b23b 100644
+--- a/ProjectSettings/ProjectSettings.asset
++++ b/ProjectSettings/ProjectSettings.asset
+@@ -159,7 +159,7 @@ PlayerSettings:
+   loadStoreDebugModeEnabled: 0
+   visionOSBundleVersion: 1.0
+   tvOSBundleVersion: 1.0
+-  bundleVersion: 0.41-dev-round2
++  bundleVersion: 0.42
+   preloadedAssets:
+   - {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+   metroInputSource: 0
+@@ -168,7 +168,7 @@ PlayerSettings:
+   xboxOneEnable7thCore: 1
+   vrSettings:
+     enable360StereoCapture: 0
+-  enableFrameTimingStats: 0
++  enableFrameTimingStats: 1
+   enableOpenGLProfilerGPURecorders: 1
+   allowHDRDisplaySupport: 0
+   useHDRDisplay: 0
+@@ -190,7 +190,7 @@ PlayerSettings:
+     iPhone: 0
+     tvOS: 0
+   overrideDefaultApplicationIdentifier: 1
+-  AndroidBundleVersionCode: 41
++  AndroidBundleVersionCode: 42
+   AndroidMinSdkVersion: 29
+   AndroidTargetSdkVersion: 36
+   AndroidCompileSdkVersion: 0
+@@ -885,7 +885,7 @@ PlayerSettings:
+   webEnableSubmoduleStrippingCompatibility: 0
+   scriptingDefineSymbols:
+     Android: 
+-    Standalone: GR_CLOSEOUT_VERIFY;GR_DEV01_ROUND2_VERIFY
++    Standalone: GR_CLOSEOUT_VERIFY;GR_DEV01_ROUND3_VERIFY
+   additionalCompilerArguments: {}
+   platformArchitecture: {}
+   scriptingBackend:

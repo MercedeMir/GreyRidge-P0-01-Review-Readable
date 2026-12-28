@@ -1,0 +1,20 @@
+{
+  "mode": "ui_android",
+  "unity_version": "6000.7.0f1",
+  "quality": "PC",
+  "lod_bias": 2,
+  "screen": "640x480",
+  "ui_layout": "android",
+  "pointer_events": 15,
+  "pointer_handled": 0,
+  "steps": [
+    {"tag":"a_initial","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"","commandMode":0,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"none","pcPanelOpen":false},
+    {"tag":"a_unit_selection","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":0,"selectedTank":-1,"selectedBuilding":"","commandMode":1,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"squad","pcPanelOpen":false},
+    {"tag":"a_building_selection","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":1,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"building","pcPanelOpen":false},
+    {"tag":"a_production_panel","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":1,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"prod","pcPanelOpen":false},
+    {"tag":"a_queue_active","supply":1020,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":1,"queueCount":1,"queueHead":101,"placementKind":-1,"placeYaw":0,"sheet":"prod","pcPanelOpen":false},
+    {"tag":"a_placement_mode","supply":1020,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":1,"queueCount":1,"queueHead":101,"placementKind":3,"placeYaw":0,"sheet":"build","pcPanelOpen":false},
+    {"tag":"a_after_cancel","supply":1080,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":1,"queueCount":1,"queueHead":101,"placementKind":-1,"placeYaw":45,"sheet":"build","pcPanelOpen":false}
+  ],
+  "shots": [{"name":"a_01_initial","bytes":1531849,"sha256":"6FF2B58691937140295EBAE6355E75514EC497E709313294E60F88994F311388"},{"name":"a_02_unit_selection","bytes":1494916,"sha256":"4E276FC935BE5C2F7D8DD7823D384A79FA71262C60F5D9B526F4065FBCA1A529"},{"name":"a_03_building_selection","bytes":1519206,"sha256":"4944B5EE0EA5912FD3D17C6A2878FC892BABF9E142B84B2D8EF7D157F3A285C9"},{"name":"a_04_production_panel","bytes":1277101,"sha256":"455B53A8072C586D837EC7625170AF8B720A6E68DAB61975CC9E063EAC79D6CD"},{"name":"a_05_production_queue_active","bytes":1272351,"sha256":"18C4EAC9980BE0255A80D41751A3250F57BA1330C9688F1BA467E1CEA3D818CF"},{"name":"a_06_touch_placement_mode","bytes":1432100,"sha256":"5383221FCE866B904D9850A5874DD7249C3F6CBF91D17472F5275DC78B4D36C3"},{"name":"a_07_touch_after_placement_cancel","bytes":1252335,"sha256":"DE60C4677621193D0CADF8E7D8953F21EFBF3E8AA6D89CD3FA49DBE991125BAE"}]
+}

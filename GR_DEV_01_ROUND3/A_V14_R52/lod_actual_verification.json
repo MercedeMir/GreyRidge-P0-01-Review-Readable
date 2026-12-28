@@ -1,0 +1,466 @@
+{
+  "generatedAtUtc": "2026-12-28T09:53:56.579949+00:00",
+  "prefab": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_2/ArmorFactory_R5_2.prefab",
+  "prefab_yaml_m_LODs": [
+    0.14,
+    0.065,
+    0.01
+  ],
+  "prefab_yaml_fadeMode": 0,
+  "prefab_yaml_animateCrossFading": 0,
+  "setup_prefab_lods": [
+    0.14,
+    0.065,
+    0.01
+  ],
+  "setup_prefab_lods_source": "LODGroup.GetLODs() read-back at setup time",
+  "lodBias": 2,
+  "activeLodRule": "Unity mode LODGroup: screenRelativeHeight thresholds 0.14/0.065/0.01; with LOD Bias 2 Unity compares relativeHeight*2 against thresholds; actual active LOD verified by render-diff isolation MAD (Lab) and isVisibleAfterRender + drawn triangles (PlayMode).",
+  "round2_discrepancy_resolution": "Round 2 report said 0.14/0.065/0.01 while setup_verification.json said 0.09/0.045/0.008. Round 3 prefab YAML, LODGroup.GetLODs() readback, Lab runtime and PlayMode runtime all read 0.14/0.065/0.01; setup_verification.json in Round 3 is generated from LODGroup.GetLODs() and no longer contains the old values.",
+  "labShots": [
+    {
+      "name": "01_blue_hero_quarter",
+      "relativeHeight": 0.6238,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "02_blue_rts_standard",
+      "relativeHeight": 0.2038,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": 0,
+      "isolationMad": [
+        0.0,
+        0.0975,
+        0.4028
+      ],
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "03_blue_rts_mid_oblique",
+      "relativeHeight": 0.3857,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "04_blue_front_closeup",
+      "relativeHeight": 1.0369,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "05_blue_left_gable_closeup",
+      "relativeHeight": 1.0668,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "06_blue_annex_right_closeup",
+      "relativeHeight": 1.0534,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "07_blue_rear_boiler_closeup",
+      "relativeHeight": 1.0432,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "08_blue_roof_hvac_closeup",
+      "relativeHeight": 1.344,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "09_blue_ground_low_angle",
+      "relativeHeight": 0.5219,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "10_blue_lod1_far_rts",
+      "relativeHeight": 0.0584,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 1,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": 1,
+      "isolationMad": [
+        0.0071,
+        0.0,
+        0.0264
+      ],
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "11_blue_lod2_vfar",
+      "relativeHeight": 0.0287,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 2,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": 2,
+      "isolationMad": [
+        0.0066,
+        0.0061,
+        0.0
+      ],
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "12_blue_lod2_forced_near",
+      "relativeHeight": 0.1168,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": 2,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "13_blue_neutral_front",
+      "relativeHeight": 1.0369,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "14_blue_neutral_rear_shadow",
+      "relativeHeight": 1.0432,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "15_blue_red_rts_comparison",
+      "relativeHeight": 0.2891,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "16_red_hero_quarter",
+      "relativeHeight": 0.6238,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "17_red_rts_standard",
+      "relativeHeight": 0.2038,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": 0,
+      "isolationMad": [
+        0.0,
+        0.0894,
+        0.3797
+      ],
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "18_red_front_dock_closeup",
+      "relativeHeight": 1.0369,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "19_red_rear_boiler_chimney",
+      "relativeHeight": 1.0432,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    },
+    {
+      "name": "20_blue_overcast_lighting",
+      "relativeHeight": 0.6238,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "expectedLodByUnityHeightRule": 0,
+      "forceLodRequested": -1,
+      "activeLodByRenderDiff": null,
+      "isolationMad": null,
+      "meshTris": {
+        "0": 13018,
+        "1": 7820,
+        "2": 688
+      }
+    }
+  ],
+  "playModeDiagnostics": [
+    {
+      "shot": "10_playmode_r51_lod1_far_ortho64",
+      "relativeHeightProjected": 0.0584,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "unityEffectiveRelativeHeight": "0.1168 (projected*lodBias; empirically verified by MAD)",
+      "activeLodByRenderDiff": 1,
+      "isolationMad": [
+        0.0081,
+        0,
+        0.0263
+      ],
+      "activeRendererDrawnTriangles": 7820,
+      "isVisibleAfterRender": {
+        "0": false,
+        "1": true,
+        "2": false
+      }
+    },
+    {
+      "shot": "11_playmode_r51_lod2_vfar_ortho130",
+      "relativeHeightProjected": 0.0287,
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "unityEffectiveRelativeHeight": "0.0575 (projected*lodBias; empirically verified by MAD)",
+      "activeLodByRenderDiff": 2,
+      "isolationMad": [
+        0.0066,
+        0.006,
+        0
+      ],
+      "activeRendererDrawnTriangles": 688,
+      "isVisibleAfterRender": {
+        "0": false,
+        "1": false,
+        "2": true
+      }
+    }
+  ]
+}

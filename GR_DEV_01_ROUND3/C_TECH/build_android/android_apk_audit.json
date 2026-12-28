@@ -1,0 +1,302 @@
+{
+  "auditedAtUtc": "2026-12-28T09:46:04.614329+00:00",
+  "apk": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round3/Android/GreyRidgeFrontline_R3_v0.42-dev_arm64_release.apk",
+  "apkBytes": 190062914,
+  "apkSha256": "b3a17001c8cde8c5b05640ee6de86d9ba3891a54871e946fa9044192a352c25f",
+  "zipEntries": 1092,
+  "zipUncompressedBytes": 387799709,
+  "package": {
+    "name": "com.greyridge.frontline",
+    "versionCode": 42,
+    "versionName": "0.42",
+    "applicationLabel": "灰脊战线",
+    "minSdk": 29,
+    "targetSdk": 36,
+    "nativeCode": [
+      "arm64-v8a"
+    ],
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.VIBRATE"
+    ]
+  },
+  "signature": {
+    "verified": true,
+    "schemes": {
+      "v1": {
+        "label": "JAR signing",
+        "verified": false
+      },
+      "v2": {
+        "label": "APK Signature Scheme v2",
+        "verified": true
+      },
+      "v3": {
+        "label": "APK Signature Scheme v3",
+        "verified": false
+      },
+      "v3.1": {
+        "label": "APK Signature Scheme v3.1",
+        "verified": false
+      },
+      "v4": {
+        "label": "APK Signature Scheme v4",
+        "verified": false
+      }
+    },
+    "signerDn": "C=US, O=Android, CN=Android Debug",
+    "signerSha256": "d86e7406e84a1ee44ae5c77c3f3033c3e6a31f2532dc02dbb6b9c5d26cb8a570",
+    "signingType": "Android Debug certificate (useCustomKeystore=false) — development QA only, NOT a store-release signature"
+  },
+  "nativeLibs": [
+    {
+      "name": "lib/arm64-v8a/lib_burst_generated.so",
+      "bytes": 418848,
+      "compressed": 118178
+    },
+    {
+      "name": "lib/arm64-v8a/libil2cpp.so",
+      "bytes": 53308928,
+      "compressed": 13663272
+    },
+    {
+      "name": "lib/arm64-v8a/libunity.so",
+      "bytes": 21434896,
+      "compressed": 9200677
+    }
+  ],
+  "buildRecordDiscrepancy": {
+    "android_build_record_field_androidBuildSubtarget": "Generic",
+    "note": "Build script read EditorUserBuildSettings.androidBuildSubtarget AFTER BuildPipeline.BuildPlayer returned; Unity had reset the property to Generic. The authoritative build-start log line (ANDROID_BUILD_START) recorded subtarget=ASTC.",
+    "buildStartLine": "[GRR3Build] ANDROID_BUILD_START apk=E:\\Game_AI_Agent\\GreyRidgeGame_DEV01\\Builds\\Round3\\Android\\GreyRidgeFrontline_R3_v0.42-dev_arm64_release.apk scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=IL2CPP abi=ARM64 gfx=OpenGLES3,Vulkan subtarget=ASTC options=None"
+  },
+  "astcEvidence": {
+    "importerAudit": {
+      "count": 34,
+      "androidFormat": {
+        "ASTC_4x4": 34
+      },
+      "androidOverride": {
+        "true": 34
+      },
+      "androidMaxSize": {
+        "256": 16,
+        "512": 14,
+        "1024": 4
+      },
+      "androidCompression": {
+        "Compressed": 34
+      },
+      "pcFormat": {
+        "BC7": 34
+      },
+      "pcOverride": {
+        "true": 34
+      }
+    },
+    "apkDataBlobCount": 784,
+    "apkBlobsMatchingAstcMipChainSize": 725,
+    "apkBlobSizeFingerprints": [
+      {
+        "blobBytes": 2497996,
+        "blobCount": 1,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@4096x4096",
+            "headerBytes": 268
+          },
+          {
+            "spec": "ASTC_6x6@2048x2048",
+            "headerBytes": 284
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 2497992,
+        "blobCount": 5,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@4096x4096",
+            "headerBytes": 264
+          },
+          {
+            "spec": "ASTC_6x6@2048x2048",
+            "headerBytes": 280
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 2497988,
+        "blobCount": 5,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@4096x4096",
+            "headerBytes": 260
+          },
+          {
+            "spec": "ASTC_6x6@2048x2048",
+            "headerBytes": 276
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 2497984,
+        "blobCount": 4,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@4096x4096",
+            "headerBytes": 256
+          },
+          {
+            "spec": "ASTC_6x6@2048x2048",
+            "headerBytes": 272
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 2497980,
+        "blobCount": 2,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@4096x4096",
+            "headerBytes": 252
+          },
+          {
+            "spec": "ASTC_6x6@2048x2048",
+            "headerBytes": 268
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 1398404,
+        "blobCount": 6,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_8x8@2048x2048",
+            "headerBytes": 260
+          },
+          {
+            "spec": "ASTC_4x4@1024x1024",
+            "headerBytes": 276
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 1398400,
+        "blobCount": 6,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_8x8@2048x2048",
+            "headerBytes": 256
+          },
+          {
+            "spec": "ASTC_4x4@1024x1024",
+            "headerBytes": 272
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 626572,
+        "blobCount": 16,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@2048x2048",
+            "headerBytes": 268
+          },
+          {
+            "spec": "ASTC_6x6@1024x1024",
+            "headerBytes": 284
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 626568,
+        "blobCount": 29,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@2048x2048",
+            "headerBytes": 264
+          },
+          {
+            "spec": "ASTC_6x6@1024x1024",
+            "headerBytes": 280
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 626564,
+        "blobCount": 39,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@2048x2048",
+            "headerBytes": 260
+          },
+          {
+            "spec": "ASTC_6x6@1024x1024",
+            "headerBytes": 276
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 626560,
+        "blobCount": 37,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@2048x2048",
+            "headerBytes": 256
+          },
+          {
+            "spec": "ASTC_6x6@1024x1024",
+            "headerBytes": 272
+          }
+        ],
+        "etcMatches": []
+      },
+      {
+        "blobBytes": 626556,
+        "blobCount": 6,
+        "astcMipChainMatches": [
+          {
+            "spec": "ASTC_12x12@2048x2048",
+            "headerBytes": 252
+          },
+          {
+            "spec": "ASTC_6x6@1024x1024",
+            "headerBytes": 268
+          }
+        ],
+        "etcMatches": []
+      }
+    ],
+    "note": "Texture payloads inside assets/bin/Data are Unity built blobs; exact byte sizes match ASTC block-compressed mip chains (block sizes 4x4..12x12, small header allowance), not ETC2/BC7/DXT. Per-texture importer settings for R5.2: all 34 ASTC_4x4 with overridden reduced max sizes. Evidence is a family-level fingerprint, not a per-asset label."
+  },
+  "buildLog": {
+    "path": "E:\\Game_AI_Agent\\GreyRidge\\GR_DEV_01\\logs\\editor\\round3_build_android2_attempt1.log",
+    "buildStart": "[GRR3Build] ANDROID_BUILD_START apk=E:\\Game_AI_Agent\\GreyRidgeGame_DEV01\\Builds\\Round3\\Android\\GreyRidgeFrontline_R3_v0.42-dev_arm64_release.apk scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=IL2CPP abi=ARM64 gfx=OpenGLES3,Vulkan subtarget=ASTC options=None",
+    "buildReport": "[GRR3Build] ANDROID_BUILD_REPORT result=Succeeded errors=0 warnings=14 bytes=1142340159 sec=1322.1",
+    "buildOk": "[GRR3Build] ANDROID_BUILD_OK bytes=190062914 sha256=b3a17001c8cde8c5b05640ee6de86d9ba3891a54871e946fa9044192a352c25f",
+    "shaderUnsupportedWarnings": [
+      "WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed",
+      "WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed"
+    ],
+    "shaderUnsupportedWarningCount": 2,
+    "csCompilerWarnLines": 470
+  },
+  "urpTerrainLitInvestigation": {
+    "warningObserved": true,
+    "projectReferencesToTerrainLitOrTerrainSlashLit": [],
+    "conclusion": "No project .mat/.unity/.cs/.asset reference to URP Terrain/Lit or TerrainLit was found; the warning refers to unused URP Terrain shaders being stripped for Android. Actual terrain is a custom MeshRenderer using URP/Lit. No runtime visual impact is expected, but on-device confirmation is BLOCKED without a device."
+  },
+  "adbDevicesOutput": "List of devices attached\n\n* daemon not running; starting now at tcp:5037\n* daemon started successfully",
+  "onDeviceStatus": "BLOCKED (no Android device attached; adb devices empty)"
+}

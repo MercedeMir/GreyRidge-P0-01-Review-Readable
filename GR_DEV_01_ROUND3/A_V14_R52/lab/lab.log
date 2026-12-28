@@ -1,0 +1,43 @@
+START 2026-12-28T08:06:42.0758752Z unity=6000.7.0f1 out=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\round3_lab_r52 quality=PC gpu=NVIDIA Quadro K4100M api=Direct3D11
+SETTINGS quality=PC pipeline=PC_RPAsset colorSpace=Linear
+LIGHTING_STANDARD sunEuler=38,-42,0 sunI=1.35 shadowStrength=0.75 fillEuler=32,142,0 fillI=0.42 opposite-side fill ambient=0.46,0.50,0.55 fog=48..170
+POSTFX profile=P1PostFx_Profile components=4
+MAT_MISS team=0 renderer=LOD0 slot=9 raw=M_BldGalv sub=
+MAT_MISS team=0 renderer=LOD1 slot=7 raw=M_BldGalv sub=
+MAT_MISS team=0 renderer=LOD2 slot=8 raw=M_BldGalv sub=
+MAT_SUMMARY team=0 renderers=3 slots=27 mapped=24 missing=3
+LODGROUP team=0 count=3 thresholds=0.14/0.065/0.01 collider=(8.02, 5.08, 5.02)
+LOD_RENDERER team=0 path=LOD0 tris=13018 mats=10
+LOD_RENDERER team=0 path=LOD1 tris=7820 mats=8
+LOD_RENDERER team=0 path=LOD2 tris=688 mats=9
+MAT_MISS team=1 renderer=LOD0 slot=9 raw=M_BldGalv sub=
+MAT_MISS team=1 renderer=LOD1 slot=7 raw=M_BldGalv sub=
+MAT_MISS team=1 renderer=LOD2 slot=8 raw=M_BldGalv sub=
+MAT_SUMMARY team=1 renderers=3 slots=27 mapped=24 missing=3
+LODGROUP team=1 count=3 thresholds=0.14/0.065/0.01 collider=(8.02, 5.08, 5.02)
+LOD_RENDERER team=1 path=LOD0 tris=13018 mats=10
+LOD_RENDERER team=1 path=LOD1 tris=7820 mats=8
+LOD_RENDERER team=1 path=LOD2 tris=688 mats=9
+BLUE_BOUNDS min=(-8.92, 0.00, -2.37) max=(-1.54, 4.62, 2.30) size=(7.38, 4.62, 4.67)
+RED_BOUNDS min=(1.48, 0.00, -2.37) max=(8.86, 4.62, 2.30) size=(7.38, 4.62, 4.67)
+LAB_SCENE_SAVED Assets/GreyRidge/Art/Scenes/GRDev01_R52_Lab.unity
+SHOT 01_blue_hero_quarter bytes=1618246 check=PASS std=20.2754 relH=0.6238 relW=0.4536 activeLod=null isoMad=null sha256=F48DD624E904DDAC
+SHOT 02_blue_rts_standard bytes=1720704 check=PASS std=14.5956 relH=0.2038 relW=0.1297 activeLod=0 isoMad=[0.0000,0.0975,0.4028] sha256=F1D777F5682DFB26
+SHOT 03_blue_rts_mid_oblique bytes=1928914 check=PASS std=15.1248 relH=0.3857 relW=0.2233 activeLod=null isoMad=null sha256=4B08A5CB7237FA42
+SHOT 04_blue_front_closeup bytes=1194390 check=PASS std=25.8554 relH=1.0369 relW=0.8739 activeLod=null isoMad=null sha256=ACD7EBAA1F356EBA
+SHOT 05_blue_left_gable_closeup bytes=1430155 check=PASS std=23.3407 relH=1.0668 relW=0.72 activeLod=null isoMad=null sha256=7EC1BCE5DDD3AC59
+SHOT 06_blue_annex_right_closeup bytes=1173701 check=PASS std=27.7789 relH=1.0534 relW=0.727 activeLod=null isoMad=null sha256=C11EAA85A6CDE7EE
+SHOT 07_blue_rear_boiler_closeup bytes=1238494 check=PASS std=28.8092 relH=1.0432 relW=0.8121 activeLod=null isoMad=null sha256=D63CEFA58E476F28
+SHOT 08_blue_roof_hvac_closeup bytes=1343670 check=PASS std=24.6929 relH=1.344 relW=0.7595 activeLod=null isoMad=null sha256=AADCD80EBDEF7A2C
+SHOT 09_blue_ground_low_angle bytes=1324445 check=PASS std=29.026 relH=0.5219 relW=0.4833 activeLod=null isoMad=null sha256=95CA6C7B833A7894
+SHOT 10_blue_lod1_far_rts bytes=2271046 check=PASS std=10.557 relH=0.0584 relW=0.0355 activeLod=1 isoMad=[0.0071,0.0000,0.0264] sha256=320DE6A44C204B72
+SHOT 11_blue_lod2_vfar bytes=2236488 check=PASS std=9.4371 relH=0.0287 relW=0.0175 activeLod=2 isoMad=[0.0066,0.0061,0.0000] sha256=CCED721A2F0ED937
+SHOT 12_blue_lod2_forced_near bytes=2118452 check=PASS std=11.8277 relH=0.1168 relW=0.071 activeLod=forced2 isoMad=null sha256=F83639D808705A75
+SHOT 13_blue_neutral_front bytes=1109735 check=PASS std=22.2601 relH=1.0369 relW=0.8739 activeLod=null isoMad=null sha256=2E64A0EB73481300
+SHOT 14_blue_neutral_rear_shadow bytes=1180079 check=PASS std=23.4839 relH=1.0432 relW=0.8121 activeLod=null isoMad=null sha256=1AB5AC6F54847816
+SHOT 15_blue_red_rts_comparison bytes=1823925 check=PASS std=14.4008 relH=0.2891 relW=0.1737 activeLod=null isoMad=null sha256=F53FF6F1922C2A00
+SHOT 16_red_hero_quarter bytes=1642192 check=PASS std=19.612 relH=0.6238 relW=0.4536 activeLod=null isoMad=null sha256=79D8197E6AA27A38
+SHOT 17_red_rts_standard bytes=1720841 check=PASS std=14.5729 relH=0.2038 relW=0.1297 activeLod=0 isoMad=[0.0000,0.0894,0.3797] sha256=8B851C8074F2C59F
+SHOT 18_red_front_dock_closeup bytes=1192134 check=PASS std=24.0804 relH=1.0369 relW=0.8739 activeLod=null isoMad=null sha256=BCF23C353C5E814E
+SHOT 19_red_rear_boiler_chimney bytes=1246254 check=PASS std=28.7056 relH=1.0432 relW=0.8121 activeLod=null isoMad=null sha256=E61ED189D6F4C5F6
+SHOT 20_blue_overcast_lighting bytes=1537339 check=PASS std=16.9301 relH=0.6238 relW=0.4536 activeLod=null isoMad=null sha256=67ADEEEF1F7B8501

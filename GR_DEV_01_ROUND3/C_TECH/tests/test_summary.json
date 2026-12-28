@@ -1,0 +1,20 @@
+{
+  "editmode_results.xml": {
+    "result": "Passed",
+    "total": "382",
+    "passed": "382",
+    "failed": "0",
+    "inconclusive": "0",
+    "skipped": "0",
+    "duration": "23.2572661"
+  },
+  "playmode_results.xml": {
+    "result": "Passed",
+    "total": "71",
+    "passed": "71",
+    "failed": "0",
+    "inconclusive": "0",
+    "skipped": "0",
+    "duration": "123.5608779"
+  }
+}
