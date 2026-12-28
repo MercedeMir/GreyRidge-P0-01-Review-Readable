@@ -1,0 +1,107 @@
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+index 2f48cff..39fac54 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Base.cs
+@@ -445,8 +445,17 @@ namespace GreyRidge.P1
+             bool coreFactory = kind == P1BaseRules.KindArmorFactory || kind == P1BaseRules.KindArtilleryFactory || kind == P1BaseRules.KindResearchCenter;
+             if (coreFactory)
+             {
+-                bldPrefab = Resources.Load<GameObject>("P1Buildings/R4/" + kindName + "_R4");
+-                if (bldPrefab != null) variant = "R4";
++                // GR-DEV-01：装甲工厂优先加载 R5 真正重制版（独立资源目录 P1Buildings/R5/，不改动 R4/R3/R2 原资产）；缺失时逐级回退 R4 -> R3 -> R2。
++                if (kind == P1BaseRules.KindArmorFactory)
++                {
++                    bldPrefab = Resources.Load<GameObject>("P1Buildings/R5/ArmorFactory_R5");
++                    if (bldPrefab != null) variant = "R5";
++                }
++                if (bldPrefab == null)
++                {
++                    bldPrefab = Resources.Load<GameObject>("P1Buildings/R4/" + kindName + "_R4");
++                    if (bldPrefab != null) variant = "R4";
++                }
+                 if (bldPrefab == null)
+                 {
+                     bldPrefab = Resources.Load<GameObject>("P1Buildings/R3/" + kindName + "_R3");
+@@ -467,8 +476,8 @@ namespace GreyRidge.P1
+                 binst.transform.localPosition = Vector3.zero;
+                 // 保留 prefab 根节点的导入轴向旋转（Blender 直出单网格 FBX 根为 (270,0,0) 做 Z-up→Y-up），清成 identity 会让模型横躺。
+                 binst.transform.localRotation = bldPrefab.transform.localRotation;
+-                // R3/R4 统一收敛到 0.92 倍，与 8m 格网、单位体量和 6.4m 场地底板保持合理比例（仍显著大于旧 6.4m 壳体）。
+-                binst.transform.localScale = (variant == "R4" || variant == "R3") ? Vector3.one * 0.92f : Vector3.one;
++                // R3/R4/R5 统一收敛到 0.92 倍，与 8m 格网、单位体量和 6.4m 场地底板保持合理比例（R5 装甲工厂成品包围盒约 8.03×5.02×5.02m，0.92 后约 7.39×4.62×4.62m）。
++                binst.transform.localScale = (variant == "R5" || variant == "R4" || variant == "R3") ? Vector3.one * 0.92f : Vector3.one;
+                 return;
+             }
+             if (kind == P1BaseRules.KindHq)
+@@ -584,7 +593,17 @@ namespace GreyRidge.P1
+         /// ResearchCenter 屋顶排气口 (bl −1.80,1.20, 2.80) → (1.80, 2.80, −1.20)。</summary>
+         private static Vector3 ChimneyLocal(int kind)
+         {
+-            if (kind == P1BaseRules.KindArmorFactory) return new Vector3(2.30f, 4.31f, 1.30f);
++            return ChimneyLocal(kind, "");
++        }
++
++        private static Vector3 ChimneyLocal(int kind, string variant)
++        {
++            if (kind == P1BaseRules.KindArmorFactory)
++            {
++                // GR-DEV-01 R5：主烟囱顶 Blender(-3.15,-2.05,5.00) → Unity 本地 (-bx,bz,-by)×0.92 = (2.898,4.600,1.886)。
++                if (variant == "R5") return new Vector3(2.898f, 4.600f, 1.886f);
++                return new Vector3(2.30f, 4.31f, 1.30f);
++            }
+             if (kind == P1BaseRules.KindArtilleryFactory) return new Vector3(-1.80f, 2.86f, 1.00f);
+             return new Vector3(1.80f, 2.80f, -1.20f);
+         }
+@@ -601,9 +620,19 @@ namespace GreyRidge.P1
+ 
+         /// <summary>受损烟/火发射点（建筑本地坐标）：屋面/墙面中部（由各建筑 FBX 屋面高度目测标定，烟从屋面冒出后上飘）。</summary>
+         private static Vector3 DamageSmokeLocal(int kind)
++        {
++            return DamageSmokeLocal(kind, "");
++        }
++
++        private static Vector3 DamageSmokeLocal(int kind, string variant)
+         {
+             // 屋面高度取自 Tools\Blender\build_factory_buildings.py：装甲工厂屋脊 z=3.25 → 取 3.50 在屋脊上方；炮兵工厂平屋顶 H+0.14=2.54 → 取 2.80；科研中心 H+0.14=2.44 → 取 2.70。
+-            if (kind == P1BaseRules.KindArmorFactory) return new Vector3(-0.9f, 3.50f, -0.1f);
++            if (kind == P1BaseRules.KindArmorFactory)
++            {
++                // GR-DEV-01 R5：屋脊/通风天窗上方 Blender(-0.80, 0.0, 4.42) → Unity 本地 (0.736, 4.066, 0.0)。
++                if (variant == "R5") return new Vector3(0.736f, 4.066f, 0.0f);
++                return new Vector3(-0.9f, 3.50f, -0.1f);
++            }
+             if (kind == P1BaseRules.KindArtilleryFactory) return new Vector3(0.9f, 2.80f, 0.1f);
+             if (kind == P1BaseRules.KindResearchCenter) return new Vector3(-0.6f, 2.70f, 0.3f);
+             return new Vector3(0f, 2.3f, 0f);
+@@ -622,7 +651,7 @@ namespace GreyRidge.P1
+                 if (smokeAcc < ChimneyInterval) return;
+                 smokeAcc -= ChimneyInterval;
+                 if (sys == null || sys.mgr == null || sys.mgr.CombatVfx == null) return;
+-                Vector3 wp = transform.TransformPoint(ChimneyLocal(kind));
++                Vector3 wp = transform.TransformPoint(ChimneyLocal(kind, modelVariant));
+                 if (!smokeProbeLogged)
+                 {
+                     smokeProbeLogged = true;
+@@ -641,7 +670,7 @@ namespace GreyRidge.P1
+             if (damageSmokeAcc < interval) return;
+             damageSmokeAcc = 0f;
+             if (sys == null || sys.mgr == null || sys.mgr.CombatVfx == null) return;
+-            Vector3 dp = transform.TransformPoint(DamageSmokeLocal(kind));
++            Vector3 dp = transform.TransformPoint(DamageSmokeLocal(kind, modelVariant));
+             int band = heavy ? 2 : 1;
+             if (damageSmokeBand != band)
+             {
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
+index f240d71..f191713 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs
+@@ -472,7 +472,8 @@ namespace GreyRidge.P1
+                     string varDir = (kind == P1BaseRules.KindArmorFactory) ? "V14/"
+                               : (kind == P1BaseRules.KindArtilleryFactory) ? "V15A/"
+                               : (kind == P1BaseRules.KindResearchCenter) ? "V15B/" : "";
+-                    if (b.modelVariant == "R4") bldMatSub = "R4/" + varDir;
++                    if (b.modelVariant == "R5") bldMatSub = "R5/" + varDir;
++                    else if (b.modelVariant == "R4") bldMatSub = "R4/" + varDir;
+                     else if (b.modelVariant == "R3") bldMatSub = "R3/" + varDir;
+                     else if (b.modelVariant == "R2") bldMatSub = "R2/" + varDir;
+                     else bldMatSub = varDir;

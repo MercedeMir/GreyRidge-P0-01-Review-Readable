@@ -1,0 +1,135 @@
+[P1] TANK_INIT count=2 maxhp=240 speed=3.6 range=42 reload=2.4 shellSpeed=26 direct=60@1.4 splash=30@3.5 blue=Blue_Tank@11,40 red=Red_Tank@110,40
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1] TANK_SCREEN tank=Red_Tank x=740 y=592 wx=109.5 wz=40.0 wy=0.00
+[P1ProdCap] START quality=PC pipeline=PC_RPAsset out=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\ingame_pc
+[P1ProdCap] BLUE_RETREAT units=8 -> (8,30) 目的：保持对局进行以便观察红方 AI 生产链（不改规则）
+[P1] AI_PLACED team=1 site=Red_FOB kind=前线基地 at=68.0,58.0 cost=120 supply_left=180
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1] TANK_ORDER tank=Red_Tank -> 82.0,40.0 via=ai
+[P1] TANK_SCREEN tank=Red_Tank x=722 y=584 wx=107.8 wz=40.5 wy=0.00
+[P1ProdCap] CAPPROD supply_injected=900 (test-only)
+[P1] BUILD_PLACED site=Blue_FOB kind=前线基地 at=48.0,47.0 yaw=0 cost=120 supply_left=780
+[P1ProdCap] PLACE kind=fob ok=True why= state=2 supply=780
+[P1] BUILD_PLACED site=Blue_ArmorFactory kind=装甲工厂 at=40.0,64.0 yaw=0 cost=120 supply_left=660
+[P1ProdCap] PLACE kind=armor_factory ok=True why= state=2 supply=660
+[P1] BUILD_PLACED site=Blue_ArtilleryFactory kind=炮兵工厂 at=46.0,68.0 yaw=0 cost=110 supply_left=550
+[P1ProdCap] PLACE kind=artillery_factory ok=True why= state=2 supply=550
+[P1] BUILD_PLACED site=Blue_ResearchCenter kind=研究中心 at=36.0,70.0 yaw=0 cost=100 supply_left=450
+[P1ProdCap] PLACE kind=research_center ok=True why= state=2 supply=450
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BLD_REMAP team=0 sub=R5/V14/ slots=24 pbr=24 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_ArmorFactory kind=ArmorFactory groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=0 sub=R4/V15A/ slots=8 pbr=8 fallback=0
+[P1BaseArt] BLD_REMAP team=0 sub=R4/V15B/ slots=8 pbr=8 fallback=0
+[P1ProdCap] SHOT name=01_blue_factories_overview bytes=2769373 t=3.0
+[P1ProdCap] SHOT name=02_armor_factory_closeup bytes=2551032 t=3.6
+NullReferenceException: Object reference not set to an instance of an object.
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+[P1ProdCap] SHOT name=03_artillery_factory_closeup bytes=2395657 t=4.2
+[P1] TANK_SCREEN tank=Red_Tank x=2446 y=192 wx=101.5 wz=40.5 wy=0.00
+[P1ProdCap] SHOT name=04_research_center_closeup bytes=2359927 t=4.8
+NullReferenceException: Object reference not set to an instance of an object.
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+[P1ProdCap] QUEUED tank_idx=0 research_ok=True supply=210 why=
+[P1] TANK_SCREEN tank=Red_Tank x=611 y=493 wx=94.7 wz=40.5 wy=0.00
+[P1ProdCap] HUD_SHOT_EMPTY name=05_hud_prod_panel
+[P1ProdCap] SHOT name=06_armor_factory_producing bytes=2623102 t=8.0
+[P1] TANK_SCREEN tank=Red_Tank x=1640 y=286 wx=88.7 wz=40.5 wy=0.00
+[P1] TANK_ARRIVE tank=Red_Tank pos=82.8,40.5
+[P1] TANK_SCREEN tank=Red_Tank x=1508 y=239 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SCREEN tank=Red_Tank x=1508 y=239 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_DAMAGE tank=Red_Tank dmg=110.0 hp=130.0 source=at:Blue_AT
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SPAWNED team=0 tank=Blue_Tank_2 index=2 pos=40.0,58.5 tanks_total=3 hp=240 ammo=12/12
+[P1ProdCap] TANK_SPAWNED t=17.4 name=Blue_Tank_2 pos=40.0,58.5 techDone=True tankMul=1.20
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S1_U1 dist=26.3 via=auto armor_pen=25
+[P1ProdCap] SHOT name=07_produced_tank_at_factory bytes=2701426 t=18.6
+[P1] TANK_ORDER tank=Blue_Tank_2 -> 30.0,52.0 via=player
+[P1] TANK_SCREEN tank=Red_Tank x=1634 y=233 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S1_U0 dist=24.4 via=auto armor_pen=25
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S1_U0 muzzle=41.3,55.2 aim=54.0,39.6 shots=1
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=1 barrel=True
+[P1ProdCap] SHOT name=08_produced_tank_moving bytes=2666672 t=20.8
+[P1ProdCap] TANK_MOVING pos=37.8,56.5
+[P1] TANK_TARGET tank=Blue_Tank target=Red_S1_U0 dist=41.1 via=auto armor_pen=25
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=54.0,39.6 flight=0.77 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U0 dist=3.11 dmg=6.7 direct=false hp_before=100.0
+[P1] TANK_SCREEN tank=Red_Tank x=1745 y=344 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_FIRE tank=Blue_Tank target=Red_S1_U0 muzzle=13.2,40.1 aim=50.6,40.7 shots=1
+[P1] TANK_RECOIL tank=Blue_Tank max=0.22 time=0.34 count=1 barrel=True
+[P1ProdCap] SHOT name=09_research_center_tech bytes=2407121 t=21.8
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank team=0 pos=50.6,40.7 flight=1.43 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank target=Red_S1_U0 dist=1.86 dmg=28.2 direct=false hp_before=13.3
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S1_U2 dist=31.8 via=auto armor_pen=25
+[P1] TANK_ARRIVE tank=Blue_Tank_2 pos=30.8,52.5
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S1_U2 muzzle=33.6,51.5 aim=61.9,42.6 shots=2
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=2 barrel=True
+[P1] TANK_DAMAGE tank=Blue_Tank_2 dmg=15.7 hp=224.3 source=artillery:Red_Art
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=61.9,42.6 flight=1.14 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S0_U3 dist=2.46 dmg=17.8 direct=false hp_before=100.0
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U2 dist=0.13 dmg=72.0 direct=true hp_before=100.0
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U3 dist=1.75 dmg=30.0 direct=false hp_before=100.0
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S1_U3 dist=31.2 via=auto armor_pen=25
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S1_U3 muzzle=33.7,51.7 aim=61.3,43.1 shots=3
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=3 barrel=True
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=61.3,43.1 flight=1.11 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U3 dist=3.15 dmg=6.0 direct=false hp_before=70.0
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S0_U1 dist=29.4 via=auto armor_pen=25
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] AI_PLACED team=1 site=Red_Barracks kind=兵营 at=80.0,58.0 cost=90 supply_left=129
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S0_U1 muzzle=33.2,50.7 aim=54.4,36.1 shots=4
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=4 barrel=True
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=54.4,36.1 flight=0.99 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S0_U1 dist=1.27 dmg=72.0 direct=true hp_before=40.0
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S1_U1 dist=32.5 via=auto armor_pen=25
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S1_U1 muzzle=33.5,51.2 aim=57.5,39.3 shots=5
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=5 barrel=True
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=57.5,39.3 flight=1.03 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U1 dist=3.49 dmg=0.2 direct=false hp_before=100.0
+[P1] TANK_DAMAGE tank=Blue_Tank_2 dmg=75.9 hp=148.4 source=artillery:Red_Art
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S0_U2 dist=31.7 via=auto armor_pen=25
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S0_U2 muzzle=33.6,51.3 aim=58.5,39.7 shots=6
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=6 barrel=True
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=58.5,39.7 flight=1.06 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S0_U2 dist=1.17 dmg=72.0 direct=true hp_before=100.0
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S0_U3 dist=34.5 via=auto armor_pen=25
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S0_U3 muzzle=33.6,51.4 aim=63.5,40.4 shots=7
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=7 barrel=True
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=63.5,40.4 flight=1.22 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S0_U3 dist=3.42 dmg=1.3 direct=false hp_before=82.2
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U2 dist=1.89 dmg=27.6 direct=false hp_before=28.0
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S1_U2 dist=34.2 via=auto armor_pen=25
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S1_U2 muzzle=33.5,51.3 aim=60.0,40.5 shots=8
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=8 barrel=True
+[P1] TANK_DAMAGE tank=Blue_Tank_2 dmg=85.0 hp=63.4 source=artillery:Red_Art
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=60.0,40.5 flight=1.10 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 target=Red_S1_U2 dist=1.68 dmg=31.1 direct=false hp_before=0.4
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_TARGET tank=Blue_Tank_2 target=Red_S0_U3 dist=41.5 via=auto armor_pen=25
+[P1] TANK_FIRE tank=Blue_Tank_2 target=Red_S0_U3 muzzle=33.5,51.2 aim=66.3,34.2 shots=9
+[P1] TANK_RECOIL tank=Blue_Tank_2 max=0.22 time=0.34 count=9 barrel=True
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] AI_PLACED team=1 site=Red_ArmorFactory kind=装甲工厂 at=86.0,66.0 cost=120 supply_left=3
+[P1BaseArt] BLD_REMAP team=1 sub=R5/V14/ slots=24 pbr=24 fallback=0
+[P1] TANK_SHELL_EXPLODE owner=Blue_Tank_2 team=0 pos=66.3,34.2 flight=1.42 radius=3.5
+[P1] TANK_SPLASH owner=Blue_Tank_2 hits=0
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00
+[P1] TANK_DAMAGE tank=Blue_Tank_2 dmg=77.3 hp=0.0 source=artillery:Red_Art
+[P1] TANK_DESTROYED tank=Blue_Tank_2 pos=30.8,52.5 shots=9
+[P1] TANK_KILLED tank=Blue_Tank_2 by=red destroyed_total=1
+[P1] TANK_SCREEN tank=Red_Tank x=509 y=410 wx=82.8 wz=40.5 wy=0.00

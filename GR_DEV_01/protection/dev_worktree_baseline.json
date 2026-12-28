@@ -1,0 +1,8 @@
+{
+  "workspace": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "branch": "dev/gr-dev-01-production",
+  "head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "base": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "worktree": "worktree E:/Game_AI_Agent/GreyRidgeGame\r\nHEAD 90dde4078dbe311ead4e6c92a214cd12d2270012\r\nbranch refs/heads/wp/integrate-v035\r\n\r\nworktree E:/Game_AI_Agent/GreyRidgeGame_DEV01\r\nHEAD 90dde4078dbe311ead4e6c92a214cd12d2270012\r\nbranch refs/heads/dev/gr-dev-01-production",
+  "recorded_utc": "2026-12-27T23:28:32.7565718Z"
+}

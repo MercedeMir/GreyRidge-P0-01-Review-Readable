@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-28T00:09:35.2726514Z",
+  "formal_branch": "wp/integrate-v035",
+  "formal_head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "status_short_count": 37,
+  "baseline_hashed_entries": 917,
+  "checked_entries": 917,
+  "mismatches": 0,
+  "worktree_list": [
+    "E:/Game_AI_Agent/GreyRidgeGame       90dde40 [wp/integrate-v035]",
+    "E:/Game_AI_Agent/GreyRidgeGame_DEV01 90dde40 [dev/gr-dev-01-production]"
+  ],
+  "formal_matches_baseline": true
+}

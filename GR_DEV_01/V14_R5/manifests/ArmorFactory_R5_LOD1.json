@@ -1,0 +1,38 @@
+{
+  "asset": "ArmorFactory_R5",
+  "lod": 1,
+  "blender": "4.2.3 LTS",
+  "fbx": "E:\\Game_AI_Agent\\GreyRidge\\GR_DEV_01\\out\\Models\\ArmorFactory_R5_LOD1.fbx",
+  "fbx_bytes": 96780,
+  "fbx_sha256": "2EC7E2A60505D0CB8ECCF24C09E9BC505EFE2A1F6E13B94ED4601BC66285ECFC",
+  "tris": 4250,
+  "verts": 2566,
+  "bounds_min": [
+    -3.91,
+    -2.46,
+    0.0
+  ],
+  "bounds_max": [
+    4.102,
+    2.56,
+    5.02
+  ],
+  "size_m": [
+    8.012,
+    5.02,
+    5.02
+  ],
+  "materials": [
+    "M_BldBody",
+    "M_BldRoof",
+    "M_BldStripe",
+    "M_BldConcrete",
+    "M_BldMetal",
+    "M_BldDark",
+    "M_BldWood",
+    "M_BldGlass",
+    "M_BldCanvas"
+  ],
+  "uv_tile_m": 2.0,
+  "generated_utc": "2026-12-27T23:15:20.492317Z"
+}

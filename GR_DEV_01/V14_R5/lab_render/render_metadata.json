@@ -1,0 +1,172 @@
+{
+  "tool": "GRDev01V14R5Lab",
+  "unity_version": "6000.7.0f1",
+  "gpu": "NVIDIA Quadro K4100M",
+  "graphics_api": "Direct3D12",
+  "quality": "PC",
+  "pipeline": "PC_RPAsset",
+  "width": 1600, "height": 900,
+  "shot_count": 16,
+  "shots": [
+  {
+    "name": "01_blue_hero_quarter",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/01_blue_hero_quarter.png",
+    "width": 1600, "height": 900, "bytes": 1715647, "sha256": "E92D1968C81BA1D5EBB7AA3B3DF7805472FD68154F3AFAA6A953FB49868C093E",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 2.31, -0.05)", "pitch": 18, "yaw": 28, "ortho": 5.4, "dist": 29.7, "pos": "(-18.49, 11.49, -24.99)", "euler": "(18.0, 28.0, 0.0)"},
+    "relativeHeight": 0.428,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 74.359, "meanG": 55.487, "meanB": 33.018, "lumStd": 20.418, "minLum": 1.86, "maxLum": 173.048, "uniqueQ12": 153}
+  },
+  {
+    "name": "02_blue_rts_standard",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/02_blue_rts_standard.png",
+    "width": 1600, "height": 900, "bytes": 1488415, "sha256": "C642A4F68A4CDE117595DFAB81C134719CD54673E9E09FD297639A659FDB2055",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 2.11, -0.05)", "pitch": 52, "yaw": 0, "ortho": 8.2, "dist": 45.1, "pos": "(-5.23, 37.65, -27.81)", "euler": "(52.0, 0.0, 0.0)"},
+    "relativeHeight": 0.282,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 83.089, "meanG": 59.937, "meanB": 32.401, "lumStd": 17.727, "minLum": 3.148, "maxLum": 178.048, "uniqueQ12": 138}
+  },
+  {
+    "name": "03_blue_rts_mid_oblique",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/03_blue_rts_mid_oblique.png",
+    "width": 1600, "height": 900, "bytes": 1783828, "sha256": "FCD680E1578D0D545256C9F71C4535BEA533E41D0B01BF28980B752265D98E85",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 2.31, -0.05)", "pitch": 38, "yaw": -32, "ortho": 6.2, "dist": 34.1, "pos": "(9.01, 23.30, -22.83)", "euler": "(38.0, 328.0, 0.0)"},
+    "relativeHeight": 0.372,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 77.411, "meanG": 55.847, "meanB": 30.734, "lumStd": 19.251, "minLum": 3.86, "maxLum": 148.269, "uniqueQ12": 134}
+  },
+  {
+    "name": "04_blue_rear_boiler_chimney",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/04_blue_rear_boiler_chimney.png",
+    "width": 1600, "height": 900, "bytes": 1596290, "sha256": "730EE76BE2E4714D4FAFF81B119B74F144B536FD37AE7712881E23F660575C8D",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 2.51, -0.05)", "pitch": 18, "yaw": 148, "ortho": 5.2, "dist": 28.6, "pos": "(-19.65, 11.35, 23.02)", "euler": "(18.0, 148.0, 0.0)"},
+    "relativeHeight": 0.444,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 77.289, "meanG": 59.703, "meanB": 37.306, "lumStd": 30.629, "minLum": 0.86, "maxLum": 225.337, "uniqueQ12": 160}
+  },
+  {
+    "name": "05_blue_front_dock_closeup",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/05_blue_front_dock_closeup.png",
+    "width": 1600, "height": 900, "bytes": 1524451, "sha256": "F667A0D0A47FDCCF6E47D453B74E3B74B442788D7FF81BB6AC7356BD9C5CE040",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.38, 1.16, -1.85)", "pitch": 8, "yaw": 10, "ortho": 2.6, "dist": 28, "pos": "(-10.20, 5.06, -29.15)", "euler": "(8.0, 10.0, 0.0)"},
+    "relativeHeight": 0.888,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 59.146, "meanG": 51.348, "meanB": 41.284, "lumStd": 23.601, "minLum": 1.86, "maxLum": 135.056, "uniqueQ12": 137}
+  },
+  {
+    "name": "06_blue_annex_side_closeup",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/06_blue_annex_side_closeup.png",
+    "width": 1600, "height": 900, "bytes": 1445700, "sha256": "834F056B7C196310E3163557F846BA78CF91B1035955B87BF83BFDC89E3C3B6C",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-7.78, 1.86, -0.80)", "pitch": 6, "yaw": 72, "ortho": 2.6, "dist": 28, "pos": "(-34.27, 4.79, -9.40)", "euler": "(6.0, 72.0, 0.0)"},
+    "relativeHeight": 0.888,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 48.265, "meanG": 41.731, "meanB": 35.088, "lumStd": 30.619, "minLum": 0.213, "maxLum": 174.912, "uniqueQ12": 176}
+  },
+  {
+    "name": "07_blue_roof_hvac_closeup",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/07_blue_roof_hvac_closeup.png",
+    "width": 1600, "height": 900, "bytes": 1533453, "sha256": "CA4F63005EC7E36B537402557C22DB3B5355E82F3574697B54C08EC86A7F9275",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 3.86, 0.10)", "pitch": 55, "yaw": 24, "ortho": 3.2, "dist": 28, "pos": "(-11.77, 26.80, -14.57)", "euler": "(55.0, 24.0, 0.0)"},
+    "relativeHeight": 0.722,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 49.746, "meanG": 41.061, "meanB": 31.055, "lumStd": 23.56, "minLum": 2, "maxLum": 186.333, "uniqueQ12": 123}
+  },
+  {
+    "name": "08_blue_ground_low_angle",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/08_blue_ground_low_angle.png",
+    "width": 1600, "height": 900, "bytes": 1422873, "sha256": "1626B7BC893E095600A6B9CB08A9A9D9B9C860184DBC9871EDD32399B81C6AE1",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 1.96, -0.05)", "pitch": 5, "yaw": 22, "ortho": 5, "dist": 28, "pos": "(-15.68, 4.40, -25.91)", "euler": "(5.0, 22.0, 0.0)"},
+    "relativeHeight": 0.462,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 87.352, "meanG": 76.01, "meanB": 61.395, "lumStd": 31.428, "minLum": 2.072, "maxLum": 177.908, "uniqueQ12": 164}
+  },
+  {
+    "name": "09_blue_lod1_far_rts",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/09_blue_lod1_far_rts.png",
+    "width": 1600, "height": 900, "bytes": 1585043, "sha256": "14CCB0374A0463DCA6E747864C3F79AD5ECFFFECE012362A808E1D88F89459EA",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 2.21, -0.05)", "pitch": 50, "yaw": 10, "ortho": 14, "dist": 77, "pos": "(-13.83, 61.19, -48.79)", "euler": "(50.0, 10.0, 0.0)"},
+    "relativeHeight": 0.165,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 105.793, "meanG": 93.5, "meanB": 77.652, "lumStd": 12.623, "minLum": 46.833, "maxLum": 169.559, "uniqueQ12": 70}
+  },
+  {
+    "name": "10_blue_lod2_vfar",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/10_blue_lod2_vfar.png",
+    "width": 1600, "height": 900, "bytes": 441238, "sha256": "C3F3B9D5DBB6BA0747AFCDE31EFA8D1544185310B3D4F6EDFC0391B10E54F1F2",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-5.23, 2.31, -0.05)", "pitch": 50, "yaw": 10, "ortho": 32, "dist": 176, "pos": "(-24.88, 137.13, -111.46)", "euler": "(50.0, 10.0, 0.0)"},
+    "relativeHeight": 0.072,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 142.226, "meanG": 150.94, "meanB": 155.253, "lumStd": 12.358, "minLum": 105.231, "maxLum": 167.375, "uniqueQ12": 13}
+  },
+  {
+    "name": "11_red_hero_quarter",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/11_red_hero_quarter.png",
+    "width": 1600, "height": 900, "bytes": 1742813, "sha256": "9C135116729F013C36ECC687295A1A2CF2BC6C0A86C191EC053DA812E7234819",
+    "team": "red", "lighting": "standard",
+    "camera": {"target": "(5.17, 2.31, -0.05)", "pitch": 18, "yaw": 28, "ortho": 5.4, "dist": 29.7, "pos": "(-8.09, 11.49, -24.99)", "euler": "(18.0, 28.0, 0.0)"},
+    "relativeHeight": 0.428,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 77.617, "meanG": 56.389, "meanB": 32.529, "lumStd": 19.485, "minLum": 1.787, "maxLum": 173.12, "uniqueQ12": 143}
+  },
+  {
+    "name": "12_red_rts_standard",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/12_red_rts_standard.png",
+    "width": 1600, "height": 900, "bytes": 1485855, "sha256": "49CCC9F63F8C0FF8D0C3010624CBDF66746851408F33B39E034D60E083E5DDB2",
+    "team": "red", "lighting": "standard",
+    "camera": {"target": "(5.17, 2.11, -0.05)", "pitch": 52, "yaw": 0, "ortho": 8.2, "dist": 45.1, "pos": "(5.17, 37.65, -27.81)", "euler": "(52.0, 0.0, 0.0)"},
+    "relativeHeight": 0.282,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 83.47, "meanG": 60.077, "meanB": 32.32, "lumStd": 17.607, "minLum": 3.85, "maxLum": 178.048, "uniqueQ12": 131}
+  },
+  {
+    "name": "13_red_front_dock_closeup",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/13_red_front_dock_closeup.png",
+    "width": 1600, "height": 900, "bytes": 1522309, "sha256": "8360802831BD5C33D5CEAA99F7574265FA22F229A6FD6DC170D38DB383E1FF81",
+    "team": "red", "lighting": "standard",
+    "camera": {"target": "(5.02, 1.16, -1.85)", "pitch": 8, "yaw": 10, "ortho": 2.6, "dist": 28, "pos": "(0.20, 5.06, -29.15)", "euler": "(8.0, 10.0, 0.0)"},
+    "relativeHeight": 0.888,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 68.809, "meanG": 48.741, "meanB": 33.62, "lumStd": 22.255, "minLum": 1.86, "maxLum": 135.056, "uniqueQ12": 136}
+  },
+  {
+    "name": "14_red_rear_boiler_chimney",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/14_red_rear_boiler_chimney.png",
+    "width": 1600, "height": 900, "bytes": 1597240, "sha256": "A9C38D3D91F8E9B0432D9F49654D7252066706F6D710E5B5C59FC5F0B6387D22",
+    "team": "red", "lighting": "standard",
+    "camera": {"target": "(5.17, 2.51, -0.05)", "pitch": 18, "yaw": 148, "ortho": 5.2, "dist": 28.6, "pos": "(-9.25, 11.35, 23.02)", "euler": "(18.0, 148.0, 0.0)"},
+    "relativeHeight": 0.444,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 78.206, "meanG": 59.376, "meanB": 36.397, "lumStd": 31.267, "minLum": 0.787, "maxLum": 225.337, "uniqueQ12": 157}
+  },
+  {
+    "name": "15_both_teams_rts_overview",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/15_both_teams_rts_overview.png",
+    "width": 1600, "height": 900, "bytes": 1638078, "sha256": "4C35E1F0A4E6FE3DD996780F6B9B53A91F5625D630A785327F846C5007B571CE",
+    "team": "blue", "lighting": "standard",
+    "camera": {"target": "(-0.08, 2.31, -0.05)", "pitch": 45, "yaw": 15, "ortho": 13.5, "dist": 74.25, "pos": "(-13.67, 54.81, -50.76)", "euler": "(45.0, 15.0, 0.0)"},
+    "relativeHeight": 0.171,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 104.337, "meanG": 91.241, "meanB": 74.322, "lumStd": 13.168, "minLum": 43.476, "maxLum": 166.631, "uniqueQ12": 77}
+  },
+  {
+    "name": "16_blue_overcast_lighting",
+    "png": "E:/Game_AI_Agent/GreyRidge/GR_DEV_01/out/unity_lab_r5/16_blue_overcast_lighting.png",
+    "width": 1600, "height": 900, "bytes": 1646695, "sha256": "2BAF944C085C1E6E9BE06E87382821A9BD9F9C893333752AB2A1BAE6572131E5",
+    "team": "blue", "lighting": "overcast",
+    "camera": {"target": "(-5.23, 2.31, -0.05)", "pitch": 18, "yaw": 28, "ortho": 5.4, "dist": 29.7, "pos": "(-18.49, 11.49, -24.99)", "euler": "(18.0, 28.0, 0.0)"},
+    "relativeHeight": 0.428,
+    "activeRenderers": 3, "activeTris": 13210,
+    "imageCheck": {"decode": true, "pass": true, "meanR": 53.722, "meanG": 47.528, "meanB": 36.5, "lumStd": 16.209, "minLum": 2.072, "maxLum": 130.332, "uniqueQ12": 102}
+  }
+  ]
+}

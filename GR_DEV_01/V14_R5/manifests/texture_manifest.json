@@ -1,0 +1,276 @@
+{
+  "generator": "GR-DEV-01 V14 R5 gen_textures.py",
+  "equations": {
+    "smoothness": "1 - roughness"
+  },
+  "channel_contract": "T_PBR_Mask RGBA linear: R=Metallic, G=AO, B=1.0, A=Smoothness",
+  "textures": {
+    "M_BldBody_Blue": [
+      {
+        "file": "M_BldBody_Blue_Base.png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1803315,
+        "sha256": "EE1951B868418B9C771D2FD449A41BDEC09A686C181F1B79A073EEB1E92535E7"
+      }
+    ],
+    "M_BldBody_Red": [
+      {
+        "file": "M_BldBody_Red_Base.png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1715878,
+        "sha256": "72B58A7ED815E05A69EF3C10DBDFCEFF8F85DDB17E160AE1A34450E055A7EFF5"
+      }
+    ],
+    "M_BldBody": [
+      {
+        "file": "M_BldBody_Normal.png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2975421,
+        "sha256": "CB0EF92AB3F78CDF5112587150EE4B6057C6ED81B1E7684FE7F488E495E61541"
+      },
+      {
+        "file": "M_BldBody_Mask.png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3129053,
+        "sha256": "349FBB8B5121B7CF78C19C59B8E82C589EFC1B5E53AD1A5A78D9CAFADA0919DF",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldRoof_Blue": [
+      {
+        "file": "M_BldRoof_Blue_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 368663,
+        "sha256": "D3ECD20F4EA1077DECD58037F846E5E4993C6108434707D466BC597283B0E64B"
+      }
+    ],
+    "M_BldRoof_Red": [
+      {
+        "file": "M_BldRoof_Red_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 377265,
+        "sha256": "0DDC965214ABED775C82A3D988E4C45AEAE40B84F9A305815875E840F48C88D8"
+      }
+    ],
+    "M_BldRoof": [
+      {
+        "file": "M_BldRoof_Normal.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 770719,
+        "sha256": "D804C360CCC288519905D57164321DDD23FF18B985211C4C3A03C984306AD265"
+      },
+      {
+        "file": "M_BldRoof_Mask.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 799937,
+        "sha256": "D920C93007AD961AA4FAE4A88542EF217DF4D6E8BC2F9D712BECF61764DBD711",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldConcrete": [
+      {
+        "file": "M_BldConcrete_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 706930,
+        "sha256": "51B57BC07EBC5332496B21DADEB49F6CB68F677D214BF64935E2DBF8D99B5B9D"
+      },
+      {
+        "file": "M_BldConcrete_Normal.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1717642,
+        "sha256": "58B72B19B73955F3F56809AA2E0AACAA0CEF6FF224EC05769CDFC894889FB186"
+      },
+      {
+        "file": "M_BldConcrete_Mask.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 875670,
+        "sha256": "E9F269C271275C74C2ADE3576D86B72F0CE895A05DC47175F644240F377C81E2",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldConcrete_Red": [
+      {
+        "file": "M_BldConcrete_Red_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 695972,
+        "sha256": "836D100CF646639963931ED03327F5CC8C01452E0721CE3AB3B72067336CEAC5"
+      }
+    ],
+    "M_BldMetal": [
+      {
+        "file": "M_BldMetal_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 664280,
+        "sha256": "56763F6DA594414D504382E067C9F5B491D2AB43EACDC8861DD93BFE72CF1944"
+      },
+      {
+        "file": "M_BldMetal_Normal.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 967185,
+        "sha256": "6C8CF78730AF8E3767944F3A20ED6CADC5101D81622B7BE4F759BF9630C05822"
+      },
+      {
+        "file": "M_BldMetal_Mask.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1230280,
+        "sha256": "1D190947A0C0BCE5DFE97B88C7A2942F730A67B86D956AC686DBDF415F5841AC",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldDark": [
+      {
+        "file": "M_BldDark_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 304744,
+        "sha256": "80B2729BD3A31A7ED6CC6544965A1B22A6F0783833284FA22F92476CE36EA9D6"
+      },
+      {
+        "file": "M_BldDark_Normal.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 870562,
+        "sha256": "B87EA9B517B0E53F5822EA2032EE6BFBC5A7181B68C5FCA5D46674AA969CC1C3"
+      },
+      {
+        "file": "M_BldDark_Mask.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1140860,
+        "sha256": "C30630D53ADDDF0BB2272EDABB5A84C113BFEC1AE1E7A72EA3B02DF6C1A1F181",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldWood": [
+      {
+        "file": "M_BldWood_Base.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 825533,
+        "sha256": "A23CF8E308CE2D2C8D432B2BE66D7C2DFC820B63F90AD006FCC148CA70FFCDCC"
+      },
+      {
+        "file": "M_BldWood_Normal.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1462502,
+        "sha256": "819066B26966A4FEA48DA49F307EB7344FDC772D08E0C8F44856BCE830A93B64"
+      },
+      {
+        "file": "M_BldWood_Mask.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1007967,
+        "sha256": "16DF612D04894D1FF06877FA275C87DDDCFA42035CE69668AF72384561906D58",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldGlass": [
+      {
+        "file": "M_BldGlass_Base.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 39809,
+        "sha256": "F95FDF898E56C27A887FCA3BDFD05E3E63F5E24FCC12D3508C82DC7E92DD6785"
+      },
+      {
+        "file": "M_BldGlass_Normal.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 19464,
+        "sha256": "07AC4FEB71977491C3B48E46A6B2A6DF616D148D435108B5E5810C55B79958F6"
+      },
+      {
+        "file": "M_BldGlass_Mask.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 60637,
+        "sha256": "C11501B9BF8BB909BCB81F4D53B41A04B90E4752BE73D87E9F255580AC14F56C",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldStripe_Blue": [
+      {
+        "file": "M_BldStripe_Blue_Base.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 141514,
+        "sha256": "F6FC406483218304018CAB2E39A7D2A3DF2FD81908DE15C062CE5157EED424F3"
+      }
+    ],
+    "M_BldStripe_Red": [
+      {
+        "file": "M_BldStripe_Red_Base.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 140301,
+        "sha256": "070FF10C008FA4D4D52C7ED39D1393DD8F54FB6F95F0D5D382B1331733DEAD21"
+      }
+    ],
+    "M_BldStripe": [
+      {
+        "file": "M_BldStripe_Normal.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 110495,
+        "sha256": "522D6A89A5D560245C57FC2CC9A748D600B994F777305398BCAC9D45DA8A7AB8"
+      },
+      {
+        "file": "M_BldStripe_Mask.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 226189,
+        "sha256": "159AB2C2EEDF98ACF42E8AD7FB7DD6A176DADFAEB9AAAF4567722345467A5481",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ],
+    "M_BldCanvas": [
+      {
+        "file": "M_BldCanvas_Base.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 122231,
+        "sha256": "C9BE4EDC55C8B832E40887ADE61376A1714D93633E6149FF93F1130D77BF3101"
+      },
+      {
+        "file": "M_BldCanvas_Normal.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 374467,
+        "sha256": "7B7F564BFC7BAB11DDD04361E47A5B1A1878F28B4367E66279ABE550FAAC03B6"
+      },
+      {
+        "file": "M_BldCanvas_Mask.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 233423,
+        "sha256": "590D7EEDCC915AB1D5FC6DE980C812A995A21B0D7C5AE44ADE97133C602426B8",
+        "channels": "R=Metallic G=AO B=1.0 A=Smoothness(1-Roughness)",
+        "smoothness_eq_1_minus_roughness": true
+      }
+    ]
+  }
+}

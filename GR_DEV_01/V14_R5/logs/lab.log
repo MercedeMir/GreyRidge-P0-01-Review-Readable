@@ -1,0 +1,28 @@
+[GRDev01R5Lab] START 2026-12-27T23:45:52.5941042Z unity=6000.7.0f1 out=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5 quality=PC gpu=NVIDIA Quadro K4100M api=Direct3D12
+[GRDev01R5Lab] SETTINGS quality=PC pipeline=PC_RPAsset colorSpace=Linear
+[GRDev01R5Lab] POSTFX profile=P1PostFx_Profile components=4
+[GRDev01R5Lab] MAT_SUMMARY team=0 renderers=3 slots=24 mapped=24 missing=0
+[GRDev01R5Lab] LODGROUP team=0 count=3 thresholds=0.30/0.10/0.03 collider=(8.02, 5.02, 5.02)
+[GRDev01R5Lab] MAT_SUMMARY team=1 renderers=3 slots=24 mapped=24 missing=0
+[GRDev01R5Lab] LODGROUP team=1 count=3 thresholds=0.30/0.10/0.03 collider=(8.02, 5.02, 5.02)
+[GRDev01R5Lab] BLUE_BOUNDS min=(-8.92, 0.00, -2.36) max=(-1.54, 4.62, 2.26) size=(7.38, 4.62, 4.62)
+[GRDev01R5Lab] RED_BOUNDS min=(1.48, 0.00, -2.36) max=(8.86, 4.62, 2.26) size=(7.38, 4.62, 4.62)
+[GRDev01R5Lab] LAB_SCENE_SAVED Assets/GreyRidge/Art/Scenes/GRDev01_R5_Lab.unity
+[GRDev01R5Lab] SHOT 01_blue_hero_quarter path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\01_blue_hero_quarter.png bytes=1715647 check=PASS std=20.418 uniq=153 activeRenderers=3 activeTris=13210 relH=0.428 sha256=E92D1968C81BA1D5
+[GRDev01R5Lab] SHOT 02_blue_rts_standard path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\02_blue_rts_standard.png bytes=1488415 check=PASS std=17.727 uniq=138 activeRenderers=3 activeTris=13210 relH=0.282 sha256=C642A4F68A4CDE11
+[GRDev01R5Lab] SHOT 03_blue_rts_mid_oblique path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\03_blue_rts_mid_oblique.png bytes=1783828 check=PASS std=19.251 uniq=134 activeRenderers=3 activeTris=13210 relH=0.372 sha256=FCD680E1578D0D54
+[GRDev01R5Lab] SHOT 04_blue_rear_boiler_chimney path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\04_blue_rear_boiler_chimney.png bytes=1596290 check=PASS std=30.629 uniq=160 activeRenderers=3 activeTris=13210 relH=0.444 sha256=730EE76BE2E4714D
+[GRDev01R5Lab] SHOT 05_blue_front_dock_closeup path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\05_blue_front_dock_closeup.png bytes=1524451 check=PASS std=23.601 uniq=137 activeRenderers=3 activeTris=13210 relH=0.888 sha256=F667A0D0A47FDCCF
+[GRDev01R5Lab] SHOT 06_blue_annex_side_closeup path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\06_blue_annex_side_closeup.png bytes=1445700 check=PASS std=30.619 uniq=176 activeRenderers=3 activeTris=13210 relH=0.888 sha256=834F056B7C196310
+[GRDev01R5Lab] SHOT 07_blue_roof_hvac_closeup path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\07_blue_roof_hvac_closeup.png bytes=1533453 check=PASS std=23.56 uniq=123 activeRenderers=3 activeTris=13210 relH=0.722 sha256=CA4F63005EC7E36B
+[GRDev01R5Lab] SHOT 08_blue_ground_low_angle path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\08_blue_ground_low_angle.png bytes=1422873 check=PASS std=31.428 uniq=164 activeRenderers=3 activeTris=13210 relH=0.462 sha256=1626B7BC893E0956
+[GRDev01R5Lab] SHOT 09_blue_lod1_far_rts path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\09_blue_lod1_far_rts.png bytes=1585043 check=PASS std=12.623 uniq=70 activeRenderers=3 activeTris=13210 relH=0.165 sha256=14CCB0374A0463DC
+[GRDev01R5Lab] SHOT 10_blue_lod2_vfar path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\10_blue_lod2_vfar.png bytes=441238 check=PASS std=12.358 uniq=13 activeRenderers=3 activeTris=13210 relH=0.072 sha256=C3F3B9D5DBB6BA07
+[GRDev01R5Lab] SHOT 11_red_hero_quarter path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\11_red_hero_quarter.png bytes=1742813 check=PASS std=19.485 uniq=143 activeRenderers=3 activeTris=13210 relH=0.428 sha256=9C135116729F013C
+[GRDev01R5Lab] SHOT 12_red_rts_standard path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\12_red_rts_standard.png bytes=1485855 check=PASS std=17.607 uniq=131 activeRenderers=3 activeTris=13210 relH=0.282 sha256=49CCC9F63F8C0FF8
+[GRDev01R5Lab] SHOT 13_red_front_dock_closeup path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\13_red_front_dock_closeup.png bytes=1522309 check=PASS std=22.255 uniq=136 activeRenderers=3 activeTris=13210 relH=0.888 sha256=8360802831BD5C33
+[GRDev01R5Lab] SHOT 14_red_rear_boiler_chimney path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\14_red_rear_boiler_chimney.png bytes=1597240 check=PASS std=31.267 uniq=157 activeRenderers=3 activeTris=13210 relH=0.444 sha256=A9C38D3D91F8E9B0
+[GRDev01R5Lab] SHOT 15_both_teams_rts_overview path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\15_both_teams_rts_overview.png bytes=1638078 check=PASS std=13.168 uniq=77 activeRenderers=3 activeTris=13210 relH=0.171 sha256=4C35E1F0A4E6FE3D
+[GRDev01R5Lab] SHOT 16_blue_overcast_lighting path=E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\16_blue_overcast_lighting.png bytes=1646695 check=PASS std=16.209 uniq=102 activeRenderers=3 activeTris=13210 relH=0.428 sha256=2BAF944C085C1E6E
+[GRDev01R5Lab] METADATA E:\Game_AI_Agent\GreyRidge\GR_DEV_01\out\unity_lab_r5\render_metadata.json
+[GRDev01R5Lab] DONE shots=16
