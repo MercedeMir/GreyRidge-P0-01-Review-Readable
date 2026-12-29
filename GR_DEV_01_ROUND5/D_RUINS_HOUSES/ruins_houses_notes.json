@@ -1,0 +1,9 @@
+{
+  "track": "D_RUINS_HOUSES",
+  "houses": "P1BattlefieldMap.AddR5HouseEnvelope: roof structure, eaves, wall thickness, window/door recess proportion, chimney, foundation/ground contact",
+  "ruinsLog": "[P1Art] R5_RUINS layers=stone/brick/wood/char/tile ruins=4 tiles=146 bricks=80 char=16",
+  "verdict": {
+    "houses": "PARTIAL (self-assessment)",
+    "ruins": "PARTIAL (self-assessment)"
+  }
+}

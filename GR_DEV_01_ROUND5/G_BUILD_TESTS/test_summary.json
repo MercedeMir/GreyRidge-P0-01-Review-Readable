@@ -1,0 +1,152 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:17.106844+00:00",
+  "r4Baseline": {
+    "editmode": 387,
+    "playmode": 71
+  },
+  "finalEditMode": {
+    "total": 394,
+    "passed": 394,
+    "failed": 0,
+    "skipped": 0,
+    "file": "r5_editmode_final.xml"
+  },
+  "finalPlayMode": {
+    "mode": "single-process full suite HUNG in 4 attempts; per-class isolated runs only",
+    "singleProcessFullRun": "HUNG (4 attempts: r5_playmode_attempt1.log, r5_playmode2.log, r5_playmode3.log, r5_playmode4.log)",
+    "isolatedClasses": 12,
+    "total": 74,
+    "passed": 74,
+    "failed": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "class": "P1ArtilleryFactoryV15APlayModeTests",
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1ArtilleryFactoryV15APlayModeTests.xml"
+      },
+      {
+        "class": "P1ConquestPlayModeTests",
+        "total": 22,
+        "passed": 22,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1ConquestPlayModeTests.xml"
+      },
+      {
+        "class": "P1CoreDefectClosurePlayModeTests",
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1CoreDefectClosurePlayModeTests.xml"
+      },
+      {
+        "class": "P1MenuPlayModeTests",
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1MenuPlayModeTests.xml"
+      },
+      {
+        "class": "P1MenuSceneFlowPlayModeTests",
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1MenuSceneFlowPlayModeTests.xml"
+      },
+      {
+        "class": "P1ProductionTechPlayModeTests",
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1ProductionTechPlayModeTests.xml"
+      },
+      {
+        "class": "P1RedAiTechPlayModeTests",
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1RedAiTechPlayModeTests.xml"
+      },
+      {
+        "class": "P1ResearchCenterV15BPlayModeTests",
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1ResearchCenterV15BPlayModeTests.xml"
+      },
+      {
+        "class": "P1Round5PlayModeTests",
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1Round5PlayModeTests.xml"
+      },
+      {
+        "class": "P1RuntimePlayModeTests",
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1RuntimePlayModeTests.xml"
+      },
+      {
+        "class": "P1TankBarrelElevationPlayModeTests",
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1TankBarrelElevationPlayModeTests.xml"
+      },
+      {
+        "class": "P1TouchUiPlayModeTests",
+        "total": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "file": "r5_play_cls_P1TouchUiPlayModeTests.xml"
+      }
+    ]
+  },
+  "newTests": {
+    "editMode": 7,
+    "editModeFile": "Assets/Tests/EditMode/P1Round5VisualPerfEditModeTests.cs",
+    "playMode": 3,
+    "playModeFile": "Assets/Tests/PlayMode/P1Round5PlayModeTests.cs"
+  },
+  "defectFoundByNewTest": "P1Round5PlayModeTests pass 1 failed 1/3 (warmup host R5_LoadWarmup not destroyed); fixed P1R5Warmup.cs (Destroy(gameObject)) + test waits 1 frame for deferred Destroy; rerun 3/3 passed.",
+  "hangLogs": [
+    {
+      "log": "r5_playmode_attempt1.log",
+      "bytes": 51748044,
+      "sha256": "96890B2C578CACF8F5F1B41A921C8D3299F7F5852DB26A078479CADF2CE8630E"
+    },
+    {
+      "log": "r5_playmode2.log",
+      "bytes": 55968846,
+      "sha256": "BE13CC84B594A0B1E87A3F3FE2257CA07EE5E193511DFB3448898F8BC4CDAEDF"
+    },
+    {
+      "log": "r5_playmode3.log",
+      "bytes": 55045566,
+      "sha256": "2C90A552BC7D1EA9272EC0AFB5DA6898170E8790BB051A21B615F8F137633CC8"
+    },
+    {
+      "log": "r5_playmode4.log",
+      "bytes": 56154276,
+      "sha256": "4702B59E1897C073A16B30662D509348F0E8DBD963852170B7CB60F24946AE5C"
+    }
+  ],
+  "verdict": "EditMode PASS; PlayMode stability PARTIAL (per-class 74/74, single-process full-suite still hangs; root cause not conclusively proven)",
+  "noTestDeletion": "No existing test was deleted, skipped or had assertions modified."
+}

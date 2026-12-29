@@ -1,0 +1,185 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:20.711246+00:00",
+  "files": [
+    {
+      "label": "env texture Tex_P1GroundPBR_Base_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V7.png",
+      "bytes": 5335152,
+      "sha256": "3040AD63DBF6B65526CC794C817DF540286F4592C0BD808E91354B4C76217741"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_Normal_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V7.png",
+      "bytes": 17028,
+      "sha256": "E92273FEFCD7A4ECFB607AF08682A6587544CE9706AF9C6DF9D1C39C781302F5"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_AO_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V7.png",
+      "bytes": 1568438,
+      "sha256": "5BD94390F068339AE6D049E672D56F2A4E59E9115A915FBE15436CEF5540C90E"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_Rough_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V7.png",
+      "bytes": 1297019,
+      "sha256": "B3EF858BD6DB3A48B3033173F3F0CA5991E574D64CCCA3D03F0E5F085646A838"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_MS_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_MS_V7.png",
+      "bytes": 2982418,
+      "sha256": "3EC2D4E3AAF3729009A889D74564B4B44D0E1FF6ACD8C6E1C92A0EA482B04421"
+    },
+    {
+      "label": "env texture Tex_RoadShoulder_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RoadShoulder_V7.png",
+      "bytes": 120113,
+      "sha256": "290C3A1E70537D064BF541EE593229AFB9FBCA43BB0F89C23D346A3C4EDFA559"
+    },
+    {
+      "label": "env texture Tex_RoadShoulder_Normal_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RoadShoulder_Normal_V7.png",
+      "bytes": 2464,
+      "sha256": "6A7FC65A234FA177EE453E5DFE6C7D4E1FE46710CD38166C0F94ADE739FB8889"
+    },
+    {
+      "label": "env texture Tex_Bark_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_Bark_V7.png",
+      "bytes": 88954,
+      "sha256": "008D1AAD30E00186B6B831E558763319A81122FF8309CCEB08FA69E9CE0695EC"
+    },
+    {
+      "label": "env texture Tex_Bark_Normal_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_Bark_Normal_V7.png",
+      "bytes": 5472,
+      "sha256": "783E496DC96C915C1C8BB8B05EE5A4642F1FF78654D1D2B2498E7AFB0BE1BF79"
+    },
+    {
+      "label": "env texture Tex_FoliageNeedleCard_V7.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageNeedleCard_V7.png",
+      "bytes": 20820,
+      "sha256": "DEC8A20AD6B03AFE89F03992256F410C3E85450E5CC6EAE324EC9E091880C3DB"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_Base_V6.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V6.png",
+      "bytes": 2226002,
+      "sha256": "29AC314AECD238DBF94FB2779E7E21FF154959BF5754887E937C2D527B06D53B"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_Normal_V6.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V6.png",
+      "bytes": 6456775,
+      "sha256": "9A320FBD01E54E05C672C08E34C4ADA4E7456DDC791DCF4736FBB5F23226BB25"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_AO_V6.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V6.png",
+      "bytes": 2331952,
+      "sha256": "C1AB5351279AF54ADF778515883F02597893694967A6D24AAFEB99C2DCEBE4C3"
+    },
+    {
+      "label": "env texture Tex_P1GroundPBR_Rough_V6.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V6.png",
+      "bytes": 310703,
+      "sha256": "1559AA84FABC2D224B9F2BAB41F21CF4F101A8FC03FCEDA581BF8EBAA9669CB3"
+    },
+    {
+      "label": "env texture Tex_RockPBR_Base.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Base.png",
+      "bytes": 322903,
+      "sha256": "E206E2544680D4427249E51A083A0A4B46616A522F7716D22B0F1F7BDABAF313"
+    },
+    {
+      "label": "env texture Tex_RockPBR_Normal.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Normal.png",
+      "bytes": 664838,
+      "sha256": "0B8BC512D9F8BBAE05A35D2F6AB21255AA5A23F551CADF2E2E1063DDF31C9B3F"
+    },
+    {
+      "label": "env texture Tex_RockPBR_Mask.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Mask.png",
+      "bytes": 352590,
+      "sha256": "04E3ECC7625950635DD5697594C5319E565136CB6319DE609F1E7C51743D1A4B"
+    },
+    {
+      "label": "env texture Tex_FoliageLeafCard_Green.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Green.png",
+      "bytes": 37358,
+      "sha256": "7FF1050B255C1EA0DF49EC9156854F591318F16E0EF7C2125CA2FA0E2BB4E6F1"
+    },
+    {
+      "label": "env texture Tex_FoliageLeafCard_Dry.png",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Dry.png",
+      "bytes": 41682,
+      "sha256": "D17C074540DCD8B6C4B1735CA8711516848D11E74531AE4D5277AA53BAEB1FEF"
+    },
+    {
+      "label": "runtime P1BattlefieldArt.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs",
+      "bytes": 165779,
+      "sha256": "05697E94ACA7961247641C401BCD76FFAE3FED1C03DF3107072C1DD931DB7925"
+    },
+    {
+      "label": "runtime P1BattlefieldMap.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs",
+      "bytes": 88059,
+      "sha256": "04B3343CC32BA2FC459DE5FF621512FB2578FF6DAA64529CF7E729A156308779"
+    },
+    {
+      "label": "runtime P1Grid.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Grid.cs",
+      "bytes": 11044,
+      "sha256": "DA3A5B7F9CFA4B0191A821BFFA27845ACDA0DC3BCA01A07D7ABDA7C9EB91E22C"
+    },
+    {
+      "label": "runtime P1Tank.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Tank.cs",
+      "bytes": 75448,
+      "sha256": "BBD296A91A73F71670E785520256CC247F9E8217179B9FD0DCF4615A34C6456C"
+    },
+    {
+      "label": "runtime P1CombatVfx.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs",
+      "bytes": 57845,
+      "sha256": "2BFE508DDFF2CAAF36A908FDB7FA30781F3F3C4E9128CD0C47B9E43D4F322692"
+    },
+    {
+      "label": "runtime P1R5Warmup.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs",
+      "bytes": 6557,
+      "sha256": "AFC64FF56B91577724993B349FA90EF4852FD5CE140BA147CE4F51EB753B0D59"
+    },
+    {
+      "label": "runtime P1R53R5Detail.cs",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R53R5Detail.cs",
+      "bytes": 27860,
+      "sha256": "0F0B910A10F2BB40C61E9CABADA4BDDAB6A09B3553D9291E913AA75248798328"
+    },
+    {
+      "label": "test P1Round5VisualPerfEditModeTests.cs",
+      "path": "Assets/Tests/EditMode/P1Round5VisualPerfEditModeTests.cs",
+      "bytes": 10712,
+      "sha256": "0358C0EE919A7D5E1015149F14C214E98A29A68677C629FB90A6EB112845E14A"
+    },
+    {
+      "label": "test P1Round5PlayModeTests.cs",
+      "path": "Assets/Tests/PlayMode/P1Round5PlayModeTests.cs",
+      "bytes": 7307,
+      "sha256": "B65DEE36A6089070EB39FE453E5EF0B9C0D8D71B42622810FC31D0ADC3541753"
+    },
+    {
+      "label": "Windows exe",
+      "path": "Builds/Round5/PC/GreyRidgeFrontline_R5_Win64.exe",
+      "bytes": 575488,
+      "sha256": "729E4487C655A72B64E6C69E5BBACC3B61FC2B672497017D4F0B624D585EB3AB"
+    },
+    {
+      "label": "Android APK",
+      "path": "Builds/Round5/Android/GreyRidgeFrontline_R5_v0.44-dev_arm64_release.apk",
+      "bytes": 164542046,
+      "sha256": "C94391B40A826ADB2A7E2A9E5D181B3E7ECEF49D0F89AEE87C06265AFEEDEC99"
+    }
+  ]
+}

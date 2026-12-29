@@ -1,0 +1,54 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:13.815742+00:00",
+  "method": "MainAgent 自评，依据 R5 真实 Unity PlayMode 截图；不代表 ChatGPT 独立验收。",
+  "scale": {
+    "A": "保留，可进入产品候选",
+    "B": "精修后保留",
+    "C": "大幅重制",
+    "D": "仅占位/不进入最终产品"
+  },
+  "assets": [
+    {
+      "area": "地表材质",
+      "asset": "P1BattlefieldArt.matGround + Tex_P1GroundPBR_*_V7",
+      "grade": "B",
+      "issues": "V7.1 按坡度/高度/道路遮罩/低频噪声做 7 类地表混合，整体均值 sRGB [114.2,113.3,84.3]；真实观感与斑驳是否消除待独立审图。"
+    },
+    {
+      "area": "道路",
+      "asset": "P1BattlefieldMap.R5RoadSegment (7 跨拱形核心+路肩+尘化+轮胎槽+碎石+宽度变化+破损)",
+      "grade": "B",
+      "issues": "由平面带升级为结构化路段；需独立审图与近景复核。"
+    },
+    {
+      "area": "植被-乔木/枯树",
+      "asset": "P1BattlefieldArt.BuildR5TreeLayer",
+      "grade": "B",
+      "issues": "R5_TREE_LAYER trees=77 broadleaf=12 dead=5 branches=1146 canopyCards=1614 needleCard=V7 bark=V7；专项 DrawCalls/过绘/纹理内存未单列。"
+    },
+    {
+      "area": "岩石",
+      "asset": "R4 RockPBR retained",
+      "grade": "C",
+      "issues": "本轮未重制岩石网格/贴图。"
+    },
+    {
+      "area": "民房",
+      "asset": "P1BattlefieldMap.AddR5HouseEnvelope",
+      "grade": "B",
+      "issues": "屋顶/屋檐/墙厚/门窗凹进/烟囱/基础；待独立审图。"
+    },
+    {
+      "area": "废墟",
+      "asset": "P1BattlefieldMap.EmitRuinLayers",
+      "grade": "B",
+      "issues": "R5_RUINS layers=stone/brick/wood/char/tile ruins=4 tiles=146 bricks=80 char=16；待独立审图。"
+    },
+    {
+      "area": "V14 ArmorFactory R5.3",
+      "asset": "ArmorFactory_R5_3 + P1R53R5Detail",
+      "grade": "B",
+      "issues": "运行时 7 子网格 5728 顶点细节层，LOD 0.14/0.065/0.01 实测不变；冷蓝阴影/盒状感待独立审图。"
+    }
+  ]
+}

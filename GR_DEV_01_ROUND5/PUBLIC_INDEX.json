@@ -1,0 +1,132 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:24.285561+00:00",
+  "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+  "branch": "gr-dev-01-round5",
+  "prefix": "GR_DEV_01_ROUND5",
+  "localDevCommit": "8b9da51115d91a766d64972834d8b10d7339a159",
+  "round4Baseline": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
+  "formalHeadProtected": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "incompleteStatus": "PENDING_PUSH_AND_ANONYMOUS_READBACK",
+  "keyEntries": [
+    {
+      "path": "README.md",
+      "kind": "entry",
+      "exists": true,
+      "bytes": 2115,
+      "sha256": "b4d80183c37a6abe601441a2a4d1754a82f91f301ea1ab292f52d7f620c51d50"
+    },
+    {
+      "path": "FINAL_REPORT.md",
+      "kind": "final_report",
+      "exists": true,
+      "bytes": 27743,
+      "sha256": "ff459a5e991ea91714e7c6ad1d2f81b22a951f285540702c95633d3278e73536"
+    },
+    {
+      "path": "INDEX.md",
+      "kind": "index",
+      "exists": true,
+      "bytes": 1818,
+      "sha256": "6b356267f68c6c1d0448bee82c77a177001a346592efcf2e40ad339d4572e930"
+    },
+    {
+      "path": "A_ENVIRONMENT/playmode_r5/01_playmode_r51_blue_cluster_overview.png",
+      "kind": "real_unity_screenshot",
+      "exists": true,
+      "bytes": 2663945,
+      "sha256": "aa15d1a330cb516bed0fde4ce4efa15dc7cae1bdf4d9f65fcdeabfa17861929b"
+    },
+    {
+      "path": "A_ENVIRONMENT/playmode_r5/02_playmode_r51_armor_rts_standard.png",
+      "kind": "real_unity_screenshot",
+      "exists": true,
+      "bytes": 2251247,
+      "sha256": "a2b1f61d038d6e65a4c48e0aca4ea4f62efc023715473285af9e0371528337f8"
+    },
+    {
+      "path": "A_ENVIRONMENT/compare_ground_V6_V7/ground_V7_1_Base.png",
+      "kind": "v7_texture",
+      "exists": true,
+      "bytes": 5335152,
+      "sha256": "3040ad63dbf6b65526cc794c817df540286f4592c0bd808e91354b4c76217741"
+    },
+    {
+      "path": "E_V14_R53/lod_runtime.json",
+      "kind": "lod_runtime",
+      "exists": true,
+      "bytes": 3471,
+      "sha256": "afd363f9596f03e5bce414a9f675af12d417acd0485c244adb0a659c4f6a0f47"
+    },
+    {
+      "path": "F_PERFORMANCE/perf_comparison_r4_r5.json",
+      "kind": "perf_comparison",
+      "exists": true,
+      "bytes": 7536,
+      "sha256": "15f0d9f39174936b104a12b27b49986037948557ef9f16a691cec2590571b3e8"
+    },
+    {
+      "path": "F_PERFORMANCE/final2_r1/raw_csv/perf_raw_production.csv",
+      "kind": "raw_csv",
+      "exists": true,
+      "bytes": 94422,
+      "sha256": "f92b6e62a30c8cfd28c117d8a4479d50488ff8ca24b30bfe5459a700faebdc79"
+    },
+    {
+      "path": "G_BUILD_TESTS/android_apk_audit.json",
+      "kind": "apk_audit",
+      "exists": true,
+      "bytes": 1686,
+      "sha256": "3046edeaf75f4e38aa4537722fd85a7e295cbe8470ef4df5b84676c6ced9ea63"
+    },
+    {
+      "path": "G_BUILD_TESTS/test_summary.json",
+      "kind": "tests",
+      "exists": true,
+      "bytes": 4458,
+      "sha256": "5157a753a4d4c59744af2c3e4a6bb2b891e12531c76bb0677041179179a2b89e"
+    },
+    {
+      "path": "H_UI/C_PC_UI/ui_metrics.md",
+      "kind": "pc_ui_metrics",
+      "exists": true,
+      "bytes": 5349,
+      "sha256": "9e264925cbf8718079ef54a585a086e05f71ccac093a05cfab180a9db0e94c70"
+    },
+    {
+      "path": "H_UI/D_ANDROID_UI/ui_metrics_all.md",
+      "kind": "android_ui_metrics_simulation",
+      "exists": true,
+      "bytes": 5349,
+      "sha256": "9e264925cbf8718079ef54a585a086e05f71ccac093a05cfab180a9db0e94c70"
+    },
+    {
+      "path": "I_PROTECTION_GIT/protection_verification.json",
+      "kind": "formal_protection",
+      "exists": true,
+      "bytes": 1421,
+      "sha256": "77a4f8af2c4033752151935113d034ee51ff2705aa525a8ab0f89eb84d01c8ed"
+    }
+  ],
+  "verdicts": {
+    "terrain": "PARTIAL",
+    "roads": "PARTIAL",
+    "vegetation": "PARTIAL",
+    "rocks": "PARTIAL",
+    "houses": "PARTIAL",
+    "ruins": "PARTIAL",
+    "v14_r53": "PARTIAL",
+    "windows_perf": "PARTIAL",
+    "playmode_stability": "PARTIAL",
+    "pc_ui": "PASS_TECHNICAL",
+    "android_ui": "BLOCKED",
+    "windows_build": "PASS",
+    "android_build": "PASS_TECHNICAL",
+    "android_shader_warning": "FAIL",
+    "android_real_device": "BLOCKED",
+    "formal_protection": "PASS",
+    "editmode": "394/394",
+    "playmode_isolated_by_class": "74/74",
+    "playmode_single_process_full_run": "HUNG_4_ATTEMPTS"
+  },
+  "disclaimer": "MainAgent自评，不构成ChatGPT独立审查结论；不签署美术/UI/产品整体PASS。"
+}

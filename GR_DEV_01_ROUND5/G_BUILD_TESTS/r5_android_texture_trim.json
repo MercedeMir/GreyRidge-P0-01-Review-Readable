@@ -1,0 +1,16 @@
+{
+  "note": "R5 Android 包体优化：仅对旧版地表备份贴图（V2/V3/V4/V5/Splat/初代PBR）加 Android 平台覆盖，降为 256px ASTC_6x6；源文件完整保留，PC 与编辑器读取不受影响；当前运行时地表使用 V7，V6 由 R5 Setup 保留 1024 ASTC_6x6。",
+  "trimmed": [
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_AO.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V3.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V4.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V5.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_MS.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_MS_V3.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Normal.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V3.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundSplat.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"},
+    {"asset":"Assets/_Project/Resources/P1Battlefield/Tex_P1GroundSplat_V2.png","beforeMax":256,"beforeFormat":"ASTC_6x6","afterMax":256,"afterFormat":"ASTC_6x6"}
+  ]
+}

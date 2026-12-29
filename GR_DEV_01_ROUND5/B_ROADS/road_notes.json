@@ -1,0 +1,19 @@
+{
+  "track": "B_ROADS",
+  "source": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs",
+  "r5": [
+    "7-span arched road core",
+    "shoulders",
+    "edge dusting",
+    "tire ruts",
+    "gravel/bare soil patches",
+    "width variation",
+    "local damage / irregular edges"
+  ],
+  "textures": [
+    "Tex_RoadShoulder_V7.png",
+    "Tex_RoadShoulder_Normal_V7.png"
+  ],
+  "functional": "no pathfinding/collision/placement/border changes; full EditMode/PlayMode regression passed",
+  "verdict": "PARTIAL (self-assessment, pending independent visual review)"
+}

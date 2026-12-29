@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.2952456">
+  <test-suite type="TestSuite" id="1095" name="灰脊战线" fullname="灰脊战线" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.295246" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1182" name="GreyRidge.P1.Tests.PlayMode.dll" fullname="E:/Game_AI_Agent/GreyRidgeGame_DEV01/Library/ScriptAssemblies/GreyRidge.P1.Tests.PlayMode.dll" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.267726" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="17588" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1183" name="GreyRidge" fullname="GreyRidge" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.265165" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1184" name="P1" fullname="GreyRidge.P1" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.261440" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1185" name="Tests" fullname="GreyRidge.P1.Tests" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.256274" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1186" name="PlayMode" fullname="GreyRidge.P1.Tests.PlayMode" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.253430" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1151" name="P1MenuSceneFlowPlayModeTests" fullname="GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests" classname="GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:59Z" duration="6.230580" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1152" name="WpS2_05_MainMenu_Settings_StartBattle_Pause_ReturnToMainMenu_FreshRestart" fullname="GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests.WpS2_05_MainMenu_Settings_StartBattle_Pause_ReturnToMainMenu_FreshRestart" methodname="WpS2_05_MainMenu_Settings_StartBattle_Pause_ReturnToMainMenu_FreshRestart" classname="GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests" runstate="Runnable" seed="1525226996" result="Passed" start-time="2026-12-29 03:52:53Z" end-time="2026-12-29 03:52:57Z" duration="4.156685" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[P1] SETTINGS_LOAD master_volume=100 vibration=on
+[P1] SETTINGS_SAVE master_volume=80
+[P1] SETTINGS_SAVE vibration=on
+[P1] GREYRIDGE_MAINMENU_READY version=0.44 master_volume=80 vibration=on
+[P1] SETTINGS_SAVE master_volume=70
+[P1] MENU_ACTION volume before=80 after=70
+[P1] SETTINGS_SAVE master_volume=80
+[P1] MENU_ACTION volume before=70 after=80
+[P1] SETTINGS_SAVE vibration=off
+[P1] MENU_ACTION vibration=off
+[P1] SETTINGS_SAVE vibration=on
+[P1] MENU_ACTION vibration=on
+[P1] MENU_CONFIRM ask action=quit via=btn
+[P1] MENU_CONFIRM cancel action=quit
+[P1] MENU_ACTION start_battle
+[P1] COVER_PLANNER_INIT model=four_factor score=100*(0.45P+0.25D+0.15F+0.15O) tickInterval=0.25 evaluationsPerTick=2 candidateRange=25.0 maxPath=25.0 maxCandidates=6 sessionTimeout=1.5 coverRaysPerCandidate=6 aiRayBudgetPerFrame=12
+[P1] WEAPON_INIT model=gdd_phit damage=20.0 fireInterval=0.65 aim=0.45 baseHit=0.82 slope=0.012 movePenalty=0.18 suppPenalty=0.20 clamp=0.08-0.85 standH=1.30 crouchH=0.75 range=48 balanceSource=asset:P1Balance/P1Balance_GDD seed=20261218
+[P1] SUPPRESSION_INIT decay=0.15 suppressedAt=0.60 rearmBelow=0.30 gainHit=0.25 gainMiss=0.12 gainNearby=0.06 nearbyRadius=3.0
+[P1] PERF_MATERIAL shader=Universal Render Pipeline/Lit shadows=off staticBatching=ground+ring+covers renderScaleAsset=0.4
+[P1PostFx] INSTALL source=P1PostFx_Profile runtime=P1PostFx_Profile_P005Runtime components=5 isGlobal=True priority=100 weight=1 renderPostProcessing=True enabled=True postExposure=0.70 contrast=8.0 saturation=16.0 bloomI=0.22 vignette=0.10 hdr=False msaa=False rpAsset=Mobile_RPAsset
+[P1] VFX_INIT atlas=True smokeFrames=16 fireFrames=16 flash=True ring=True scorch=True crater=True
+[P1] VFX_POOL_MEM smokePool=96 smokeBytes=502272 columnPool=64 columnBytes=334848 perPuffSmokeBytes=5232 perPuffColumnBytes=5232 (VISUAL-12 扩容增量：smoke 20→96 = +397632 B；column 16→64 = +251136 B)
+[P1Visuals] READY units=16 hiddenCapsules=16 prefabBlue=True prefabRed=True
+[P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V7
+[P1Art] TREES_MODEL trees=77 pine=PineTree+BroadleafTree renderers=231 lodGroups=77
+[P1Art] TREES_LOD groups=77 pcDetail=1 cut0=0.110 cut1=0.040 cut2=0.015 trisIfAllLod0=140448 trisIfAllLod1=36244 trisIfAllLod2=10738 pineLod01_2=1872/428/146 leafLod01_2=1564/702/104
+[P1Art] BATCH R5_TreeBranches verts=11460 tris=18336
+[P1Art] BATCH R5_NeedleCanopyA verts=2652 tris=1326
+[P1Art] BATCH R5_NeedleCanopyB verts=2508 tris=1254
+[P1Art] BATCH R5_BroadleafCanopyGreen verts=816 tris=408
+[P1Art] BATCH R5_BroadleafCanopyDry verts=480 tris=240
+[P1Art] R5_TREE_LAYER trees=77 broadleaf=12 dead=5 branches=1146 canopyCards=1614 needleCard=V7 bark=V7
+[P1Art] BATCH Trees_Trunk verts=770 tris=1232
+[P1Art] BATCH Trees_Pine verts=23100 tris=43120
+[P1Art] BATCH Trees_PineFrost verts=9240 tris=17248
+[P1Art] BATCH Trees_PineSnow verts=5390 tris=9856
+[P1Art] TREES_MERGED trees=77 renderers=4 prevRenderers=847
+[P1Art] BATCH Ruins_Stone verts=39288 tris=19644
+[P1Art] BATCH Ruins_StoneDark verts=16896 tris=8448
+[P1Art] BATCH Ruins_Wood verts=1608 tris=804
+[P1Art] BATCH Ruins_BrickInfill verts=1920 tris=960
+[P1Art] BATCH Ruins_CharredTimber verts=384 tris=192
+[P1Art] BATCH Ruins_RoofTiles verts=3504 tris=1752
+[P1Art] R5_RUINS layers=stone/brick/wood/char/tile ruins=4 tiles=146 bricks=80 char=16
+[P1Art] BATCH EdgeRocks_PBR verts=1976 tris=3192
+[P1Art] BATCH Bushes_Green verts=11935 tris=18600
+[P1Art] BATCH Bushes_Frost verts=4235 tris=6600
+[P1Art] BATCH R5_BushLeafCards_Green verts=496 tris=248
+[P1Art] BATCH R5_BushLeafCards_Dry verts=176 tris=88
+[P1Art] BATCH Props_Wood verts=1688 tris=2544
+[P1Art] BATCH Props_Hay verts=924 tris=1440
+[P1Art] CLUTTER bushes=42 tufts=0 props=33
+[P1Art] BATCH Detail_DryPatch verts=1638 tris=1092
+[P1Art] BATCH Detail_WeedStalks verts=1620 tris=1080
+[P1Art] BATCH Detail_Debris verts=2304 tris=1152
+[P1Art] BATCH Detail_Pebbles verts=2880 tris=3600
+[P1Art] MICRO_DETAIL clusters=38 dryClumps=182 stalks=72 debris=96 pebbles=120 renderers=4 (no colliders, no shadows)
+[P1Art] LOD_BUDGET tier0 renderers=282 tris=440494 | tier1(>21.5,hide micro-detail) renderers=278 tris=433570 | tier2(>30,+hide grass) renderers=278 tris=433570 | tier3(>44,+hide bushes) renderers=276 tris=408370
+[P1Art] FIELD_PROPS placed=9 tris=8340 matsMapped=15 0@27.0,54.5 1@25.6,57.4 2@29.3,57.2 0@56.5,29.0 1@58.8,30.4 2@54.6,31.0 0@91.0,63.2 1@86.2,53.2 2@88.4,62.8 
+[P1Art] BATCH P006_SlopeRocks_A verts=2184 tris=3432
+[P1Art] BATCH P006_SlopeRocks_B verts=1596 tris=2508
+[P1Art] BATCH P006_Shrubs_Olive verts=53284 tris=83040
+[P1Art] BATCH P006_Shrubs_Dry verts=21560 tris=33600
+[P1Art] BATCH P006_ShrubLeafCards_Olive verts=3460 tris=1730
+[P1Art] BATCH P006_ShrubLeafCards_Dry verts=1400 tris=700
+[P1Art] BATCH P006_Grass_Green verts=2745 tris=1830
+[P1Art] BATCH P006_Grass_Dry verts=3555 tris=2370
+[P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=8 leafCards=1215 tris=129210
+[P1Art] ATMOSPHERE fog=linear start=62 end=190
+[P1Art] BATTLEFIELD_ART renderers=299 trees=154 windExcludedRenderers=231 ruins=4 rocks=64 craters=0 terrain=baked splat=bakedV2 groundPbr=cc0_3layer bushes=285 tufts=420 props=33
+[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+[P1Map] BATTLEFIELD_MAP renderers=39 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+[P1Env] ENV_ATMOSPHERE p0-05 fog=62..195 ambient=0.55,0.585,0.62 fill=0.38 dir=44,142 noshadow
+[P1Env] ENV_ART renderers=6 tris=3800 ruts=200 mud=13 puddles=16 grass=391 props=32 shoulder=101 ditch=53 soil=29 seed=2024 waterShader=custom procTex=1
+[P1Env] ENV_COVER ruts(main/ring/vert)=85/67/48 shoulder=39/42/20 mud=3/6/4 puddles=4/7/5 mudRoad=8 mudShoulder=5 pudRut=7 pudShoulder=9 grass(field/roadside/flat)=300/77/14 rutSkipPlaza=23
+[P1Env] ENV_SAMPLE candPud=44 rejPud[center=11,far=0,plaza=2,pad=5,high=0,bld=0,xroad=8,gate=1,spacing=1] candMud=29 rejMud[center=0,far=0,plaza=5,pad=5,high=0,bld=0,xroad=6,gate=0,spacing=0]
+[P1Env] ENV_PUDDLE i=0 road=Main type=rut x=30.0 z=38.5 rx=1.10 rz=0.33
+[P1Env] ENV_PUDDLE i=1 road=Main type=rut x=43.5 z=41.5 rx=1.12 rz=0.34
+[P1Env] ENV_PUDDLE i=2 road=Main type=rut x=73.8 z=41.5 rx=1.28 rz=0.42
+[P1Env] ENV_PUDDLE i=3 road=Main type=shoulder x=88.5 z=36.3 rx=1.26 rz=0.67
+[P1Env] ENV_PUDDLE i=4 road=Ring type=rut x=38.6 z=24.5 rx=1.36 rz=0.31
+[P1Env] ENV_PUDDLE i=5 road=Ring type=rut x=49.9 z=27.5 rx=1.19 rz=0.31
+[P1Env] ENV_PUDDLE i=6 road=Ring type=shoulder x=77.1 z=29.0 rx=1.19 rz=0.59
+[P1Env] ENV_PUDDLE i=7 road=Ring type=shoulder x=38.6 z=51.3 rx=0.85 rz=0.53
+[P1Env] ENV_PUDDLE i=8 road=Ring type=shoulder x=53.0 z=57.4 rx=0.73 rz=0.70
+[P1Env] ENV_PUDDLE i=9 road=Ring type=rut x=66.7 z=52.6 rx=1.43 rz=0.42
+[P1Env] ENV_PUDDLE i=10 road=Ring type=rut x=78.5 z=55.5 rx=1.29 rz=0.39
+[P1Env] ENV_PUDDLE i=11 road=Vertical type=shoulder x=30.9 z=43.7 rx=1.09 rz=0.56
+[P1Env] ENV_PUDDLE i=12 road=Vertical type=shoulder x=63.1 z=29.9 rx=1.06 rz=0.46
+[P1Env] ENV_PUDDLE i=13 road=Vertical type=shoulder x=88.9 z=27.5 rx=0.99 rz=0.68
+[P1Env] ENV_PUDDLE i=14 road=Vertical type=shoulder x=82.8 z=43.7 rx=0.79 rz=0.51
+[P1Env] ENV_PUDDLE i=15 road=Vertical type=shoulder x=89.3 z=51.4 rx=0.74 rz=0.77
+[P1Env] ENV_MUD i=0 road=Main type=road x=37.9 z=41.0 rx=2.58 rz=1.06
+[P1Env] ENV_MUD i=1 road=Main type=road x=76.9 z=41.1 rx=1.97 rz=0.88
+[P1Env] ENV_MUD i=2 road=Main type=shoulder x=95.5 z=37.3 rx=2.06 rz=0.94
+[P1Env] ENV_MUD i=3 road=Ring type=shoulder x=39.0 z=23.5 rx=2.58 rz=0.98
+[P1Env] ENV_MUD i=4 road=Ring type=road x=55.1 z=26.5 rx=1.95 rz=1.18
+[P1Env] ENV_MUD i=5 road=Ring type=shoulder x=74.2 z=23.5 rx=2.40 rz=0.95
+[P1Env] ENV_MUD i=6 road=Ring type=shoulder x=39.0 z=51.3 rx=1.95 rz=0.98
+[P1Env] ENV_MUD i=7 road=Ring type=road x=55.9 z=55.1 rx=1.84 rz=0.86
+[P1Env] ENV_MUD i=8 road=Ring type=road x=72.1 z=53.0 rx=1.76 rz=0.97
+[P1Env] ENV_MUD i=9 road=Vertical type=road x=35.4 z=31.3 rx=1.72 rz=1.23
+[P1Env] ENV_MUD i=10 road=Vertical type=road x=32.5 z=46.2 rx=1.70 rz=0.95
+[P1Env] ENV_MUD i=11 road=Vertical type=road x=87.7 z=28.9 rx=1.94 rz=0.86
+[P1Env] ENV_MUD i=12 road=Vertical type=shoulder x=82.9 z=44.8 rx=2.37 rz=1.02
+[P1Env] ENV_ART_BUILT shoulders=0 ditches=0 soils=0 puddles=0 (P0-05: V4 ground handles shoulders/scorch; flat strips/puddles suppressed)
+[P1] TANK_INIT count=2 maxhp=240 speed=3.6 range=42 reload=2.4 shellSpeed=26 direct=60@1.4 splash=30@3.5 blue=Blue_Tank@11,40 red=Red_Tank@110,40
+[P1] AT_INIT count=2 maxhp=100 range=35 aim=1.6 reload=12 ammo=3 armorDmg=110 rocketSpeed=24 blue=Blue_AT@48,37 red=Red_AT@74,45
+[P1] ART_INIT count=2 maxhp=140 range=18-75 reload=7.5 aim=2.0 blast=7 dmg=85->10 friendly=0.35 blue=Blue_Art@26,52 red=Red_Art@96,52
+[P1] TRUCK_WHEELS truck=Blue_Truck nodes=6 radius=0.49 [Wheel_FL@1.03/0.49/2.55,Wheel_FR@-1.03/0.49/2.55,Wheel_ML@1.03/0.49/-1.15,Wheel_MR@-1.03/0.49/-1.15,Wheel_RL@1.03/0.49/-2.45,Wheel_RR@-1.03/0.49/-2.45]
+[P1] BASE_INIT supply=300/300 manpower=12/12 cost_fob=120 cost_barracks=90 buildtime_fob=10 buildtime_barracks=8 hq_hp=1200 fob_hp=600 bld_hp=420 range_hq=30 range_fob=26 truck_load=60 inf_cost=50s/4m cap=24 blue_hq=Blue_HQ red_hq=Red_HQ
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=2 tris=1028 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1LightV13] profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.30 fillCol=0.94,0.94,0.92 amb=0.59/0.59/0.57 shadowDist=40 qShadows=Disable sunShadows=None shadowStrength=1.00 shadowExp=0
+[P1] GREYRIDGE_P1_BATTLE_START map=120x80 units=16 covers=12 tickets=120v120 points=3 profile=GDD_v1.2 balanceSource=asset:P1Balance/P1Balance_GDD threePoint=false flankAI=false flankBypass=false
+[PERF] PERF_RECORDER path=C:/Users/kenan/AppData/LocalLow/GreyRidge/灰脊战线\perf_frames_20261229_115255.csv columns=frame,scene,activeSec,wallSec,ms flush=window_or_32KB
+[PERF] PERF_INIT version=1 intervalSec=60 targetFps=60 vSync=0 shadows=Disable msaaQuality=0 renderScaleAsset=Mobile_RPAsset:0.4 quality=Mobile gfx=Direct3D11 gpu=NVIDIA Quadro K4100M sampler=unscaledDeltaTime(warmupExcluded) maxSamples=8192
+[PERF] PERF_SCENE scene=1 warmupSec=1.0 units=16 covers=12 screen=640x480
+[P1] PERCEPTION_INIT units=16 maxRaysPerFrame=12 probeInterval=0.80 staleLimit=2.00
+[P1] AI_INIT type=squad_fixed_rule interval=0.5 adjustTree=off retreatTree=off openingMode=Attack landing=60.0,39.0|60.0,41.0 adjustSupp=25 adjustThreatAge=4.0 retreatAvgHp=40 retreatAvgSupp=65 retreatHold=6.0 adjustMax=6.0 adjustSuppressBlock=10.0 flankOffset=12.0 flankMinBlueOnPoint=1
+[P1] SLOT_ADJUST team=1 squad=0 slot=0 -> 58.5,39.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=1 -> 61.5,36.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=2 -> 61.5,40.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=3 -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=1 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.073 main_thread_ms=0.073 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U0 Attack -> 58.5,39.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=2 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U1 Attack -> 61.5,36.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=3 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U2 Attack -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=4 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U3 Attack -> 61.5,40.5
+[P1] FORMATION team=1 squad=0 leader=Red_S0_U0 alive=4 slots=4 yaw=-85 mode=Attack anchor=60.0,39.0
+[P1] SQUAD_ORDER team=1 squad=0 mode=Attack target=60.0,39.0
+[P1] AI_DECISION squad=1:0 state=Contest mode=Attack target=60.0,39.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] SLOT_ADJUST team=1 squad=1 slot=0 -> 58.5,40.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=1 -> 61.5,39.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=2 -> 61.5,43.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=3 -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=5 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U0 Attack -> 58.5,40.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=6 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U1 Attack -> 61.5,43.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=7 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U2 Attack -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=8 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U3 Attack -> 61.5,39.5
+[P1] FORMATION team=1 squad=1 leader=Red_S1_U0 alive=4 slots=4 yaw=-97 mode=Attack anchor=60.0,41.0
+[P1] SQUAD_ORDER team=1 squad=1 mode=Attack target=60.0,41.0
+[P1] AI_DECISION squad=1:1 state=Contest mode=Attack target=60.0,41.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] ARRIVED Blue_S0_U0 mode=Move pos=16.0,34.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=9 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U1 mode=Move pos=17.8,34.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=10 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U2 mode=Move pos=16.0,35.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=11 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U3 mode=Move pos=17.8,35.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=12 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U0 mode=Move pos=16.0,46.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=13 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U1 mode=Move pos=17.8,46.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=14 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U2 mode=Move pos=16.0,47.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=15 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U3 mode=Move pos=17.8,47.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=16 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ART_MISSION unit=Red_Art target=48.0,37.0 dist=50.3 via=ai
+[P1] ART_AI_REASSESS unit=Red_Art action=assign kind=anti_armor target=Blue_AT serial=1 point=48.0,37.0
+[P1] TANK_SCREEN tank=Red_Tank x=740 y=592 wx=109.5 wz=40.0 wy=0.00
+[P1Art] LOD tier=0 ortho=20
+[P1Perf] fps=4.8 frameAvgMs=207.0 frameMaxMs=3030.1 mainThreadMs=3033.05 draw=0 setpass=0 tris=0 gcAllocFrame=112319221 gcHeapKB=47864 gcDeltaKB=23492 particles=-1
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=17 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=1.186 main_thread_ms=1.186 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=18 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.002 main_thread_ms=0.002 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=19 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.001 main_thread_ms=0.001 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] SELECT squad=0 via=card
+[P1] SLOT_ADJUST team=0 squad=0 slot=0 -> 61.5,39.5
+[P1] SLOT_ADJUST team=0 squad=0 slot=1 -> 57.5,41.5
+[P1] SLOT_ADJUST team=0 squad=0 slot=2 -> 58.5,37.5
+[P1] SLOT_ADJUST team=0 squad=0 slot=3 -> 57.5,39.5
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=20 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Blue_S0_U0 Move -> 61.5,39.5
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=21 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Blue_S0_U1 Move -> 57.5,39.5
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=22 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Blue_S0_U2 Move -> 57.5,41.5
+[P1] SCHED frame_id=2 time_ms=40.0 scheduler_cycle_id=0 task_id=23 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Blue_S0_U3 Move -> 58.5,37.5
+[P1] FORMATION team=0 squad=0 leader=Blue_S0_U0 alive=4 slots=4 yaw=84 mode=Move anchor=59.5,39.5
+[P1] SQUAD_ORDER team=0 squad=0 mode=Move target=59.5,39.5
+[P1] ORDER_POINT squad=0 mode=Move tap=60.0,40.0 -> 59.5,39.5 err=0.71 marker_sec=3.0
+[P1] PAUSE ON via=btn
+[P1] PAUSE_CONFIRM ask action=main_menu
+[P1] PAUSE_CONFIRM yes action=main_menu
+[P1] RETURN_TO_MAINMENU scene=00_MainMenu
+[P1] GREYRIDGE_MAINMENU_READY version=0.44 master_volume=80 vibration=on
+[P1] MENU_ACTION start_battle
+[P1] COVER_PLANNER_INIT model=four_factor score=100*(0.45P+0.25D+0.15F+0.15O) tickInterval=0.25 evaluationsPerTick=2 candidateRange=25.0 maxPath=25.0 maxCandidates=6 sessionTimeout=1.5 coverRaysPerCandidate=6 aiRayBudgetPerFrame=12
+[P1] WEAPON_INIT model=gdd_phit damage=20.0 fireInterval=0.65 aim=0.45 baseHit=0.82 slope=0.012 movePenalty=0.18 suppPenalty=0.20 clamp=0.08-0.85 standH=1.30 crouchH=0.75 range=48 balanceSource=asset:P1Balance/P1Balance_GDD seed=20261218
+[P1] SUPPRESSION_INIT decay=0.15 suppressedAt=0.60 rearmBelow=0.30 gainHit=0.25 gainMiss=0.12 gainNearby=0.06 nearbyRadius=3.0
+[P1] PERF_MATERIAL shader=Universal Render Pipeline/Lit shadows=off staticBatching=ground+ring+covers renderScaleAsset=0.4
+[P1PostFx] INSTALL source=P1PostFx_Profile runtime=P1PostFx_Profile_P005Runtime components=5 isGlobal=True priority=100 weight=1 renderPostProcessing=True enabled=True postExposure=0.70 contrast=8.0 saturation=16.0 bloomI=0.22 vignette=0.10 hdr=False msaa=False rpAsset=Mobile_RPAsset
+[P1] VFX_INIT atlas=True smokeFrames=16 fireFrames=16 flash=True ring=True scorch=True crater=True
+[P1] VFX_POOL_MEM smokePool=96 smokeBytes=510464 columnPool=64 columnBytes=334848 perPuffSmokeBytes=5317 perPuffColumnBytes=5232 (VISUAL-12 扩容增量：smoke 20→96 = +404092 B；column 16→64 = +251136 B)
+[P1Visuals] READY units=16 hiddenCapsules=16 prefabBlue=True prefabRed=True
+[P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V7
+[P1Art] TREES_MODEL trees=77 pine=PineTree+BroadleafTree renderers=231 lodGroups=77
+[P1Art] TREES_LOD groups=77 pcDetail=1 cut0=0.110 cut1=0.040 cut2=0.015 trisIfAllLod0=140448 trisIfAllLod1=36244 trisIfAllLod2=10738 pineLod01_2=1872/428/146 leafLod01_2=1564/702/104
+[P1Art] BATCH R5_TreeBranches verts=11460 tris=18336
+[P1Art] BATCH R5_NeedleCanopyA verts=2652 tris=1326
+[P1Art] BATCH R5_NeedleCanopyB verts=2508 tris=1254
+[P1Art] BATCH R5_BroadleafCanopyGreen verts=816 tris=408
+[P1Art] BATCH R5_BroadleafCanopyDry verts=480 tris=240
+[P1Art] R5_TREE_LAYER trees=77 broadleaf=12 dead=5 branches=1146 canopyCards=1614 needleCard=V7 bark=V7
+[P1Art] BATCH Trees_Trunk verts=770 tris=1232
+[P1Art] BATCH Trees_Pine verts=23100 tris=43120
+[P1Art] BATCH Trees_PineFrost verts=9240 tris=17248
+[P1Art] BATCH Trees_PineSnow verts=5390 tris=9856
+[P1Art] TREES_MERGED trees=77 renderers=4 prevRenderers=847
+[P1Art] BATCH Ruins_Stone verts=39288 tris=19644
+[P1Art] BATCH Ruins_StoneDark verts=16896 tris=8448
+[P1Art] BATCH Ruins_Wood verts=1608 tris=804
+[P1Art] BATCH Ruins_BrickInfill verts=1920 tris=960
+[P1Art] BATCH Ruins_CharredTimber verts=384 tris=192
+[P1Art] BATCH Ruins_RoofTiles verts=3504 tris=1752
+[P1Art] R5_RUINS layers=stone/brick/wood/char/tile ruins=4 tiles=146 bricks=80 char=16
+[P1Art] BATCH EdgeRocks_PBR verts=1976 tris=3192
+[P1Art] BATCH Bushes_Green verts=11935 tris=18600
+[P1Art] BATCH Bushes_Frost verts=4235 tris=6600
+[P1Art] BATCH R5_BushLeafCards_Green verts=496 tris=248
+[P1Art] BATCH R5_BushLeafCards_Dry verts=176 tris=88
+[P1Art] BATCH Props_Wood verts=1688 tris=2544
+[P1Art] BATCH Props_Hay verts=924 tris=1440
+[P1Art] CLUTTER bushes=42 tufts=0 props=33
+[P1Art] BATCH Detail_DryPatch verts=1638 tris=1092
+[P1Art] BATCH Detail_WeedStalks verts=1620 tris=1080
+[P1Art] BATCH Detail_Debris verts=2304 tris=1152
+[P1Art] BATCH Detail_Pebbles verts=2880 tris=3600
+[P1Art] MICRO_DETAIL clusters=38 dryClumps=182 stalks=72 debris=96 pebbles=120 renderers=4 (no colliders, no shadows)
+[P1Art] LOD_BUDGET tier0 renderers=282 tris=440494 | tier1(>21.5,hide micro-detail) renderers=278 tris=433570 | tier2(>30,+hide grass) renderers=278 tris=433570 | tier3(>44,+hide bushes) renderers=276 tris=408370
+[P1Art] FIELD_PROPS placed=9 tris=8340 matsMapped=15 0@27.0,54.5 1@25.6,57.4 2@29.3,57.2 0@56.5,29.0 1@58.8,30.4 2@54.6,31.0 0@91.0,63.2 1@86.2,53.2 2@88.4,62.8 
+[P1Art] BATCH P006_SlopeRocks_A verts=2184 tris=3432
+[P1Art] BATCH P006_SlopeRocks_B verts=1596 tris=2508
+[P1Art] BATCH P006_Shrubs_Olive verts=53284 tris=83040
+[P1Art] BATCH P006_Shrubs_Dry verts=21560 tris=33600
+[P1Art] BATCH P006_ShrubLeafCards_Olive verts=3460 tris=1730
+[P1Art] BATCH P006_ShrubLeafCards_Dry verts=1400 tris=700
+[P1Art] BATCH P006_Grass_Green verts=2745 tris=1830
+[P1Art] BATCH P006_Grass_Dry verts=3555 tris=2370
+[P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=8 leafCards=1215 tris=129210
+[P1Art] ATMOSPHERE fog=linear start=62 end=190
+[P1Art] BATTLEFIELD_ART renderers=299 trees=154 windExcludedRenderers=231 ruins=4 rocks=64 craters=0 terrain=baked splat=bakedV2 groundPbr=cc0_3layer bushes=285 tufts=420 props=33
+[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+[P1Map] BATTLEFIELD_MAP renderers=39 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+[P1Env] ENV_ATMOSPHERE p0-05 fog=62..195 ambient=0.55,0.585,0.62 fill=0.38 dir=44,142 noshadow
+[P1Env] ENV_ART renderers=6 tris=3800 ruts=200 mud=13 puddles=16 grass=391 props=32 shoulder=101 ditch=53 soil=29 seed=2024 waterShader=custom procTex=1
+[P1Env] ENV_COVER ruts(main/ring/vert)=85/67/48 shoulder=39/42/20 mud=3/6/4 puddles=4/7/5 mudRoad=8 mudShoulder=5 pudRut=7 pudShoulder=9 grass(field/roadside/flat)=300/77/14 rutSkipPlaza=23
+[P1Env] ENV_SAMPLE candPud=44 rejPud[center=11,far=0,plaza=2,pad=5,high=0,bld=0,xroad=8,gate=1,spacing=1] candMud=29 rejMud[center=0,far=0,plaza=5,pad=5,high=0,bld=0,xroad=6,gate=0,spacing=0]
+[P1Env] ENV_PUDDLE i=0 road=Main type=rut x=30.0 z=38.5 rx=1.10 rz=0.33
+[P1Env] ENV_PUDDLE i=1 road=Main type=rut x=43.5 z=41.5 rx=1.12 rz=0.34
+[P1Env] ENV_PUDDLE i=2 road=Main type=rut x=73.8 z=41.5 rx=1.28 rz=0.42
+[P1Env] ENV_PUDDLE i=3 road=Main type=shoulder x=88.5 z=36.3 rx=1.26 rz=0.67
+[P1Env] ENV_PUDDLE i=4 road=Ring type=rut x=38.6 z=24.5 rx=1.36 rz=0.31
+[P1Env] ENV_PUDDLE i=5 road=Ring type=rut x=49.9 z=27.5 rx=1.19 rz=0.31
+[P1Env] ENV_PUDDLE i=6 road=Ring type=shoulder x=77.1 z=29.0 rx=1.19 rz=0.59
+[P1Env] ENV_PUDDLE i=7 road=Ring type=shoulder x=38.6 z=51.3 rx=0.85 rz=0.53
+[P1Env] ENV_PUDDLE i=8 road=Ring type=shoulder x=53.0 z=57.4 rx=0.73 rz=0.70
+[P1Env] ENV_PUDDLE i=9 road=Ring type=rut x=66.7 z=52.6 rx=1.43 rz=0.42
+[P1Env] ENV_PUDDLE i=10 road=Ring type=rut x=78.5 z=55.5 rx=1.29 rz=0.39
+[P1Env] ENV_PUDDLE i=11 road=Vertical type=shoulder x=30.9 z=43.7 rx=1.09 rz=0.56
+[P1Env] ENV_PUDDLE i=12 road=Vertical type=shoulder x=63.1 z=29.9 rx=1.06 rz=0.46
+[P1Env] ENV_PUDDLE i=13 road=Vertical type=shoulder x=88.9 z=27.5 rx=0.99 rz=0.68
+[P1Env] ENV_PUDDLE i=14 road=Vertical type=shoulder x=82.8 z=43.7 rx=0.79 rz=0.51
+[P1Env] ENV_PUDDLE i=15 road=Vertical type=shoulder x=89.3 z=51.4 rx=0.74 rz=0.77
+[P1Env] ENV_MUD i=0 road=Main type=road x=37.9 z=41.0 rx=2.58 rz=1.06
+[P1Env] ENV_MUD i=1 road=Main type=road x=76.9 z=41.1 rx=1.97 rz=0.88
+[P1Env] ENV_MUD i=2 road=Main type=shoulder x=95.5 z=37.3 rx=2.06 rz=0.94
+[P1Env] ENV_MUD i=3 road=Ring type=shoulder x=39.0 z=23.5 rx=2.58 rz=0.98
+[P1Env] ENV_MUD i=4 road=Ring type=road x=55.1 z=26.5 rx=1.95 rz=1.18
+[P1Env] ENV_MUD i=5 road=Ring type=shoulder x=74.2 z=23.5 rx=2.40 rz=0.95
+[P1Env] ENV_MUD i=6 road=Ring type=shoulder x=39.0 z=51.3 rx=1.95 rz=0.98
+[P1Env] ENV_MUD i=7 road=Ring type=road x=55.9 z=55.1 rx=1.84 rz=0.86
+[P1Env] ENV_MUD i=8 road=Ring type=road x=72.1 z=53.0 rx=1.76 rz=0.97
+[P1Env] ENV_MUD i=9 road=Vertical type=road x=35.4 z=31.3 rx=1.72 rz=1.23
+[P1Env] ENV_MUD i=10 road=Vertical type=road x=32.5 z=46.2 rx=1.70 rz=0.95
+[P1Env] ENV_MUD i=11 road=Vertical type=road x=87.7 z=28.9 rx=1.94 rz=0.86
+[P1Env] ENV_MUD i=12 road=Vertical type=shoulder x=82.9 z=44.8 rx=2.37 rz=1.02
+[P1Env] ENV_ART_BUILT shoulders=0 ditches=0 soils=0 puddles=0 (P0-05: V4 ground handles shoulders/scorch; flat strips/puddles suppressed)
+[P1] TANK_INIT count=2 maxhp=240 speed=3.6 range=42 reload=2.4 shellSpeed=26 direct=60@1.4 splash=30@3.5 blue=Blue_Tank@11,40 red=Red_Tank@110,40
+[P1] AT_INIT count=2 maxhp=100 range=35 aim=1.6 reload=12 ammo=3 armorDmg=110 rocketSpeed=24 blue=Blue_AT@48,37 red=Red_AT@74,45
+[P1] ART_INIT count=2 maxhp=140 range=18-75 reload=7.5 aim=2.0 blast=7 dmg=85->10 friendly=0.35 blue=Blue_Art@26,52 red=Red_Art@96,52
+[P1] TRUCK_WHEELS truck=Blue_Truck nodes=6 radius=0.49 [Wheel_FL@1.03/0.49/2.55,Wheel_FR@-1.03/0.49/2.55,Wheel_ML@1.03/0.49/-1.15,Wheel_MR@-1.03/0.49/-1.15,Wheel_RL@1.03/0.49/-2.45,Wheel_RR@-1.03/0.49/-2.45]
+[P1] BASE_INIT supply=300/300 manpower=12/12 cost_fob=120 cost_barracks=90 buildtime_fob=10 buildtime_barracks=8 hq_hp=1200 fob_hp=600 bld_hp=420 range_hq=30 range_fob=26 truck_load=60 inf_cost=50s/4m cap=24 blue_hq=Blue_HQ red_hq=Red_HQ
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=2 tris=1028 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1LightV13] profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.30 fillCol=0.94,0.94,0.92 amb=0.59/0.59/0.57 shadowDist=40 qShadows=Disable sunShadows=None shadowStrength=1.00 shadowExp=0
+[P1] GREYRIDGE_P1_BATTLE_START map=120x80 units=16 covers=12 tickets=120v120 points=3 profile=GDD_v1.2 balanceSource=asset:P1Balance/P1Balance_GDD threePoint=false flankAI=false flankBypass=false
+[PERF] PERF_SCENE scene=2 warmupSec=1.0 units=16 covers=12 screen=640x480
+[P1] PERCEPTION_INIT units=16 maxRaysPerFrame=12 probeInterval=0.80 staleLimit=2.00
+[P1] AI_INIT type=squad_fixed_rule interval=0.5 adjustTree=off retreatTree=off openingMode=Attack landing=60.0,39.0|60.0,41.0 adjustSupp=25 adjustThreatAge=4.0 retreatAvgHp=40 retreatAvgSupp=65 retreatHold=6.0 adjustMax=6.0 adjustSuppressBlock=10.0 flankOffset=12.0 flankMinBlueOnPoint=1
+[P1] SLOT_ADJUST team=1 squad=0 slot=0 -> 58.5,39.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=1 -> 61.5,36.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=2 -> 61.5,40.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=3 -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=1 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U0 Attack -> 58.5,39.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=2 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U1 Attack -> 61.5,36.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=3 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U2 Attack -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=4 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U3 Attack -> 61.5,40.5
+[P1] FORMATION team=1 squad=0 leader=Red_S0_U0 alive=4 slots=4 yaw=-85 mode=Attack anchor=60.0,39.0
+[P1] SQUAD_ORDER team=1 squad=0 mode=Attack target=60.0,39.0
+[P1] AI_DECISION squad=1:0 state=Contest mode=Attack target=60.0,39.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] SLOT_ADJUST team=1 squad=1 slot=0 -> 58.5,40.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=1 -> 61.5,39.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=2 -> 61.5,43.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=3 -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=5 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U0 Attack -> 58.5,40.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=6 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U1 Attack -> 61.5,43.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=7 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U2 Attack -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=8 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U3 Attack -> 61.5,39.5
+[P1] FORMATION team=1 squad=1 leader=Red_S1_U0 alive=4 slots=4 yaw=-97 mode=Attack anchor=60.0,41.0
+[P1] SQUAD_ORDER team=1 squad=1 mode=Attack target=60.0,41.0
+[P1] AI_DECISION squad=1:1 state=Contest mode=Attack target=60.0,41.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] ARRIVED Blue_S0_U0 mode=Move pos=16.0,34.0
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=9 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U1 mode=Move pos=17.8,34.0
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=10 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U2 mode=Move pos=16.0,35.8
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=11 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U3 mode=Move pos=17.8,35.8
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=12 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=13 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.002 main_thread_ms=0.002 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] ARRIVED Blue_S1_U0 mode=Move pos=16.0,46.0
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=14 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U1 mode=Move pos=17.8,46.0
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=15 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U2 mode=Move pos=16.0,47.8
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=16 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U3 mode=Move pos=17.8,47.8
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=17 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] SCHED frame_id=1 time_ms=17.0 scheduler_cycle_id=0 task_id=18 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.001 main_thread_ms=0.001 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] ART_MISSION unit=Red_Art target=48.0,37.0 dist=50.3 via=ai
+[P1] ART_AI_REASSESS unit=Red_Art action=assign kind=anti_armor target=Blue_AT serial=1 point=48.0,37.0
+[P1] TANK_SCREEN tank=Red_Tank x=740 y=592 wx=109.5 wz=40.0 wy=0.00
+[P1Art] LOD tier=0 ortho=20
+[P1] SCHED frame_id=3 time_ms=54.0 scheduler_cycle_id=0 task_id=19 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.001 main_thread_ms=0.001 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] SETTINGS_LOAD master_volume=100 vibration=on
+]]></output>
+                </test-case>
+                <test-case id="1153" name="WpS4_02_ResultPanel_Restart_And_ReturnToMainMenu" fullname="GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests.WpS4_02_ResultPanel_Restart_And_ReturnToMainMenu" methodname="WpS4_02_ResultPanel_Restart_And_ReturnToMainMenu" classname="GreyRidge.P1.Tests.PlayMode.P1MenuSceneFlowPlayModeTests" runstate="Runnable" seed="1657907233" result="Passed" start-time="2026-12-29 03:52:57Z" end-time="2026-12-29 03:52:59Z" duration="2.018553" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[P1Perf] fps=8.8 frameAvgMs=113.9 frameMaxMs=809.2 mainThreadMs=32.59 draw=0 setpass=0 tris=0 gcAllocFrame=93035147 gcHeapKB=69648 gcDeltaKB=21784 particles=-1
+[P1] SETTINGS_LOAD master_volume=100 vibration=on
+[P1] COVER_PLANNER_INIT model=four_factor score=100*(0.45P+0.25D+0.15F+0.15O) tickInterval=0.25 evaluationsPerTick=2 candidateRange=25.0 maxPath=25.0 maxCandidates=6 sessionTimeout=1.5 coverRaysPerCandidate=6 aiRayBudgetPerFrame=12
+[P1] WEAPON_INIT model=gdd_phit damage=20.0 fireInterval=0.65 aim=0.45 baseHit=0.82 slope=0.012 movePenalty=0.18 suppPenalty=0.20 clamp=0.08-0.85 standH=1.30 crouchH=0.75 range=48 balanceSource=asset:P1Balance/P1Balance_GDD seed=20261218
+[P1] SUPPRESSION_INIT decay=0.15 suppressedAt=0.60 rearmBelow=0.30 gainHit=0.25 gainMiss=0.12 gainNearby=0.06 nearbyRadius=3.0
+[P1] PERF_MATERIAL shader=Universal Render Pipeline/Lit shadows=off staticBatching=ground+ring+covers renderScaleAsset=0.4
+[P1PostFx] INSTALL source=P1PostFx_Profile runtime=P1PostFx_Profile_P005Runtime components=5 isGlobal=True priority=100 weight=1 renderPostProcessing=True enabled=True postExposure=0.70 contrast=8.0 saturation=16.0 bloomI=0.22 vignette=0.10 hdr=False msaa=False rpAsset=Mobile_RPAsset
+[P1] VFX_INIT atlas=True smokeFrames=16 fireFrames=16 flash=True ring=True scorch=True crater=True
+[P1] VFX_POOL_MEM smokePool=96 smokeBytes=502272 columnPool=64 columnBytes=334848 perPuffSmokeBytes=5232 perPuffColumnBytes=5232 (VISUAL-12 扩容增量：smoke 20→96 = +397632 B；column 16→64 = +251136 B)
+[P1Visuals] READY units=16 hiddenCapsules=16 prefabBlue=True prefabRed=True
+[P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V7
+[P1Art] TREES_MODEL trees=77 pine=PineTree+BroadleafTree renderers=231 lodGroups=77
+[P1Art] TREES_LOD groups=77 pcDetail=1 cut0=0.110 cut1=0.040 cut2=0.015 trisIfAllLod0=140448 trisIfAllLod1=36244 trisIfAllLod2=10738 pineLod01_2=1872/428/146 leafLod01_2=1564/702/104
+[P1Art] BATCH R5_TreeBranches verts=11460 tris=18336
+[P1Art] BATCH R5_NeedleCanopyA verts=2652 tris=1326
+[P1Art] BATCH R5_NeedleCanopyB verts=2508 tris=1254
+[P1Art] BATCH R5_BroadleafCanopyGreen verts=816 tris=408
+[P1Art] BATCH R5_BroadleafCanopyDry verts=480 tris=240
+[P1Art] R5_TREE_LAYER trees=77 broadleaf=12 dead=5 branches=1146 canopyCards=1614 needleCard=V7 bark=V7
+[P1Art] BATCH Trees_Trunk verts=770 tris=1232
+[P1Art] BATCH Trees_Pine verts=23100 tris=43120
+[P1Art] BATCH Trees_PineFrost verts=9240 tris=17248
+[P1Art] BATCH Trees_PineSnow verts=5390 tris=9856
+[P1Art] TREES_MERGED trees=77 renderers=4 prevRenderers=847
+[P1Art] BATCH Ruins_Stone verts=39288 tris=19644
+[P1Art] BATCH Ruins_StoneDark verts=16896 tris=8448
+[P1Art] BATCH Ruins_Wood verts=1608 tris=804
+[P1Art] BATCH Ruins_BrickInfill verts=1920 tris=960
+[P1Art] BATCH Ruins_CharredTimber verts=384 tris=192
+[P1Art] BATCH Ruins_RoofTiles verts=3504 tris=1752
+[P1Art] R5_RUINS layers=stone/brick/wood/char/tile ruins=4 tiles=146 bricks=80 char=16
+[P1Art] BATCH EdgeRocks_PBR verts=1976 tris=3192
+[P1Art] BATCH Bushes_Green verts=11935 tris=18600
+[P1Art] BATCH Bushes_Frost verts=4235 tris=6600
+[P1Art] BATCH R5_BushLeafCards_Green verts=496 tris=248
+[P1Art] BATCH R5_BushLeafCards_Dry verts=176 tris=88
+[P1Art] BATCH Props_Wood verts=1688 tris=2544
+[P1Art] BATCH Props_Hay verts=924 tris=1440
+[P1Art] CLUTTER bushes=42 tufts=0 props=33
+[P1Art] BATCH Detail_DryPatch verts=1638 tris=1092
+[P1Art] BATCH Detail_WeedStalks verts=1620 tris=1080
+[P1Art] BATCH Detail_Debris verts=2304 tris=1152
+[P1Art] BATCH Detail_Pebbles verts=2880 tris=3600
+[P1Art] MICRO_DETAIL clusters=38 dryClumps=182 stalks=72 debris=96 pebbles=120 renderers=4 (no colliders, no shadows)
+[P1Art] LOD_BUDGET tier0 renderers=282 tris=440494 | tier1(>21.5,hide micro-detail) renderers=278 tris=433570 | tier2(>30,+hide grass) renderers=278 tris=433570 | tier3(>44,+hide bushes) renderers=276 tris=408370
+[P1Art] FIELD_PROPS placed=9 tris=8340 matsMapped=15 0@27.0,54.5 1@25.6,57.4 2@29.3,57.2 0@56.5,29.0 1@58.8,30.4 2@54.6,31.0 0@91.0,63.2 1@86.2,53.2 2@88.4,62.8 
+[P1Art] BATCH P006_SlopeRocks_A verts=2184 tris=3432
+[P1Art] BATCH P006_SlopeRocks_B verts=1596 tris=2508
+[P1Art] BATCH P006_Shrubs_Olive verts=53284 tris=83040
+[P1Art] BATCH P006_Shrubs_Dry verts=21560 tris=33600
+[P1Art] BATCH P006_ShrubLeafCards_Olive verts=3460 tris=1730
+[P1Art] BATCH P006_ShrubLeafCards_Dry verts=1400 tris=700
+[P1Art] BATCH P006_Grass_Green verts=2745 tris=1830
+[P1Art] BATCH P006_Grass_Dry verts=3555 tris=2370
+[P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=8 leafCards=1215 tris=129210
+[P1Art] ATMOSPHERE fog=linear start=62 end=190
+[P1Art] BATTLEFIELD_ART renderers=299 trees=154 windExcludedRenderers=231 ruins=4 rocks=64 craters=0 terrain=baked splat=bakedV2 groundPbr=cc0_3layer bushes=285 tufts=420 props=33
+[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+[P1Map] BATTLEFIELD_MAP renderers=39 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+[P1Env] ENV_ATMOSPHERE p0-05 fog=62..195 ambient=0.55,0.585,0.62 fill=0.38 dir=44,142 noshadow
+[P1Env] ENV_ART renderers=6 tris=3800 ruts=200 mud=13 puddles=16 grass=391 props=32 shoulder=101 ditch=53 soil=29 seed=2024 waterShader=custom procTex=1
+[P1Env] ENV_COVER ruts(main/ring/vert)=85/67/48 shoulder=39/42/20 mud=3/6/4 puddles=4/7/5 mudRoad=8 mudShoulder=5 pudRut=7 pudShoulder=9 grass(field/roadside/flat)=300/77/14 rutSkipPlaza=23
+[P1Env] ENV_SAMPLE candPud=44 rejPud[center=11,far=0,plaza=2,pad=5,high=0,bld=0,xroad=8,gate=1,spacing=1] candMud=29 rejMud[center=0,far=0,plaza=5,pad=5,high=0,bld=0,xroad=6,gate=0,spacing=0]
+[P1Env] ENV_PUDDLE i=0 road=Main type=rut x=30.0 z=38.5 rx=1.10 rz=0.33
+[P1Env] ENV_PUDDLE i=1 road=Main type=rut x=43.5 z=41.5 rx=1.12 rz=0.34
+[P1Env] ENV_PUDDLE i=2 road=Main type=rut x=73.8 z=41.5 rx=1.28 rz=0.42
+[P1Env] ENV_PUDDLE i=3 road=Main type=shoulder x=88.5 z=36.3 rx=1.26 rz=0.67
+[P1Env] ENV_PUDDLE i=4 road=Ring type=rut x=38.6 z=24.5 rx=1.36 rz=0.31
+[P1Env] ENV_PUDDLE i=5 road=Ring type=rut x=49.9 z=27.5 rx=1.19 rz=0.31
+[P1Env] ENV_PUDDLE i=6 road=Ring type=shoulder x=77.1 z=29.0 rx=1.19 rz=0.59
+[P1Env] ENV_PUDDLE i=7 road=Ring type=shoulder x=38.6 z=51.3 rx=0.85 rz=0.53
+[P1Env] ENV_PUDDLE i=8 road=Ring type=shoulder x=53.0 z=57.4 rx=0.73 rz=0.70
+[P1Env] ENV_PUDDLE i=9 road=Ring type=rut x=66.7 z=52.6 rx=1.43 rz=0.42
+[P1Env] ENV_PUDDLE i=10 road=Ring type=rut x=78.5 z=55.5 rx=1.29 rz=0.39
+[P1Env] ENV_PUDDLE i=11 road=Vertical type=shoulder x=30.9 z=43.7 rx=1.09 rz=0.56
+[P1Env] ENV_PUDDLE i=12 road=Vertical type=shoulder x=63.1 z=29.9 rx=1.06 rz=0.46
+[P1Env] ENV_PUDDLE i=13 road=Vertical type=shoulder x=88.9 z=27.5 rx=0.99 rz=0.68
+[P1Env] ENV_PUDDLE i=14 road=Vertical type=shoulder x=82.8 z=43.7 rx=0.79 rz=0.51
+[P1Env] ENV_PUDDLE i=15 road=Vertical type=shoulder x=89.3 z=51.4 rx=0.74 rz=0.77
+[P1Env] ENV_MUD i=0 road=Main type=road x=37.9 z=41.0 rx=2.58 rz=1.06
+[P1Env] ENV_MUD i=1 road=Main type=road x=76.9 z=41.1 rx=1.97 rz=0.88
+[P1Env] ENV_MUD i=2 road=Main type=shoulder x=95.5 z=37.3 rx=2.06 rz=0.94
+[P1Env] ENV_MUD i=3 road=Ring type=shoulder x=39.0 z=23.5 rx=2.58 rz=0.98
+[P1Env] ENV_MUD i=4 road=Ring type=road x=55.1 z=26.5 rx=1.95 rz=1.18
+[P1Env] ENV_MUD i=5 road=Ring type=shoulder x=74.2 z=23.5 rx=2.40 rz=0.95
+[P1Env] ENV_MUD i=6 road=Ring type=shoulder x=39.0 z=51.3 rx=1.95 rz=0.98
+[P1Env] ENV_MUD i=7 road=Ring type=road x=55.9 z=55.1 rx=1.84 rz=0.86
+[P1Env] ENV_MUD i=8 road=Ring type=road x=72.1 z=53.0 rx=1.76 rz=0.97
+[P1Env] ENV_MUD i=9 road=Vertical type=road x=35.4 z=31.3 rx=1.72 rz=1.23
+[P1Env] ENV_MUD i=10 road=Vertical type=road x=32.5 z=46.2 rx=1.70 rz=0.95
+[P1Env] ENV_MUD i=11 road=Vertical type=road x=87.7 z=28.9 rx=1.94 rz=0.86
+[P1Env] ENV_MUD i=12 road=Vertical type=shoulder x=82.9 z=44.8 rx=2.37 rz=1.02
+[P1Env] ENV_ART_BUILT shoulders=0 ditches=0 soils=0 puddles=0 (P0-05: V4 ground handles shoulders/scorch; flat strips/puddles suppressed)
+[P1] TANK_INIT count=2 maxhp=240 speed=3.6 range=42 reload=2.4 shellSpeed=26 direct=60@1.4 splash=30@3.5 blue=Blue_Tank@11,40 red=Red_Tank@110,40
+[P1] AT_INIT count=2 maxhp=100 range=35 aim=1.6 reload=12 ammo=3 armorDmg=110 rocketSpeed=24 blue=Blue_AT@48,37 red=Red_AT@74,45
+[P1] ART_INIT count=2 maxhp=140 range=18-75 reload=7.5 aim=2.0 blast=7 dmg=85->10 friendly=0.35 blue=Blue_Art@26,52 red=Red_Art@96,52
+[P1] TRUCK_WHEELS truck=Blue_Truck nodes=6 radius=0.49 [Wheel_FL@1.03/0.49/2.55,Wheel_FR@-1.03/0.49/2.55,Wheel_ML@1.03/0.49/-1.15,Wheel_MR@-1.03/0.49/-1.15,Wheel_RL@1.03/0.49/-2.45,Wheel_RR@-1.03/0.49/-2.45]
+[P1] BASE_INIT supply=300/300 manpower=12/12 cost_fob=120 cost_barracks=90 buildtime_fob=10 buildtime_barracks=8 hq_hp=1200 fob_hp=600 bld_hp=420 range_hq=30 range_fob=26 truck_load=60 inf_cost=50s/4m cap=24 blue_hq=Blue_HQ red_hq=Red_HQ
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=2 tris=1028 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1LightV13] profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.30 fillCol=0.94,0.94,0.92 amb=0.59/0.59/0.57 shadowDist=40 qShadows=Disable sunShadows=None shadowStrength=1.00 shadowExp=0
+[P1] GREYRIDGE_P1_BATTLE_START map=120x80 units=16 covers=12 tickets=120v120 points=3 profile=GDD_v1.2 balanceSource=asset:P1Balance/P1Balance_GDD threePoint=false flankAI=false flankBypass=false
+[PERF] PERF_SCENE scene=3 warmupSec=1.0 units=16 covers=12 screen=640x480
+[P1] PERCEPTION_INIT units=16 maxRaysPerFrame=12 probeInterval=0.80 staleLimit=2.00
+[P1] AI_INIT type=squad_fixed_rule interval=0.5 adjustTree=off retreatTree=off openingMode=Attack landing=60.0,39.0|60.0,41.0 adjustSupp=25 adjustThreatAge=4.0 retreatAvgHp=40 retreatAvgSupp=65 retreatHold=6.0 adjustMax=6.0 adjustSuppressBlock=10.0 flankOffset=12.0 flankMinBlueOnPoint=1
+[P1] SLOT_ADJUST team=1 squad=0 slot=0 -> 58.5,39.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=1 -> 61.5,36.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=2 -> 61.5,40.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=3 -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=1 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U0 Attack -> 58.5,39.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=2 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U1 Attack -> 61.5,36.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=3 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U2 Attack -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=4 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U3 Attack -> 61.5,40.5
+[P1] FORMATION team=1 squad=0 leader=Red_S0_U0 alive=4 slots=4 yaw=-85 mode=Attack anchor=60.0,39.0
+[P1] SQUAD_ORDER team=1 squad=0 mode=Attack target=60.0,39.0
+[P1] AI_DECISION squad=1:0 state=Contest mode=Attack target=60.0,39.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] SLOT_ADJUST team=1 squad=1 slot=0 -> 58.5,40.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=1 -> 61.5,39.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=2 -> 61.5,43.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=3 -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=5 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U0 Attack -> 58.5,40.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=6 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U1 Attack -> 61.5,43.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=7 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U2 Attack -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=8 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U3 Attack -> 61.5,39.5
+[P1] FORMATION team=1 squad=1 leader=Red_S1_U0 alive=4 slots=4 yaw=-97 mode=Attack anchor=60.0,41.0
+[P1] SQUAD_ORDER team=1 squad=1 mode=Attack target=60.0,41.0
+[P1] AI_DECISION squad=1:1 state=Contest mode=Attack target=60.0,41.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] ARRIVED Blue_S0_U0 mode=Move pos=16.0,34.0
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=9 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U1 mode=Move pos=17.8,34.0
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=10 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U2 mode=Move pos=16.0,35.8
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=11 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U3 mode=Move pos=17.8,35.8
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=12 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=13 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.003 main_thread_ms=0.003 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] ARRIVED Blue_S1_U0 mode=Move pos=16.0,46.0
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=14 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U1 mode=Move pos=17.8,46.0
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=15 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=16 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.003 main_thread_ms=0.003 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] ARRIVED Blue_S1_U2 mode=Move pos=16.0,47.8
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=17 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U3 mode=Move pos=17.8,47.8
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=18 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] SCHED frame_id=1 time_ms=20.2 scheduler_cycle_id=0 task_id=19 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.006 main_thread_ms=0.006 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] ART_MISSION unit=Red_Art target=48.0,37.0 dist=50.3 via=ai
+[P1] ART_AI_REASSESS unit=Red_Art action=assign kind=anti_armor target=Blue_AT serial=1 point=48.0,37.0
+[P1] TANK_SCREEN tank=Red_Tank x=740 y=592 wx=109.5 wz=40.0 wy=0.00
+[P1Art] LOD tier=0 ortho=20
+[P1] SCHED frame_id=2 time_ms=40.3 scheduler_cycle_id=0 task_id=20 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.002 main_thread_ms=0.002 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] SCHED frame_id=3 time_ms=60.5 scheduler_cycle_id=0 task_id=21 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.002 main_thread_ms=0.002 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] GREYRIDGE_P1_GAME_OVER winner=BLUE reason=tickets time=0.1 tickets=120:0 pts=A:0,B:0,C:0
+[P1] PERCEPTION_FINAL probes=0 shotChecks=0 blocked=0 contacts=0 lost=0 threatEvents=0 deferredShots=0 maxFrameRaysSeen=0 maxRaysPerFrame=12 coverRays=0 shotRays=0
+[P1] WEAPON_FINAL shots=0 hits=0 blockedCover=0 blockedUnit=0 misses=0 damage=0.0 kills=0
+[P1] TANK_FINAL shellsFired=0 exploded=0 splashHits=0 tanksDestroyed=0 blue_hp=240 blue_alive=true blue_shots=0 red_hp=240 red_alive=true red_shots=0
+[P1] AT_FINAL squad=Blue_AT alive=true hp=100 shots=0 ammo_left=3
+[P1] AT_FINAL squad=Red_AT alive=true hp=100 shots=0 ammo_left=3
+[P1] ART_FINAL unit=Blue_Art alive=true hp=140 shots=0 enemy_hits=0 friendly_hits=0 state=就绪
+[P1] ART_FINAL unit=Red_Art alive=true hp=140 shots=0 enemy_hits=0 friendly_hits=0 state=瞄准
+[P1] BASE_FINAL blue_supply=300 red_supply=300 blue_manpower=12 red_manpower=12 blue_built_bld=1 blue_fob_built=0 blue_fob_total=0 blue_barracks_built=0 blue_produced_squads=0 blue_hq_alive=true red_hq_alive=true blue_eliminated=false red_eliminated=false blue_cap=24 red_cap=24 blue_route_broken=false red_route_broken=false red_income_total=0 blue_income_total=0 capture_ticks=0 ai_stage=0 ai_red_squads_queued=0 red_fob_built=0 red_barracks_built=0 red_produced_squads=0 blue_armor_built=0 blue_artillery_built=0 blue_research_built=0 blue_produced_tanks=0 blue_produced_guns=0 red_armor_built=0 red_artillery_built=0 red_research_built=0 red_produced_tanks=0 red_produced_guns=0 blue_tanks_alive=1 red_tanks_alive=1 blue_tech_done=0 red_tech_done=0 blue_vehicles=2 red_vehicles=2 blue_queue=0 red_queue=0
+[P1] RESTART
+[P1] COVER_PLANNER_INIT model=four_factor score=100*(0.45P+0.25D+0.15F+0.15O) tickInterval=0.25 evaluationsPerTick=2 candidateRange=25.0 maxPath=25.0 maxCandidates=6 sessionTimeout=1.5 coverRaysPerCandidate=6 aiRayBudgetPerFrame=12
+[P1] WEAPON_INIT model=gdd_phit damage=20.0 fireInterval=0.65 aim=0.45 baseHit=0.82 slope=0.012 movePenalty=0.18 suppPenalty=0.20 clamp=0.08-0.85 standH=1.30 crouchH=0.75 range=48 balanceSource=asset:P1Balance/P1Balance_GDD seed=20261218
+[P1] SUPPRESSION_INIT decay=0.15 suppressedAt=0.60 rearmBelow=0.30 gainHit=0.25 gainMiss=0.12 gainNearby=0.06 nearbyRadius=3.0
+[P1] PERF_MATERIAL shader=Universal Render Pipeline/Lit shadows=off staticBatching=ground+ring+covers renderScaleAsset=0.4
+[P1PostFx] INSTALL source=P1PostFx_Profile runtime=P1PostFx_Profile_P005Runtime components=5 isGlobal=True priority=100 weight=1 renderPostProcessing=True enabled=True postExposure=0.70 contrast=8.0 saturation=16.0 bloomI=0.22 vignette=0.10 hdr=False msaa=False rpAsset=Mobile_RPAsset
+[P1] VFX_INIT atlas=True smokeFrames=16 fireFrames=16 flash=True ring=True scorch=True crater=True
+[P1] VFX_POOL_MEM smokePool=96 smokeBytes=502272 columnPool=64 columnBytes=334848 perPuffSmokeBytes=5232 perPuffColumnBytes=5232 (VISUAL-12 扩容增量：smoke 20→96 = +397632 B；column 16→64 = +251136 B)
+[P1Visuals] READY units=16 hiddenCapsules=16 prefabBlue=True prefabRed=True
+[P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V7
+[P1Art] TREES_MODEL trees=77 pine=PineTree+BroadleafTree renderers=231 lodGroups=77
+[P1Art] TREES_LOD groups=77 pcDetail=1 cut0=0.110 cut1=0.040 cut2=0.015 trisIfAllLod0=140448 trisIfAllLod1=36244 trisIfAllLod2=10738 pineLod01_2=1872/428/146 leafLod01_2=1564/702/104
+[P1Art] BATCH R5_TreeBranches verts=11460 tris=18336
+[P1Art] BATCH R5_NeedleCanopyA verts=2652 tris=1326
+[P1Art] BATCH R5_NeedleCanopyB verts=2508 tris=1254
+[P1Art] BATCH R5_BroadleafCanopyGreen verts=816 tris=408
+[P1Art] BATCH R5_BroadleafCanopyDry verts=480 tris=240
+[P1Art] R5_TREE_LAYER trees=77 broadleaf=12 dead=5 branches=1146 canopyCards=1614 needleCard=V7 bark=V7
+[P1Art] BATCH Trees_Trunk verts=770 tris=1232
+[P1Art] BATCH Trees_Pine verts=23100 tris=43120
+[P1Art] BATCH Trees_PineFrost verts=9240 tris=17248
+[P1Art] BATCH Trees_PineSnow verts=5390 tris=9856
+[P1Art] TREES_MERGED trees=77 renderers=4 prevRenderers=847
+[P1Art] BATCH Ruins_Stone verts=39288 tris=19644
+[P1Art] BATCH Ruins_StoneDark verts=16896 tris=8448
+[P1Art] BATCH Ruins_Wood verts=1608 tris=804
+[P1Art] BATCH Ruins_BrickInfill verts=1920 tris=960
+[P1Art] BATCH Ruins_CharredTimber verts=384 tris=192
+[P1Art] BATCH Ruins_RoofTiles verts=3504 tris=1752
+[P1Art] R5_RUINS layers=stone/brick/wood/char/tile ruins=4 tiles=146 bricks=80 char=16
+[P1Art] BATCH EdgeRocks_PBR verts=1976 tris=3192
+[P1Art] BATCH Bushes_Green verts=11935 tris=18600
+[P1Art] BATCH Bushes_Frost verts=4235 tris=6600
+[P1Art] BATCH R5_BushLeafCards_Green verts=496 tris=248
+[P1Art] BATCH R5_BushLeafCards_Dry verts=176 tris=88
+[P1Art] BATCH Props_Wood verts=1688 tris=2544
+[P1Art] BATCH Props_Hay verts=924 tris=1440
+[P1Art] CLUTTER bushes=42 tufts=0 props=33
+[P1Art] BATCH Detail_DryPatch verts=1638 tris=1092
+[P1Art] BATCH Detail_WeedStalks verts=1620 tris=1080
+[P1Art] BATCH Detail_Debris verts=2304 tris=1152
+[P1Art] BATCH Detail_Pebbles verts=2880 tris=3600
+[P1Art] MICRO_DETAIL clusters=38 dryClumps=182 stalks=72 debris=96 pebbles=120 renderers=4 (no colliders, no shadows)
+[P1Art] LOD_BUDGET tier0 renderers=282 tris=440494 | tier1(>21.5,hide micro-detail) renderers=278 tris=433570 | tier2(>30,+hide grass) renderers=278 tris=433570 | tier3(>44,+hide bushes) renderers=276 tris=408370
+[P1Art] FIELD_PROPS placed=9 tris=8340 matsMapped=15 0@27.0,54.5 1@25.6,57.4 2@29.3,57.2 0@56.5,29.0 1@58.8,30.4 2@54.6,31.0 0@91.0,63.2 1@86.2,53.2 2@88.4,62.8 
+[P1Art] BATCH P006_SlopeRocks_A verts=2184 tris=3432
+[P1Art] BATCH P006_SlopeRocks_B verts=1596 tris=2508
+[P1Art] BATCH P006_Shrubs_Olive verts=53284 tris=83040
+[P1Art] BATCH P006_Shrubs_Dry verts=21560 tris=33600
+[P1Art] BATCH P006_ShrubLeafCards_Olive verts=3460 tris=1730
+[P1Art] BATCH P006_ShrubLeafCards_Dry verts=1400 tris=700
+[P1Art] BATCH P006_Grass_Green verts=2745 tris=1830
+[P1Art] BATCH P006_Grass_Dry verts=3555 tris=2370
+[P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=8 leafCards=1215 tris=129210
+[P1Art] ATMOSPHERE fog=linear start=62 end=190
+[P1Art] BATTLEFIELD_ART renderers=299 trees=154 windExcludedRenderers=231 ruins=4 rocks=64 craters=0 terrain=baked splat=bakedV2 groundPbr=cc0_3layer bushes=285 tufts=420 props=33
+[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+[P1Map] BATTLEFIELD_MAP renderers=39 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+[P1Env] ENV_ATMOSPHERE p0-05 fog=62..195 ambient=0.55,0.585,0.62 fill=0.38 dir=44,142 noshadow
+[P1Env] ENV_ART renderers=6 tris=3800 ruts=200 mud=13 puddles=16 grass=391 props=32 shoulder=101 ditch=53 soil=29 seed=2024 waterShader=custom procTex=1
+[P1Env] ENV_COVER ruts(main/ring/vert)=85/67/48 shoulder=39/42/20 mud=3/6/4 puddles=4/7/5 mudRoad=8 mudShoulder=5 pudRut=7 pudShoulder=9 grass(field/roadside/flat)=300/77/14 rutSkipPlaza=23
+[P1Env] ENV_SAMPLE candPud=44 rejPud[center=11,far=0,plaza=2,pad=5,high=0,bld=0,xroad=8,gate=1,spacing=1] candMud=29 rejMud[center=0,far=0,plaza=5,pad=5,high=0,bld=0,xroad=6,gate=0,spacing=0]
+[P1Env] ENV_PUDDLE i=0 road=Main type=rut x=30.0 z=38.5 rx=1.10 rz=0.33
+[P1Env] ENV_PUDDLE i=1 road=Main type=rut x=43.5 z=41.5 rx=1.12 rz=0.34
+[P1Env] ENV_PUDDLE i=2 road=Main type=rut x=73.8 z=41.5 rx=1.28 rz=0.42
+[P1Env] ENV_PUDDLE i=3 road=Main type=shoulder x=88.5 z=36.3 rx=1.26 rz=0.67
+[P1Env] ENV_PUDDLE i=4 road=Ring type=rut x=38.6 z=24.5 rx=1.36 rz=0.31
+[P1Env] ENV_PUDDLE i=5 road=Ring type=rut x=49.9 z=27.5 rx=1.19 rz=0.31
+[P1Env] ENV_PUDDLE i=6 road=Ring type=shoulder x=77.1 z=29.0 rx=1.19 rz=0.59
+[P1Env] ENV_PUDDLE i=7 road=Ring type=shoulder x=38.6 z=51.3 rx=0.85 rz=0.53
+[P1Env] ENV_PUDDLE i=8 road=Ring type=shoulder x=53.0 z=57.4 rx=0.73 rz=0.70
+[P1Env] ENV_PUDDLE i=9 road=Ring type=rut x=66.7 z=52.6 rx=1.43 rz=0.42
+[P1Env] ENV_PUDDLE i=10 road=Ring type=rut x=78.5 z=55.5 rx=1.29 rz=0.39
+[P1Env] ENV_PUDDLE i=11 road=Vertical type=shoulder x=30.9 z=43.7 rx=1.09 rz=0.56
+[P1Env] ENV_PUDDLE i=12 road=Vertical type=shoulder x=63.1 z=29.9 rx=1.06 rz=0.46
+[P1Env] ENV_PUDDLE i=13 road=Vertical type=shoulder x=88.9 z=27.5 rx=0.99 rz=0.68
+[P1Env] ENV_PUDDLE i=14 road=Vertical type=shoulder x=82.8 z=43.7 rx=0.79 rz=0.51
+[P1Env] ENV_PUDDLE i=15 road=Vertical type=shoulder x=89.3 z=51.4 rx=0.74 rz=0.77
+[P1Env] ENV_MUD i=0 road=Main type=road x=37.9 z=41.0 rx=2.58 rz=1.06
+[P1Env] ENV_MUD i=1 road=Main type=road x=76.9 z=41.1 rx=1.97 rz=0.88
+[P1Env] ENV_MUD i=2 road=Main type=shoulder x=95.5 z=37.3 rx=2.06 rz=0.94
+[P1Env] ENV_MUD i=3 road=Ring type=shoulder x=39.0 z=23.5 rx=2.58 rz=0.98
+[P1Env] ENV_MUD i=4 road=Ring type=road x=55.1 z=26.5 rx=1.95 rz=1.18
+[P1Env] ENV_MUD i=5 road=Ring type=shoulder x=74.2 z=23.5 rx=2.40 rz=0.95
+[P1Env] ENV_MUD i=6 road=Ring type=shoulder x=39.0 z=51.3 rx=1.95 rz=0.98
+[P1Env] ENV_MUD i=7 road=Ring type=road x=55.9 z=55.1 rx=1.84 rz=0.86
+[P1Env] ENV_MUD i=8 road=Ring type=road x=72.1 z=53.0 rx=1.76 rz=0.97
+[P1Env] ENV_MUD i=9 road=Vertical type=road x=35.4 z=31.3 rx=1.72 rz=1.23
+[P1Env] ENV_MUD i=10 road=Vertical type=road x=32.5 z=46.2 rx=1.70 rz=0.95
+[P1Env] ENV_MUD i=11 road=Vertical type=road x=87.7 z=28.9 rx=1.94 rz=0.86
+[P1Env] ENV_MUD i=12 road=Vertical type=shoulder x=82.9 z=44.8 rx=2.37 rz=1.02
+[P1Env] ENV_ART_BUILT shoulders=0 ditches=0 soils=0 puddles=0 (P0-05: V4 ground handles shoulders/scorch; flat strips/puddles suppressed)
+[P1] TANK_INIT count=2 maxhp=240 speed=3.6 range=42 reload=2.4 shellSpeed=26 direct=60@1.4 splash=30@3.5 blue=Blue_Tank@11,40 red=Red_Tank@110,40
+[P1] AT_INIT count=2 maxhp=100 range=35 aim=1.6 reload=12 ammo=3 armorDmg=110 rocketSpeed=24 blue=Blue_AT@48,37 red=Red_AT@74,45
+[P1] ART_INIT count=2 maxhp=140 range=18-75 reload=7.5 aim=2.0 blast=7 dmg=85->10 friendly=0.35 blue=Blue_Art@26,52 red=Red_Art@96,52
+[P1] TRUCK_WHEELS truck=Blue_Truck nodes=6 radius=0.49 [Wheel_FL@1.03/0.49/2.55,Wheel_FR@-1.03/0.49/2.55,Wheel_ML@1.03/0.49/-1.15,Wheel_MR@-1.03/0.49/-1.15,Wheel_RL@1.03/0.49/-2.45,Wheel_RR@-1.03/0.49/-2.45]
+[P1] BASE_INIT supply=300/300 manpower=12/12 cost_fob=120 cost_barracks=90 buildtime_fob=10 buildtime_barracks=8 hq_hp=1200 fob_hp=600 bld_hp=420 range_hq=30 range_fob=26 truck_load=60 inf_cost=50s/4m cap=24 blue_hq=Blue_HQ red_hq=Red_HQ
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=2 tris=1028 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1LightV13] profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.30 fillCol=0.94,0.94,0.92 amb=0.59/0.59/0.57 shadowDist=40 qShadows=Disable sunShadows=None shadowStrength=1.00 shadowExp=0
+[P1] GREYRIDGE_P1_BATTLE_START map=120x80 units=16 covers=12 tickets=120v120 points=3 profile=GDD_v1.2 balanceSource=asset:P1Balance/P1Balance_GDD threePoint=false flankAI=false flankBypass=false
+[PERF] PERF_SCENE scene=4 warmupSec=1.0 units=16 covers=12 screen=640x480
+[P1] PERCEPTION_INIT units=16 maxRaysPerFrame=12 probeInterval=0.80 staleLimit=2.00
+[P1] AI_INIT type=squad_fixed_rule interval=0.5 adjustTree=off retreatTree=off openingMode=Attack landing=60.0,39.0|60.0,41.0 adjustSupp=25 adjustThreatAge=4.0 retreatAvgHp=40 retreatAvgSupp=65 retreatHold=6.0 adjustMax=6.0 adjustSuppressBlock=10.0 flankOffset=12.0 flankMinBlueOnPoint=1
+[P1] SLOT_ADJUST team=1 squad=0 slot=0 -> 58.5,39.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=1 -> 61.5,36.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=2 -> 61.5,40.5
+[P1] SLOT_ADJUST team=1 squad=0 slot=3 -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=1 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U0 Attack -> 58.5,39.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=2 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U1 Attack -> 61.5,36.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=3 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U2 Attack -> 61.5,38.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=4 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S0_U3 Attack -> 61.5,40.5
+[P1] FORMATION team=1 squad=0 leader=Red_S0_U0 alive=4 slots=4 yaw=-85 mode=Attack anchor=60.0,39.0
+[P1] SQUAD_ORDER team=1 squad=0 mode=Attack target=60.0,39.0
+[P1] AI_DECISION squad=1:0 state=Contest mode=Attack target=60.0,39.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] SLOT_ADJUST team=1 squad=1 slot=0 -> 58.5,40.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=1 -> 61.5,39.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=2 -> 61.5,43.5
+[P1] SLOT_ADJUST team=1 squad=1 slot=3 -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=5 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U0 Attack -> 58.5,40.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=6 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U1 Attack -> 61.5,43.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=7 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U2 Attack -> 61.5,41.5
+[P1] SCHED frame_id=0 time_ms=0.0 scheduler_cycle_id=0 task_id=8 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=command_issue
+[P1] ORDER Red_S1_U3 Attack -> 61.5,39.5
+[P1] FORMATION team=1 squad=1 leader=Red_S1_U0 alive=4 slots=4 yaw=-97 mode=Attack anchor=60.0,41.0
+[P1] SQUAD_ORDER team=1 squad=1 mode=Attack target=60.0,41.0
+[P1] AI_DECISION squad=1:1 state=Contest mode=Attack target=60.0,41.0 reason=opening_attack_landing t=0 opening=true points=A:0,B:0,C:0
+[P1] ARRIVED Blue_S0_U0 mode=Move pos=16.0,34.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=9 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U1 mode=Move pos=17.8,34.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=10 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U2 mode=Move pos=16.0,35.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=11 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S0_U3 mode=Move pos=17.8,35.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=12 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U0 mode=Move pos=16.0,46.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=13 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=0 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U1 mode=Move pos=17.8,46.0
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=14 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=1 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U2 mode=Move pos=16.0,47.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=15 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] ARRIVED Blue_S1_U3 mode=Move pos=17.8,47.8
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=16 task_type=Event priority_initial=P0 priority_effective=P0 unit_id=3 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.100 worker_budget_ms=0.05 worker_wall_ms=0.000 main_thread_ms=0.000 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=arrived
+[P1] SCHED frame_id=1 time_ms=20.0 scheduler_cycle_id=0 task_id=17 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=2 squad_id=1 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.002 main_thread_ms=0.002 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] ART_MISSION unit=Red_Art target=48.0,37.0 dist=50.3 via=ai
+[P1] ART_AI_REASSESS unit=Red_Art action=assign kind=anti_armor target=Blue_AT serial=1 point=48.0,37.0
+[P1] TANK_SCREEN tank=Red_Tank x=740 y=592 wx=109.5 wz=40.0 wy=0.00
+[P1Art] LOD tier=0 ortho=20
+[P1Perf] fps=2.7 frameAvgMs=365.3 frameMaxMs=889.1 mainThreadMs=889.79 draw=0 setpass=0 tris=0 gcAllocFrame=173197735 gcHeapKB=70256 gcDeltaKB=608 particles=-1
+[P1] SCHED frame_id=4 time_ms=80.0 scheduler_cycle_id=0 task_id=18 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=0 squad_id=0 queued_at_cycle=0 queued_cycles=0 wait_ms=0.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.001 main_thread_ms=0.001 result=done starvation_promoted=false forced_insert=false budget_exhausted=false deferred_to_next_frame=false decision_latency_frames=0 queue_depth=0 note=-
+[P1] GREYRIDGE_P1_GAME_OVER winner=BLUE reason=tickets time=0.1 tickets=120:0 pts=A:0,B:0,C:0
+[P1] PERCEPTION_FINAL probes=0 shotChecks=0 blocked=0 contacts=0 lost=0 threatEvents=0 deferredShots=0 maxFrameRaysSeen=0 maxRaysPerFrame=12 coverRays=0 shotRays=0
+[P1] WEAPON_FINAL shots=0 hits=0 blockedCover=0 blockedUnit=0 misses=0 damage=0.0 kills=0
+[P1] TANK_FINAL shellsFired=0 exploded=0 splashHits=0 tanksDestroyed=0 blue_hp=240 blue_alive=true blue_shots=0 red_hp=240 red_alive=true red_shots=0
+[P1] AT_FINAL squad=Blue_AT alive=true hp=100 shots=0 ammo_left=3
+[P1] AT_FINAL squad=Red_AT alive=true hp=100 shots=0 ammo_left=3
+[P1] ART_FINAL unit=Blue_Art alive=true hp=140 shots=0 enemy_hits=0 friendly_hits=0 state=就绪
+[P1] ART_FINAL unit=Red_Art alive=true hp=140 shots=0 enemy_hits=0 friendly_hits=0 state=瞄准
+[P1] BASE_FINAL blue_supply=300 red_supply=300 blue_manpower=12 red_manpower=12 blue_built_bld=1 blue_fob_built=0 blue_fob_total=0 blue_barracks_built=0 blue_produced_squads=0 blue_hq_alive=true red_hq_alive=true blue_eliminated=false red_eliminated=false blue_cap=24 red_cap=24 blue_route_broken=false red_route_broken=false red_income_total=0 blue_income_total=0 capture_ticks=0 ai_stage=0 ai_red_squads_queued=0 red_fob_built=0 red_barracks_built=0 red_produced_squads=0 blue_armor_built=0 blue_artillery_built=0 blue_research_built=0 blue_produced_tanks=0 blue_produced_guns=0 red_armor_built=0 red_artillery_built=0 red_research_built=0 red_produced_tanks=0 red_produced_guns=0 blue_tanks_alive=1 red_tanks_alive=1 blue_tech_done=0 red_tech_done=0 blue_vehicles=2 red_vehicles=2 blue_queue=0 red_queue=0
+[P1] RESULT_MENU via=btn
+[P1] RETURN_TO_MAINMENU scene=00_MainMenu
+[P1] GREYRIDGE_MAINMENU_READY version=0.44 master_volume=100 vibration=on
+[P1] SETTINGS_LOAD master_volume=100 vibration=on
+Saving results to: C:/Users/kenan/AppData/LocalLow/GreyRidge/灰脊战线\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

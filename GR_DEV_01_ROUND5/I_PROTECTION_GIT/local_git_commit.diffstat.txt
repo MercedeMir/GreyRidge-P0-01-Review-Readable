@@ -1,0 +1,65 @@
+commit 8b9da51115d91a766d64972834d8b10d7339a159
+Author:     KeNan <kenan@local>
+AuthorDate: Tue Dec 29 11:52:00 2026 +0800
+Commit:     KeNan <kenan@local>
+CommitDate: Tue Dec 29 11:52:00 2026 +0800
+
+    GR-DEV-01 R5: V7 terrain, roads/vegetation/houses/ruins, R5.3 detail layer, warmup + A* heap, tests, builds and evidence
+
+ .../Editor/VisualProduction/GRDev01Round5Build.cs  | 369 ++++++++++++++++
+ .../VisualProduction/GRDev01Round5Build.cs.meta    |   2 +
+ .../Editor/VisualProduction/GRDev01Round5Setup.cs  | 101 +++++
+ .../VisualProduction/GRDev01Round5Setup.cs.meta    |   2 +
+ .../Resources/P1Battlefield/Tex_Bark_Normal_V7.png | Bin 0 -> 5472 bytes
+ .../P1Battlefield/Tex_Bark_Normal_V7.png.meta      | 133 ++++++
+ .../Art/Resources/P1Battlefield/Tex_Bark_V7.png    | Bin 0 -> 88954 bytes
+ .../Resources/P1Battlefield/Tex_Bark_V7.png.meta   | 133 ++++++
+ .../P1Battlefield/Tex_FoliageNeedleCard_V7.png     | Bin 0 -> 20820 bytes
+ .../Tex_FoliageNeedleCard_V7.png.meta              | 133 ++++++
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V6.png.meta   |   4 +-
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V7.png        | Bin 0 -> 1568438 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V7.png.meta   | 133 ++++++
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V6.png.meta |   4 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V7.png      | Bin 0 -> 5335152 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V7.png.meta | 133 ++++++
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V7.png        | Bin 0 -> 2982418 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V7.png.meta   | 133 ++++++
+ .../Tex_P1GroundPBR_Normal_V6.png.meta             |   4 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Normal_V7.png    | Bin 0 -> 17028 bytes
+ .../Tex_P1GroundPBR_Normal_V7.png.meta             | 133 ++++++
+ .../Tex_P1GroundPBR_Rough_V6.png.meta              |   4 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Rough_V7.png     | Bin 0 -> 1297019 bytes
+ .../Tex_P1GroundPBR_Rough_V7.png.meta              | 133 ++++++
+ .../P1Battlefield/Tex_RoadShoulder_Normal_V7.png   | Bin 0 -> 2464 bytes
+ .../Tex_RoadShoulder_Normal_V7.png.meta            | 133 ++++++
+ .../P1Battlefield/Tex_RoadShoulder_V7.png          | Bin 0 -> 120113 bytes
+ .../P1Battlefield/Tex_RoadShoulder_V7.png.meta     | 133 ++++++
+ .../UniversalRenderPipelineGlobalSettings.asset    |   4 +-
+ .../EditMode/P1Round5VisualPerfEditModeTests.cs    | 169 ++++++++
+ .../P1Round5VisualPerfEditModeTests.cs.meta        |   2 +
+ Assets/Tests/PlayMode/P1Round5PlayModeTests.cs     | 135 ++++++
+ .../Tests/PlayMode/P1Round5PlayModeTests.cs.meta   |   2 +
+ .../P1Battlefield/Tex_P1GroundPBR_AO.png.meta      |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Base.png.meta    |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V3.png.meta |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V4.png.meta |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V5.png.meta |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_MS.png.meta      |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V3.png.meta   |   6 +-
+ .../P1Battlefield/Tex_P1GroundPBR_Normal.png.meta  |   6 +-
+ .../Tex_P1GroundPBR_Normal_V3.png.meta             |   6 +-
+ .../P1Battlefield/Tex_P1GroundSplat.png.meta       |   6 +-
+ .../P1Battlefield/Tex_P1GroundSplat_V2.png.meta    |   6 +-
+ Assets/_Project/Scripts/Runtime/P1/P1Base.cs       |   2 +
+ .../_Project/Scripts/Runtime/P1/P1BattleManager.cs |   2 +
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         | 404 ++++++++++++++++--
+ .../Scripts/Runtime/P1/P1BattlefieldMap.cs         | 245 ++++++++++-
+ Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs  |  76 ++++
+ Assets/_Project/Scripts/Runtime/P1/P1Grid.cs       |  99 ++++-
+ .../_Project/Scripts/Runtime/P1/P1R53R5Detail.cs   | 464 +++++++++++++++++++++
+ .../Scripts/Runtime/P1/P1R53R5Detail.cs.meta       |   2 +
+ Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs   | 128 ++++++
+ .../_Project/Scripts/Runtime/P1/P1R5Warmup.cs.meta |   2 +
+ Assets/_Project/Scripts/Runtime/P1/P1Tank.cs       |  78 +++-
+ ProjectSettings/ProjectSettings.asset              |   4 +-
+ 56 files changed, 3579 insertions(+), 125 deletions(-)

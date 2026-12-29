@@ -1,0 +1,167 @@
+===== r5_playmode_attempt1.log bytes=51748044 =====
+
+[P1] SCHED frame_id=49 time_ms=1136.9 scheduler_cycle_id=4 task_id=79 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=2 squad_id=1 queued_at_cycle=4 queued_cycles=0 wait_ms=50.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.001 main_thread_ms=0.001 result=d
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BattleManager:Log (string) (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:2670)
+GreyRidge.P1.P1Scheduler:LogTask (GreyRidge.P1.P1BattleManager,GreyRidge.P1.P1Task,bool) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:677)
+GreyRidge.P1.P1Scheduler:Execute (GreyRidge.P1.P1BattleManager,GreyRidge.P1.P1Task) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:612)
+GreyRidge.P1.P1Scheduler:DispatchInternal (GreyRidge.P1.P1BattleManager) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:477)
+GreyRidge.P1.P1Scheduler:Dispatch (GreyRidge.P1.P1BattleManager) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:415)
+GreyRidge.P1.P1Scheduler:TickFrame (single) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:255)
+GreyRidge.P1.P1BattleManager:Update () (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:1552)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs Line: 2670)
+
+[P1] SCHED frame_id=49 time_ms=1136.9 scheduler_cycle_id=4 task_id=80 task_type=EnemyPerception priority_initial=P3 priority_effective=P3 unit_id=3 squad_id=1 queued_at_cycle=4 queued_cycles=0 wait_ms=50.0 budget_slice_ms=0.075 worker_budget_ms=0.20 worker_wall_ms=0.001 main_thread_ms=0.001 result=d
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BattleManager:Log (string) (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:2670)
+GreyRidge.P1.P1Scheduler:LogTask (GreyRidge.P1.P1BattleManager,GreyRidge.P1.P1Task,bool) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:677)
+GreyRidge.P1.P1Scheduler:Execute (GreyRidge.P1.P1BattleManager,GreyRidge.P1.P1Task) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:612)
+GreyRidge.P1.P1Scheduler:DispatchInternal (GreyRidge.P1.P1BattleManager) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:477)
+GreyRidge.P1.P1Scheduler:Dispatch (GreyRidge.P1.P1BattleManager) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:415)
+GreyRidge.P1.P1Scheduler:TickFrame (single) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:255)
+GreyRidge.P1.P1BattleManager:Update () (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:1552)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs Line: 2670)
+
+[OnDemand] Worker 0: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 0 at /Logs.
+Starting new worker id: 2 with log in E:/Game_AI_Agent/GreyRidgeGame_DEV01/Logs/AssetImportWorkerHW2.log
+[OnDemand] Worker 1: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 1 at /Logs.
+Starting new worker id: 3 with log in E:/Game_AI_Agent/GreyRidgeGame_DEV01/Logs/AssetImportWorkerHW3.log
+IPCStream (Upm-17956): IPC stream failed to read (Not connected)
+
+===== r5_playmode2.log bytes=55968846 =====
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BattleManager:Log (string) (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:2670)
+GreyRidge.P1.P1Tank:SetManualTarget (GreyRidge.P1.P1Tank) (at Assets/_Project/Scripts/Runtime/P1/P1Tank.cs:575)
+GreyRidge.P1.Tests.PlayMode.P1TankBarrelElevationPlayModeTests/<FbxTank_UsesPbrMaterials_And_BarrelElevatesTowardsTarget_WithoutMovingHull>d__4:MoveNext () (at Assets/Tests/PlayMode/P1TankBarrelElevationPlayModeTests.cs:108)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__8:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:85)
+UnityEngine.TestTools.EnumerableTestMethodCommand:AdvanceEnumerator (System.Collections.IEnumerator) (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:64)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:47)
+UnityEngine.TestRunner.NUnitExtensions.Runner.UnityLogCheckDelegatingCommand/<ExecuteEnumerable>d__4:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Runner/UnityLogCheckDelegatingCommand.cs:66)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<NUnit.Framework.ITestAction>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<System.Reflection.MethodInfo>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<System.Reflection.MethodInfo>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<UnityEngine.TestTools.IOuterUnityTestAction>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.RetryCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/RetryCommand.cs:37)
+UnityEngine.TestTools.RepeatCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/RepeatCommand.cs:36)
+UnityEngine.TestTools.IgnoreTestCommand/<ExecuteEnumerable>d__3:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/IgnoreTestCommand.cs:42)
+UnityEngine.TestTools.StrictCheckCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/StrictCheckCommand.cs:29)
+UnityEngine.TestTools.Utils.CoroutineRunner/<WrapEnumeratorForChecks>d__8:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/Utils/CoroutineRunner.cs:58)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs Line: 2670)
+
+[R5_WARMUP] done tanks=2 fxItems=11 frames=2 visibleTankRenderers=0 frameCount=3567
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1R5Warmup/<Start>d__22:MoveNext () (at Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs:109)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs Line: 109)
+
+[OnDemand] Worker 0: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 0 at /Logs.
+Starting new worker id: 2 with log in E:/Game_AI_Agent/GreyRidgeGame_DEV01/Logs/AssetImportWorkerHW2.log
+[OnDemand] Worker 1: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 1 at /Logs.
+Starting new worker id: 3 with log in E:/Game_AI_Agent/GreyRidgeGame_DEV01/Logs/AssetImportWorkerHW3.log
+
+===== r5_playmode3.log bytes=55045566 =====
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BaseArt:RemapBuildingModel (UnityEngine.Transform,UnityEngine.Material[],int) (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:582)
+GreyRidge.P1.P1BaseArt:CreateArt (GreyRidge.P1.P1Building) (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:483)
+GreyRidge.P1.P1BaseArt:SyncBuildings () (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:443)
+GreyRidge.P1.P1BaseArt:Update () (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:250)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs Line: 582)
+
+[P1BaseArt] BASE_ART_BLD name=Red_FOB kind=FOB groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BaseArt:CreateArt (GreyRidge.P1.P1Building) (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:520)
+GreyRidge.P1.P1BaseArt:SyncBuildings () (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:443)
+GreyRidge.P1.P1BaseArt:Update () (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:250)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs Line: 520)
+
+[P1BaseArt] BASE_ART buildings=3 tris=1542 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BaseArt:LogSummary () (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:636)
+GreyRidge.P1.P1BaseArt:Update () (at Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs:250)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs Line: 636)
+
+[OnDemand] Worker 0: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 0 at /Logs.
+Starting new worker id: 2 with log in E:/Game_AI_Agent/GreyRidgeGame_DEV01/Logs/AssetImportWorkerHW2.log
+[OnDemand] Worker 1: WorkerState(Connecting), ImporterState(Initializing) worker timed out connecting with editor - while handling importAddress Guid(00000000000000000000000000000000) Importer(-2,00000000000000000000000000000000) - path  - see the AssetImportWorker log for worker 1 at /Logs.
+Starting new worker id: 3 with log in E:/Game_AI_Agent/GreyRidgeGame_DEV01/Logs/AssetImportWorkerHW3.log
+
+===== r5_playmode4.log bytes=56154276 =====
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BattleManager:Log (string) (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:2670)
+GreyRidge.P1.P1Scheduler:LogTask (GreyRidge.P1.P1BattleManager,GreyRidge.P1.P1Task,bool) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:677)
+GreyRidge.P1.P1Scheduler:Execute (GreyRidge.P1.P1BattleManager,GreyRidge.P1.P1Task) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:612)
+GreyRidge.P1.P1Scheduler:DispatchInternal (GreyRidge.P1.P1BattleManager) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:477)
+GreyRidge.P1.P1Scheduler:Dispatch (GreyRidge.P1.P1BattleManager) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:415)
+GreyRidge.P1.P1Scheduler:TickFrame (single) (at Assets/_Project/Scripts/Runtime/P1/P1Scheduler.cs:255)
+GreyRidge.P1.P1BattleManager:Update () (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:1552)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs Line: 2670)
+
+[P1] TANK_MANUAL_TARGET tank=Blue_Tank target=Red_Tank dist=22.0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GreyRidge.P1.P1BattleManager:Log (string) (at Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs:2670)
+GreyRidge.P1.P1Tank:SetManualTarget (GreyRidge.P1.P1Tank) (at Assets/_Project/Scripts/Runtime/P1/P1Tank.cs:575)
+GreyRidge.P1.Tests.PlayMode.P1TankBarrelElevationPlayModeTests/<FbxTank_UsesPbrMaterials_And_BarrelElevatesTowardsTarget_WithoutMovingHull>d__4:MoveNext () (at Assets/Tests/PlayMode/P1TankBarrelElevationPlayModeTests.cs:108)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__8:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:52)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:85)
+UnityEngine.TestTools.EnumerableTestMethodCommand:AdvanceEnumerator (System.Collections.IEnumerator) (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:64)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:47)
+UnityEngine.TestRunner.NUnitExtensions.Runner.UnityLogCheckDelegatingCommand/<ExecuteEnumerable>d__4:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Runner/UnityLogCheckDelegatingCommand.cs:66)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<NUnit.Framework.ITestAction>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<System.Reflection.MethodInfo>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<System.Reflection.MethodInfo>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.BeforeAfterTestCommandBase`1/<ExecuteEnumerable>d__16<UnityEngine.TestTools.IOuterUnityTestAction>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/BeforeAfterTestCommandBase.cs:213)
+UnityEngine.TestTools.RetryCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/RetryCommand.cs:37)
+UnityEngine.TestTools.RepeatCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/RepeatCommand.cs:36)
+UnityEngine.TestTools.IgnoreTestCommand/<ExecuteEnumerable>d__3:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/IgnoreTestCommand.cs:42)
+UnityEngine.TestTools.StrictCheckCommand/<ExecuteEnumerable>d__2:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/NUnitExtensions/Commands/StrictCheckCommand.cs:29)
+UnityEngine.TestTools.Utils.CoroutineRunner/<WrapEnumeratorForChecks>d__8:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@952f6b43970a/UnityEngine.TestRunner/Utils/CoroutineRunner.cs:58)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs Line: 2670)
+

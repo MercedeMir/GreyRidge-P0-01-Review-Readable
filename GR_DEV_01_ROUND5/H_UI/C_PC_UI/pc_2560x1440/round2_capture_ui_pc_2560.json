@@ -1,0 +1,21 @@
+{
+  "mode": "ui_pc_2560",
+  "unity_version": "6000.7.0f1",
+  "quality": "Mobile",
+  "lod_bias": 1,
+  "screen": "640x480",
+  "ui_layout": "pc_2560x1440",
+  "pointer_events": 10,
+  "pointer_handled": 0,
+  "steps": [
+    {"tag":"pc_initial","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"","commandMode":0,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"none","pcPanelOpen":false},
+    {"tag":"pc_unit_selected","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":0,"selectedTank":-1,"selectedBuilding":"","commandMode":0,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"none","pcPanelOpen":false},
+    {"tag":"pc_building_selected","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":0,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"none","pcPanelOpen":false},
+    {"tag":"pc_production_panel","supply":1170,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":0,"queueCount":0,"queueHead":-1,"placementKind":-1,"placeYaw":0,"sheet":"none","pcPanelOpen":true},
+    {"tag":"pc_queue_active","supply":1020,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":0,"queueCount":1,"queueHead":101,"placementKind":-1,"placeYaw":0,"sheet":"none","pcPanelOpen":true},
+    {"tag":"pc_placement_mode","supply":1020,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":0,"queueCount":1,"queueHead":101,"placementKind":3,"placeYaw":0,"sheet":"none","pcPanelOpen":true},
+    {"tag":"pc_placed_blueprint","supply":900,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":0,"queueCount":1,"queueHead":101,"placementKind":-1,"placeYaw":45,"sheet":"none","pcPanelOpen":true},
+    {"tag":"pc_tech_panel","supply":900,"manpower":12,"tickets":[120,120],"selectedSquad":-1,"selectedTank":-1,"selectedBuilding":"Blue_ArmorFactory","commandMode":0,"queueCount":1,"queueHead":101,"placementKind":-1,"placeYaw":45,"sheet":"none","pcPanelOpen":true}
+  ],
+  "shots": [{"name":"pc_01_battle_initial","bytes":3684431,"sha256":"B7183EF4DB3709039EB5D718DE6ED2A304BA19E459D733154F1E8E17102D5CD8"},{"name":"pc_02_unit_selected","bytes":3605736,"sha256":"F61A7668941BA25BD36E174449492E43B032A165BB7872265579C65E2F003E20"},{"name":"pc_03_building_selected","bytes":3622415,"sha256":"CF88A14EBA372BDD780019FD8A56E450A6EF2D8EA956A9F59E74344A471BF318"},{"name":"pc_04_production_panel","bytes":3298771,"sha256":"FB491FCF634C91334B9184B574FB6C3F295672562FDDCB8C5CBC50C46A319327"},{"name":"pc_05_production_queue_active","bytes":3311305,"sha256":"C5FDD9F1AF760ADB06FDE7ACB9C3D95F520AA97A32B79848535BB31235046992"},{"name":"pc_06_placement_mode","bytes":3298752,"sha256":"D07A2508FA0ACC87B3A2156C247DB8F1D86153B1F59B6FE8F1F809ED255FE0FE"},{"name":"pc_07_placed_blueprint","bytes":3316762,"sha256":"6B95D09FC8CCEEB4019F08D9484B7F898E5CC9FABB3731E5225C9E3A18D9BBF1"},{"name":"pc_08_tech_panel","bytes":3378639,"sha256":"CAFA34DF5E43EDCF05F1A65F9131C881E8FFF202D54E905D36C1BAA522661C42"}]
+}

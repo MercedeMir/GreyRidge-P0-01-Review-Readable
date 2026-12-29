@@ -1,0 +1,126 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:14.009770+00:00",
+  "source": "out/round5_play_3/round2_capture_play.json (PlayMode real render)",
+  "quality": "PC",
+  "lodBias": 2,
+  "lodDiagnostics": [
+    {
+      "shot": "10_playmode_r51_lod1_far_ortho64",
+      "png_sha256": "5D5143331AC4172F9961FEA6239D94E9ACE157022C93C45325830BE924151E8A",
+      "camera": {
+        "target": "(34.75, 0.60, 65.50)",
+        "pitch": "50",
+        "yaw": "10",
+        "ortho": 64,
+        "dist": "38",
+        "pos": "(30.51, 29.71, 41.45)",
+        "euler": "(50.0, 10.0, 0.0)",
+        "heightAboveGround": 29.7097
+      },
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "relativeHeightProjected": 0.0584,
+      "relativeHeightSimple": 0.0361,
+      "unityEffectiveRelativeHeight": "0.1168 (projected*lodBias; empirically verified by MAD)",
+      "lodRenderers": [
+        {
+          "lod": 0,
+          "renderer": "LOD0",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 13018
+        },
+        {
+          "lod": 1,
+          "renderer": "LOD1",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": true,
+          "meshTris": 7820
+        },
+        {
+          "lod": 2,
+          "renderer": "LOD2",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 688
+        }
+      ],
+      "activeLodByRenderDiff": 1,
+      "isolationMad": [
+        0.0062,
+        0,
+        0.0181
+      ],
+      "activeRendererDrawnTriangles": 7820
+    },
+    {
+      "shot": "11_playmode_r51_lod2_vfar_ortho130",
+      "png_sha256": "795FEBFA7BB324537FDDC074A715A45DD9336CDC29CEEC4116229D82332BCB0E",
+      "camera": {
+        "target": "(34.75, 0.60, 65.50)",
+        "pitch": "50",
+        "yaw": "10",
+        "ortho": 130,
+        "dist": "38",
+        "pos": "(30.51, 29.71, 41.45)",
+        "euler": "(50.0, 10.0, 0.0)",
+        "heightAboveGround": 29.7097
+      },
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "relativeHeightProjected": 0.0287,
+      "relativeHeightSimple": 0.0178,
+      "unityEffectiveRelativeHeight": "0.0575 (projected*lodBias; empirically verified by MAD)",
+      "lodRenderers": [
+        {
+          "lod": 0,
+          "renderer": "LOD0",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 13018
+        },
+        {
+          "lod": 1,
+          "renderer": "LOD1",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 7820
+        },
+        {
+          "lod": 2,
+          "renderer": "LOD2",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": true,
+          "meshTris": 688
+        }
+      ],
+      "activeLodByRenderDiff": 2,
+      "isolationMad": [
+        0.0045,
+        0.004,
+        0
+      ],
+      "activeRendererDrawnTriangles": 688
+    }
+  ],
+  "thresholds": [
+    0.14,
+    0.065,
+    0.01
+  ],
+  "consistency": "R5.3 prefab LODGroup thresholds 0.14/0.065/0.01 preserved; runtime LOD1 draws 7820 tris, LOD2 draws 688 tris; P1R53R5Detail is a 7-submesh runtime detail layer (5728 verts / 2864 tris) that does not alter LOD thresholds or prefab."
+}

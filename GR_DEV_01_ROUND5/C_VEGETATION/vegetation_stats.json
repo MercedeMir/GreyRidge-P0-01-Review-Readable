@@ -1,0 +1,16 @@
+{
+  "track": "C_VEGETATION",
+  "logLine": "[P1Art] R5_TREE_LAYER trees=77 broadleaf=12 dead=5 branches=1146 canopyCards=1614 needleCard=V7 bark=V7",
+  "newTextures": [
+    "Tex_Bark_V7.png",
+    "Tex_Bark_Normal_V7.png",
+    "Tex_FoliageNeedleCard_V7.png"
+  ],
+  "retained": "R4 leaf cards retained",
+  "gaps": [
+    "per-vegetation DrawCalls",
+    "overdraw measurement",
+    "texture memory measurement"
+  ],
+  "verdict": "PARTIAL (self-assessment)"
+}

@@ -1,0 +1,343 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:19.954984+00:00",
+  "devCommit": "8b9da51115d91a766d64972834d8b10d7339a159",
+  "baseline": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
+  "entries": [
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round5Build.cs",
+      "bytes": 22366,
+      "sha256": "AEA4528DAD1542D8852227D125FF5B170A8BB09078DCBC52205A64C40DACEA5D"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round5Build.cs.meta",
+      "bytes": 59,
+      "sha256": "EB5DA0573A8CB807B741F793F385F3E42B43D4457B538D3E79C6E8392A2E4F07"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round5Setup.cs",
+      "bytes": 7592,
+      "sha256": "047B9E9E8B82EE6F640E7E9AA963CC3602CF1CBD3051AAF7A735B24536B25DBB"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round5Setup.cs.meta",
+      "bytes": 59,
+      "sha256": "892D4C4A248A7A64112FA5DF22941B92407C8EDFA8CFB2466849A7556C4C1412"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_Bark_Normal_V7.png",
+      "bytes": 5472,
+      "sha256": "783E496DC96C915C1C8BB8B05EE5A4642F1FF78654D1D2B2498E7AFB0BE1BF79"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_Bark_Normal_V7.png.meta",
+      "bytes": 3143,
+      "sha256": "70F4CC38CDD8A14E12D8D0BDE5F1387C56FD55798234E9A70D81297B5D63EC0E"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_Bark_V7.png",
+      "bytes": 88954,
+      "sha256": "008D1AAD30E00186B6B831E558763319A81122FF8309CCEB08FA69E9CE0695EC"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_Bark_V7.png.meta",
+      "bytes": 3143,
+      "sha256": "C49D78AD3D1FAF1194F7915B2EE15BB2BB799DEEE0B223CAB0B4BAFDF24950A1"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageNeedleCard_V7.png",
+      "bytes": 20820,
+      "sha256": "DEC8A20AD6B03AFE89F03992256F410C3E85450E5CC6EAE324EC9E091880C3DB"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageNeedleCard_V7.png.meta",
+      "bytes": 3143,
+      "sha256": "B3F232A1ECA045F9E660B41ECF05A877E1D038AE1127CCA9DD0111DB7E973EF8"
+    },
+    {
+      "status": "M",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "51FFDA15357FD8F0420870C03FEA267BC3C3B781B135CADC0C650C59E5B205A3"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V7.png",
+      "bytes": 1568438,
+      "sha256": "5BD94390F068339AE6D049E672D56F2A4E59E9115A915FBE15436CEF5540C90E"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V7.png.meta",
+      "bytes": 3146,
+      "sha256": "726DDC5BAF29F65CEC63F17FAB0C134CDB041824B070A501F48FFCDA53D8893E"
+    },
+    {
+      "status": "M",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "CE1D6015EBBCD91E85C1F554F651B0A75D2C9DE2FF11E426A15947FE4DCB1C4B"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V7.png",
+      "bytes": 5335152,
+      "sha256": "3040AD63DBF6B65526CC794C817DF540286F4592C0BD808E91354B4C76217741"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V7.png.meta",
+      "bytes": 3146,
+      "sha256": "D0BEF703CCDB9A60EC5020AF74858A24A67DDE663B6A64D56C02B0662321C8D0"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_MS_V7.png",
+      "bytes": 2982418,
+      "sha256": "3EC2D4E3AAF3729009A889D74564B4B44D0E1FF6ACD8C6E1C92A0EA482B04421"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_MS_V7.png.meta",
+      "bytes": 3146,
+      "sha256": "E21683F0FB2BCABEF1976E9639657A2DDAA656ECF3FCA5634EFE368C40F9C24F"
+    },
+    {
+      "status": "M",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "077923782267E6551878256E8A6BE81CABF312F69FBFC1C95CB10C1251FC62D2"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V7.png",
+      "bytes": 17028,
+      "sha256": "E92273FEFCD7A4ECFB607AF08682A6587544CE9706AF9C6DF9D1C39C781302F5"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V7.png.meta",
+      "bytes": 3146,
+      "sha256": "A723A7675CBEDDF4B02E848FC03921D046ABDD73B1A8129AE7F92A4062FBC7C9"
+    },
+    {
+      "status": "M",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "4250895CEE913AC0109E2DDF135D36595D10E78B7E4F661D9555A10467F5AA21"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V7.png",
+      "bytes": 1297019,
+      "sha256": "B3EF858BD6DB3A48B3033173F3F0CA5991E574D64CCCA3D03F0E5F085646A838"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V7.png.meta",
+      "bytes": 3146,
+      "sha256": "A4119FE050DA68CC71F4331826DC8EEE992DAE7052C29E5739964F4CA8843AC3"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RoadShoulder_Normal_V7.png",
+      "bytes": 2464,
+      "sha256": "6A7FC65A234FA177EE453E5DFE6C7D4E1FE46710CD38166C0F94ADE739FB8889"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RoadShoulder_Normal_V7.png.meta",
+      "bytes": 3143,
+      "sha256": "C073868774B6E8B6F0D2D2C8640BEC71E826631162A4B841072AE708EF809D25"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RoadShoulder_V7.png",
+      "bytes": 120113,
+      "sha256": "290C3A1E70537D064BF541EE593229AFB9FBCA43BB0F89C23D346A3C4EDFA559"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RoadShoulder_V7.png.meta",
+      "bytes": 3143,
+      "sha256": "79905172AF190B006165441A42A5EAEFE05D96164015DB1781F367C2E64E50CB"
+    },
+    {
+      "status": "M",
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+      "bytes": 34454,
+      "sha256": "5C6CF9C988307E7192EF166C37A43672D0DD9D9F59D9254250BB6583FB5D8E64"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Tests/EditMode/P1Round5VisualPerfEditModeTests.cs",
+      "bytes": 10712,
+      "sha256": "0358C0EE919A7D5E1015149F14C214E98A29A68677C629FB90A6EB112845E14A"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Tests/EditMode/P1Round5VisualPerfEditModeTests.cs.meta",
+      "bytes": 59,
+      "sha256": "027E6F1B2867170E8DD69963190C4B9438931C522FCA53ED4885581976593886"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Tests/PlayMode/P1Round5PlayModeTests.cs",
+      "bytes": 7307,
+      "sha256": "B65DEE36A6089070EB39FE453E5EF0B9C0D8D71B42622810FC31D0ADC3541753"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Tests/PlayMode/P1Round5PlayModeTests.cs.meta",
+      "bytes": 59,
+      "sha256": "7FB64B18B88871557BB81853602CAC2BBA4141476FF1001EE0867D9F2B687165"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_AO.png.meta",
+      "bytes": 3145,
+      "sha256": "3352E845822D0B67F235631529F4FE7243EC017A58DE9BAA674E8DFBED3FCE85"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base.png.meta",
+      "bytes": 3145,
+      "sha256": "8A3B5448036897496649572D82038BFDCBDE589D3CB654759DB1CBACA4081632"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V3.png.meta",
+      "bytes": 3145,
+      "sha256": "81D1F08AD9CA352AE563EC3D9D7249FA6499B7CC87A6C4F52CFB383A2935ED7F"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V4.png.meta",
+      "bytes": 3145,
+      "sha256": "88A327C8A5F9D887F015263C96BF944128EE297F7F0DA8ACE20AC5C6BA889614"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V5.png.meta",
+      "bytes": 3145,
+      "sha256": "813BC9B73E5A760B5D618113C529F3A8FE8931D1FB1757CD6C7D0A7C74D091EE"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_MS.png.meta",
+      "bytes": 3145,
+      "sha256": "57F6759A52A16CA4A53245FE4FA769E6D47819D6DF2C1EC51D7133FAE2FDFEC4"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_MS_V3.png.meta",
+      "bytes": 3145,
+      "sha256": "EAB99E708DA2CCB5619C49FFF8985988FAA4F09CEC8DB97B6CE4839BECD6B215"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Normal.png.meta",
+      "bytes": 3145,
+      "sha256": "6277D039F03836491F8508A95961623DA84C12F0B8A677473277F02B7D37B96A"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V3.png.meta",
+      "bytes": 3145,
+      "sha256": "B8223E57FB1EB44E1A2EE0CA67D37C2F4DFEE19D09B50BB54F9077031FA0A864"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundSplat.png.meta",
+      "bytes": 3145,
+      "sha256": "076E5FC48FD61FB1ECC6B282D438CDACBCB21FB413FDAA13CFC894BE06B6369B"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Resources/P1Battlefield/Tex_P1GroundSplat_V2.png.meta",
+      "bytes": 3145,
+      "sha256": "723BF41A9B06B70B1B68AF6C22B35C679E664BA97433938A9C03AC3F11329671"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Base.cs",
+      "bytes": 121664,
+      "sha256": "D391A387F75B57A0A0214BAD820D8E955E350BE54C1FAA8DE681713677CF21C5"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs",
+      "bytes": 734867,
+      "sha256": "276EE4CC3D356703E9BCD2FEDE2F53A4075A0344C47AF22C19E910F5C9D4EDE5"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs",
+      "bytes": 165779,
+      "sha256": "05697E94ACA7961247641C401BCD76FFAE3FED1C03DF3107072C1DD931DB7925"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs",
+      "bytes": 88059,
+      "sha256": "04B3343CC32BA2FC459DE5FF621512FB2578FF6DAA64529CF7E729A156308779"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1CombatVfx.cs",
+      "bytes": 57845,
+      "sha256": "2BFE508DDFF2CAAF36A908FDB7FA30781F3F3C4E9128CD0C47B9E43D4F322692"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Grid.cs",
+      "bytes": 11044,
+      "sha256": "DA3A5B7F9CFA4B0191A821BFFA27845ACDA0DC3BCA01A07D7ABDA7C9EB91E22C"
+    },
+    {
+      "status": "A",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R53R5Detail.cs",
+      "bytes": 27860,
+      "sha256": "0F0B910A10F2BB40C61E9CABADA4BDDAB6A09B3553D9291E913AA75248798328"
+    },
+    {
+      "status": "A",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R53R5Detail.cs.meta",
+      "bytes": 59,
+      "sha256": "7587D809D85AB26311C350E6298DBF39F89D3D4F620F8692D2D9F07258E7A4D7"
+    },
+    {
+      "status": "A",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs",
+      "bytes": 6557,
+      "sha256": "AFC64FF56B91577724993B349FA90EF4852FD5CE140BA147CE4F51EB753B0D59"
+    },
+    {
+      "status": "A",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs.meta",
+      "bytes": 59,
+      "sha256": "599CCD6E560E0328404887AC64D88264F826D5DFB16FF2EB56A4B9FEA4284B7D"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Tank.cs",
+      "bytes": 75448,
+      "sha256": "BBD296A91A73F71670E785520256CC247F9E8217179B9FD0DCF4615A34C6456C"
+    },
+    {
+      "status": "M",
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "bytes": 27044,
+      "sha256": "15817DE1C4F5F3C3C750A4DB8E55810F6A9CA07AEEDE05967239DB7CAF7A244A"
+    }
+  ]
+}

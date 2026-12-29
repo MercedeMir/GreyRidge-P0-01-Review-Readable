@@ -1,0 +1,46 @@
+{
+  "generatedAtUtc": "2026-12-29T03:56:14.285150+00:00",
+  "apk": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round5/Android/GreyRidgeFrontline_R5_v0.44-dev_arm64_release.apk",
+  "bytes": 164542046,
+  "sha256": "C94391B40A826ADB2A7E2A9E5D181B3E7ECEF49D0F89AEE87C06265AFEEDEC99",
+  "recordedSha256": "c94391b40a826adb2a7e2a9e5d181b3e7ecef49d0f89aee87c06265afeedec99",
+  "target": "Release (buildOptions None), IL2CPP, ARM64 only, OpenGLES3;Vulkan, minSdk 29, targetSdk 36, debug keystore (dev QA only)",
+  "abis": [
+    "arm64-v8a"
+  ],
+  "hasArmeabiV7a": false,
+  "nativeLibs": [
+    {
+      "name": "lib_burst_generated.so",
+      "bytes": 418752
+    },
+    {
+      "name": "libil2cpp.so",
+      "bytes": 53405760
+    },
+    {
+      "name": "libunity.so",
+      "bytes": 21436560
+    }
+  ],
+  "topLevelUncompressed": {
+    "assets/bin/Data": 262150689,
+    "lib": 75261072
+  },
+  "r4BytesApprox": 205000000,
+  "sizeNote": "~205MB (R4) -> 164,542,046 bytes; reduction ~19.8%. r5_apk_packed_assets.json is 38 bytes (reflection produced no packed-assets data; asset-level size audit unavailable).",
+  "shaderWarning": {
+    "resent": true,
+    "unique": [
+      "WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed",
+      "WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed"
+    ],
+    "logLines": 4,
+    "note": "m_IncludeTerrainShaders: 0 did not eliminate the warnings; tracked as FAIL"
+  },
+  "deviceValidation": {
+    "adbDevices": [],
+    "status": "BLOCKED",
+    "note": "No Android device/emulator attached; Editor UI capture is simulation only; not real-device PASS"
+  }
+}
