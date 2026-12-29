@@ -1,0 +1,120 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:03.741735+00:00",
+  "prefab": "ArmorFactory_R5_3.prefab",
+  "retained": "R5.2 / R5.1 / R5 assets retained; R5.3 is independent, not copied to other buildings",
+  "lodThresholds": [
+    0.14,
+    0.065,
+    0.01
+  ],
+  "lodTris": {
+    "LOD0": 13018,
+    "LOD1": 7820,
+    "LOD2": 688
+  },
+  "totalFiles": 17,
+  "files": [
+    {
+      "group": "prefab",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_3/ArmorFactory_R5_3.prefab",
+      "bytes": 9942,
+      "sha256": "687CCC0D4FEFDACEE9747BF0496848EC4ECAF7CEA4C176AADAB09E8DFA35431A"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldBody_Blue.mat",
+      "bytes": 4270,
+      "sha256": "F3AFB373847B6E8473907D15674D9335203A53D9A8555D8C4F4540A43BD348E7"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldBody_Red.mat",
+      "bytes": 4270,
+      "sha256": "25EA005559C2543DA9A95CFEFFCF7A03EF4474DF0CC7A821A7F9BD8A637A7D2A"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldCanvas.mat",
+      "bytes": 4270,
+      "sha256": "4B2545851EA67ABE3D3CE1B6F0AE4C0458E9CA85D9EC717D9FAAFEA94FC5B2A4"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldConcrete.mat",
+      "bytes": 4270,
+      "sha256": "3A2AEBC9580FBA9C55EDC94102E0CE219B5316138C0D13FD332163D794ECE365"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldConcrete_Red.mat",
+      "bytes": 4274,
+      "sha256": "E217BF25C0107B33FD10EC835704907EA9074961DB4838E485AA685EFAC3FD28"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldDark.mat",
+      "bytes": 4270,
+      "sha256": "20FD488F7E89093D77AECE2B71AEDE208556FEB4A58E63320D251F3B79F5A674"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldGalv.mat",
+      "bytes": 4264,
+      "sha256": "3177F0592C105271693485A296D8549BE9C45992414F5A9149F68914CF235F71"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldGlass.mat",
+      "bytes": 4264,
+      "sha256": "0C88856EBC0D8650586003CD527B79D40B67D62607DD9319ABE9343E15380DCE"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldMetal.mat",
+      "bytes": 4264,
+      "sha256": "2DEF9CD4083ED08EF5275BA7BCF8B64134E7A490AF87FDFADC046C15063EBEBA"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldRoof_Blue.mat",
+      "bytes": 4272,
+      "sha256": "5FF732F0CA95B6C6EBCD966D3E0B06BFECBD1880169471DADE1A1344C902DF3E"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldRoof_Red.mat",
+      "bytes": 4268,
+      "sha256": "1629E283D447A737B638C05C2BCC3B4EEBD2A026B9D6FF87010D44A2A673359C"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldStripe_Blue.mat",
+      "bytes": 4270,
+      "sha256": "5D702BE5D246B2FD31DB7C5772CB17A4BE8996FFA723084498C89B1A93A37295"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldStripe_Red.mat",
+      "bytes": 4268,
+      "sha256": "4675254E9ED1020C74A947284964C44A86099175FEA241DA0FCFEC400D07E18E"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldWood.mat",
+      "bytes": 4261,
+      "sha256": "B4D569DADB28B71A5227A24C03F626C2D53AB0784EFC9C69EFE8391731DD5A00"
+    },
+    {
+      "group": "material",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_R53_ContactAO.mat",
+      "bytes": 2130,
+      "sha256": "31BA99EE5504BAA47DC0E925B56601B07BD6AA6E9DE26B66D037D0E884935EB8"
+    },
+    {
+      "group": "texture",
+      "path": "Assets/GreyRidge/Art/Textures/Buildings/R5_3/V14/M_BldWood_Mask_R53.png",
+      "bytes": 139278,
+      "sha256": "852CA0F88008CF6B15A26C07A2AB5C39351EDE9881BC04FAE6ADF8323FEE07D6"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:21.509942+00:00",
+  "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+  "branch": "gr-dev-01-round4",
+  "prefix": "GR_DEV_01_ROUND4",
+  "localDevCommit": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
+  "round3Baseline": "0d55cfd4a901df5841d10651b534270f9a481cd1",
+  "formalHeadProtected": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "incompleteStatus": "PENDING_PUSH_AND_ANONYMOUS_READBACK",
+  "keyEntries": [
+    {
+      "path": "README.md",
+      "kind": "entry",
+      "exists": true,
+      "bytes": 1731,
+      "sha256": "419e8927b410091e17dbbef19ea9b121f2d073142ad3620f3f9670f0b1469119"
+    },
+    {
+      "path": "FINAL_REPORT.md",
+      "kind": "final_report",
+      "exists": true,
+      "bytes": 21433,
+      "sha256": "fbc6051d8b9a1216134907a919f7fc0d32ed64dc05d00515d8f4ee6e266b2694"
+    },
+    {
+      "path": "INDEX.md",
+      "kind": "index",
+      "exists": true,
+      "bytes": 1736,
+      "sha256": "6b4a85a78d005683d6bedd181b6a3e8bbe5885969544039683c19da1df210688"
+    },
+    {
+      "path": "A_ENVIRONMENT/playmode_r4/01_playmode_r51_blue_cluster_overview.png",
+      "kind": "real_unity_screenshot",
+      "exists": true,
+      "bytes": 2632050,
+      "sha256": "77f80fd1e7d8e2b265948c8219e6bdbecf2d35995f5b963d9aa029421a407c22"
+    },
+    {
+      "path": "A_ENVIRONMENT/playmode_r4/02_playmode_r51_armor_rts_standard.png",
+      "kind": "real_unity_screenshot",
+      "exists": true,
+      "bytes": 2289649,
+      "sha256": "e86434133991ac2fa2d1d8fd9213dd342c1613306bcbbf3b4dcfd69da2f69a2d"
+    },
+    {
+      "path": "A_ENVIRONMENT/environment_asset_grading.json",
+      "kind": "asset_grading",
+      "exists": true,
+      "bytes": 4997,
+      "sha256": "34218efec9bdf59eb41b93b91dd0555f6a9364d84b395faa1d8287e6865203a1"
+    },
+    {
+      "path": "B_V14_R53/lab_r53/01_blue_hero_quarter.png",
+      "kind": "real_unity_lab",
+      "exists": true,
+      "bytes": 1618928,
+      "sha256": "839d3d9dfc06c4e639db3947b0a44b0953c3417fca8789d2046fdc52c04fdddd"
+    },
+    {
+      "path": "B_V14_R53/lod_runtime.json",
+      "kind": "lod_runtime",
+      "exists": true,
+      "bytes": 4982,
+      "sha256": "fd4329347d2dd34f250b64690d4bac41d1414b8dffd7358c246248a2fd3c04d2"
+    },
+    {
+      "path": "B_V14_R53/material_channels.json",
+      "kind": "material_channels",
+      "exists": true,
+      "bytes": 7697,
+      "sha256": "89e27ceb79e0ebe4739ba4064d5b375c9aa1b5135b7228aeb796b21afd1d8231"
+    },
+    {
+      "path": "C_PC_UI/pc_1920x1080/pc_03_building_selected.png",
+      "kind": "pc_ui_1920",
+      "exists": true,
+      "bytes": 2476460,
+      "sha256": "7de7019a9f89b981f7eb6d20aee6191bd7824452db1fe68304b5b26f6ee3432f"
+    },
+    {
+      "path": "C_PC_UI/pc_1600x900/pc_01_battle_initial.png",
+      "kind": "pc_ui_1600",
+      "exists": true,
+      "bytes": 1788430,
+      "sha256": "81a682aa6b4586e38e1b2201f49dcd9a44dd1c27f4093450dad38d336b4e7cce"
+    },
+    {
+      "path": "C_PC_UI/pc_2560x1440/pc_01_battle_initial.png",
+      "kind": "pc_ui_2560",
+      "exists": true,
+      "bytes": 4167986,
+      "sha256": "76d1076b5fd76cd5de80af23de32ecab118c6c28fd51a717c25f50f9de30fbfa"
+    },
+    {
+      "path": "C_PC_UI/pc_1280x720/pc_05_production_queue_active.png",
+      "kind": "pc_ui_1280",
+      "exists": true,
+      "bytes": 1121329,
+      "sha256": "1ab0eb3f0fec6e711d5bf38674dded474307676d1de0bcd3857f53d534b677e6"
+    },
+    {
+      "path": "D_ANDROID_UI/android_sim/a_02_unit_selection.png",
+      "kind": "android_editor_simulation_NOT_real_device",
+      "exists": true,
+      "bytes": 1403578,
+      "sha256": "07925a7c239feb56f74f155312854819fa41a3a59c0b1a965e49adf6ee638735"
+    },
+    {
+      "path": "D_ANDROID_UI/android_sim/a_05_production_queue_active.png",
+      "kind": "android_editor_simulation_NOT_real_device",
+      "exists": true,
+      "bytes": 1187485,
+      "sha256": "1d941683c598d271e95b98d73f6fb69a7e8379e3eb0c893cce0ab5c7fe0feb64"
+    },
+    {
+      "path": "E_PERFORMANCE/r4_pc_verify.json",
+      "kind": "player_verify_perf",
+      "exists": true,
+      "bytes": 11796,
+      "sha256": "313461d04c4977cbe7f836b5b3afc05df96c3e5a60360b4499233d3f9d1b96b9"
+    },
+    {
+      "path": "E_PERFORMANCE/perf_comparison_r3_r4.json",
+      "kind": "perf_comparison",
+      "exists": true,
+      "bytes": 6224,
+      "sha256": "25d751989cd6da5cb0cf1044e4b140be250deb41be271fef5dff737ebf0ac47b"
+    },
+    {
+      "path": "F_BUILD_TESTS/android_apk_audit.json",
+      "kind": "apk_audit",
+      "exists": true,
+      "bytes": 1360,
+      "sha256": "7738c6343b569e61d4e16d371abfe1fc82bab5ca63d3e35acf8125709e6cb669"
+    },
+    {
+      "path": "F_BUILD_TESTS/test_summary.json",
+      "kind": "tests",
+      "exists": true,
+      "bytes": 793,
+      "sha256": "87e04c2d950fb5d675ee87c160f22b395ee21b0e04b1e8bceaa562cd6b78ae08"
+    },
+    {
+      "path": "G_PROTECTION_GIT/protection_verification.json",
+      "kind": "formal_protection",
+      "exists": true,
+      "bytes": 1414,
+      "sha256": "51d842c1e48af172654b1abffcde7bee2aa0fc82085c452d4d5447e8e2227b9d"
+    },
+    {
+      "path": "H_REPORTS/key_asset_sha256.json",
+      "kind": "hashes",
+      "exists": true,
+      "bytes": 3643,
+      "sha256": "43da35a3289282094926bdaf4e240253f768dd0f2501f75609dace70b7f31a7e"
+    }
+  ],
+  "verdicts": {
+    "battlefield_visual": "PARTIAL",
+    "v14_r53": "PARTIAL",
+    "pc_ui_metrics": "PASS_TECHNICAL",
+    "android_ui_metrics": "PASS_SIMULATION",
+    "android_real_device": "BLOCKED",
+    "windows_perf": "PARTIAL",
+    "editmode": "387/387",
+    "playmode": "71/71",
+    "windows_build": "PASS",
+    "android_build_dev_qa": "PASS",
+    "formal_protection": "PASS"
+  },
+  "disclaimer": "MainAgent自评，不构成ChatGPT独立审查结论；不签署美术/UI/产品整体PASS。"
+}

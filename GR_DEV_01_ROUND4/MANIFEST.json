@@ -1,0 +1,959 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:21.394943+00:00",
+  "prefix": "GR_DEV_01_ROUND4",
+  "branch": "gr-dev-01-round4",
+  "fileCount": 190,
+  "totalBytes": 200882377,
+  "files": [
+    {
+      "relative_path": "A_ENVIRONMENT/after_round4/01_playmode_r51_blue_cluster_overview.png",
+      "bytes": 2632050,
+      "sha256": "77f80fd1e7d8e2b265948c8219e6bdbecf2d35995f5b963d9aa029421a407c22"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/after_round4/02_playmode_r51_armor_rts_standard.png",
+      "bytes": 2289649,
+      "sha256": "e86434133991ac2fa2d1d8fd9213dd342c1613306bcbbf3b4dcfd69da2f69a2d"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/after_round4/03_playmode_r51_armor_mid_oblique.png",
+      "bytes": 2407648,
+      "sha256": "90929a4c8ef9708e4106a77c018d26eab3c48fbcbe137018e8aab7f5b56440a6"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/after_round4/06_playmode_r51_annex_right_closeup.png",
+      "bytes": 1760732,
+      "sha256": "ca8f5f468c8cb1f88c626d750d55f61b05f03e0f883986d064651a2796e43e54"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/before_round3/01_playmode_r51_blue_cluster_overview.png",
+      "bytes": 2786718,
+      "sha256": "a0cc6842c4f5ddaa3805eb492b36105fe45aa1b8b2bca34b96826f3f46b93ef5"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/before_round3/02_playmode_r51_armor_rts_standard.png",
+      "bytes": 2404937,
+      "sha256": "5948428b1cd6f6209cfc2eb2b82d2d8df9ec1531d25d3dff5677d2adb0d4be0c"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/before_round3/03_playmode_r51_armor_mid_oblique.png",
+      "bytes": 2562569,
+      "sha256": "2e4d7dbe49c5d5c07df7b8a2d51be222fc49d45d7e308b33010db27996bc680c"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/before_round3/06_playmode_r51_annex_right_closeup.png",
+      "bytes": 1780943,
+      "sha256": "844f00879ed3d98ff9aa701bbfe8e99b8fe25c38c2612c8600d869c35bc16386"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/environment_asset_grading.json",
+      "bytes": 4997,
+      "sha256": "34218efec9bdf59eb41b93b91dd0555f6a9364d84b395faa1d8287e6865203a1"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/01_playmode_r51_blue_cluster_overview.png",
+      "bytes": 2632050,
+      "sha256": "77f80fd1e7d8e2b265948c8219e6bdbecf2d35995f5b963d9aa029421a407c22"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/02_playmode_r51_armor_rts_standard.png",
+      "bytes": 2289649,
+      "sha256": "e86434133991ac2fa2d1d8fd9213dd342c1613306bcbbf3b4dcfd69da2f69a2d"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/03_playmode_r51_armor_mid_oblique.png",
+      "bytes": 2407648,
+      "sha256": "90929a4c8ef9708e4106a77c018d26eab3c48fbcbe137018e8aab7f5b56440a6"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/04_playmode_r51_front_closeup.png",
+      "bytes": 1675762,
+      "sha256": "16c8729b3189a77e5279155d65839f1cc59c347e94f1fd16ca45da5c91e9d442"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/05_playmode_r51_left_gable_closeup.png",
+      "bytes": 1982803,
+      "sha256": "91be15b9519582992c81d0b8f628a91177f36eda95f81569ec277890a5daba0f"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/06_playmode_r51_annex_right_closeup.png",
+      "bytes": 1760732,
+      "sha256": "ca8f5f468c8cb1f88c626d750d55f61b05f03e0f883986d064651a2796e43e54"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/07_playmode_r51_rear_boiler_closeup.png",
+      "bytes": 1898063,
+      "sha256": "ef79011bbf049eebc42410e2a5b99e53639510612d91ae738bf813e30c7573f9"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/08_playmode_r51_roof_hvac_closeup.png",
+      "bytes": 1758917,
+      "sha256": "94833ae2013a69297f0a4f72062fa4f7175fad2642312fce06472cdb2c1745dd"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/09_playmode_r51_blue_red_comparison.png",
+      "bytes": 2410559,
+      "sha256": "4618b91cddbd68844cb242644f3457ba6fa381d85a61f62e7f8c78b6cef12aab"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/10_playmode_r51_lod1_far_ortho64.png",
+      "bytes": 2221052,
+      "sha256": "6d4b4f982860f3a171049627549306aa7b460b7a981f07f0c93062f916dd8b98"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/11_playmode_r51_lod2_vfar_ortho130.png",
+      "bytes": 854235,
+      "sha256": "42121c1aaf9f3b235e0a0ba7d5b6b3f6ec2a79a2cdc2aa69055bc40061b14db1"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/12_playmode_r51_tank_scale_comparison.png",
+      "bytes": 1936830,
+      "sha256": "3257b2fd3f4059ac634cf7741bc88c51a87c6d0ef5ea758dfdbea82d580daf06"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/13_playmode_r51_cluster_production_state.png",
+      "bytes": 2539868,
+      "sha256": "179cb7ee20d45371caa3d691c0d187dc917bda343dde3f83aba41b45ff073d1f"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/playmode_r4/round2_capture_play.json",
+      "bytes": 5718,
+      "sha256": "d49c601a297c6adb3588e97c1fc81d4b68da8072602b678d9eb4ff964b4e942a"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/round4_gen_textures.py",
+      "bytes": 15359,
+      "sha256": "527c3275af83363b65b73306bbf7b43731a008ac4658df6d3fb61a1061b6abb1"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_ContactShadow_R53.png",
+      "bytes": 27544,
+      "sha256": "43554266e2671a8f3470bad751cd4438bde5fc0c5a7b60eef2d4490cf9e41b5f"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_FoliageLeafCard_Dry.png",
+      "bytes": 41682,
+      "sha256": "d17c074540dcd8b6c4b1735ca8711516848d11e74531ae4d5277aa53baeb1fef"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_FoliageLeafCard_Green.png",
+      "bytes": 37358,
+      "sha256": "7ff1050b255c1ea0df49ec9156854f591318f16e0ef7c2125ca2fa0e2bb4e6f1"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_P1GroundPBR_AO_V6.png",
+      "bytes": 2331952,
+      "sha256": "c1ab5351279af54adf778515883f02597893694967a6d24aafeb99c2dcebe4c3"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_P1GroundPBR_Base_V6.png",
+      "bytes": 2226002,
+      "sha256": "29ac314aecd238dbf94fb2779e7e21ff154959bf5754887e937c2d527b06d53b"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_P1GroundPBR_Normal_V6.png",
+      "bytes": 6456775,
+      "sha256": "9a320fbd01e54e05c672c08e34c4ada4e7456ddc791dcf4736fbb5f23226bb25"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_P1GroundPBR_Rough_V6.png",
+      "bytes": 310703,
+      "sha256": "1559aa84fabc2d224b9f2bab41f21cf4f101a8fc03fceda581bf8ebaa9669cb3"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_RockPBR_Base.png",
+      "bytes": 322903,
+      "sha256": "e206e2544680d4427249e51a083a0a4b46616a522f7716d22b0f1f7bdabaf313"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_RockPBR_Mask.png",
+      "bytes": 352590,
+      "sha256": "04e3ecc7625950635dd5697594c5319e565136cb6319de609f1e7c51743d1a4b"
+    },
+    {
+      "relative_path": "A_ENVIRONMENT/textures/Tex_RockPBR_Normal.png",
+      "bytes": 664838,
+      "sha256": "0b8bc512d9f8bbae05a35d2f6ab21255aa5a23f551cadf2e2e1063ddf31c9b3f"
+    },
+    {
+      "relative_path": "B_V14_R53/R53_ASSET_MANIFEST.json",
+      "bytes": 4440,
+      "sha256": "941c90090107be4233e1ad5332634bf3e00d3a0d9603d828e5aafef1f3db9015"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R52_01_blue_hero_quarter.png",
+      "bytes": 1618246,
+      "sha256": "f48dd624e904ddacc23a294d6ecf6698f75c6feccb3c95c8b2618204ccd7c339"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R52_02_blue_rts_standard.png",
+      "bytes": 1720704,
+      "sha256": "f1d777f5682dfb263e2d8e031c17615f2ecd47d504b46b4da2af2c6b1db508a8"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R52_13_blue_neutral_front.png",
+      "bytes": 1109735,
+      "sha256": "2e64a0eb73481300931bbbfc4d8ff8daa8122583895729ce08aa5eb84702dba8"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R52_14_blue_neutral_rear_shadow.png",
+      "bytes": 1180079,
+      "sha256": "1ab5ac6f5484781674ea7e38e9e24baa31b274e8191ddcda953777fa06c4113c"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R53_01_blue_hero_quarter.png",
+      "bytes": 1618928,
+      "sha256": "839d3d9dfc06c4e639db3947b0a44b0953c3417fca8789d2046fdc52c04fdddd"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R53_02_blue_rts_standard.png",
+      "bytes": 1726893,
+      "sha256": "8b7e26ed8156db92e7ffb20c84beb758f3c012d7bde8493c0784ecd4af2cd417"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R53_13_blue_neutral_front.png",
+      "bytes": 1104649,
+      "sha256": "24b3529acd11ceb41e2f4ec77d1558c223464d8032c4dfa3ef143d417912d48d"
+    },
+    {
+      "relative_path": "B_V14_R53/compare_r52_vs_r53/R53_14_blue_neutral_rear_shadow.png",
+      "bytes": 1163723,
+      "sha256": "29f48ac0f07a7a77ad1804e6f53982862d959f4b9adc27b8ad6c5cf52c469ca4"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/01_blue_hero_quarter.png",
+      "bytes": 1618928,
+      "sha256": "839d3d9dfc06c4e639db3947b0a44b0953c3417fca8789d2046fdc52c04fdddd"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/02_blue_rts_standard.png",
+      "bytes": 1726893,
+      "sha256": "8b7e26ed8156db92e7ffb20c84beb758f3c012d7bde8493c0784ecd4af2cd417"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/03_blue_rts_mid_oblique.png",
+      "bytes": 1926780,
+      "sha256": "ebc929a07a3e9de79abf858fe5978e605d22a0e3c8798c77876a7207bb2df5f1"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/04_blue_front_closeup.png",
+      "bytes": 1171195,
+      "sha256": "15175e83e2e58b8fb18b6a37616146cf49e15ab1c1537417610ccfacb2922aac"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/05_blue_left_gable_closeup.png",
+      "bytes": 1381637,
+      "sha256": "b4b8c35375180f8758625e0aa05773c7be9d95957c9031191cdc11493192442a"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/06_blue_annex_right_closeup.png",
+      "bytes": 1108984,
+      "sha256": "04e0fdd167266879b18ab7a0d4149840830eb8d719aef47b7c3d8a654f0008e0"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/07_blue_rear_boiler_closeup.png",
+      "bytes": 1189236,
+      "sha256": "ab979e49dbcb7af981b9814de5356c94d28f883ef3b6a4776e557347efb8d063"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/08_blue_roof_hvac_closeup.png",
+      "bytes": 1332961,
+      "sha256": "37742670d63b256f28be2de609ab1d2d77c7dfd7be00df151f5ff9407980e7dd"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/09_blue_ground_low_angle.png",
+      "bytes": 1242035,
+      "sha256": "05e8907e6ea76beb4c3fe660b1bcb747b4e6a982fff21c4120657a1441709d1a"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/10_blue_lod1_far_rts.png",
+      "bytes": 2270732,
+      "sha256": "b1542ceb13b95bf8f0a1f4d3b829ed5adec7c0cb9b61b7c9a1c7b65beedd2579"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/11_blue_lod2_vfar.png",
+      "bytes": 2235170,
+      "sha256": "e7ae52f8eb8472405a226d9f5ee80a07252d8cd0d32c6fa497e4260e88616ac0"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/12_blue_lod2_forced_near.png",
+      "bytes": 2117725,
+      "sha256": "76ef547a18cd5e4e93020df746c4bb0cf4da9ba91c6dde15d6a4b695c9b2b186"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/13_blue_neutral_front.png",
+      "bytes": 1104649,
+      "sha256": "24b3529acd11ceb41e2f4ec77d1558c223464d8032c4dfa3ef143d417912d48d"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/14_blue_neutral_rear_shadow.png",
+      "bytes": 1163723,
+      "sha256": "29f48ac0f07a7a77ad1804e6f53982862d959f4b9adc27b8ad6c5cf52c469ca4"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/15_blue_red_rts_comparison.png",
+      "bytes": 1823081,
+      "sha256": "1e9132fb816e88d1276630bfd37a99fb842cbce07b99f1dbeca868f392f7a83d"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/16_red_hero_quarter.png",
+      "bytes": 1634602,
+      "sha256": "4d7d4e8d2b51c2306284efe64c524dab950bb26d0d63893da9c0d0c289536541"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/17_red_rts_standard.png",
+      "bytes": 1726956,
+      "sha256": "11fe85558bfa981388ef299fa0c685c2ace21e021a7808fc089840154f0793c1"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/18_red_front_dock_closeup.png",
+      "bytes": 1166308,
+      "sha256": "f80f8c306c587fe870fe5b9fdd9d53941d922a7463505f40e887a0f0682b165f"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/19_red_rear_boiler_chimney.png",
+      "bytes": 1192529,
+      "sha256": "e2eb913b8590c53c2f198c993b036046279c5350e6117629fd85a96252127fad"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/20_blue_overcast_lighting.png",
+      "bytes": 1532805,
+      "sha256": "61759ed396d720b02de4447de04aab7ac975332dab18a9b289698139c426d061"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/lab.log",
+      "bytes": 4722,
+      "sha256": "71673f0a82fd2214db19640d0ff45eca9c07e20e7c6b743ca97965a543139621"
+    },
+    {
+      "relative_path": "B_V14_R53/lab_r53/render_metadata.json",
+      "bytes": 27678,
+      "sha256": "59e7e9728aa51dac6bcf86c19e1491dba1f35a15410a35edb39ee299d9054f9e"
+    },
+    {
+      "relative_path": "B_V14_R53/lod_runtime.json",
+      "bytes": 4982,
+      "sha256": "fd4329347d2dd34f250b64690d4bac41d1414b8dffd7358c246248a2fd3c04d2"
+    },
+    {
+      "relative_path": "B_V14_R53/material_channels.json",
+      "bytes": 7697,
+      "sha256": "89e27ceb79e0ebe4739ba4064d5b375c9aa1b5135b7228aeb796b21afd1d8231"
+    },
+    {
+      "relative_path": "B_V14_R53/setup_verification.json",
+      "bytes": 9158,
+      "sha256": "2d5606085999227a17220d52f1ce67e69021011d5ee2adba7fd00fa29060499e"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_01_battle_initial.png",
+      "bytes": 1212110,
+      "sha256": "5c335fb8b719e2e85bb39cca3a8a3eb68b1f55cb0a5787968afddd76c8cd7734"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_02_unit_selected.png",
+      "bytes": 1200270,
+      "sha256": "1ed8fe176aaf46360ad9820fce5bc19d7c392480582fa0fc4d3a8b822bd72dcb"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_03_building_selected.png",
+      "bytes": 1202547,
+      "sha256": "c8ad4a9debfcb5c42893cdb6775fc285a594fae20b618b2db3af436514e03bce"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_04_production_panel.png",
+      "bytes": 1119100,
+      "sha256": "30c20d59ccf2c1119f8db80915788e58a49311355cc73b19ea79a71eb4567475"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_05_production_queue_active.png",
+      "bytes": 1121329,
+      "sha256": "1ab0eb3f0fec6e711d5bf38674dded474307676d1de0bcd3857f53d534b677e6"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_06_placement_mode.png",
+      "bytes": 1115127,
+      "sha256": "4ab9b89e55a176ec181d1874715e6a858fa110e55afb7dc0b0e6f4fcbaf0357a"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_07_placed_blueprint.png",
+      "bytes": 1124240,
+      "sha256": "971c62081b7197ddff6792fd64791c5f65ba346d0385e0c411218f63c83f1550"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/pc_08_tech_panel.png",
+      "bytes": 1141473,
+      "sha256": "d93aa91804476f26441f1d2670e5cc4171b736c7147badd9e958f561fea9897f"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/round2_capture_ui_pc_1280.json",
+      "bytes": 3347,
+      "sha256": "d688e8e1ba9c33546f74a97e3b1141b50afa8a28a21bd770d779b59dc5ca5220"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_events_pc_1280x720.jsonl",
+      "bytes": 3785,
+      "sha256": "ddc4f1be88d42aa121fd77f0471703cc5dd9c8678a3696b09dbc183ec7b1151a"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_building.json",
+      "bytes": 6387,
+      "sha256": "eda17c797a88a30bb5d6b3ea98b56b9921b934f570db76b2bf93fe1638e52ba8"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_initial.json",
+      "bytes": 3241,
+      "sha256": "8d5d1b57fdee969bb4f8a44eae0f751d17438a166a1532ccb997bcbb5bed4f2f"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_placed.json",
+      "bytes": 13356,
+      "sha256": "58cdbf5969e6870316e08b4633e1c7433d788882b2f151690b24045268a1aacf"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_placement.json",
+      "bytes": 12156,
+      "sha256": "5598802c75812947704131ae7edce87b1dc0b5d65214f29cce19d022a655eea8"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_production.json",
+      "bytes": 13246,
+      "sha256": "4da3647605d7bd1bc782fbd3b88b7166d552df707255b1fd4c16d6e2aa4e6af4"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_queue_toast.json",
+      "bytes": 13356,
+      "sha256": "c59c34ff68a7d492c1ce3ba4748c055fade855d44cccdc6f16ec3195fcb4cfa0"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_tech.json",
+      "bytes": 11849,
+      "sha256": "7de5dadcc28cd44360edb06d09a2779e66e8f807adb9bb445d81fccf61232c1f"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1280x720/ui_layout_pc_unit.json",
+      "bytes": 6309,
+      "sha256": "974f612c93566b150d09f9964949dc1a924f09810654d17ae3ee89dd69fa5e77"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_01_battle_initial.png",
+      "bytes": 1788430,
+      "sha256": "81a682aa6b4586e38e1b2201f49dcd9a44dd1c27f4093450dad38d336b4e7cce"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_02_unit_selected.png",
+      "bytes": 1767326,
+      "sha256": "72db7d32afc2417023b0e56a06b08857348c7de611aa33345993a7987afa6bba"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_03_building_selected.png",
+      "bytes": 1769812,
+      "sha256": "b7ef6fc0818bf56e844b5ac3457ed06bd8d2262b10e6b4535cb5e201a66724eb"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_04_production_panel.png",
+      "bytes": 1640523,
+      "sha256": "f0148a1015451fbe89af4f3ffe24272f33ea6b697f087d409c04f6c4606eff29"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_05_production_queue_active.png",
+      "bytes": 1644296,
+      "sha256": "6f2e3d110de1b5ea982defec40666b13296c31dbc7d5e9414a3841820f9bfb06"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_06_placement_mode.png",
+      "bytes": 1634745,
+      "sha256": "303cf1170e3062745717a3941dcd5b5948a54f938225816ccc93f221170d850f"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_07_placed_blueprint.png",
+      "bytes": 1649951,
+      "sha256": "5b12d731c320c89583fa8f87933ed91e27a1341f6a26a8ac733dc69a8ff97e30"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/pc_08_tech_panel.png",
+      "bytes": 1676361,
+      "sha256": "1c7a2e7ded775bc2924dc447ca718bd720d91d9eb908f6df97ba428207b88f8d"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/round2_capture_ui_pc_1600.json",
+      "bytes": 3347,
+      "sha256": "ed34e16e567efd76d6c3556642e09af1da0e99ea9e623a4c5b33509891c56aa2"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_events_pc_1600x900.jsonl",
+      "bytes": 3789,
+      "sha256": "a64d6b20d3766d4821d4ea49a03f5590a608d1138de62d0d9ea96a2158d026c5"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_building.json",
+      "bytes": 6414,
+      "sha256": "a88b8f644d4518acb7719a00bc6da33cc424f7252cedcdc631d02f52ac2acba9"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_initial.json",
+      "bytes": 3254,
+      "sha256": "f3c571d18332763e9100371fa176482181d76299f6f72aa66ed4ddc68b98a13b"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_placed.json",
+      "bytes": 13391,
+      "sha256": "8951222de99d6265d62f4039496b61163ff1c98f504249f4060defc0c67b8a83"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_placement.json",
+      "bytes": 12181,
+      "sha256": "3fb763f373bfa3f48ed304fd319a020265a435c14c2c9b6cc4d09d9e7b7e0212"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_production.json",
+      "bytes": 13280,
+      "sha256": "b9cf29cc7f90f612716ef5b22c902856e30dcdf234583f028d48786a49be0516"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_queue_toast.json",
+      "bytes": 13390,
+      "sha256": "24b1c575bf4ffb40d41f0d397d20857d494da4017499d9dec2f5fe9cc7232133"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_tech.json",
+      "bytes": 11877,
+      "sha256": "de6a40b970c64abd24463a27cffcce61b7697bd7b3f2d4607292f8723e160dbf"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1600x900/ui_layout_pc_unit.json",
+      "bytes": 6337,
+      "sha256": "1aaa65beb616309ee598d91d470e3f28b13edafe8ce33bf4d74767570a9a0ba3"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_01_battle_initial.png",
+      "bytes": 2512732,
+      "sha256": "359327e8ec940cc981283875c5c3241dc74321b716510d75e1f530aad47cc65f"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_02_unit_selected.png",
+      "bytes": 2475140,
+      "sha256": "78849f1a6976417c9301d1abb5d81861e9cebefdec1f2fe270c9cf24eec59d8e"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_03_building_selected.png",
+      "bytes": 2476460,
+      "sha256": "7de7019a9f89b981f7eb6d20aee6191bd7824452db1fe68304b5b26f6ee3432f"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_04_production_panel.png",
+      "bytes": 2266207,
+      "sha256": "e9adc03617c2a824b21162adf7d88e92b858b8c39d64aead58880c472cc9ef7a"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_05_production_queue_active.png",
+      "bytes": 2271075,
+      "sha256": "4e8320b2ed1a2be85d0ff5be49b58a27f9a5aa9236cf9c3e4a76c72ae0f25880"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_06_placement_mode.png",
+      "bytes": 2267928,
+      "sha256": "1f9682c3b70fcd13c0e240d55790ca9d892c0da3f5fb21da75c1c1e60e483bb3"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_07_placed_blueprint.png",
+      "bytes": 2280521,
+      "sha256": "34122ee8d09faa7f0b7eb6d1129c6c2389c8ee0f74990d9a2b6aa48583306b4e"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/pc_08_tech_panel.png",
+      "bytes": 2319022,
+      "sha256": "44a4a03018d77615a2affa45e0fc83769c69b7d3f985a8315610e6f4b4445af0"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/round2_capture_ui_pc.json",
+      "bytes": 3343,
+      "sha256": "87398fb70f7db250be5c6bc25201713f349dc5b006921eb52ce294fec28ea2c6"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_events_pc_1920x1080.jsonl",
+      "bytes": 3791,
+      "sha256": "e42969597c52494ffa459664afba49cced4f91e62ce6c45e8ff67dd8e56b9020"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_building.json",
+      "bytes": 6081,
+      "sha256": "6e3b2a2bffdc59764b3349af3cce54ee9f5cb5a22ed3ea035037a721a5d09ed2"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_initial.json",
+      "bytes": 3081,
+      "sha256": "f0444f0830322c8f8febf4d34f11aad54473e22e6fe4070e501281dd68c47ad7"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_placed.json",
+      "bytes": 12641,
+      "sha256": "43080e9e3c09ea1964b693e872c28c5b0ebbddd379ac34a5586edcac22edbd4d"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_placement.json",
+      "bytes": 11524,
+      "sha256": "ed20a82def1650c812729ec31a4bc737bf075b24508a81e5567bd6a16c133d68"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_production.json",
+      "bytes": 12539,
+      "sha256": "ea218460446c86c31fcafe122358657d8ab26cdace778ec84309ab7f3d283874"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_queue_toast.json",
+      "bytes": 12640,
+      "sha256": "1740fd585cfe4e14e58648066369f2c2bd36c345a88ca30177e52c48981e3025"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_tech.json",
+      "bytes": 11208,
+      "sha256": "bccb04df823a70feaabcd98916c13417c4bc8ee04be9a7c3b2c7dcef8460cefb"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_1920x1080/ui_layout_pc_unit.json",
+      "bytes": 5956,
+      "sha256": "84174cc286a05260b3430f642e3223e56f27391ddc42ebba32f0e05be3b22b55"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_01_battle_initial.png",
+      "bytes": 4167986,
+      "sha256": "76d1076b5fd76cd5de80af23de32ecab118c6c28fd51a717c25f50f9de30fbfa"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_02_unit_selected.png",
+      "bytes": 4093432,
+      "sha256": "3dd86fa492d7fef43349cd7563b3c99ccf50020d8bf170777efea15d2293aef6"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_03_building_selected.png",
+      "bytes": 4096583,
+      "sha256": "1bbadc28cf08944b75abe094b74237a16bb11f199cf323a7de5d8f292b845712"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_04_production_panel.png",
+      "bytes": 3728945,
+      "sha256": "d5ef902002b0942f9f6ed5c0ce342a607c862ea3af01e266f63f4ccd3df1cb7e"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_05_production_queue_active.png",
+      "bytes": 3737044,
+      "sha256": "db6fe5384a960f7784f97bc23fa76dae96cc631c32d1efdfd12551060c15f25a"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_06_placement_mode.png",
+      "bytes": 3739293,
+      "sha256": "93158a1e04916b2834e4c19165e018970e8241fce8cd09621f8c732f7378237a"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_07_placed_blueprint.png",
+      "bytes": 3761591,
+      "sha256": "e33c220d3b044a3fc814d6c6c86a7e5a2b17b60e6b7403c3deb6b506502e486e"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/pc_08_tech_panel.png",
+      "bytes": 3823578,
+      "sha256": "c5b6b47c2bdc7709e7eda4d07d4672841759e146283e103ce978261fedfbef5b"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/round2_capture_ui_pc_2560.json",
+      "bytes": 3348,
+      "sha256": "8e95690c5ebea7ad65db94ff26f2e046ac2da9e3312a6398ae1f3322f0987729"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_events_pc_2560x1440.jsonl",
+      "bytes": 3801,
+      "sha256": "daaa21a90c14d4c104234762ca91252a9bf534e0cf51abba9a856785c26d7c93"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_building.json",
+      "bytes": 6480,
+      "sha256": "46157d4bb181a5dc09921ed0c75a50fa62662a0cc85b4e0c44e83e3c2a748bb5"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_initial.json",
+      "bytes": 3269,
+      "sha256": "ef9979a75f7544e39edd01514086bd5bd1b432d3b5aaad22f66c81572c6ffbb6"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_placed.json",
+      "bytes": 13465,
+      "sha256": "dfe77ffe96bb7c1771bd60d8adb805cd45034627c5e3181fbebaf36b11306cb2"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_placement.json",
+      "bytes": 12243,
+      "sha256": "d1e7e51c4bce04554d00d86a369c060c61ccd8d2a1f91becb3eb637a150cbaf6"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_production.json",
+      "bytes": 13353,
+      "sha256": "b42c92d78d76794fbf72f52e6f2053a5b7e3f8d24f34e7a4fa32b194893037fa"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_queue_toast.json",
+      "bytes": 13464,
+      "sha256": "9c68b87e7be67acff61370d3eb36f8ca4c3042c0cb94d7c29a7ead5804d306d9"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_tech.json",
+      "bytes": 11951,
+      "sha256": "22faab5153bc26319ad9a4293ff87eaf8edb58dd45c7d7a8c30ed5aa7de1b695"
+    },
+    {
+      "relative_path": "C_PC_UI/pc_2560x1440/ui_layout_pc_unit.json",
+      "bytes": 6406,
+      "sha256": "e1b351345b4e961735a9ea5d8ee6ad1987bf1f503425faeeb2ba02a863eae70a"
+    },
+    {
+      "relative_path": "C_PC_UI/ui_metrics.json",
+      "bytes": 75079,
+      "sha256": "59bd9ecf91baa7b438bce9ed4f9b20ef0d77dbe801cf6bdd30a07f00cda00d5b"
+    },
+    {
+      "relative_path": "C_PC_UI/ui_metrics.md",
+      "bytes": 5347,
+      "sha256": "16624bf6ad7bd8ef774e4b76b44402ad6f9c8e0c215bb5304ea510c2db16c278"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_01_initial.png",
+      "bytes": 1440158,
+      "sha256": "09d6f5b40a99326455d53b7082e78fa632b959022acf11a3331ec84714aa280c"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_02_unit_selection.png",
+      "bytes": 1403578,
+      "sha256": "07925a7c239feb56f74f155312854819fa41a3a59c0b1a965e49adf6ee638735"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_03_building_selection.png",
+      "bytes": 1425593,
+      "sha256": "f47659424dd817f98417cfc7aac75f7b6b9892632398a4c03bf0c98ccfaa1979"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_04_production_panel.png",
+      "bytes": 1190130,
+      "sha256": "8df89ac4804289d7f1a6f3a80497f587aa37a9a950a41e3fcd9705e88d0d0495"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_05_production_queue_active.png",
+      "bytes": 1187485,
+      "sha256": "1d941683c598d271e95b98d73f6fb69a7e8379e3eb0c893cce0ab5c7fe0feb64"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_06_touch_placement_mode.png",
+      "bytes": 1347399,
+      "sha256": "bd3b35fc73d4648d830b1db3701152ad77afebffe3f6397bca8a84f4c0bfe668"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/a_07_touch_after_placement_cancel.png",
+      "bytes": 1169034,
+      "sha256": "0cf92388bb2c0ab46fcbda8507a28d43c282b005539a7c8a6dce98a14948fc8b"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/round2_capture_ui_android.json",
+      "bytes": 2966,
+      "sha256": "74fe684041927fc17d9a50d54067703f8740d37f850285f5adf44a10724e69b1"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_events_android.jsonl",
+      "bytes": 5346,
+      "sha256": "8e0f661d808ee6810b300c7a876b260605a277b17cf00c3b822b0a7ecde0ae7f"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_after_cancel_toast.json",
+      "bytes": 6125,
+      "sha256": "13ea99595975b791b6fb99b5a36d02e1705ff531538d9330b64deead4a8b1f44"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_building.json",
+      "bytes": 3635,
+      "sha256": "c90b8f42d73a2d05c71a0ca1ce702c4ce2a6d71367daf8215cf20a0883c35846"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_initial.json",
+      "bytes": 2980,
+      "sha256": "0bf09bbd1a4818e6b9af72591e1c9c55b5ff81d9b50537b7a9df70661ef5aa88"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_placement.json",
+      "bytes": 3080,
+      "sha256": "8aac1def665cc1eb717bb0fb3c52588e3158fcb7ee6ae1d352dd474b27e539ac"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_production.json",
+      "bytes": 5982,
+      "sha256": "9db1760420d015ef66493cb0050c12675fcbea787d74597fac65441cbaf4734e"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_queue_toast.json",
+      "bytes": 6297,
+      "sha256": "0d37e140196ba808954e1fa10814811472d75a5717edaa26dcfd3d60c39d676d"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/android_sim/ui_layout_android_unit.json",
+      "bytes": 4557,
+      "sha256": "4c35755216a46a7ac5434ac7601feb10f1f7f64600f3252d988a0d9aa973c550"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/ui_metrics_all.json",
+      "bytes": 75079,
+      "sha256": "59bd9ecf91baa7b438bce9ed4f9b20ef0d77dbe801cf6bdd30a07f00cda00d5b"
+    },
+    {
+      "relative_path": "D_ANDROID_UI/ui_metrics_all.md",
+      "bytes": 5347,
+      "sha256": "16624bf6ad7bd8ef774e4b76b44402ad6f9c8e0c215bb5304ea510c2db16c278"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/perf_comparison_r3_r4.json",
+      "bytes": 6224,
+      "sha256": "25d751989cd6da5cb0cf1044e4b140be250deb41be271fef5dff737ebf0ac47b"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/perf_raw_combat.csv",
+      "bytes": 71789,
+      "sha256": "bce46a011e410a00e8f4e32f73e265cc438134f4570790418b04255ae2355076"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/perf_raw_idle_base.csv",
+      "bytes": 88765,
+      "sha256": "7d933fb14db07c36dcd70478683dc0b92a44f8ee304c6ff7d0ad55ff49ed3ec9"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/perf_raw_multi_building.csv",
+      "bytes": 71577,
+      "sha256": "9621ea34da4b5f8fd7c054a30e7073862f6a0cbc45e10c48f9c300bceae851ce"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/perf_raw_production.csv",
+      "bytes": 93246,
+      "sha256": "f82facc8bc130427638e4cd4508249ae52b0746899ea6c16b859b0e6e1130880"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/perf_raw_sustained_combat.csv",
+      "bytes": 176802,
+      "sha256": "1d2543202be138d517501310c055e9f6fabd47cce7e4c3e633f8f6221df5d291"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/r4_pc_verify.json",
+      "bytes": 11796,
+      "sha256": "313461d04c4977cbe7f836b5b3afc05df96c3e5a60360b4499233d3f9d1b96b9"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/r4_pc_verify.log",
+      "bytes": 11680,
+      "sha256": "ddc65cb9670300acee14f1dfc30d2439a63870457eaead088af0a328e8f69164"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/screenshots/pc_r4_01_mainmenu.png",
+      "bytes": 58709,
+      "sha256": "7d6bd42b5388eeb315780b00e3357bd1d53ef022acc090d9f0b526782f8e1a31"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/screenshots/pc_r4_02_battle_initial.png",
+      "bytes": 2741197,
+      "sha256": "52ed692007f5139094a94337f35d028bbe3f3c2ce92c8f3a9cf0568111fd1301"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/screenshots/pc_r4_03_multi_building.png",
+      "bytes": 2848749,
+      "sha256": "433d72a2f413db330df07698a325af2be05bbe629e01ba6933aff4cdef1932d7"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/screenshots/pc_r4_04_production_queue.png",
+      "bytes": 2622043,
+      "sha256": "73a33de93f5ea27a41006970a37227f302cfa57ab54d478cffa7282efd197ad4"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/screenshots/pc_r4_05_tank_produced.png",
+      "bytes": 2628666,
+      "sha256": "cc2583605836f3d72a1489b83e1145d1c418a8cb862b54524429f93e2dc503eb"
+    },
+    {
+      "relative_path": "E_PERFORMANCE/screenshots/pc_r4_06_combat.png",
+      "bytes": 2633854,
+      "sha256": "ac187b1fedc77fe384d9e688163443fddb5c2f40971407bd6bc4004d3ab7d6b9"
+    },
+    {
+      "relative_path": "FINAL_REPORT.md",
+      "bytes": 21433,
+      "sha256": "fbc6051d8b9a1216134907a919f7fc0d32ed64dc05d00515d8f4ee6e266b2694"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/android_apk_audit.json",
+      "bytes": 1360,
+      "sha256": "7738c6343b569e61d4e16d371abfe1fc82bab5ca63d3e35acf8125709e6cb669"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/android_build_record.json",
+      "bytes": 841,
+      "sha256": "e6367705c1ab874a998c26e7cd6619c9dbc2e236203ea4e20c50f541b413ff94"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/editmode_results.xml",
+      "bytes": 313275,
+      "sha256": "fd4d2cba3304539f920e414a5bbb39fe2821c19e3d759e2dadaa666b36d3b993"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/pc_build_record.json",
+      "bytes": 792,
+      "sha256": "90980c4c356f4ac6ac3c074076b83c40bbb9b5231ff7ada12df6b5344e6faf55"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/playmode_results.xml",
+      "bytes": 4100130,
+      "sha256": "955ea737d20bfaf565f588d73e1e82a798ac5d48008e4e9aa66b499f5a75ee75"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/r4_texture_importer_audit.json",
+      "bytes": 20756,
+      "sha256": "af0bb047cb3c5032027144ed2b4e5f771c756904addfa57ddec7837af983f7d3"
+    },
+    {
+      "relative_path": "F_BUILD_TESTS/test_summary.json",
+      "bytes": 793,
+      "sha256": "87e04c2d950fb5d675ee87c160f22b395ee21b0e04b1e8bceaa562cd6b78ae08"
+    },
+    {
+      "relative_path": "G_PROTECTION_GIT/local_git_commit.diffstat.txt",
+      "bytes": 5763,
+      "sha256": "c112e9823e51f7a0814b79565f61c0fa42ce54b145e32ae2ec105b505513edcb"
+    },
+    {
+      "relative_path": "G_PROTECTION_GIT/local_git_commit.json",
+      "bytes": 7471,
+      "sha256": "2d174ce0ca9fc7180f2bbfd37a0cc22cdc0970ca530e0e18d8f0e63ca33c8899"
+    },
+    {
+      "relative_path": "G_PROTECTION_GIT/protection_verification.json",
+      "bytes": 1414,
+      "sha256": "51d842c1e48af172654b1abffcde7bee2aa0fc82085c452d4d5447e8e2227b9d"
+    },
+    {
+      "relative_path": "H_REPORTS/GR_DEV_01_ROUND4_FINAL_REPORT.md",
+      "bytes": 21433,
+      "sha256": "fbc6051d8b9a1216134907a919f7fc0d32ed64dc05d00515d8f4ee6e266b2694"
+    },
+    {
+      "relative_path": "H_REPORTS/changed_files_manifest.json",
+      "bytes": 19061,
+      "sha256": "682a4f8945b7189ae54bb112a24dd919b3bb689e42710b2639a3efc1936e1c6e"
+    },
+    {
+      "relative_path": "H_REPORTS/key_asset_sha256.json",
+      "bytes": 3643,
+      "sha256": "43da35a3289282094926bdaf4e240253f768dd0f2501f75609dace70b7f31a7e"
+    },
+    {
+      "relative_path": "INDEX.md",
+      "bytes": 1736,
+      "sha256": "6b4a85a78d005683d6bedd181b6a3e8bbe5885969544039683c19da1df210688"
+    },
+    {
+      "relative_path": "README.md",
+      "bytes": 1731,
+      "sha256": "419e8927b410091e17dbbef19ea9b121f2d073142ad3620f3f9670f0b1469119"
+    }
+  ]
+}

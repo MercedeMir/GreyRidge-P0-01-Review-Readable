@@ -1,0 +1,115 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:01.976811+00:00",
+  "method": "MainAgent 自评，依据 R4 真实 Unity PlayMode 截图；不代表 ChatGPT 独立验收。",
+  "scale": {
+    "A": "保留，可进入产品候选",
+    "B": "精修后保留",
+    "C": "大幅重制",
+    "D": "仅占位/不进入最终产品"
+  },
+  "assets": [
+    {
+      "area": "地表材质",
+      "asset": "Art_Ground / P1BattlefieldArt.matGround",
+      "prefab": "Runtime generated (P1BattlefieldArt)",
+      "material": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs -> matGround",
+      "texture_paths": [
+        "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V6.png",
+        "Tex_P1GroundPBR_Normal_V6.png",
+        "Tex_P1GroundPBR_AO_V6.png",
+        "Tex_P1GroundPBR_Rough_V6.png"
+      ],
+      "grade": "B",
+      "issues": "V6 非平铺已改善重复平铺感；整体仍偏黄绿，草地/泥地/碎石分区融合不足，仍缺微地形细节。"
+    },
+    {
+      "area": "植被-灌木",
+      "asset": "P006_Bush / 灌木平滑网格 + 叶片卡",
+      "prefab": "Runtime generated (P1BattlefieldArt)",
+      "material": "Avatar/LeafCard_Green|Dry -> Art_Bush*",
+      "texture_paths": [
+        "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Green.png",
+        "Tex_FoliageLeafCard_Dry.png"
+      ],
+      "grade": "B",
+      "issues": "由多面体石块改善为簇状叶团；近景叶簇层次仍有限。"
+    },
+    {
+      "area": "植被-乔木",
+      "asset": "P1BattlefieldArt tree crown/trunk",
+      "prefab": "Runtime generated",
+      "material": "Art_Trunk / LeafCard",
+      "grade": "C",
+      "issues": "树冠仍偏几何低模，缺少多层枝叶结构；本轮仅部分叶片卡/平滑改善。"
+    },
+    {
+      "area": "岩石",
+      "asset": "Art_Rock / Art_P006RockA / Art_P006RockB",
+      "prefab": "Runtime generated (SpawnBatch EdgeRocks_PBR / P006_SlopeRocks_A/B)",
+      "material": "P1BattlefieldArt.BuildRockMaterial (metallic=0, smoothness mask)",
+      "texture_paths": [
+        "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Base.png",
+        "Tex_RockPBR_Normal.png",
+        "Tex_RockPBR_Mask.png"
+      ],
+      "grade": "B",
+      "issues": "修复 metallic 误传近黑后呈浅褐/灰岩石；近景表面细节有限，部分比例仍偏圆润。"
+    },
+    {
+      "area": "道路",
+      "asset": "P1BattlefieldMap road strips",
+      "prefab": "Runtime generated (P1BattlefieldMap)",
+      "material": "P1BattlefieldMap.cs road material (matRoad)",
+      "grade": "C",
+      "issues": "已降饱和，但仍是扁平带状网格，无路肩、车辙、碎石与泥土过渡。"
+    },
+    {
+      "area": "民房/聚落",
+      "asset": "P1BattlefieldMap houses",
+      "prefab": "Runtime generated (P1BattlefieldMap)",
+      "material": "P1BattlefieldMap.cs house wall/roof materials",
+      "grade": "C",
+      "issues": "色调已统一；程序化体块、简化门窗、比例仍偏 toy-like，需要整体重制。"
+    },
+    {
+      "area": "废墟/战损",
+      "asset": "P1BattlefieldMap ruin walls/rubble",
+      "prefab": "Runtime generated",
+      "material": "matStone/matStoneDark",
+      "grade": "C",
+      "issues": "仍为简化断墙/瓦砾体块，缺少破口、断梁与瓦砾自然堆积。"
+    },
+    {
+      "area": "弹坑",
+      "asset": "P1BattlefieldArt matCrater/crater decals",
+      "prefab": "Runtime generated",
+      "material": "matCrater",
+      "grade": "B",
+      "issues": "保留既有弹坑焦痕；缺少翻土体积与抛射物细节。"
+    },
+    {
+      "area": "基地入口集装箱（邻近 R5.3 几何体）",
+      "asset": "P1EnvArt.BuildDetailedContainer",
+      "prefab": "Runtime generated (P1EnvArt.cs, 2 containers near base entrance; OBB obstacles container_iron_*/container_rust_* kept)",
+      "material": "envContainerOlive / envContainerOxide / envContainerSteel (P1EnvArt.cs)",
+      "grade": "B",
+      "issues": "R3 已由旧橙/灰平板替换为有门框、瓦楞、锁杆的详细集装箱；R4 降低漆面饱和度与高光后与 R5.3 更协调；非无意义占位，未隐藏/删除。"
+    },
+    {
+      "area": "V14 Armor Factory",
+      "asset": "ArmorFactory_R5_3",
+      "prefab": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_3/ArmorFactory_R5_3.prefab",
+      "material": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/*.mat",
+      "grade": "B",
+      "issues": "独立 R5.3：Wood Mask 修复、接触阴影、哑光收敛、LOD 实测一致；冷蓝阴影仅温和改善，局部盒状与立面重复仍待审查。"
+    },
+    {
+      "area": "其他军事建筑 (ArtilleryFactory/ResearchCenter)",
+      "asset": "R4 legacy factory prefabs",
+      "prefab": "Resources/P1Buildings/... (未在本轮重制)",
+      "material": "R5/R4 legacy materials",
+      "grade": "C",
+      "issues": "本轮未改动；按要求不将 R5.2/R5.3 批量复制为模板。"
+    }
+  ]
+}

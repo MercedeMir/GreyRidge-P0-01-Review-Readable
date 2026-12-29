@@ -1,0 +1,37 @@
+{
+  "verified_at_utc": "2026-12-29T00:16:24.165603+00:00",
+  "formal_branch": "wp/integrate-v035",
+  "formal_head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "baseline_branch": "wp/integrate-v035",
+  "baseline_head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "formal_head_matches_baseline": true,
+  "formal_branch_matches_baseline": true,
+  "status_short_count": 37,
+  "status_uall_count": 917,
+  "baseline_status_short_count": 37,
+  "status_count_matches_baseline": true,
+  "status_lines_sample": [
+    "M Assets/Settings/Mobile_RPAsset.asset",
+    " M Assets/Settings/PC_RPAsset.asset",
+    " M README.md",
+    "?? Assets/Editor/P0Verification.meta",
+    "?? Assets/Editor/P0Verification/GreyRidgeP0Build.cs"
+  ],
+  "baseline_hashed_entries": 917,
+  "checked_entries": 917,
+  "missing_entries": [],
+  "mismatches": 0,
+  "mismatch_details": [],
+  "formal_matches_baseline": true,
+  "dev_worktree": {
+    "path": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+    "branch": "dev/gr-dev-01-production",
+    "head": "0d55cfd4a901df5841d10651b534270f9a481cd1",
+    "head_is_round2_base": false,
+    "dirty_entries": 90,
+    "note": "Round3 changes are developed in isolated worktree; formal project untouched."
+  },
+  "recheckedForRound4AtUtc": "2026-12-29T00:21:16.592624+00:00",
+  "round4DevCommit": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
+  "formalBaselineHead": "90dde4078dbe311ead4e6c92a214cd12d2270012"
+}

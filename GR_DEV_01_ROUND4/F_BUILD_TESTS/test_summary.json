@@ -1,0 +1,25 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:16.563631+00:00",
+  "r3Baseline": {
+    "editmode": 382,
+    "playmode": 71
+  },
+  "editmode": {
+    "total": 387,
+    "passed": 387,
+    "failed": 0,
+    "skipped": 0
+  },
+  "playmode": {
+    "total": 71,
+    "passed": 71,
+    "failed": 0,
+    "skipped": 0
+  },
+  "newTests": 5,
+  "newTestFile": "Assets/Tests/EditMode/P1Round4VisualUiPerfEditModeTests.cs",
+  "notes": [
+    "EditMode 在 StandaloneWindows64 目标下运行（Android 构建后切回）；历史 R5.1/R5.2 贴图尺寸测试受 Android 平台导入 maxTextureSize 覆写影响，未修改历史断言。",
+    "PlayMode 切平台后首次重跑在 P1TankBarrelElevationPlayModeTests.cs:141 后挂起并终止；干净重跑 71/71 通过；该间歇挂起如实登记为风险。"
+  ]
+}

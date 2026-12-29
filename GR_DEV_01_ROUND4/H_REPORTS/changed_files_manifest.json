@@ -1,0 +1,511 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:19.868895+00:00",
+  "devCommit": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
+  "baseline": "0d55cfd4a901df5841d10651b534270f9a481cd1",
+  "entries": [
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round4Build.cs",
+      "bytes": 16925,
+      "sha256": "FF431C0E3FFFFB56E8E86CC3FC4AB3D9C0805B3D3D48F054BED4D330DDBA24CC"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round4Build.cs.meta",
+      "bytes": 59,
+      "sha256": "28E63F3B1785656D088E486B2E8501A51BAA5EC0713D8511F8C59600EA079A62"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round4Setup.cs",
+      "bytes": 23552,
+      "sha256": "7FC02DFD118AA3EF995D17D5EBE7DE9D384EC7E641389781766FA6AABB10A8AD"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round4Setup.cs.meta",
+      "bytes": 59,
+      "sha256": "4F10E7251FA74AAF8EF747A199D37528827AE0AE1752669C93D878C273D4ED2A"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01V14R53Lab.cs",
+      "bytes": 29548,
+      "sha256": "7B8171A6E96B6F3DA8B65D71D329F1F55D49FB79ADB6FB59DD904F0A55E74B3F"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Editor/VisualProduction/GRDev01V14R53Lab.cs.meta",
+      "bytes": 59,
+      "sha256": "3284F8749CBBC4DA8002262C7439DCA6CA19382C905E8564CEAB8399C95BFB6F"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield.meta",
+      "bytes": 172,
+      "sha256": "7267C9458918C27BD2D4A5A85EFD70A86C06EA68A84E80F0DA6F77C8336659B9"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_ContactShadow_R53.png",
+      "bytes": 27544,
+      "sha256": "43554266E2671A8F3470BAD751CD4438BDE5FC0C5A7B60EEF2D4490CF9E41B5F"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_ContactShadow_R53.png.meta",
+      "bytes": 3143,
+      "sha256": "FF54F1948C22A2A164F21AF147593B266AC5FF8785DEE0A10BF4F3A0B4EC1874"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Dry.png",
+      "bytes": 41682,
+      "sha256": "D17C074540DCD8B6C4B1735CA8711516848D11E74531AE4D5277AA53BAEB1FEF"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Dry.png.meta",
+      "bytes": 3143,
+      "sha256": "D9EC2CA38E6C9E9F6197408308857431812753D42C1CD8B65A8BC0C23600AFEC"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Green.png",
+      "bytes": 37358,
+      "sha256": "7FF1050B255C1EA0DF49EC9156854F591318F16E0EF7C2125CA2FA0E2BB4E6F1"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_FoliageLeafCard_Green.png.meta",
+      "bytes": 3143,
+      "sha256": "8443404F6C92821C67A8385337CBD96FBDC979AFC987D6E73E6BDCD3F67FDB1E"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V6.png",
+      "bytes": 2331952,
+      "sha256": "C1AB5351279AF54ADF778515883F02597893694967A6D24AAFEB99C2DCEBE4C3"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_AO_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "A011BD5ABD718A007325BEFC4444D5195078A8E229BB1B087D669CA8492A756D"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V6.png",
+      "bytes": 2226002,
+      "sha256": "29AC314AECD238DBF94FB2779E7E21FF154959BF5754887E937C2D527B06D53B"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Base_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "D13AC569AC8EFEC9FC6BA21FD065B05E0E36D7F29522C239D0392632CEB53C3D"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V6.png",
+      "bytes": 6456775,
+      "sha256": "9A320FBD01E54E05C672C08E34C4ADA4E7456DDC791DCF4736FBB5F23226BB25"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Normal_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "EDC97D83983CAE313CE89E2489649770F2CF78C182714ADB263D9783DCF1B373"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V6.png",
+      "bytes": 310703,
+      "sha256": "1559AA84FABC2D224B9F2BAB41F21CF4F101A8FC03FCEDA581BF8EBAA9669CB3"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_P1GroundPBR_Rough_V6.png.meta",
+      "bytes": 3146,
+      "sha256": "A66B9FAD5C4A58690011F302167B5089CD822A0B7A35C7BF261B3B9675FF5E30"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Base.png",
+      "bytes": 322903,
+      "sha256": "E206E2544680D4427249E51A083A0A4B46616A522F7716D22B0F1F7BDABAF313"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Base.png.meta",
+      "bytes": 3143,
+      "sha256": "5D09C639022C62B1152C986342B1D500692916075FF18816DD4845016E7CB472"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Mask.png",
+      "bytes": 352590,
+      "sha256": "04E3ECC7625950635DD5697594C5319E565136CB6319DE609F1E7C51743D1A4B"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Mask.png.meta",
+      "bytes": 3143,
+      "sha256": "96A42767C7D866E36740E5615059763BABB3E1F5FF03A4B3F502D56A703D9094"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Normal.png",
+      "bytes": 664838,
+      "sha256": "0B8BC512D9F8BBAE05A35D2F6AB21255AA5A23F551CADF2E2E1063DDF31C9B3F"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_RockPBR_Normal.png.meta",
+      "bytes": 3143,
+      "sha256": "CE7654E9D078C5F759A37872120839F2161A492E17CAC98B472BB39D308A1826"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3.meta",
+      "bytes": 172,
+      "sha256": "B217C4C9645E9181A8241B9036952B0F29476E27CBD0650FF3B7A77E30A8E865"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14.meta",
+      "bytes": 172,
+      "sha256": "7920804F9CED621552A71C766D9C3F45CC4B52D8F2875573DA7BA66B8D87F58B"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldBody_Blue.mat",
+      "bytes": 4270,
+      "sha256": "F3AFB373847B6E8473907D15674D9335203A53D9A8555D8C4F4540A43BD348E7"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldBody_Blue.mat.meta",
+      "bytes": 188,
+      "sha256": "3DED9D01EF12CF940E9D72A3C4AA61B1B6B945D2F627EA232B67432B0F659B70"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldBody_Red.mat",
+      "bytes": 4270,
+      "sha256": "25EA005559C2543DA9A95CFEFFCF7A03EF4474DF0CC7A821A7F9BD8A637A7D2A"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldBody_Red.mat.meta",
+      "bytes": 188,
+      "sha256": "2F56EC3573B5790D5849438CC9CA37D0031CFFC6FAD92F1CDFD02FBAD2A90A00"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldCanvas.mat",
+      "bytes": 4270,
+      "sha256": "4B2545851EA67ABE3D3CE1B6F0AE4C0458E9CA85D9EC717D9FAAFEA94FC5B2A4"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldCanvas.mat.meta",
+      "bytes": 188,
+      "sha256": "55ED54E58E9C3DD38ADCFDA6C22BA3622C7A74679071225AAA36D7DE2E3A0199"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldConcrete.mat",
+      "bytes": 4270,
+      "sha256": "3A2AEBC9580FBA9C55EDC94102E0CE219B5316138C0D13FD332163D794ECE365"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldConcrete.mat.meta",
+      "bytes": 188,
+      "sha256": "9F213F4D2244D883CDC5B126CE4528E49F6A77B7131971ECC61FBCB90609480A"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldConcrete_Red.mat",
+      "bytes": 4274,
+      "sha256": "E217BF25C0107B33FD10EC835704907EA9074961DB4838E485AA685EFAC3FD28"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldConcrete_Red.mat.meta",
+      "bytes": 188,
+      "sha256": "F1158CD9CDCA0A80D33DBCEA8C01622602E5039CE192E5B110C7E03A18ED5B65"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldDark.mat",
+      "bytes": 4270,
+      "sha256": "20FD488F7E89093D77AECE2B71AEDE208556FEB4A58E63320D251F3B79F5A674"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldDark.mat.meta",
+      "bytes": 188,
+      "sha256": "EC07AD432E406E3D82A107053065A9FAFE381C877997D9F394014E165FC9FFF2"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldGalv.mat",
+      "bytes": 4264,
+      "sha256": "3177F0592C105271693485A296D8549BE9C45992414F5A9149F68914CF235F71"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldGalv.mat.meta",
+      "bytes": 188,
+      "sha256": "3F33A9855BBD180D48EC7FC3168267F5F496F8B5985CE92E1A30745BB55F5502"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldGlass.mat",
+      "bytes": 4264,
+      "sha256": "0C88856EBC0D8650586003CD527B79D40B67D62607DD9319ABE9343E15380DCE"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldGlass.mat.meta",
+      "bytes": 188,
+      "sha256": "DED0B420CFF8F4935A74C77E76499DD4B051138AA2483A577348E2F3EE6026BC"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldMetal.mat",
+      "bytes": 4264,
+      "sha256": "2DEF9CD4083ED08EF5275BA7BCF8B64134E7A490AF87FDFADC046C15063EBEBA"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldMetal.mat.meta",
+      "bytes": 188,
+      "sha256": "68275B01A7F3226C6A6FF6E145DAB900E890C6CFE9F1FC6AD125E1D97B4B38DC"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldRoof_Blue.mat",
+      "bytes": 4272,
+      "sha256": "5FF732F0CA95B6C6EBCD966D3E0B06BFECBD1880169471DADE1A1344C902DF3E"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldRoof_Blue.mat.meta",
+      "bytes": 188,
+      "sha256": "A749B4ADF3179157AE468A4AE793E7BD23F03B8F47FAC43DEC0A47116DACE9B2"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldRoof_Red.mat",
+      "bytes": 4268,
+      "sha256": "1629E283D447A737B638C05C2BCC3B4EEBD2A026B9D6FF87010D44A2A673359C"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldRoof_Red.mat.meta",
+      "bytes": 188,
+      "sha256": "725234DF450F8314B88BA23D1AAA37AA2B974C408AC95C0883D4C009E1E6AFD9"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldStripe_Blue.mat",
+      "bytes": 4270,
+      "sha256": "5D702BE5D246B2FD31DB7C5772CB17A4BE8996FFA723084498C89B1A93A37295"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldStripe_Blue.mat.meta",
+      "bytes": 188,
+      "sha256": "00239CF80933C9C2A77ECFF4AFF44FD9B3EAC86190A3417651633EA674A86EE3"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldStripe_Red.mat",
+      "bytes": 4268,
+      "sha256": "4675254E9ED1020C74A947284964C44A86099175FEA241DA0FCFEC400D07E18E"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldStripe_Red.mat.meta",
+      "bytes": 188,
+      "sha256": "AB5B44F1C12E95C3EF8FFFE9D7CAFA87181F05F9EAB53BD88B6935904BFA3038"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldWood.mat",
+      "bytes": 4261,
+      "sha256": "B4D569DADB28B71A5227A24C03F626C2D53AB0784EFC9C69EFE8391731DD5A00"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_BldWood.mat.meta",
+      "bytes": 188,
+      "sha256": "4EA657DE92FA5FC3A0861B4EA8CCF18EED6372CB8EFD9D95C700046E496F8F92"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_R53_ContactAO.mat",
+      "bytes": 2130,
+      "sha256": "31BA99EE5504BAA47DC0E925B56601B07BD6AA6E9DE26B66D037D0E884935EB8"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/Materials/R5_3/V14/M_R53_ContactAO.mat.meta",
+      "bytes": 188,
+      "sha256": "A042FA0BEC9B63FBE308F29F9D872D9BB2765F327BC029E70191DC61619FB7CC"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_3.meta",
+      "bytes": 172,
+      "sha256": "100AE273474E7A2CD471CF3EC5A6F8F4906B2CF0B01C105D603060EB4B4A76A5"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_3/ArmorFactory_R5_3.prefab",
+      "bytes": 9942,
+      "sha256": "687CCC0D4FEFDACEE9747BF0496848EC4ECAF7CEA4C176AADAB09E8DFA35431A"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Resources/P1Buildings/R5_3/ArmorFactory_R5_3.prefab.meta",
+      "bytes": 154,
+      "sha256": "25E8F8C3580C224D776E6890DDF43ADA86E6894C71902CBE0530128DF1A0FA5D"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Scenes/GRDev01_R53_Lab.unity",
+      "bytes": 33593,
+      "sha256": "E0BCE2F104B8BEDF8375C4AC8A43F7EE7686BCD464D20595F644F5E97C581AD8"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Scenes/GRDev01_R53_Lab.unity.meta",
+      "bytes": 155,
+      "sha256": "5171893D1D68DD578BBDA6E95FAE829B8457044ADCB9A458B9AAC1ADD95DCAF6"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Textures/Buildings/R5_3.meta",
+      "bytes": 172,
+      "sha256": "22AC06F2A0650F4414D63363D3D603CA934F82D391BAB02568B26BDCE4A34CC0"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Textures/Buildings/R5_3/V14.meta",
+      "bytes": 172,
+      "sha256": "75C4EC03D85D7E02F9F39E7CC981587841E6671ECFE3A07A9F9352F01FA09449"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Textures/Buildings/R5_3/V14/M_BldWood_Mask_R53.png",
+      "bytes": 139278,
+      "sha256": "852CA0F88008CF6B15A26C07A2AB5C39351EDE9881BC04FAE6ADF8323FEE07D6"
+    },
+    {
+      "status": "A",
+      "path": "Assets/GreyRidge/Art/Textures/Buildings/R5_3/V14/M_BldWood_Mask_R53.png.meta",
+      "bytes": 3146,
+      "sha256": "E49CD61DC44202EC56B73C0EC945A547775CC4FA92232B05C761E1A25254B316"
+    },
+    {
+      "status": "M",
+      "path": "Assets/Tests/EditMode/P1Round3R52EditModeTests.cs",
+      "bytes": 17407,
+      "sha256": "FB819D7B6063AA9CA222721B5767F17435762B46F06C3DF55969A276F41BF1E0"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Tests/EditMode/P1Round4VisualUiPerfEditModeTests.cs",
+      "bytes": 6759,
+      "sha256": "6E0CFEDB7B848A21784A15C504021C962700AA7F5B3207B4F40F998C615D5553"
+    },
+    {
+      "status": "A",
+      "path": "Assets/Tests/EditMode/P1Round4VisualUiPerfEditModeTests.cs.meta",
+      "bytes": 59,
+      "sha256": "46CEE97A8C849A6C36933CEDBBB7C535D4B7B893A12A4633E93ADB23DE98BC41"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Base.cs",
+      "bytes": 121372,
+      "sha256": "385AA33601660945871A8A8117A9714FB857B366CFCDEBEF24BD5BD3EBFC94FC"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs",
+      "bytes": 57440,
+      "sha256": "D913084B9F0AAF899B049053D7A2287A1F41F7DBE29FA775D91B1C6CA4162286"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattleManager.cs",
+      "bytes": 734640,
+      "sha256": "70851ACFF815F48ABF900F9DE99B403867144CB52395560E071F1727D5299713"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs",
+      "bytes": 141824,
+      "sha256": "6DF0A40E49D9BD57C3F787DBB38701B581D34ED41350186DAC2F3A4AA3C00935"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs",
+      "bytes": 71978,
+      "sha256": "BFAD20D9C926BAE924102075AC23DB178C8F00A46420A539121846658BA23C0E"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs",
+      "bytes": 71854,
+      "sha256": "7143B363F295BEE0D52CB58E8BC34A58DE9D642C30414883C5F2CB2918EA1BFA"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1LightingV13.cs",
+      "bytes": 9952,
+      "sha256": "CA04B94B5F6EE318907AF576488CE73CDC9DDFD415C6B734E92CC4C449E55C39"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Tank.cs",
+      "bytes": 72668,
+      "sha256": "FC945BE18EDA486CE254235910695618C8CFFED96A3A94E0D8B66EC539CB71DC"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs",
+      "bytes": 71264,
+      "sha256": "8B0EDD1C1FEAEBF8FC7049E45B9B2E0DAA8DB319561FC204E925EF0E08B339F0"
+    },
+    {
+      "status": "M",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs",
+      "bytes": 14139,
+      "sha256": "CB89EE6A1978A96A961DAE89BEDED252E8C7B512740F5AD6F33A836F8F9C5690"
+    },
+    {
+      "status": "A",
+      "path": "Assets/_Project/Scripts/Runtime/QA/GRDev01Round4Verify.cs",
+      "bytes": 31241,
+      "sha256": "4E68F22BD7E12104E58EBA1F44C6E8AECC5E7389EA3C23FBDD3A3A72B05B7C1B"
+    },
+    {
+      "status": "A",
+      "path": "Assets/_Project/Scripts/Runtime/QA/GRDev01Round4Verify.cs.meta",
+      "bytes": 59,
+      "sha256": "E7AFD6DF31E19A50360920B4C552BB877A7F88F9BE8E4BE5A1238AD66D0398E6"
+    },
+    {
+      "status": "M",
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "bytes": 27044,
+      "sha256": "B539418A2926B211F668769D0F475FFD07B1AE190D78CE2F2425021237030BB5"
+    }
+  ]
+}

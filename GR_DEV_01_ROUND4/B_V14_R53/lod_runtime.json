@@ -1,0 +1,189 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:03.696737+00:00",
+  "source": "out/round4_play/round2_capture_play.json (PlayMode 真实相机渲染 + 渲染隔离差异验证)",
+  "prefabLodGroup": {
+    "present": true,
+    "fadeMode": "None",
+    "size": 8.022,
+    "lods": [
+      {
+        "level": 0,
+        "screenRelativeTransitionHeight": 0.14,
+        "renderers": 1,
+        "triangles": 13018,
+        "materials": [
+          "M_BldConcrete",
+          "M_BldDark",
+          "M_BldBody",
+          "M_BldMetal",
+          "M_BldStripe",
+          "M_BldRoof",
+          "M_BldGlass",
+          "M_BldWood",
+          "M_BldCanvas",
+          "M_BldGalv"
+        ]
+      },
+      {
+        "level": 1,
+        "screenRelativeTransitionHeight": 0.065,
+        "renderers": 1,
+        "triangles": 7820,
+        "materials": [
+          "M_BldConcrete",
+          "M_BldBody",
+          "M_BldMetal",
+          "M_BldStripe",
+          "M_BldRoof",
+          "M_BldGlass",
+          "M_BldDark",
+          "M_BldGalv"
+        ]
+      },
+      {
+        "level": 2,
+        "screenRelativeTransitionHeight": 0.01,
+        "renderers": 1,
+        "triangles": 688,
+        "materials": [
+          "M_BldConcrete",
+          "M_BldBody",
+          "M_BldDark",
+          "M_BldStripe",
+          "M_BldRoof",
+          "M_BldGlass",
+          "M_BldMetal",
+          "M_BldWood",
+          "M_BldGalv"
+        ]
+      }
+    ],
+    "totalRenderers": 4,
+    "r53MaterialsAssigned": [
+      "M_BldConcrete",
+      "M_BldDark",
+      "M_BldMetal",
+      "M_BldGlass",
+      "M_BldWood",
+      "M_BldCanvas",
+      "M_BldGalv"
+    ],
+    "contactDecalRenderers": 1
+  },
+  "playModeLodBias": 2,
+  "runtime": [
+    {
+      "shot": "10_playmode_r51_lod1_far_ortho64",
+      "png_sha256": "6D4B4F982860F3A171049627549306AA7B460B7A981F07F0C93062F916DD8B98",
+      "camera": {
+        "target": "(34.75, 0.60, 65.50)",
+        "pitch": "50",
+        "yaw": "10",
+        "ortho": 64,
+        "dist": "38",
+        "pos": "(30.51, 29.71, 41.45)",
+        "euler": "(50.0, 10.0, 0.0)",
+        "heightAboveGround": 29.7097
+      },
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "relativeHeightProjected": 0.0584,
+      "relativeHeightSimple": 0.0361,
+      "unityEffectiveRelativeHeight": "0.1168 (projected*lodBias; empirically verified by MAD)",
+      "lodRenderers": [
+        {
+          "lod": 0,
+          "renderer": "LOD0",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 13018
+        },
+        {
+          "lod": 1,
+          "renderer": "LOD1",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": true,
+          "meshTris": 7820
+        },
+        {
+          "lod": 2,
+          "renderer": "LOD2",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 688
+        }
+      ],
+      "activeLodByRenderDiff": 1,
+      "isolationMad": [
+        0.0077,
+        0,
+        0.0245
+      ],
+      "activeRendererDrawnTriangles": 7820
+    },
+    {
+      "shot": "11_playmode_r51_lod2_vfar_ortho130",
+      "png_sha256": "42121C1AAF9F3B235E0A0BA7D5B6B3F6EC2A79A2CDC2AA69055BC40061B14DB1",
+      "camera": {
+        "target": "(34.75, 0.60, 65.50)",
+        "pitch": "50",
+        "yaw": "10",
+        "ortho": 130,
+        "dist": "38",
+        "pos": "(30.51, 29.71, 41.45)",
+        "euler": "(50.0, 10.0, 0.0)",
+        "heightAboveGround": 29.7097
+      },
+      "lodBias": 2,
+      "thresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "relativeHeightProjected": 0.0287,
+      "relativeHeightSimple": 0.0178,
+      "unityEffectiveRelativeHeight": "0.0575 (projected*lodBias; empirically verified by MAD)",
+      "lodRenderers": [
+        {
+          "lod": 0,
+          "renderer": "LOD0",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 13018
+        },
+        {
+          "lod": 1,
+          "renderer": "LOD1",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": false,
+          "meshTris": 7820
+        },
+        {
+          "lod": 2,
+          "renderer": "LOD2",
+          "enabled": true,
+          "activeInHierarchy": true,
+          "isVisibleAfterRender": true,
+          "meshTris": 688
+        }
+      ],
+      "activeLodByRenderDiff": 2,
+      "isolationMad": [
+        0.0061,
+        0.0056,
+        0
+      ],
+      "activeRendererDrawnTriangles": 688
+    }
+  ],
+  "consistency": "R5.3 Prefab LODGroup 阈值 0.14/0.065/0.01，size=8.022，tris 13018/7820/688；运行时 LOD Bias=2，远距实际激活 LOD1 且实际绘制 7820 三角，极远实际激活 LOD2 且实际绘制 688 三角；R2 报告 0.09/0.045/0.008 与 setup 的矛盾不再适用于 R5.3/R4。"
+}

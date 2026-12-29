@@ -1,0 +1,47 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:15.767832+00:00",
+  "apk": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round4/Android/GreyRidgeFrontline_R4_v0.43-dev_arm64_release.apk",
+  "bytes": 205042142,
+  "sha256": "CC0733B25285C981DA145DB74C9CE1B16C02A3C7D868EAAE5F1EE66CD20038BD",
+  "target": "Android Release (buildOptions None), IL2CPP, ARM64 only, OpenGLES3;Vulkan, minSdk 29, targetSdk 36",
+  "abis": [
+    "arm64-v8a"
+  ],
+  "nativeLibs": [
+    {
+      "name": "lib_burst_generated.so",
+      "bytes": 418816
+    },
+    {
+      "name": "libil2cpp.so",
+      "bytes": 53325072
+    },
+    {
+      "name": "libunity.so",
+      "bytes": 21436240
+    }
+  ],
+  "hasArmeabiV7a": false,
+  "textureAudit": {
+    "total": 45,
+    "astc_4x4_count": 45,
+    "nonAstc": [],
+    "missingAndroidOverride": []
+  },
+  "signature": {
+    "verified": true,
+    "schemes": {
+      "v2": true,
+      "v1": false,
+      "v3": false
+    },
+    "certificateDN": "C=US, O=Android, CN=Android Debug",
+    "certificateSha256": "d86e7406e84a1ee44ae5c77c3f3033c3e6a31f2532dc02dbb6b9c5d26cb8a570",
+    "note": "Debug keystore — development QA only, NOT a store release signature"
+  },
+  "deviceValidation": {
+    "adbDevices": [],
+    "status": "BLOCKED",
+    "note": "No Android device/emulator attached; Editor UI capture is simulation only; do not treat as real-device PASS"
+  }
+}

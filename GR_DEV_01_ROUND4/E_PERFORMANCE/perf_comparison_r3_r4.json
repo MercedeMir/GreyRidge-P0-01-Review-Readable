@@ -1,0 +1,261 @@
+{
+  "generatedAtUtc": "2026-12-29T00:21:15.345012+00:00",
+  "device": "NVIDIA Quadro K4100M",
+  "graphicsApi": "Direct3D11",
+  "screen": "1920x1080",
+  "quality": "PC",
+  "lodBias": 2,
+  "r3Baseline": {
+    "idle_base": {
+      "fps": 54.61,
+      "maxMs": 98.93
+    },
+    "multi_building": {
+      "fps": 55.48,
+      "maxMs": 120.36
+    },
+    "production": {
+      "fps": 54.55,
+      "maxMs": 389.6
+    },
+    "combat": {
+      "fps": 57.48,
+      "maxMs": 162.34
+    },
+    "sustained_combat": {
+      "fps": 57.09,
+      "maxMs": 234.25,
+      "windowSec": 20
+    }
+  },
+  "r4": [
+    {
+      "scenario": "idle_base",
+      "fps": 59.2804,
+      "frameAvgMs": 16.869,
+      "frameMaxMs": 83.9966,
+      "mainThreadMs": 16.8653,
+      "cpuFrameTimeMs": 16.874,
+      "gpuFrameTimeMs": 12.683,
+      "drawCalls": 729.8258,
+      "setPassCalls": 90.3966,
+      "triangles": 2009993.6472,
+      "textureMemoryBytes": 193385254,
+      "gcAllocBytesAvg": 31994.2292,
+      "gcAllocBytesMax": 1557452,
+      "longestFrames": [
+        {
+          "frameIndex": 2,
+          "deltaMs": 83.9966,
+          "isMax": true,
+          "tRelSec": 0.0941
+        },
+        {
+          "frameIndex": 814,
+          "deltaMs": 23.7322
+        },
+        {
+          "frameIndex": 754,
+          "deltaMs": 21.7135
+        },
+        {
+          "frameIndex": 804,
+          "deltaMs": 20.9762
+        },
+        {
+          "frameIndex": 823,
+          "deltaMs": 20.5788
+        }
+      ],
+      "windowSec": 15.0134
+    },
+    {
+      "scenario": "multi_building",
+      "fps": 59.5303,
+      "frameAvgMs": 16.7982,
+      "frameMaxMs": 35.1733,
+      "mainThreadMs": 16.792,
+      "cpuFrameTimeMs": 16.7998,
+      "gpuFrameTimeMs": 13.9778,
+      "drawCalls": 870.7063,
+      "setPassCalls": 121.0727,
+      "triangles": 2183003.8727,
+      "textureMemoryBytes": 245595654,
+      "gcAllocBytesAvg": 30763.1552,
+      "gcAllocBytesMax": 1546820,
+      "longestFrames": [
+        {
+          "frameIndex": 685,
+          "deltaMs": 35.1733,
+          "isMax": true,
+          "tRelSec": 11.5045
+        },
+        {
+          "frameIndex": 668,
+          "deltaMs": 20.0639
+        },
+        {
+          "frameIndex": 412,
+          "deltaMs": 19.4403
+        },
+        {
+          "frameIndex": 488,
+          "deltaMs": 18.8969
+        },
+        {
+          "frameIndex": 45,
+          "deltaMs": 18.7681
+        }
+      ],
+      "windowSec": 12.0107
+    },
+    {
+      "scenario": "production",
+      "fps": 58.7786,
+      "frameAvgMs": 17.013,
+      "frameMaxMs": 168.1068,
+      "mainThreadMs": 16.9879,
+      "cpuFrameTimeMs": 16.9961,
+      "gpuFrameTimeMs": 14.1106,
+      "drawCalls": 849.3103,
+      "setPassCalls": 110.6387,
+      "triangles": 2233825.5909,
+      "textureMemoryBytes": 247137466.2338,
+      "gcAllocBytesAvg": 35841.2774,
+      "gcAllocBytesMax": 1679464,
+      "longestFrames": [
+        {
+          "frameIndex": 775,
+          "deltaMs": 168.1068,
+          "isMax": true,
+          "tRelSec": 13.1981
+        },
+        {
+          "frameIndex": 11,
+          "deltaMs": 51.5502
+        },
+        {
+          "frameIndex": 14,
+          "deltaMs": 25.2452
+        },
+        {
+          "frameIndex": 837,
+          "deltaMs": 23.3911
+        },
+        {
+          "frameIndex": 30,
+          "deltaMs": 21.1526
+        }
+      ],
+      "windowSec": 16.0092
+    },
+    {
+      "scenario": "combat",
+      "fps": 59.6734,
+      "frameAvgMs": 16.7579,
+      "frameMaxMs": 19.0994,
+      "mainThreadMs": 16.7533,
+      "cpuFrameTimeMs": 16.7614,
+      "gpuFrameTimeMs": 14.2022,
+      "drawCalls": 845.3989,
+      "setPassCalls": 136.2301,
+      "triangles": 2256095.7225,
+      "textureMemoryBytes": 254335686,
+      "gcAllocBytesAvg": 27500.6555,
+      "gcAllocBytesMax": 1542544,
+      "longestFrames": [
+        {
+          "frameIndex": 55,
+          "deltaMs": 19.0994,
+          "isMax": true,
+          "tRelSec": 0.9192
+        },
+        {
+          "frameIndex": 54,
+          "deltaMs": 18.8252
+        },
+        {
+          "frameIndex": 283,
+          "deltaMs": 18.0213
+        },
+        {
+          "frameIndex": 293,
+          "deltaMs": 17.424
+        },
+        {
+          "frameIndex": 56,
+          "deltaMs": 17.3554
+        }
+      ],
+      "windowSec": 12.0154
+    },
+    {
+      "scenario": "sustained_combat",
+      "fps": 59.0988,
+      "frameAvgMs": 16.9208,
+      "frameMaxMs": 163.2503,
+      "mainThreadMs": 16.9161,
+      "cpuFrameTimeMs": 16.9246,
+      "gpuFrameTimeMs": 14.0517,
+      "drawCalls": 777.1894,
+      "setPassCalls": 133.7937,
+      "triangles": 2225240.3202,
+      "textureMemoryBytes": 257222345.5265,
+      "gcAllocBytesAvg": 9195.4098,
+      "gcAllocBytesMax": 692038,
+      "longestFrames": [
+        {
+          "frameIndex": 606,
+          "deltaMs": 163.2503,
+          "isMax": true,
+          "tRelSec": 10.2961
+        },
+        {
+          "frameIndex": 1317,
+          "deltaMs": 153.3782
+        },
+        {
+          "frameIndex": 1318,
+          "deltaMs": 17.6844
+        },
+        {
+          "frameIndex": 607,
+          "deltaMs": 17.6612
+        },
+        {
+          "frameIndex": 361,
+          "deltaMs": 17.611
+        }
+      ],
+      "windowSec": 30.0176
+    }
+  ],
+  "spikeInvestigation": {
+    "production_frame_775": {
+      "tRelSec": 13.1981,
+      "deltaMs": 168.1068,
+      "mainThreadMs": 168.0923,
+      "textureMemoryDeltaBytes": 8740032,
+      "producedTanks0": "0->1",
+      "finding": "tank first spawn synchronous texture/material load+upload (texture memory +8.74MB same frame)"
+    },
+    "sustained_frames_606_1317": [
+      {
+        "frame": 606,
+        "tRelSec": 10.2961,
+        "deltaMs": 163.2503,
+        "textureMemoryDeltaBytes": 3151344,
+        "gcAllocBytes": 312486
+      },
+      {
+        "frame": 1317,
+        "tRelSec": 22.3556,
+        "deltaMs": 153.3782,
+        "textureMemoryDeltaBytes": 3151344,
+        "gcAllocBytes": 319854
+      }
+    ],
+    "finding": "same-frame texture memory +3.15MB at both spikes with main-thread blocking and GPU timing -1 (not GPU-bound evidence); first-use combat FX texture upload suspected, not fully eliminated"
+  },
+  "verdict": "PARTIAL"
+}

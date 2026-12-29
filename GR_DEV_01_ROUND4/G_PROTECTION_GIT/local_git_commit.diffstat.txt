@@ -1,0 +1,93 @@
+commit 66b6d45592b01aed3076b1d5a3c6ee8325d58dfa
+Author:     KeNan <kenan@local>
+AuthorDate: Tue Dec 29 08:17:30 2026 +0800
+Commit:     KeNan <kenan@local>
+CommitDate: Tue Dec 29 08:17:30 2026 +0800
+
+    GR-DEV-01 R4: environmental visual upgrade, V14 R5.3, dual-platform UI and perf fixes
+
+ .../Editor/VisualProduction/GRDev01Round4Build.cs  |  282 ++++++
+ .../VisualProduction/GRDev01Round4Build.cs.meta    |    2 +
+ .../Editor/VisualProduction/GRDev01Round4Setup.cs  |  400 ++++++++
+ .../VisualProduction/GRDev01Round4Setup.cs.meta    |    2 +
+ Assets/Editor/VisualProduction/GRDev01V14R53Lab.cs |  449 +++++++++
+ .../VisualProduction/GRDev01V14R53Lab.cs.meta      |    2 +
+ Assets/GreyRidge/Art/Resources/P1Battlefield.meta  |    8 +
+ .../P1Battlefield/Tex_ContactShadow_R53.png        |  Bin 0 -> 27544 bytes
+ .../P1Battlefield/Tex_ContactShadow_R53.png.meta   |  133 +++
+ .../P1Battlefield/Tex_FoliageLeafCard_Dry.png      |  Bin 0 -> 41682 bytes
+ .../P1Battlefield/Tex_FoliageLeafCard_Dry.png.meta |  133 +++
+ .../P1Battlefield/Tex_FoliageLeafCard_Green.png    |  Bin 0 -> 37358 bytes
+ .../Tex_FoliageLeafCard_Green.png.meta             |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V6.png        |  Bin 0 -> 2331952 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V6.png.meta   |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V6.png      |  Bin 0 -> 2226002 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V6.png.meta |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Normal_V6.png    |  Bin 0 -> 6456775 bytes
+ .../Tex_P1GroundPBR_Normal_V6.png.meta             |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Rough_V6.png     |  Bin 0 -> 310703 bytes
+ .../Tex_P1GroundPBR_Rough_V6.png.meta              |  133 +++
+ .../Resources/P1Battlefield/Tex_RockPBR_Base.png   |  Bin 0 -> 322903 bytes
+ .../P1Battlefield/Tex_RockPBR_Base.png.meta        |  133 +++
+ .../Resources/P1Battlefield/Tex_RockPBR_Mask.png   |  Bin 0 -> 352590 bytes
+ .../P1Battlefield/Tex_RockPBR_Mask.png.meta        |  133 +++
+ .../Resources/P1Battlefield/Tex_RockPBR_Normal.png |  Bin 0 -> 664838 bytes
+ .../P1Battlefield/Tex_RockPBR_Normal.png.meta      |  133 +++
+ .../Art/Resources/P1Buildings/Materials/R5_3.meta  |    8 +
+ .../Resources/P1Buildings/Materials/R5_3/V14.meta  |    8 +
+ .../Materials/R5_3/V14/M_BldBody_Blue.mat          |  143 +++
+ .../Materials/R5_3/V14/M_BldBody_Blue.mat.meta     |    8 +
+ .../Materials/R5_3/V14/M_BldBody_Red.mat           |  143 +++
+ .../Materials/R5_3/V14/M_BldBody_Red.mat.meta      |    8 +
+ .../P1Buildings/Materials/R5_3/V14/M_BldCanvas.mat |  143 +++
+ .../Materials/R5_3/V14/M_BldCanvas.mat.meta        |    8 +
+ .../Materials/R5_3/V14/M_BldConcrete.mat           |  143 +++
+ .../Materials/R5_3/V14/M_BldConcrete.mat.meta      |    8 +
+ .../Materials/R5_3/V14/M_BldConcrete_Red.mat       |  143 +++
+ .../Materials/R5_3/V14/M_BldConcrete_Red.mat.meta  |    8 +
+ .../P1Buildings/Materials/R5_3/V14/M_BldDark.mat   |  143 +++
+ .../Materials/R5_3/V14/M_BldDark.mat.meta          |    8 +
+ .../P1Buildings/Materials/R5_3/V14/M_BldGalv.mat   |  143 +++
+ .../Materials/R5_3/V14/M_BldGalv.mat.meta          |    8 +
+ .../P1Buildings/Materials/R5_3/V14/M_BldGlass.mat  |  143 +++
+ .../Materials/R5_3/V14/M_BldGlass.mat.meta         |    8 +
+ .../P1Buildings/Materials/R5_3/V14/M_BldMetal.mat  |  143 +++
+ .../Materials/R5_3/V14/M_BldMetal.mat.meta         |    8 +
+ .../Materials/R5_3/V14/M_BldRoof_Blue.mat          |  143 +++
+ .../Materials/R5_3/V14/M_BldRoof_Blue.mat.meta     |    8 +
+ .../Materials/R5_3/V14/M_BldRoof_Red.mat           |  143 +++
+ .../Materials/R5_3/V14/M_BldRoof_Red.mat.meta      |    8 +
+ .../Materials/R5_3/V14/M_BldStripe_Blue.mat        |  143 +++
+ .../Materials/R5_3/V14/M_BldStripe_Blue.mat.meta   |    8 +
+ .../Materials/R5_3/V14/M_BldStripe_Red.mat         |  143 +++
+ .../Materials/R5_3/V14/M_BldStripe_Red.mat.meta    |    8 +
+ .../P1Buildings/Materials/R5_3/V14/M_BldWood.mat   |  143 +++
+ .../Materials/R5_3/V14/M_BldWood.mat.meta          |    8 +
+ .../Materials/R5_3/V14/M_R53_ContactAO.mat         |   76 ++
+ .../Materials/R5_3/V14/M_R53_ContactAO.mat.meta    |    8 +
+ .../GreyRidge/Art/Resources/P1Buildings/R5_3.meta  |    8 +
+ .../P1Buildings/R5_3/ArmorFactory_R5_3.prefab      |  229 +++++
+ .../P1Buildings/R5_3/ArmorFactory_R5_3.prefab.meta |    7 +
+ Assets/GreyRidge/Art/Scenes/GRDev01_R53_Lab.unity  | 1054 ++++++++++++++++++++
+ .../Art/Scenes/GRDev01_R53_Lab.unity.meta          |    7 +
+ Assets/GreyRidge/Art/Textures/Buildings/R5_3.meta  |    8 +
+ .../GreyRidge/Art/Textures/Buildings/R5_3/V14.meta |    8 +
+ .../Buildings/R5_3/V14/M_BldWood_Mask_R53.png      |  Bin 0 -> 139278 bytes
+ .../Buildings/R5_3/V14/M_BldWood_Mask_R53.png.meta |  133 +++
+ Assets/Tests/EditMode/P1Round3R52EditModeTests.cs  |   14 +-
+ .../EditMode/P1Round4VisualUiPerfEditModeTests.cs  |  112 +++
+ .../P1Round4VisualUiPerfEditModeTests.cs.meta      |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1Base.cs       |   17 +-
+ Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs    |    3 +-
+ .../_Project/Scripts/Runtime/P1/P1BattleManager.cs |   15 +-
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         |  262 ++++-
+ .../Scripts/Runtime/P1/P1BattlefieldMap.cs         |   51 +-
+ Assets/_Project/Scripts/Runtime/P1/P1EnvArt.cs     |    7 +-
+ .../_Project/Scripts/Runtime/P1/P1LightingV13.cs   |    7 +-
+ Assets/_Project/Scripts/Runtime/P1/P1Tank.cs       |   24 +-
+ Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs  |   18 +-
+ Assets/_Project/Scripts/Runtime/P1/P1UiIconSet.cs  |    7 +-
+ .../Scripts/Runtime/QA/GRDev01Round4Verify.cs      |  438 ++++++++
+ .../Scripts/Runtime/QA/GRDev01Round4Verify.cs.meta |    2 +
+ ProjectSettings/ProjectSettings.asset              |    4 +-
+ 84 files changed, 7031 insertions(+), 95 deletions(-)
