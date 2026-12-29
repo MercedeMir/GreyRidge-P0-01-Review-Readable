@@ -1,12 +1,12 @@
 {
-  "generatedAtUtc": "2026-12-29T00:21:21.509942+00:00",
+  "generatedAtUtc": "2026-12-29T08:21:21.509942+08:00",
   "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
   "branch": "gr-dev-01-round4",
   "prefix": "GR_DEV_01_ROUND4",
   "localDevCommit": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
   "round3Baseline": "0d55cfd4a901df5841d10651b534270f9a481cd1",
   "formalHeadProtected": "90dde4078dbe311ead4e6c92a214cd12d2270012",
-  "incompleteStatus": "PENDING_PUSH_AND_ANONYMOUS_READBACK",
+  "incompleteStatus": "PUBLISHED_ANONYMOUS_READBACK_VERIFIED",
   "keyEntries": [
     {
       "path": "README.md",
@@ -169,5 +169,15 @@
     "android_build_dev_qa": "PASS",
     "formal_protection": "PASS"
   },
-  "disclaimer": "MainAgent自评，不构成ChatGPT独立审查结论；不签署美术/UI/产品整体PASS。"
+  "disclaimer": "MainAgent自评，不构成ChatGPT独立审查结论；不签署美术/UI/产品整体PASS。",
+  "anonymousReadback": {
+    "verifiedAtUtc": "2026-12-29T00:24:33Z",
+    "verifiedCommit": "fa6a24c0dc0ee278187c78e1cee0113039140f60",
+    "branchRefMatchesLocal": true,
+    "protectedBranchesUnchanged": true,
+    "prefixBlobCount": 194,
+    "rawSamplesMatched": "20/20",
+    "overall": true,
+    "localRecord": "GR_DEV_01/out/round4_evidence/public_readback_verification.json"
+  }
 }
