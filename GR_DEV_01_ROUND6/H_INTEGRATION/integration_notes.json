@@ -1,0 +1,21 @@
+{
+  "track": "H_INTEGRATION",
+  "scene": "Assets/_Project/Scenes/01_GreyboxBattle.unity",
+  "unity": "6000.7.0f1",
+  "quality": "Mobile",
+  "renderPipeline": "PC_RPAsset",
+  "showcaseRenderers": 30,
+  "showcaseTriangles": 24450,
+  "textureBindings": 21,
+  "textureRuntimeBytes": 16354304,
+  "sameSceneSameLightingSameCamera": true,
+  "screenshots": {
+    "showcaseMid": "screenshots/16_h_showcase_mid.png",
+    "showcaseRtsOblique": "screenshots/17_h_showcase_rts_oblique.png",
+    "showcaseRtsTop": "screenshots/18_h_showcase_rts_top.png",
+    "showcaseNearMid": "screenshots/19_h_showcase_near_mid.png",
+    "battlefieldFullRts": "screenshots/20_h_battlefield_full_rts.png",
+    "battlefieldFarOblique": "screenshots/21_h_battlefield_far_oblique.png"
+  },
+  "verdict": "PARTIAL (self-assessment; overall scene still reads stylized/illustrative rather than photoreal Defilade)"
+}

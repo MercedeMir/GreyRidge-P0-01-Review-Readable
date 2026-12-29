@@ -1,0 +1,189 @@
+{
+  "track": "K_ANDROID_SHADER",
+  "verification": {
+    "generatedAtUtc": "2026-12-29T11:04:08.741768+00:00",
+    "logPath": "E:\\Game_AI_Agent\\GreyRidge\\GR_DEV_01\\out\\round6_logs\\r6_build_android_final_attempt1.log",
+    "buildRecord": {
+      "target": "Android",
+      "unityVersion": "6000.7.0f1",
+      "builtAtUtc": "2026-12-29T10:58:25.1297621Z",
+      "buildOptions": "None (Release)",
+      "scriptingBackend": "IL2CPP",
+      "targetArchitecture": "ARM64",
+      "graphicsApis": "OpenGLES3;Vulkan",
+      "minSdk": 29,
+      "targetSdk": 36,
+      "androidBuildSubtarget": "Generic",
+      "signing": "debug keystore (useCustomKeystore=false, development QA only)",
+      "scenes": "Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity",
+      "apk": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/Android/GreyRidgeFrontline_R6_v0.45-dev_arm64_release.apk",
+      "apkBytes": 197252404,
+      "apkSha256": "8872844cca57b8ee4cb9084fa174d8a98ba4e9807266db9f4337cab76fc1badb",
+      "result": "Succeeded",
+      "totalErrors": 0,
+      "totalWarnings": 1,
+      "buildSeconds": 1260.8
+    },
+    "shaderSuppressionRecord": {
+      "note": "Build-time in-memory exclusion (no SaveAssets). URP editor auto-repopulates package default terrain references on asset load, so the reference is cleared on the live GraphicsSettings object immediately before BuildPipeline.BuildPlayer.",
+      "includeTerrainShaders": false,
+      "detail": "includeTerrainShaders=False;runtimeTerrainDetailShaders=nulled;defaultTerrainLitMaterialAfter=null;"
+    },
+    "shaderWarningCount": 4,
+    "terrainLitWarningOrMentionCount": 4,
+    "shaderWarnings": [
+      {
+        "line": 444,
+        "text": "WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed"
+      },
+      {
+        "line": 447,
+        "text": "WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed"
+      },
+      {
+        "line": 1108,
+        "text": "WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed"
+      },
+      {
+        "line": 1111,
+        "text": "WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed"
+      }
+    ],
+    "terrainLitLines": [
+      {
+        "line": 444,
+        "text": "WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed"
+      },
+      {
+        "line": 447,
+        "text": "WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed"
+      },
+      {
+        "line": 1108,
+        "text": "WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/Terrain/Lit (Base Pass)' - All subshaders removed"
+      },
+      {
+        "line": 1111,
+        "text": "WARNING: Shader Unsupported: 'Universal Render Pipeline/Terrain/Lit' - All subshaders removed"
+      }
+    ],
+    "buildKeyLines": [
+      {
+        "line": 95,
+        "text": "[Licensing::Module] Error: Access token is unavailable; failed to update"
+      },
+      {
+        "line": 326,
+        "text": "\t\t\tLogAssemblyErrors (3ms)"
+      },
+      {
+        "line": 407,
+        "text": "[GRR6Build] RUN_START what=android at=18:36:46"
+      },
+      {
+        "line": 825,
+        "text": "[GRR6Build] ANDROID_TRIM legacyTrimCount=11"
+      },
+      {
+        "line": 837,
+        "text": "[GRR6Build] ANDROID_TERRAIN_EXCLUDE includeTerrainShaders=False;runtimeTerrainDetailShaders=nulled;defaultTerrainLitMaterialAfter=null;"
+      },
+      {
+        "line": 849,
+        "text": "[GRR6Build] ANDROID_BUILD_START apk=E:\\Game_AI_Agent\\GreyRidgeGame_DEV01\\Builds\\Round6\\Android\\GreyRidgeFrontline_R6_v0.45-dev_arm64_release.apk scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=IL2CPP abi=ARM64 gfx=OpenGLES3,Vulkan subtarget=ASTC options=None"
+      },
+      {
+        "line": 2189,
+        "text": "Compiling shader \"Hidden/Core/FallbackError\""
+      },
+      {
+        "line": 2206,
+        "text": "Serialized binary data for shader Hidden/Core/FallbackError in 0.00s"
+      },
+      {
+        "line": 3558,
+        "text": "Compiling shader \"Hidden/Universal Render Pipeline/FallbackError\""
+      },
+      {
+        "line": 3575,
+        "text": "Serialized binary data for shader Hidden/Universal Render Pipeline/FallbackError in 0.00s"
+      },
+      {
+        "line": 6575,
+        "text": " 4.9 kb\t 0.0% Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackError.shader"
+      },
+      {
+        "line": 7157,
+        "text": " 0.1 kb\t 0.0% Packages/com.unity.render-pipelines.universal/Runtime/Decal/DecalDrawErrorRenderPass.cs"
+      },
+      {
+        "line": 7982,
+        "text": " 0.1 kb\t 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Utility/PhysicsModuleErrors.cs"
+      },
+      {
+        "line": 8239,
+        "text": "[GRR6Build] ANDROID_BUILD_REPORT result=Succeeded errors=0 warnings=1 bytes=1188539741 sec=1260.8"
+      },
+      {
+        "line": 8264,
+        "text": "[GRR6Build] ANDROID_BUILD_OK bytes=197252404 sha256=8872844cca57b8ee4cb9084fa174d8a98ba4e9807266db9f4337cab76fc1badb"
+      },
+      {
+        "line": 8280,
+        "text": "Curl error 42: Callback aborted"
+      }
+    ],
+    "apkAudit": {
+      "path": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/Android/GreyRidgeFrontline_R6_v0.45-dev_arm64_release.apk",
+      "bytes": 197252404,
+      "sha256": "8872844CCA57B8EE4CB9084FA174D8A98BA4E9807266DB9F4337CAB76FC1BADB",
+      "recordedSha256": "8872844cca57b8ee4cb9084fa174d8a98ba4e9807266db9f4337cab76fc1badb",
+      "matchesRecord": true,
+      "r5Bytes": 164542046,
+      "deltaBytesVsR5": 32710358,
+      "deltaPctVsR5": 19.88,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "hasArmeabiV7a": false,
+      "nativeLibs": [
+        {
+          "name": "lib_burst_generated.so",
+          "bytes": 418800
+        },
+        {
+          "name": "libil2cpp.so",
+          "bytes": 53406072
+        },
+        {
+          "name": "libunity.so",
+          "bytes": 21442128
+        }
+      ],
+      "topLevelUncompressed": {
+        "assets/bin/Data": 349736881,
+        "lib": 75267000,
+        "assets": 0
+      },
+      "terrainLitStringScan": {
+        "entriesScanned": 1144,
+        "hits": [],
+        "hitCount": 0
+      }
+    },
+    "deviceValidation": {
+      "adbDevices": [],
+      "adbOutput": "List of devices attached\n\n* daemon not running; starting now at tcp:5037\n* daemon started successfully",
+      "status": "BLOCKED",
+      "note": "No real Android device/emulator attached; Editor capture of Android layout is simulation only and not real-device PASS."
+    },
+    "assessment": {
+      "buildLogTerrainLitWarnings": "PRESENT",
+      "buildSucceeded": true,
+      "note": "Assessment derived only from real build log/APK; final verdict must be reviewed independently."
+    }
+  },
+  "verdict": "PARTIAL",
+  "device": "BLOCKED - no real device attached; Editor layout capture is simulation only",
+  "note": "m_IncludeTerrainShaders=0 alone is not accepted as proof; evidence is the real Android build log warning count, in-memory exclusion record, packed assets audit and APK string scan. Real-device runtime validation remains BLOCKED."
+}

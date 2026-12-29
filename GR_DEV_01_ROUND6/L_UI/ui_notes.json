@@ -1,0 +1,10 @@
+{
+  "track": "L_UI",
+  "pc": "default uGUI (no -p1ugui), 14 icons, 4 resolutions, production queue, build, tech, unit commands, minimap; technical regression only",
+  "android": "independent 800x360 dp layout; Editor capture is simulation only; no real device attached",
+  "verdicts": {
+    "pc_ui": "PASS",
+    "android_ui": "BLOCKED"
+  },
+  "note": "PC UI PASS is technical/layout regression only, not art acceptance; Android UI cannot be PASS without real device."
+}

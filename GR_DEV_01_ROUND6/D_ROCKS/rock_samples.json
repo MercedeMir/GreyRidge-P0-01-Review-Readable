@@ -1,0 +1,38 @@
+{
+  "track": "D_ROCKS",
+  "candidateTypes": [
+    "small rubble/debris",
+    "medium natural rock",
+    "large landform rock mass",
+    "fractured rock block"
+  ],
+  "sampleMetrics": [
+    {
+      "name": "R6_Rocks",
+      "renderers": 1,
+      "draws": 1,
+      "triangles": 12160,
+      "vertices": 6132,
+      "shadow_casters": 1,
+      "bounds_size": "(7.47, 3.77, 4.04)",
+      "materials": [
+        "R6M_Stone"
+      ]
+    }
+  ],
+  "materialChannels": [
+    "Base",
+    "Normal",
+    "Roughness",
+    "AO",
+    "MS (non-metal)"
+  ],
+  "checks": [
+    "natural silhouette",
+    "strata/fracture read",
+    "ground embedment",
+    "shadows",
+    "no black metallic look (Metallic kept near non-metal)"
+  ],
+  "verdict": "PARTIAL (self-assessment; rock mass still shows stylized/compound-cluster read; not art PASS)"
+}

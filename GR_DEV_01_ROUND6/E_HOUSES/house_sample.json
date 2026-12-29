@@ -1,0 +1,25 @@
+{
+  "track": "E_HOUSES",
+  "sample": "one complete R6 rural house sample (readable structure: wall/roof/eaves/chimney/door-window recesses/frames/foundation/plaster-brick-roof-tile materials/ground contact)",
+  "sampleMetrics": [
+    {
+      "name": "R6_House",
+      "renderers": 7,
+      "draws": 7,
+      "triangles": 1774,
+      "vertices": 3406,
+      "shadow_casters": 7,
+      "bounds_size": "(11.91, 7.41, 10.70)",
+      "materials": [
+        "R6M_Plaster",
+        "R6M_RoofTile",
+        "R6M_Wood",
+        "R6M_Glass",
+        "R6M_Brick",
+        "R6M_Concrete",
+        "R6M_Concrete"
+      ]
+    }
+  ],
+  "verdict": "PARTIAL (self-assessment; still stylized/illustrative compared with photoreal military target)"
+}

@@ -1,0 +1,7 @@
+{
+  "track": "G_V14_R53",
+  "retained": "ArmorFactory_R5_3 prefab, P1R53R5Detail and LOD thresholds 0.14/0.065/0.01 kept; not overturned; not copied to other buildings; R5.2/R5.3 assets retained",
+  "targetedRefinement": "P1R6R53Refine.Attach adds restrained structural/material/grounding refinement only for variant R5_3 (no bulk geometry duplication)",
+  "source": "Assets/_Project/Scripts/Runtime/P1/P1R6R53Refine.cs",
+  "verdict": "PARTIAL (self-assessment; residual boxy/cold-shadow read and photoreal credibility remain for independent review)"
+}

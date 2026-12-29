@@ -1,0 +1,119 @@
+{
+  "generatedAtUtc": "2026-12-29T23:28:56.320729+00:00",
+  "track": "A_VISUAL_STANDARD",
+  "existingAssetsAudited": [
+    {
+      "asset": "V5 ground",
+      "status": "retained (not deleted)",
+      "issues": [
+        "legacy backup textures",
+        "not final quality"
+      ]
+    },
+    {
+      "asset": "V6 ground",
+      "status": "retained as fallback",
+      "issues": [
+        "patchy ground",
+        "hard material boundaries"
+      ]
+    },
+    {
+      "asset": "V7.1 ground",
+      "status": "retained as fallback; NOT declared passing",
+      "issues": [
+        "blurry",
+        "yellow-green mottling",
+        "insufficient texture strata",
+        "unnatural material boundaries",
+        "weak soil/grass contrast",
+        "weak distance read"
+      ]
+    },
+    {
+      "asset": "R4 RockPBR",
+      "status": "retained historical; new R6 rock candidate added",
+      "issues": [
+        "mesh not remade in R5",
+        "low-poly toy look",
+        "missing strata/fracture read"
+      ]
+    },
+    {
+      "asset": "R5 tree layer",
+      "status": "retained; new R6 4-type vegetation samples added",
+      "metrics": {
+        "trees": 77,
+        "broadleaf": 12,
+        "dead": 5,
+        "branches": 1146,
+        "canopyCards": 1614
+      },
+      "issues": [
+        "count is not quality pass",
+        "canopy can still read as polyhedra/card pile"
+      ]
+    },
+    {
+      "asset": "R5 road",
+      "status": "retained; V8 material system includes road edge transition",
+      "issues": [
+        "edge still largely colour/band based",
+        "weak terrain/material relationship"
+      ]
+    },
+    {
+      "asset": "R5 houses",
+      "status": "retained; new R6 house sample added",
+      "issues": [
+        "structure improved but still cartoon-leaning",
+        "box-plus-roof read"
+      ]
+    },
+    {
+      "asset": "R5 ruins",
+      "status": "retained; new R6 ruin sample added",
+      "issues": [
+        "rubble/tile/brick/wood stack",
+        "missing load/destruction logic"
+      ]
+    },
+    {
+      "asset": "V14 R5.3 ArmorFactory",
+      "status": "retained, not overturned, not copied; targeted refinement only",
+      "detailLayer": {
+        "submeshes": 7,
+        "verts": 5728,
+        "tris": 2864
+      },
+      "lodThresholds": [
+        0.14,
+        0.065,
+        0.01
+      ],
+      "issues": [
+        "final art still PARTIAL in R5",
+        "residual boxiness/side-wall/roof/equipment credibility to be reviewed"
+      ]
+    }
+  ],
+  "tenCriteria": [
+    "silhouette",
+    "structural proportion",
+    "material authenticity",
+    "roughness",
+    "normal detail",
+    "contact shadow",
+    "ambient light",
+    "near/far hierarchy",
+    "RTS detail density",
+    "cross-asset style consistency"
+  ],
+  "principles": [
+    "model + material + lighting + scene layout, not one layer alone",
+    "no noise-for-detail",
+    "no resolution-alone",
+    "no geometry-count progress",
+    "only real Unity renders"
+  ]
+}

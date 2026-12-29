@@ -1,0 +1,33 @@
+{
+  "round": "GR-DEV-01 ROUND 6",
+  "prefix": "GR_DEV_01_ROUND6",
+  "branch": "gr-dev-01-round6",
+  "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+  "generatedAtUtc": "2026-12-29T23:29:20.095265+00:00",
+  "devRepo": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "devBranch": "dev/gr-dev-01-production",
+  "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
+  "devBaseRound5": "8b9da51115d91a766d64972834d8b10d7339a159",
+  "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "fileCount": 222,
+  "bytes": 269907682,
+  "verdicts": {
+    "ground": "PARTIAL",
+    "vegetation": "PARTIAL",
+    "rocks": "PARTIAL",
+    "road": "PARTIAL",
+    "houses": "PARTIAL",
+    "ruins": "PARTIAL",
+    "v14_r53": "PARTIAL",
+    "overall_visual_unity": "PARTIAL",
+    "windows_production": "PASS",
+    "windows_sustained_combat": "PASS",
+    "windows_combat": "PARTIAL",
+    "playmode_single_process_stability": "PARTIAL",
+    "android_shader": "PARTIAL",
+    "pc_ui": "PASS",
+    "android_ui": "BLOCKED",
+    "formal_project_protection": "PASS"
+  },
+  "note": "MainAgent evidence package. Art verdicts are self-assessments pending independent visual review; technical verdicts are supported by real logs/tests and are not art acceptance."
+}

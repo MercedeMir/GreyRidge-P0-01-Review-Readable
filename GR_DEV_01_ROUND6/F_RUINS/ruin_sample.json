@@ -1,0 +1,26 @@
+{
+  "track": "F_RUINS",
+  "sample": "one complete R6 ruin sample: irregular broken wall profiles, collapsed roof, exposed/broken roof beams, sorted rubble, charred materials, ground contact",
+  "sampleMetrics": [
+    {
+      "name": "R6_Ruin",
+      "renderers": 8,
+      "draws": 8,
+      "triangles": 3856,
+      "vertices": 5316,
+      "shadow_casters": 8,
+      "bounds_size": "(12.75, 6.56, 9.78)",
+      "materials": [
+        "R6M_Plaster",
+        "R6M_Brick",
+        "R6M_BrickChar",
+        "R6M_CharWood",
+        "R6M_RoofTile",
+        "R6M_Stone",
+        "R6M_Rubble",
+        "R6M_SoilDark"
+      ]
+    }
+  ],
+  "verdict": "PARTIAL (self-assessment; still relies on assembled static pieces, not photoreal ruin)"
+}

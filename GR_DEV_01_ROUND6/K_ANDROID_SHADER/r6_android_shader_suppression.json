@@ -1,0 +1,5 @@
+{
+  "note": "Build-time in-memory exclusion (no SaveAssets). URP editor auto-repopulates package default terrain references on asset load, so the reference is cleared on the live GraphicsSettings object immediately before BuildPipeline.BuildPlayer.",
+  "includeTerrainShaders": false,
+  "detail": "includeTerrainShaders=False;runtimeTerrainDetailShaders=nulled;defaultTerrainLitMaterialAfter=null;"
+}

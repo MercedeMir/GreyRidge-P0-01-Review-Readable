@@ -1,0 +1,1 @@
+Unity.exe -batchmode -projectPath <DEV01> -buildTarget StandaloneWindows64 -runTests -testPlatform PlayMode -testResults <xml> -logFile <log>

@@ -1,0 +1,30 @@
+{"seq":1,"t":0.000,"kind":"init","target":"layer","detail":"layout=pc_1920x1080 font=Noto Sans CJK SC ugui=2.7.0"}
+{"seq":2,"t":4.466,"kind":"scale","target":"capture","detail":"constantPixelScale=0.83 logical=1920x1080"}
+{"seq":3,"t":6.259,"kind":"click","target":"pc_squad_btn","detail":"部队"}
+{"seq":4,"t":6.259,"kind":"toast","target":"hud","detail":"raw=已选中：蓝方步兵 1班|shown=已选中：蓝方步兵 1班|dur=3.0"}
+{"seq":5,"t":6.259,"kind":"pointer","target":"btn:pc_squad_btn","detail":"screen=401.7,871.7 hit=Btn_pc_squad_btn handler=Btn_pc_squad_btn handled=True hits=1"}
+{"seq":6,"t":6.919,"kind":"click","target":"pc_cmd_4","detail":"选中建筑"}
+{"seq":7,"t":6.919,"kind":"toast","target":"hud","detail":"raw=已选中建筑：Blue_HQ|shown=已选中建筑：Blue_HQ|dur=3.0"}
+{"seq":8,"t":6.919,"kind":"pointer","target":"btn:pc_cmd_4","detail":"screen=1025.0,45.0 hit=Btn_pc_cmd_4 handler=Btn_pc_cmd_4 handled=True hits=2"}
+{"seq":9,"t":7.244,"kind":"click","target":"pc_bld_cycle","detail":"选择建筑"}
+{"seq":10,"t":7.244,"kind":"toast","target":"hud","detail":"raw=已选中：Blue_FOB|shown=已选中：Blue_FOB|dur=3.0"}
+{"seq":11,"t":7.244,"kind":"pointer","target":"btn:pc_bld_cycle","detail":"screen=551.7,43.3 hit=Btn_pc_bld_cycle handler=Btn_pc_bld_cycle handled=True hits=2"}
+{"seq":12,"t":7.579,"kind":"click","target":"pc_bld_cycle","detail":"选择建筑"}
+{"seq":13,"t":7.579,"kind":"toast","target":"hud","detail":"raw=已选中：Blue_ArmorFactory|shown=已选中：Blue_ArmorFactory|dur=3.0"}
+{"seq":14,"t":7.579,"kind":"pointer","target":"btn:pc_bld_cycle","detail":"screen=551.7,43.3 hit=Btn_pc_bld_cycle handler=Btn_pc_bld_cycle handled=True hits=2"}
+{"seq":15,"t":8.249,"kind":"click","target":"pc_bld_build","detail":"打开生产面板"}
+{"seq":16,"t":8.249,"kind":"pointer","target":"btn:pc_bld_build","detail":"screen=932.5,43.3 hit=Btn_pc_bld_build handler=Btn_pc_bld_build handled=True hits=2"}
+{"seq":17,"t":8.927,"kind":"click","target":"pc_prod_tank","detail":"主战坦克  150补给"}
+{"seq":18,"t":8.927,"kind":"toast","target":"hud","detail":"raw=已入队：主战坦克（队列 1/4）|shown=已入队：主战坦克（队列 1/4）|dur=3.0"}
+{"seq":19,"t":8.927,"kind":"pointer","target":"btn:pc_prod_tank","detail":"screen=1433.3,487.5 hit=Btn_pc_prod_tank handler=Btn_pc_prod_tank handled=True hits=2"}
+{"seq":20,"t":9.590,"kind":"click","target":"pc_build_3","detail":"装甲工厂 120"}
+{"seq":21,"t":9.590,"kind":"toast","target":"hud","detail":"raw=进入放置：装甲工厂|shown=进入放置：装甲工厂|dur=3.0"}
+{"seq":22,"t":9.590,"kind":"pointer","target":"btn:pc_build_3","detail":"screen=1433.3,673.3 hit=Btn_pc_build_3 handler=Btn_pc_build_3 handled=True hits=2"}
+{"seq":23,"t":10.245,"kind":"click","target":"pc_place_rotate","detail":"旋转 R"}
+{"seq":24,"t":10.245,"kind":"toast","target":"hud","detail":"raw=已旋转至 45°|shown=已旋转至 45°|dur=3.0"}
+{"seq":25,"t":10.245,"kind":"pointer","target":"btn:pc_place_rotate","detail":"screen=833.3,40.0 hit=Btn_pc_place_rotate handler=Btn_pc_place_rotate handled=True hits=2"}
+{"seq":26,"t":10.580,"kind":"click","target":"pc_place_ok","detail":"确认放置"}
+{"seq":27,"t":10.580,"kind":"toast","target":"hud","detail":"raw=已下达建造蓝图，工程单位前往施工|shown=已下达建造蓝图，工程单位前往施工|dur=3.0"}
+{"seq":28,"t":10.580,"kind":"pointer","target":"btn:pc_place_ok","detail":"screen=933.3,40.0 hit=Btn_pc_place_ok handler=Btn_pc_place_ok handled=True hits=2"}
+{"seq":29,"t":11.233,"kind":"click","target":"pc_tech_btn","detail":"科技"}
+{"seq":30,"t":11.233,"kind":"pointer","target":"btn:pc_tech_btn","detail":"screen=1525.0,871.7 hit=Btn_pc_tech_btn handler=Btn_pc_tech_btn handled=True hits=1"}

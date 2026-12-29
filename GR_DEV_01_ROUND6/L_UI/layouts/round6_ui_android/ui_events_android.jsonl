@@ -1,0 +1,47 @@
+{"seq":1,"t":0.000,"kind":"init","target":"layer","detail":"layout=android_800x360dp font=Noto Sans CJK SC ugui=2.7.0"}
+{"seq":2,"t":4.731,"kind":"scale","target":"capture","detail":"constantPixelScale=2.00 logical=800x360dp"}
+{"seq":3,"t":6.622,"kind":"click","target":"a_fab_squad","detail":"部队"}
+{"seq":4,"t":6.622,"kind":"sheet","target":"android","detail":"mode=squad"}
+{"seq":5,"t":6.622,"kind":"pointer","target":"btn:a_fab_squad","detail":"screen=72.0,104.0 hit=Btn_a_fab_squad handler=Btn_a_fab_squad handled=True hits=1"}
+{"seq":6,"t":6.945,"kind":"click","target":"a_sq_0","detail":"1班"}
+{"seq":7,"t":6.945,"kind":"toast","target":"hud","detail":"raw=已选中：蓝方步兵 1班|shown=已选：蓝方步兵 1班|dur=1.5"}
+{"seq":8,"t":6.945,"kind":"pointer","target":"btn:a_sq_0","detail":"screen=560.0,112.0 hit=Btn_a_sq_0 handler=Btn_a_sq_0 handled=True hits=2"}
+{"seq":9,"t":7.274,"kind":"click","target":"a_sq_atk","detail":"攻击"}
+{"seq":10,"t":7.274,"kind":"toast","target":"hud","detail":"raw=命令模式：攻击|shown=指令：攻击|dur=1.5"}
+{"seq":11,"t":7.274,"kind":"pointer","target":"btn:a_sq_atk","detail":"screen=944.0,112.0 hit=Btn_a_sq_atk handler=Btn_a_sq_atk handled=True hits=2"}
+{"seq":12,"t":7.935,"kind":"click","target":"a_sq_bld","detail":"建筑"}
+{"seq":13,"t":7.935,"kind":"sheet","target":"android","detail":"mode=building"}
+{"seq":14,"t":7.935,"kind":"pointer","target":"btn:a_sq_bld","detail":"screen=1200.0,112.0 hit=Btn_a_sq_bld handler=Btn_a_sq_bld handled=True hits=2"}
+{"seq":15,"t":8.262,"kind":"click","target":"a_bld_cycle","detail":"选建筑"}
+{"seq":16,"t":8.262,"kind":"toast","target":"hud","detail":"raw=已选中：Blue_HQ|shown=已选：Blue_HQ|dur=1.5"}
+{"seq":17,"t":8.262,"kind":"pointer","target":"btn:a_bld_cycle","detail":"screen=528.0,112.0 hit=Btn_a_bld_cycle handler=Btn_a_bld_cycle handled=True hits=2"}
+{"seq":18,"t":8.597,"kind":"click","target":"a_bld_cycle","detail":"选建筑"}
+{"seq":19,"t":8.597,"kind":"toast","target":"hud","detail":"raw=已选中：Blue_FOB|shown=已选：Blue_FOB|dur=1.5"}
+{"seq":20,"t":8.597,"kind":"pointer","target":"btn:a_bld_cycle","detail":"screen=528.0,112.0 hit=Btn_a_bld_cycle handler=Btn_a_bld_cycle handled=True hits=2"}
+{"seq":21,"t":8.953,"kind":"click","target":"a_bld_cycle","detail":"选建筑"}
+{"seq":22,"t":8.953,"kind":"toast","target":"hud","detail":"raw=已选中：Blue_ArmorFactory|shown=已选：Blue_ArmorF…|dur=1.5"}
+{"seq":23,"t":8.953,"kind":"pointer","target":"btn:a_bld_cycle","detail":"screen=528.0,112.0 hit=Btn_a_bld_cycle handler=Btn_a_bld_cycle handled=True hits=2"}
+{"seq":24,"t":9.623,"kind":"click","target":"a_bld_close","detail":"关闭"}
+{"seq":25,"t":9.623,"kind":"sheet","target":"android","detail":"mode=none"}
+{"seq":26,"t":9.623,"kind":"pointer","target":"btn:a_bld_close","detail":"screen=912.0,112.0 hit=Btn_a_bld_close handler=Btn_a_bld_close handled=True hits=2"}
+{"seq":27,"t":10.282,"kind":"click","target":"a_fab_build","detail":"建造"}
+{"seq":28,"t":10.282,"kind":"sheet","target":"android","detail":"mode=build"}
+{"seq":29,"t":10.282,"kind":"pointer","target":"btn:a_fab_build","detail":"screen=1400.0,104.0 hit=Btn_a_fab_build handler=Btn_a_fab_build handled=True hits=1"}
+{"seq":30,"t":10.609,"kind":"click","target":"a_tab_prod","detail":"生产"}
+{"seq":31,"t":10.609,"kind":"sheet","target":"android","detail":"mode=prod"}
+{"seq":32,"t":10.609,"kind":"pointer","target":"btn:a_tab_prod","detail":"screen=1196.0,536.0 hit=Btn_a_tab_prod handler=Btn_a_tab_prod handled=True hits=2"}
+{"seq":33,"t":11.268,"kind":"click","target":"a_prod_tank","detail":"坦克 150"}
+{"seq":34,"t":11.268,"kind":"toast","target":"hud","detail":"raw=已入队：主战坦克（队列 1/4）|shown=入队：主战坦克 1|dur=1.5"}
+{"seq":35,"t":11.268,"kind":"pointer","target":"btn:a_prod_tank","detail":"screen=1244.0,420.0 hit=Btn_a_prod_tank handler=Btn_a_prod_tank handled=True hits=2"}
+{"seq":36,"t":11.917,"kind":"click","target":"a_tab_build","detail":"建造"}
+{"seq":37,"t":11.917,"kind":"sheet","target":"android","detail":"mode=build"}
+{"seq":38,"t":11.917,"kind":"pointer","target":"btn:a_tab_build","detail":"screen=1012.0,536.0 hit=Btn_a_tab_build handler=Btn_a_tab_build handled=True hits=2"}
+{"seq":39,"t":12.250,"kind":"click","target":"a_build_3","detail":"装甲工厂 120"}
+{"seq":40,"t":12.250,"kind":"toast","target":"hud","detail":"raw=进入放置：装甲工厂|shown=放置：装甲工厂|dur=1.5"}
+{"seq":41,"t":12.250,"kind":"pointer","target":"btn:a_build_3","detail":"screen=1084.0,304.0 hit=Btn_a_build_3 handler=Btn_a_build_3 handled=True hits=2"}
+{"seq":42,"t":12.908,"kind":"click","target":"a_place_rot","detail":"旋转"}
+{"seq":43,"t":12.908,"kind":"toast","target":"hud","detail":"raw=已旋转至 45°|shown=已旋转至 45°|dur=1.5"}
+{"seq":44,"t":12.908,"kind":"pointer","target":"btn:a_place_rot","detail":"screen=544.0,112.0 hit=Btn_a_place_rot handler=Btn_a_place_rot handled=True hits=2"}
+{"seq":45,"t":13.243,"kind":"click","target":"a_place_cancel","detail":"取消"}
+{"seq":46,"t":13.243,"kind":"toast","target":"hud","detail":"raw=已取消放置|shown=已取消放置|dur=1.5"}
+{"seq":47,"t":13.243,"kind":"pointer","target":"btn:a_place_cancel","detail":"screen=1148.0,112.0 hit=Btn_a_place_cancel handler=Btn_a_place_cancel handled=True hits=2"}

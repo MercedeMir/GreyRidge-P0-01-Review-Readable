@@ -1,0 +1,1132 @@
+{
+  "prefix": "GR_DEV_01_ROUND6",
+  "branch": "gr-dev-01-round6",
+  "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
+  "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "generatedAtUtc": "2026-12-29T23:29:20.095265+00:00",
+  "verdicts": {
+    "ground": "PARTIAL",
+    "vegetation": "PARTIAL",
+    "rocks": "PARTIAL",
+    "road": "PARTIAL",
+    "houses": "PARTIAL",
+    "ruins": "PARTIAL",
+    "v14_r53": "PARTIAL",
+    "overall_visual_unity": "PARTIAL",
+    "windows_production": "PASS",
+    "windows_sustained_combat": "PASS",
+    "windows_combat": "PARTIAL",
+    "playmode_single_process_stability": "PARTIAL",
+    "android_shader": "PARTIAL",
+    "pc_ui": "PASS",
+    "android_ui": "BLOCKED",
+    "formal_project_protection": "PASS"
+  },
+  "files": [
+    {
+      "path": "A_VISUAL_STANDARD/existing_asset_audit.json",
+      "bytes": 2987,
+      "sha256": "E0970B68CAE3A7758F29005071E2F780775E9E55FFB38F06CC6229FAC46FEB7A"
+    },
+    {
+      "path": "A_VISUAL_STANDARD/visual_standard.md",
+      "bytes": 8188,
+      "sha256": "D2D8FB8F4571BC8558DD8DD70E1DF099F30BECDE85128C57B1326E4EAAE5FD73"
+    },
+    {
+      "path": "B_GROUND_V8/compare_V7_V8/V7_1_Base.png",
+      "bytes": 5335152,
+      "sha256": "3040AD63DBF6B65526CC794C817DF540286F4592C0BD808E91354B4C76217741"
+    },
+    {
+      "path": "B_GROUND_V8/compare_V7_V8/V8_Base.png",
+      "bytes": 6003401,
+      "sha256": "A1BB0D4DA8BCCD72333BD05B277C3D0FCABCE2CCAA6E75933501E222D5CBD10F"
+    },
+    {
+      "path": "B_GROUND_V8/ground_v8_notes.json",
+      "bytes": 923,
+      "sha256": "77674A2CB04315FE1FD91D26EFF48C489766334A577E5817CB73FF6FDC55E51B"
+    },
+    {
+      "path": "B_GROUND_V8/screenshots/01_b_ground_v8_rts_top.png",
+      "bytes": 2437563,
+      "sha256": "DF927BB3A65DFCE139C7116DC2832F03653275CC321FF69379FA6488B05E5845"
+    },
+    {
+      "path": "B_GROUND_V8/screenshots/02_b_ground_v8_rts_oblique.png",
+      "bytes": 2786209,
+      "sha256": "BDA68191C164D52A5C5FEFF2962D30A7DAC676B8FBE7A8DE3A028542404CD78B"
+    },
+    {
+      "path": "B_GROUND_V8/screenshots/03_b_ground_v8_mid.png",
+      "bytes": 2838739,
+      "sha256": "BD27E7548F389FB4CF4E50D64D6CA56A9C7203D15E806A3B3B56DB9B1FBA1EF9"
+    },
+    {
+      "path": "B_GROUND_V8/screenshots/04_b_ground_v8_close.png",
+      "bytes": 2721127,
+      "sha256": "98CCA0C6889979D95A7021297A0A6847342E88E09C7E651FE48D6AB87CB47D82"
+    },
+    {
+      "path": "B_GROUND_V8/textures/Tex_P1GroundPBR_AO_V8.png",
+      "bytes": 2327596,
+      "sha256": "68A18E3C3C3D97B1577E5DA31C9D3700570F66D695408C3E6136335D74D5EB23"
+    },
+    {
+      "path": "B_GROUND_V8/textures/Tex_P1GroundPBR_Base_V8.png",
+      "bytes": 6003401,
+      "sha256": "A1BB0D4DA8BCCD72333BD05B277C3D0FCABCE2CCAA6E75933501E222D5CBD10F"
+    },
+    {
+      "path": "B_GROUND_V8/textures/Tex_P1GroundPBR_MS_V8.png",
+      "bytes": 4300026,
+      "sha256": "F8966A1A8109BDF608910B73789C58DD76FEDA496F53AFDAFF702B97A9C053B9"
+    },
+    {
+      "path": "B_GROUND_V8/textures/Tex_P1GroundPBR_Normal_V8.png",
+      "bytes": 8762368,
+      "sha256": "3C525DD343F3F63D8E853A8B97B6F8743E38B6EF9E3E41207D2FD98174E0FF79"
+    },
+    {
+      "path": "B_GROUND_V8/textures/Tex_P1GroundPBR_Rough_V8.png",
+      "bytes": 1710138,
+      "sha256": "3AA18AB8B01345BFB96A0E2D12A6DFB30089BF2D64792B76D53D4139ADA8675C"
+    },
+    {
+      "path": "C_VEGETATION/screenshots/12_c_broadleaf_close.png",
+      "bytes": 2852874,
+      "sha256": "D9CAA5477F62A1D0EA3007FCF3C522C581C6349F559DE1015521E9973EC6CC9D"
+    },
+    {
+      "path": "C_VEGETATION/screenshots/13_c_conifer_close.png",
+      "bytes": 2744414,
+      "sha256": "2E806E13C13331BECE1136D1E3CDB9B07C1CFD82AE20C920BC56D631090EFD62"
+    },
+    {
+      "path": "C_VEGETATION/screenshots/14_c_dead_tree_and_shrub_close.png",
+      "bytes": 2808592,
+      "sha256": "582EB963AE115C8926F05541591DC46E252F2AF53D52BAD655D8292FD232DED1"
+    },
+    {
+      "path": "C_VEGETATION/screenshots/15_c_shrub_close.png",
+      "bytes": 2888489,
+      "sha256": "553CEF78DC769AE7D75F22467990265D11F8B79DAD4BB9A396F38F126952C352"
+    },
+    {
+      "path": "C_VEGETATION/textures/Tex_R6_BarkOak_Base.png",
+      "bytes": 346575,
+      "sha256": "E28652969E74F6098BA06A6E46AED0A7CAF9AC5838965A50452606A07E960F38"
+    },
+    {
+      "path": "C_VEGETATION/textures/Tex_R6_BarkOak_Normal.png",
+      "bytes": 726138,
+      "sha256": "9B3F097CCE830AA87AF75202837A19EEFFB1DEA063DDA5014A26C7EF6D6E5924"
+    },
+    {
+      "path": "C_VEGETATION/textures/Tex_R6_LeafBroadleaf.png",
+      "bytes": 132745,
+      "sha256": "D8EB1179C1925290F7F4231A9583B3A7DB8539EACF30763657904C69F9B216CF"
+    },
+    {
+      "path": "C_VEGETATION/textures/Tex_R6_NeedleCard.png",
+      "bytes": 24393,
+      "sha256": "8338269B49942395D33ECF21AAE1B59567FE334C9A31E4E2F73B8E037DA6039E"
+    },
+    {
+      "path": "C_VEGETATION/textures/Tex_R6_Wood_Base.png",
+      "bytes": 253373,
+      "sha256": "C71933FCF7972F44A9E68CB481A7F3A33951B60741C5EE536F0929669C250115"
+    },
+    {
+      "path": "C_VEGETATION/vegetation_samples.json",
+      "bytes": 2094,
+      "sha256": "20D16C299C37FB7A5C11140E5B12412F19F5B65712E80EC120260CEA00A6993D"
+    },
+    {
+      "path": "D_ROCKS/rock_samples.json",
+      "bytes": 823,
+      "sha256": "223DE0AC01F5C32674C6FED23BE09F160BF169379C5A396BF91F317FC68A277D"
+    },
+    {
+      "path": "D_ROCKS/screenshots/10_d_rocks_close.png",
+      "bytes": 2807579,
+      "sha256": "D2F5E713E4C0533F6B6CA500204DD32156C174C5826D3FB1650A5F940DFEBA7C"
+    },
+    {
+      "path": "D_ROCKS/screenshots/11_d_rocks_oblique.png",
+      "bytes": 2892400,
+      "sha256": "72DD908A764E8CD8319E6D3F151FFD80708C1ED53E69B04DD310DF451A3625FF"
+    },
+    {
+      "path": "D_ROCKS/textures/Tex_R6_Rock_AO.png",
+      "bytes": 201762,
+      "sha256": "7A90B36F8D6A4097BF3CAB25E42F24B24E5B160B0E93A70C2B502C907C491A41"
+    },
+    {
+      "path": "D_ROCKS/textures/Tex_R6_Rock_Base.png",
+      "bytes": 413980,
+      "sha256": "EDBDE00B0985E84BE4536A393805074D42A02D4167F2F210E2867406965EB45E"
+    },
+    {
+      "path": "D_ROCKS/textures/Tex_R6_Rock_MS.png",
+      "bytes": 432574,
+      "sha256": "DD61B33169C1428451C8E4186D4730B5DABC4F83ACFFDF5F54A14E7053455397"
+    },
+    {
+      "path": "D_ROCKS/textures/Tex_R6_Rock_Normal.png",
+      "bytes": 856974,
+      "sha256": "E1C47778946A4296B7DB7060C7ECA893F4B6DDA6C827F9BC4EA420AA91529745"
+    },
+    {
+      "path": "D_ROCKS/textures/Tex_R6_Rock_Rough.png",
+      "bytes": 237620,
+      "sha256": "B0F9F8DE914E0DE0B7A41B7BA8081D432478811BE8908084F9D2D136D63ABB01"
+    },
+    {
+      "path": "E_HOUSES/house_sample.json",
+      "bytes": 731,
+      "sha256": "14F7CD56DC0A5F0AC96DCBD90B5BA5B7CB6BB37A4D4CF83B0515EE3C9FB49B60"
+    },
+    {
+      "path": "E_HOUSES/screenshots/05_e_house_front_close.png",
+      "bytes": 2520098,
+      "sha256": "A886F7C198468EB859D8B8782BF9315FBC76F1E435F33E4964762CB23EE7CBFD"
+    },
+    {
+      "path": "E_HOUSES/screenshots/06_e_house_corner_close.png",
+      "bytes": 2740235,
+      "sha256": "FB200156A87759C4DEC3E61B0A2A17D59EAC6C08EE72C45DBA401839C2822ADF"
+    },
+    {
+      "path": "E_HOUSES/screenshots/07_e_house_back_close.png",
+      "bytes": 2645760,
+      "sha256": "F76B04EB8863D48B6345E506BE66913B1FBE0A705448B446B9C02A89F2B674C6"
+    },
+    {
+      "path": "E_HOUSES/textures/Tex_R6_Brick_Base.png",
+      "bytes": 349518,
+      "sha256": "F74FEF430097D9ED7E12E35A3975240D36FE9191A24454FDC440810B8B22D191"
+    },
+    {
+      "path": "E_HOUSES/textures/Tex_R6_Plaster_Base.png",
+      "bytes": 339037,
+      "sha256": "644589B1C5D385EBC08F8CE795BCD8B67BC36AFEC2FA097BB4B3257A13861DC8"
+    },
+    {
+      "path": "E_HOUSES/textures/Tex_R6_Plaster_Normal.png",
+      "bytes": 557433,
+      "sha256": "E843D6C488BB4016184751AAA4B2789DD4ABE0869B246D5175A5AFDE7C7C7863"
+    },
+    {
+      "path": "E_HOUSES/textures/Tex_R6_RoofTile_Base.png",
+      "bytes": 360996,
+      "sha256": "FF1C6DB6B90E725126B3A51D9238E8C67F174136DA4CCEAE5C171A2F8199AED6"
+    },
+    {
+      "path": "E_HOUSES/textures/Tex_R6_RoofTile_Normal.png",
+      "bytes": 236672,
+      "sha256": "AF1D77D31CE31E5BD3FFE46ED8B85C9366163DF2A178EE4D8A446D1BD8284BB5"
+    },
+    {
+      "path": "E_HOUSES/textures/Tex_R6_Wood_Base.png",
+      "bytes": 253373,
+      "sha256": "C71933FCF7972F44A9E68CB481A7F3A33951B60741C5EE536F0929669C250115"
+    },
+    {
+      "path": "F_RUINS/ruin_sample.json",
+      "bytes": 731,
+      "sha256": "990357773AC628FE01E6F25635D7C4C8CF208E9D26578F0D9AE532B2CC2F1772"
+    },
+    {
+      "path": "F_RUINS/screenshots/08_f_ruin_front_close.png",
+      "bytes": 2675414,
+      "sha256": "0362F2954FD25E809678A7422B0097040BC127F6D8071F86A2E88EA92DD51AF0"
+    },
+    {
+      "path": "F_RUINS/screenshots/09_f_ruin_oblique.png",
+      "bytes": 2944900,
+      "sha256": "EF5F871B4FCD5BFDA1D521C45F1346DEF5E4D0D04EB1C01E0FAD66B389F72BE9"
+    },
+    {
+      "path": "F_RUINS/textures/Tex_R6_Brick_CharBase.png",
+      "bytes": 437389,
+      "sha256": "7257CA79360D9C0C3BB05FA53001E8A69F9242F49EF2967E8E07147EB23C656F"
+    },
+    {
+      "path": "F_RUINS/textures/Tex_R6_Rubble_Base.png",
+      "bytes": 294799,
+      "sha256": "F73B958CFB67AC79CE56239FF832833EFE6C6CB10B1747B89EC1A3DA6034A583"
+    },
+    {
+      "path": "F_RUINS/textures/Tex_R6_Rubble_Normal.png",
+      "bytes": 785932,
+      "sha256": "88B2A229C37C61CF1E1D1476B1BB796BC9C70D9638CD3354399B4CE3C2B4F7A8"
+    },
+    {
+      "path": "GR-DEV-01-ROUND6-FINAL-REPORT.md",
+      "bytes": 24622,
+      "sha256": "00451F66DB0A83F1963EDC207F4E51C1BF9DF6089EF7A90C73BB4279E4B05B42"
+    },
+    {
+      "path": "GR-DEV-01-ROUND6-VISUAL-STANDARD.md",
+      "bytes": 8188,
+      "sha256": "D2D8FB8F4571BC8558DD8DD70E1DF099F30BECDE85128C57B1326E4EAAE5FD73"
+    },
+    {
+      "path": "G_V14_R53/screenshots/22_g_r53_refined_front.png",
+      "bytes": 1760474,
+      "sha256": "34E2E11B618D37240B21A5B513F5246C752365BE033D24E16E6A636A238B9469"
+    },
+    {
+      "path": "G_V14_R53/screenshots/23_g_r53_refined_right_buttress.png",
+      "bytes": 1943984,
+      "sha256": "DD340B52CA652BCB0F6583C8611D973C14D7CE50D7F467B5B14284A15709672C"
+    },
+    {
+      "path": "G_V14_R53/screenshots/24_g_r53_refined_left_stair.png",
+      "bytes": 2210881,
+      "sha256": "5789F2ECF76102CB07AF68290406670B2033F607748E9661C3EB0865222747FE"
+    },
+    {
+      "path": "G_V14_R53/screenshots/25_g_r53_refined_roof_sawtooth.png",
+      "bytes": 1958245,
+      "sha256": "7D39D91252D04DA2B9368CE15609941AE247E4DADEF09A49A1E079AEE246DC36"
+    },
+    {
+      "path": "G_V14_R53/screenshots/26_g_r53_refined_rts.png",
+      "bytes": 2664986,
+      "sha256": "0738FFA4273AD981CD63910DB9B677C6F47AB43709BF9D45D031498089882F76"
+    },
+    {
+      "path": "G_V14_R53/source/P1R53R5Detail.cs",
+      "bytes": 27860,
+      "sha256": "0F0B910A10F2BB40C61E9CABADA4BDDAB6A09B3553D9291E913AA75248798328"
+    },
+    {
+      "path": "G_V14_R53/source/P1R6R53Refine.cs",
+      "bytes": 14535,
+      "sha256": "A9B1DF8822A7AA459AB1B5548F5C1C3667A01AA101C7A56E481F63C0E16CCD72"
+    },
+    {
+      "path": "G_V14_R53/v14_r53_refine.json",
+      "bytes": 553,
+      "sha256": "6A17BDC4B0D57F9D3FA63C59AFCFAD2A5E9B7D406CEA3EE3C90E10509C0C5066"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/01_b_ground_v8_rts_top.png",
+      "bytes": 2437563,
+      "sha256": "DF927BB3A65DFCE139C7116DC2832F03653275CC321FF69379FA6488B05E5845"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/02_b_ground_v8_rts_oblique.png",
+      "bytes": 2786209,
+      "sha256": "BDA68191C164D52A5C5FEFF2962D30A7DAC676B8FBE7A8DE3A028542404CD78B"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/03_b_ground_v8_mid.png",
+      "bytes": 2838739,
+      "sha256": "BD27E7548F389FB4CF4E50D64D6CA56A9C7203D15E806A3B3B56DB9B1FBA1EF9"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/04_b_ground_v8_close.png",
+      "bytes": 2721127,
+      "sha256": "98CCA0C6889979D95A7021297A0A6847342E88E09C7E651FE48D6AB87CB47D82"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/05_e_house_front_close.png",
+      "bytes": 2520098,
+      "sha256": "A886F7C198468EB859D8B8782BF9315FBC76F1E435F33E4964762CB23EE7CBFD"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/06_e_house_corner_close.png",
+      "bytes": 2740235,
+      "sha256": "FB200156A87759C4DEC3E61B0A2A17D59EAC6C08EE72C45DBA401839C2822ADF"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/07_e_house_back_close.png",
+      "bytes": 2645760,
+      "sha256": "F76B04EB8863D48B6345E506BE66913B1FBE0A705448B446B9C02A89F2B674C6"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/08_f_ruin_front_close.png",
+      "bytes": 2675414,
+      "sha256": "0362F2954FD25E809678A7422B0097040BC127F6D8071F86A2E88EA92DD51AF0"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/09_f_ruin_oblique.png",
+      "bytes": 2944900,
+      "sha256": "EF5F871B4FCD5BFDA1D521C45F1346DEF5E4D0D04EB1C01E0FAD66B389F72BE9"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/10_d_rocks_close.png",
+      "bytes": 2807579,
+      "sha256": "D2F5E713E4C0533F6B6CA500204DD32156C174C5826D3FB1650A5F940DFEBA7C"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/11_d_rocks_oblique.png",
+      "bytes": 2892400,
+      "sha256": "72DD908A764E8CD8319E6D3F151FFD80708C1ED53E69B04DD310DF451A3625FF"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/12_c_broadleaf_close.png",
+      "bytes": 2852874,
+      "sha256": "D9CAA5477F62A1D0EA3007FCF3C522C581C6349F559DE1015521E9973EC6CC9D"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/13_c_conifer_close.png",
+      "bytes": 2744414,
+      "sha256": "2E806E13C13331BECE1136D1E3CDB9B07C1CFD82AE20C920BC56D631090EFD62"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/14_c_dead_tree_and_shrub_close.png",
+      "bytes": 2808592,
+      "sha256": "582EB963AE115C8926F05541591DC46E252F2AF53D52BAD655D8292FD232DED1"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/15_c_shrub_close.png",
+      "bytes": 2888489,
+      "sha256": "553CEF78DC769AE7D75F22467990265D11F8B79DAD4BB9A396F38F126952C352"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/16_h_showcase_mid.png",
+      "bytes": 2742435,
+      "sha256": "612889E6EC07C094D07AB6EB6858054621177B4F3D55670320B2A0FD5D99990C"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/17_h_showcase_rts_oblique.png",
+      "bytes": 2794746,
+      "sha256": "3772E90F5ACEE9CA10273A421E189F785162650DB6D76BC49336AFB1E67607D0"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/18_h_showcase_rts_top.png",
+      "bytes": 2518608,
+      "sha256": "83C56C856F5C6FC0A2F91C02E14F90AC0C9BB26F5EEEAF6158F250ABCE831601"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/19_h_showcase_near_mid.png",
+      "bytes": 2844585,
+      "sha256": "C9269D00794942573B5E928F0118F25CCACBF4B6350941386A759AD31711AAF9"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/20_h_battlefield_full_rts.png",
+      "bytes": 2948098,
+      "sha256": "875F365F9DE148E6424356B4FDF6E998F84C24D45C7C876B773E60F425B91C68"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/21_h_battlefield_far_oblique.png",
+      "bytes": 2538315,
+      "sha256": "37A4D3EC20DD70904AD6A9D8A9416DC116B31508EC8007D936AAA24262E7B570"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/22_g_r53_refined_front.png",
+      "bytes": 1760474,
+      "sha256": "34E2E11B618D37240B21A5B513F5246C752365BE033D24E16E6A636A238B9469"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/23_g_r53_refined_right_buttress.png",
+      "bytes": 1943984,
+      "sha256": "DD340B52CA652BCB0F6583C8611D973C14D7CE50D7F467B5B14284A15709672C"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/24_g_r53_refined_left_stair.png",
+      "bytes": 2210881,
+      "sha256": "5789F2ECF76102CB07AF68290406670B2033F607748E9661C3EB0865222747FE"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/25_g_r53_refined_roof_sawtooth.png",
+      "bytes": 1958245,
+      "sha256": "7D39D91252D04DA2B9368CE15609941AE247E4DADEF09A49A1E079AEE246DC36"
+    },
+    {
+      "path": "H_INTEGRATION/all_26_original_png/26_g_r53_refined_rts.png",
+      "bytes": 2664986,
+      "sha256": "0738FFA4273AD981CD63910DB9B677C6F47AB43709BF9D45D031498089882F76"
+    },
+    {
+      "path": "H_INTEGRATION/integration_notes.json",
+      "bytes": 881,
+      "sha256": "09059473F91008A47C390FC8EBC9AF6DA4E724008F699A67821E8BED959FA1D6"
+    },
+    {
+      "path": "H_INTEGRATION/round6_asset_metrics.json",
+      "bytes": 5532,
+      "sha256": "A64EFD6CBB932562B01CED1C9732BB90991460177600A77E736ED3CC4E6E633F"
+    },
+    {
+      "path": "H_INTEGRATION/round6_capture_manifest.json",
+      "bytes": 6355,
+      "sha256": "DB3A4F54149F771ECBD25B33A5113022359C99A0C74413317CC41DC24A9BFE49"
+    },
+    {
+      "path": "H_INTEGRATION/screenshots/16_h_showcase_mid.png",
+      "bytes": 2742435,
+      "sha256": "612889E6EC07C094D07AB6EB6858054621177B4F3D55670320B2A0FD5D99990C"
+    },
+    {
+      "path": "H_INTEGRATION/screenshots/17_h_showcase_rts_oblique.png",
+      "bytes": 2794746,
+      "sha256": "3772E90F5ACEE9CA10273A421E189F785162650DB6D76BC49336AFB1E67607D0"
+    },
+    {
+      "path": "H_INTEGRATION/screenshots/18_h_showcase_rts_top.png",
+      "bytes": 2518608,
+      "sha256": "83C56C856F5C6FC0A2F91C02E14F90AC0C9BB26F5EEEAF6158F250ABCE831601"
+    },
+    {
+      "path": "H_INTEGRATION/screenshots/19_h_showcase_near_mid.png",
+      "bytes": 2844585,
+      "sha256": "C9269D00794942573B5E928F0118F25CCACBF4B6350941386A759AD31711AAF9"
+    },
+    {
+      "path": "H_INTEGRATION/screenshots/20_h_battlefield_full_rts.png",
+      "bytes": 2948098,
+      "sha256": "875F365F9DE148E6424356B4FDF6E998F84C24D45C7C876B773E60F425B91C68"
+    },
+    {
+      "path": "H_INTEGRATION/screenshots/21_h_battlefield_far_oblique.png",
+      "bytes": 2538315,
+      "sha256": "37A4D3EC20DD70904AD6A9D8A9416DC116B31508EC8007D936AAA24262E7B570"
+    },
+    {
+      "path": "H_INTEGRATION/visual_self_assessment.json",
+      "bytes": 407,
+      "sha256": "274425D2EEB95C6DD5CA9D77EBA91E574F8789FA1F3D81C86328BF29468CE3CA"
+    },
+    {
+      "path": "I_PERFORMANCE/perf_comparison_r5_r6.json",
+      "bytes": 5512,
+      "sha256": "84B19D344A0791D9F84EC4755717F33447C689A20FDC37757D4DDC34EC466A84"
+    },
+    {
+      "path": "I_PERFORMANCE/perf_methodology.md",
+      "bytes": 478,
+      "sha256": "CEE958421660FCEDDA91764989423D84DF2D51F4B07890B7548328680890839F"
+    },
+    {
+      "path": "I_PERFORMANCE/round1/r4_pc_verify.json",
+      "bytes": 11643,
+      "sha256": "8E436D95246762FEE10CEC08F71249DFD461E5D043846FC4A4DA1381B92FC17F"
+    },
+    {
+      "path": "I_PERFORMANCE/round1/raw_csv/perf_raw_combat.csv",
+      "bytes": 72603,
+      "sha256": "2B2EA7AC54173C2C2531053BCEA4A784E945744B9B48ED3DDE98EC8582031DF1"
+    },
+    {
+      "path": "I_PERFORMANCE/round1/raw_csv/perf_raw_idle_base.csv",
+      "bytes": 90015,
+      "sha256": "CBFF73A370E1672BA34FF1F292DBE2FBD15CDE1D5560013E25739DA1DACC2AF3"
+    },
+    {
+      "path": "I_PERFORMANCE/round1/raw_csv/perf_raw_multi_building.csv",
+      "bytes": 72905,
+      "sha256": "A181F8905A7F8D0CFA7C042AC747F415A584D9B4A4F6051D301CC28A7DC28365"
+    },
+    {
+      "path": "I_PERFORMANCE/round1/raw_csv/perf_raw_production.csv",
+      "bytes": 96106,
+      "sha256": "EE05F2D95910D582B6B955E4677B1380A731117F4D577631D4F687B1039F4140"
+    },
+    {
+      "path": "I_PERFORMANCE/round1/raw_csv/perf_raw_sustained_combat.csv",
+      "bytes": 182624,
+      "sha256": "80B99686612B69C16BF765CFB4A1950A634DEA9F652A07BEC722D59C122432EB"
+    },
+    {
+      "path": "I_PERFORMANCE/round2/r4_pc_verify.json",
+      "bytes": 11652,
+      "sha256": "AF7993C4FC70ED79A3F431B15C9A9DEB9FDD0F609D9FBE2E4A06AE80D00BF44C"
+    },
+    {
+      "path": "I_PERFORMANCE/round2/raw_csv/perf_raw_combat.csv",
+      "bytes": 72920,
+      "sha256": "F25F0ACD20D5031EAEF807836B0FA56322DAFE5F5954538E81B659456DE460CF"
+    },
+    {
+      "path": "I_PERFORMANCE/round2/raw_csv/perf_raw_idle_base.csv",
+      "bytes": 91132,
+      "sha256": "4C24C254F72D7B9461F9EDAF90592F828BA914B9B974598C25DBD7FD9F8760FB"
+    },
+    {
+      "path": "I_PERFORMANCE/round2/raw_csv/perf_raw_multi_building.csv",
+      "bytes": 73079,
+      "sha256": "434DF42823F05DF67BD346D0324C40A5C6D065E833DDD5184A43009825E69720"
+    },
+    {
+      "path": "I_PERFORMANCE/round2/raw_csv/perf_raw_production.csv",
+      "bytes": 96340,
+      "sha256": "C371069625D8CFF343AE3D4E0FA5D372070284FDA523EB5A804620BF625CEFAD"
+    },
+    {
+      "path": "I_PERFORMANCE/round2/raw_csv/perf_raw_sustained_combat.csv",
+      "bytes": 182745,
+      "sha256": "30983FA722E32D0C5945F63B876C1BBB5F603D66119D7005FB02A234204FC5AD"
+    },
+    {
+      "path": "I_PERFORMANCE/round3/r4_pc_verify.json",
+      "bytes": 11634,
+      "sha256": "E946595FA87F1D99F4421D47A3627CF86C04AF535E73ED3246EC47B6441510B5"
+    },
+    {
+      "path": "I_PERFORMANCE/round3/raw_csv/perf_raw_combat.csv",
+      "bytes": 72979,
+      "sha256": "5EEF182340174B312D9AD73F03327C858281C4619C4DE258768D9334E49CF2B9"
+    },
+    {
+      "path": "I_PERFORMANCE/round3/raw_csv/perf_raw_idle_base.csv",
+      "bytes": 91155,
+      "sha256": "8E1EF3A2C2409BD7FC8049001434861084AAAFFCAFC686BCF9C0F41655EDA70A"
+    },
+    {
+      "path": "I_PERFORMANCE/round3/raw_csv/perf_raw_multi_building.csv",
+      "bytes": 72920,
+      "sha256": "EE15A8BDEF42F34314D6E4B309736F7FA4F099C53B374E0CEE8AD0A56AA96F57"
+    },
+    {
+      "path": "I_PERFORMANCE/round3/raw_csv/perf_raw_production.csv",
+      "bytes": 96542,
+      "sha256": "104E70C3C91F32133078FB5513A9D1AF1BBEBC951BE98A474A9B7612CC1087C7"
+    },
+    {
+      "path": "I_PERFORMANCE/round3/raw_csv/perf_raw_sustained_combat.csv",
+      "bytes": 183128,
+      "sha256": "207C5DBB018EE68632385DD0416228E14BC3A7E56244144771DAB8EA97E68F70"
+    },
+    {
+      "path": "I_PERFORMANCE/round6_perf_run.ps1",
+      "bytes": 2493,
+      "sha256": "A3710B9F9214FFA7F93C038088EBBAE018D45C61CE77F98ED2BC2FBF61A74EF2"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/earlier_pass_final2.log",
+      "bytes": 4301581,
+      "sha256": "52E0396A1DAFCA321BA2279F836CD3C092754452B190E7969F15A4CA803F0545"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/earlier_pass_final2_playmode.xml",
+      "bytes": 4309733,
+      "sha256": "A56628BFB31CD118952941543578164CAF00424C1782979C627994B0234870F8"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/earlier_pass_final3.log",
+      "bytes": 4267664,
+      "sha256": "2C6CB151813965AA687C238A68B3C359784948A7F9031C43DA501652C54CB919"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/earlier_pass_final3_playmode.xml",
+      "bytes": 4275245,
+      "sha256": "6A9EBC1AF0A4B886F4D3CB6BD76E23CCDED75A2B97A675F4F67CADDD963CFAE7"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW0-UDS.log",
+      "bytes": 3662,
+      "sha256": "F0762BBB16F9D489D738CD3B7878CEDBEBB972FF73CF7E357606FFB07FB4C06E"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW0.log",
+      "bytes": 4704,
+      "sha256": "00C8FE062470384ED14923B2FFFECDDC9252661516B854CC38C6B85F1DE4FA29"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW1-UDS.log",
+      "bytes": 52,
+      "sha256": "5F2A48930FC8D666D5AD5546A8E0EB35360784A686D931B8DF0068992773A93F"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW1.log",
+      "bytes": 4283,
+      "sha256": "7E680FFC4E521B1167CA9B2730BF45F48613995EF8B30A2E2C2CC47C216FD1C4"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/historical_hang_final1_attempt1.log",
+      "bytes": 4253133,
+      "sha256": "8FE262A8B195D6CED3E2BB9465BAD5751306700E37E827BEE3C8AA7D3BA4B5A1"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/historical_hang_final4_attempt1.log",
+      "bytes": 3796462,
+      "sha256": "9F7992300969B554134BFD5481525DD13FA3D269D69FAF57DFEF525E78D60A00"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/historical_hang_final4b_attempt1.log",
+      "bytes": 4020587,
+      "sha256": "775B9033012888208213E511CF0531D12F1EF93775AE6F6F2C9F9ABFAD537CE3"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/playmode_r1.log",
+      "bytes": 4259352,
+      "sha256": "E3CD329F05B39F703CA236F609C6645616AC568ACFC5B12DCBC91FA2C6EE0EB6"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/playmode_r2.log",
+      "bytes": 4263353,
+      "sha256": "8F5816CC1B4EE5A2880A97F884658B3AB8AD1953AB6731F16A03D54C67DC1D34"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/logs/playmode_r3.log",
+      "bytes": 4283042,
+      "sha256": "DAD5473C24BA52A0E892023860535332A5851377CF01231ACA026A0F979944A4"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/playmode_r1.xml",
+      "bytes": 4267394,
+      "sha256": "F07A300DAC02387D3949E56C5620EF34BA302EDBAB489AA497C59FF9F0F3AB9E"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/playmode_r2.xml",
+      "bytes": 4271369,
+      "sha256": "AF591BFBBD41B27F7DCDB2E579AE9F2C0442241D85616F61D4C7754EC30832EA"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/playmode_r3.xml",
+      "bytes": 4292684,
+      "sha256": "D4AADB9473F18FF5E000C77003C45061F54540AF720C34DCE872F6C356242D21"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/run_command.txt",
+      "bytes": 142,
+      "sha256": "35C2629BCFB0BDE38BEB55AE6A689DE852C8FA30B17987E0E24BE207A775EC74"
+    },
+    {
+      "path": "J_PLAYMODESTABILITY/stability_summary.json",
+      "bytes": 3319,
+      "sha256": "A314966274ADDBBDE0C74E750633FA4FBACB5C925915C7444D0C053FDCD1D39A"
+    },
+    {
+      "path": "K_ANDROID_SHADER/android_build_real.log",
+      "bytes": 599207,
+      "sha256": "46FACAC038C2FE84B9FF1CFABEEE213A2C98778AB695F60FBDDA6BBE98B20D72"
+    },
+    {
+      "path": "K_ANDROID_SHADER/android_build_record.json",
+      "bytes": 841,
+      "sha256": "985D3BF9A2E2E31158791CB9D55FBCCB995AE879AE16705EBB2FF4F6FD14545E"
+    },
+    {
+      "path": "K_ANDROID_SHADER/android_shader_verification.json",
+      "bytes": 6820,
+      "sha256": "9D35CAA8F7B97FE1E7396E554FB904C68181CE879003ED2C683CE9BDFDAA486B"
+    },
+    {
+      "path": "K_ANDROID_SHADER/android_verification_summary.json",
+      "bytes": 7413,
+      "sha256": "CA0CE40FCC6A038AF96EF3C7C581DE2571A61C188704F27DDC5D5088BAB3B79B"
+    },
+    {
+      "path": "K_ANDROID_SHADER/r6_android_shader_suppression.json",
+      "bytes": 401,
+      "sha256": "EE23245E5A48F26F398D61D4E4F40EBA4861958BDD97C1C8718AD4F03D7E6665"
+    },
+    {
+      "path": "K_ANDROID_SHADER/r6_android_texture_trim.json",
+      "bytes": 2137,
+      "sha256": "39595FFDBC09FD0E3A716414B639708B525DD86527CE940E7734DC1C7828AA4A"
+    },
+    {
+      "path": "K_ANDROID_SHADER/r6_apk_packed_assets.json",
+      "bytes": 38,
+      "sha256": "57DB9E2A40E1C68E30803B3E88D4B85B732385A81BEDA71CEB5D416E4278D6D2"
+    },
+    {
+      "path": "K_ANDROID_SHADER/r6_texture_importer_audit.json",
+      "bytes": 39657,
+      "sha256": "9B36412D889E67D78506FA52A76D5603C7ACB36C43CFDB16FC9B1DD5850AD030"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/round2_capture_ui_android.json",
+      "bytes": 2966,
+      "sha256": "6D5B168584BF1AB9772C844EE3F23668487E1BE9E8E6503A0BC2B72EE504802F"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_events_android.jsonl",
+      "bytes": 5355,
+      "sha256": "2A5FC0658350CAA8B0262FCEB98D8DBC74E1CAC897161249C469A1E6797083D0"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_after_cancel_toast.json",
+      "bytes": 6125,
+      "sha256": "13EA99595975B791B6FB99B5A36D02E1705FF531538D9330B64DEEAD4A8B1F44"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_building.json",
+      "bytes": 3635,
+      "sha256": "C90B8F42D73A2D05C71A0CA1CE702C4CE2A6D71367DAF8215CF20A0883C35846"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_initial.json",
+      "bytes": 2980,
+      "sha256": "0BF09BBD1A4818E6B9AF72591E1C9C55B5FF81D9B50537B7A9DF70661EF5AA88"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_placement.json",
+      "bytes": 3080,
+      "sha256": "8AAC1DEF665CC1EB717BB0FB3C52588E3158FCB7EE6AE1D352DD474B27E539AC"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_production.json",
+      "bytes": 5982,
+      "sha256": "9DB1760420D015EF66493CB0050C12675FCBEA787D74597FAC65441CBAF4734E"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_queue_toast.json",
+      "bytes": 6297,
+      "sha256": "28DCBE11695A3B0ED629ED35868C27993CB829709D6BEBE9CB284A22171F6867"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_android/ui_layout_android_unit.json",
+      "bytes": 4557,
+      "sha256": "4C35755216A46A7AC5434AC7601FEB10F1F7F64600F3252D988A0D9AA973C550"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/round2_capture_ui_pc.json",
+      "bytes": 3343,
+      "sha256": "E6B80BE283424BF7B8048DFBCEEFE950680807769E60CB07C23F535475FA578E"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_events_pc_1920x1080.jsonl",
+      "bytes": 3817,
+      "sha256": "F446AA1F0A7A5BA717782FACEA62D224C6AEAE1C898B761E4227F2AF9F82A185"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_building.json",
+      "bytes": 6081,
+      "sha256": "6E3B2A2BFFDC59764B3349AF3CCE54EE9F5CB5A22ED3EA035037A721A5D09ED2"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_initial.json",
+      "bytes": 3081,
+      "sha256": "F0444F0830322C8F8FEBF4D34F11AAD54473E22E6FE4070E501281DD68C47AD7"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_placed.json",
+      "bytes": 12641,
+      "sha256": "E6B628D2BE44A44ACE5A65F6F4F9E838689A9A4AD14318BEC8C0534EBF466450"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_placement.json",
+      "bytes": 11524,
+      "sha256": "2F12C7E0A9E33E6F86E028B5D94F278A0606AAEE00AC662412E60010D6FFE9F3"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_production.json",
+      "bytes": 12539,
+      "sha256": "EA218460446C86C31FCAFE122358657D8AB26CDACE778EC84309AB7F3D283874"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_queue_toast.json",
+      "bytes": 12534,
+      "sha256": "649DDA8E08E02EDDA08687B3989B7701D327A3FDE7719B518239B19A253C5B16"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_tech.json",
+      "bytes": 11208,
+      "sha256": "BCCB04DF823A70FEAABCD98916C13417C4BC8EE04BE9A7C3B2C7DCEF8460CEFB"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc/ui_layout_pc_unit.json",
+      "bytes": 5956,
+      "sha256": "84174CC286A05260B3430F642E3223E56F27391DDC42EBBA32F0E05BE3B22B55"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/round2_capture_ui_pc_1280.json",
+      "bytes": 3347,
+      "sha256": "AFAF7AB62B7CFBDA457A4BB8605AD1AB090FF057E5EFD4662F49DCD17E719EC1"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_events_pc_1280x720.jsonl",
+      "bytes": 3794,
+      "sha256": "F1BEE12FF5BFEBED56AC1AAF095EF05FE81481C8942375370412392444A22DEB"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_building.json",
+      "bytes": 6387,
+      "sha256": "EDA17C797A88A30BB5D6B3EA98B56B9921B934F570DB76B2BF93FE1638E52BA8"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_initial.json",
+      "bytes": 3241,
+      "sha256": "8D5D1B57FDEE969BB4F8A44EAE0F751D17438A166A1532CCB997BCBB5BED4F2F"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_placed.json",
+      "bytes": 13357,
+      "sha256": "FEF509E2FC7A7E4F3BCF67D544BAAF7DEB211819EF813EAA2D9C748EC33CDB0C"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_placement.json",
+      "bytes": 12157,
+      "sha256": "F1BC473946012435C043CC623489DECBBA120C9544E7B9513F610BFACE6241CB"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_production.json",
+      "bytes": 13246,
+      "sha256": "4DA3647605D7BD1BC782FBD3B88B7166D552DF707255B1FD4C16D6E2AA4E6AF4"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_queue_toast.json",
+      "bytes": 13356,
+      "sha256": "5C42801FC96325C07BCDC75ADF6D27F1D83483ED6067F985F61A2CBE95A640D5"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_tech.json",
+      "bytes": 11849,
+      "sha256": "7DE5DADCC28CD44360EDB06D09A2779E66E8F807ADB9BB445D81FCCF61232C1F"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_unit.json",
+      "bytes": 6309,
+      "sha256": "974F612C93566B150D09F9964949DC1A924F09810654D17AE3EE89DD69FA5E77"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/round2_capture_ui_pc_1600.json",
+      "bytes": 3347,
+      "sha256": "2ADA37244B8A8B14EBE9C4B84ECF6CF4B2B9AE2E6AFD65ED5F41456D64AC29F4"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_events_pc_1600x900.jsonl",
+      "bytes": 3792,
+      "sha256": "204CB9150A836A911E5A271B5B913B01C00AA8788F78597007E03529F4F9FE30"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_building.json",
+      "bytes": 6414,
+      "sha256": "A88B8F644D4518ACB7719A00BC6DA33CC424F7252CEDCDC631D02F52AC2ACBA9"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_initial.json",
+      "bytes": 3254,
+      "sha256": "F3C571D18332763E9100371FA176482181D76299F6F72AA66ED4DDC68B98A13B"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_placed.json",
+      "bytes": 13391,
+      "sha256": "1D83D1BE695BAB36BE7A381A73F92BD7476FD4A37BC889CAC9A0E33E179CDD2E"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_placement.json",
+      "bytes": 12181,
+      "sha256": "056F5594FC4A5E252A51829110F8875DAD261F4CC04E40C39901249D6EAF4032"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_production.json",
+      "bytes": 13280,
+      "sha256": "B9CF29CC7F90F612716EF5B22C902856E30DCDF234583F028D48786A49BE0516"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_queue_toast.json",
+      "bytes": 13390,
+      "sha256": "8B7C524534CB225D7B1CAFA3F3A43B0FB222FFC0F412E127F50135BBDD1051EF"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_tech.json",
+      "bytes": 11877,
+      "sha256": "DE6A40B970C64ABD24463A27CFFCCE61B7697BD7B3F2D4607292F8723E160DBF"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_unit.json",
+      "bytes": 6337,
+      "sha256": "1AAA65BEB616309EE598D91D470E3F28B13EDAFE8CE33BF4D74767570A9A0BA3"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/round2_capture_ui_pc_2560.json",
+      "bytes": 3348,
+      "sha256": "04F398E283F3E75056B5C685605133F58BD9875ED5F60E41CFAD4EA768B11FFC"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_events_pc_2560x1440.jsonl",
+      "bytes": 3806,
+      "sha256": "D8ED7648C6481B9E01E90F8C8A1BE86902BE7595A22A0D1DB956410A6E08C82D"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_building.json",
+      "bytes": 6480,
+      "sha256": "46157D4BB181A5DC09921ED0C75A50FA62662A0CC85B4E0C44E83E3C2A748BB5"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_initial.json",
+      "bytes": 3269,
+      "sha256": "EF9979A75F7544E39EDD01514086BD5BD1B432D3B5AAAD22F66C81572C6FFBB6"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_placed.json",
+      "bytes": 13465,
+      "sha256": "263C15ACA2380487A181D2B092D82688B4E7F0401C136F43EB85C07A3F9D50C0"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_placement.json",
+      "bytes": 12243,
+      "sha256": "C2F36A1D941A11E05D866D30C928A8635867A24CED12ADF25464EF3E598E646A"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_production.json",
+      "bytes": 13353,
+      "sha256": "B42C92D78D76794FBF72F52E6F2053A5B7E3F8D24F34E7A4FA32B194893037FA"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_queue_toast.json",
+      "bytes": 13465,
+      "sha256": "1021B12A24A4BA60947225BCF5C005789AC9FCD34183FFEA3079AF3FC5F5DCFE"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_tech.json",
+      "bytes": 11951,
+      "sha256": "22FAAB5153BC26319AD9A4293FF87EAF8EDB58DD45C7D7A8C30ED5AA7DE1B695"
+    },
+    {
+      "path": "L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_unit.json",
+      "bytes": 6406,
+      "sha256": "E1B351345B4E961735A9EA5D8EE6AD1987BF1F503425FAEEB2BA02A863EAE70A"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_01_initial.png",
+      "bytes": 1695009,
+      "sha256": "4ABE081B269F777AA1A2E77F9496D7739C39E5FA2C919314AF7A04A52EF5EF1B"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_02_unit_selection.png",
+      "bytes": 1666571,
+      "sha256": "68A4F039A8AEB176C1AA2D977B1376EECF6DDE09C4FD874B902C774D7E37F023"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_03_building_selection.png",
+      "bytes": 1696634,
+      "sha256": "13331E50414E267743D9A33BF0EF2DC11881BB73F8CC9FED49404C2DDF47BA4B"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_04_production_panel.png",
+      "bytes": 1448517,
+      "sha256": "2905237B7E9295B1A672D4D6343A7EE49B46B72BA2FE590D26834F9E8A8CCB6E"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_05_production_queue_active.png",
+      "bytes": 1449939,
+      "sha256": "2C8A6872414F25AAD3874D96867BF6215A3706DD31FE5BAF58C959146A9F56D9"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_06_touch_placement_mode.png",
+      "bytes": 1610622,
+      "sha256": "D8B1BD9FD1A64B92B68BC1799807D593A846F6D0A3C11A8607B56B74678FCA1B"
+    },
+    {
+      "path": "L_UI/screenshots_android/a_07_touch_after_placement_cancel.png",
+      "bytes": 1422577,
+      "sha256": "66B5AD184F1E17BB49FECD735BF2A743AD2755F6005FD6FAC32D20E6A8984D3D"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_01_battle_initial.png",
+      "bytes": 2916141,
+      "sha256": "A2537674104AFC840555FEEFD595883FF23ADC23FCBB8642E5D612A1B566345D"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_02_unit_selected.png",
+      "bytes": 2868546,
+      "sha256": "6CEA9E51A346C9979DD22C74C62AB8FA551DD185DFFF6A531B1DEC4B28EB7A61"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_03_building_selected.png",
+      "bytes": 2877428,
+      "sha256": "35ABBCBB3FE4E1009BD8898AE159852AE67AC5EA1127BD52B0689CF2AE5F5241"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_04_production_panel.png",
+      "bytes": 2696887,
+      "sha256": "59E270D32ED5A15BD9FDA4ED83D424CC1732A6FEEDC5B62976B85B97D5389AEF"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_05_production_queue_active.png",
+      "bytes": 2699366,
+      "sha256": "CB8862B1B849CE5D34FB41B418A27910C017AECCC500A6B769E9075F5E7CB96C"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_06_placement_mode.png",
+      "bytes": 2690662,
+      "sha256": "D8BD7347F85648694ABE4A41CAA8568B1823A3EBE09DCC1BEC5C75AF265E0F1B"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_07_placed_blueprint.png",
+      "bytes": 2688536,
+      "sha256": "462D2CD0A9F970F1E233534770F1B563C7ADEC8BF79AE34463C42492F32A4994"
+    },
+    {
+      "path": "L_UI/screenshots_pc_1920/pc_08_tech_panel.png",
+      "bytes": 2731755,
+      "sha256": "7225C77553E68A97650327FD824F80DAAE91A3092A88973354501929E99CAA3B"
+    },
+    {
+      "path": "L_UI/ui_metrics.json",
+      "bytes": 75089,
+      "sha256": "972C2B5CE7B64D3C0C976C245D9022032581333064F1C11E0B1C80903DCA60E1"
+    },
+    {
+      "path": "L_UI/ui_metrics.md",
+      "bytes": 5344,
+      "sha256": "FA1073439EFE787C9D76F4DCA4130668F43B6B3889E63E1D5C261F9182626D40"
+    },
+    {
+      "path": "L_UI/ui_notes.json",
+      "bytes": 470,
+      "sha256": "E1120E9DE3F7FADA383903FFDDB23EB435477F5CC7747D048385867837C317F3"
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 1245,
+      "sha256": "F74E8BCC1A91AE7A92068C847CC5386682F92D6C0D00AF551FEDE9D01F2C1DFC"
+    },
+    {
+      "path": "M_BUILD_TESTS/build_notes.json",
+      "bytes": 1933,
+      "sha256": "7CE56AF12EC799D20CE12430260D55BDC8A770FCE41506445D6D500BD7C9D84B"
+    },
+    {
+      "path": "M_BUILD_TESTS/editmode_results_final.xml",
+      "bytes": 322848,
+      "sha256": "C4BE7CEB79F7BB48895DA2C0E35BCFBCCAA1A721A34BC619213FF3EBB7623E53"
+    },
+    {
+      "path": "M_BUILD_TESTS/pc_build_real.log",
+      "bytes": 559604,
+      "sha256": "5F8206F40C7719A8A2558BE0880E49FADC3F36F2939E8F12FA1DFB49AE4FB89B"
+    },
+    {
+      "path": "M_BUILD_TESTS/pc_build_record.json",
+      "bytes": 812,
+      "sha256": "3687BC0F75A32D9215AB038D5E847AAA449AD33B6E98803078E6E170A6E7A519"
+    },
+    {
+      "path": "M_BUILD_TESTS/test_summary.json",
+      "bytes": 1387,
+      "sha256": "087E491FC680DE0D2528D15C27D4C72A414655349705D3961E665C45FA85A479"
+    },
+    {
+      "path": "N_PROTECTION_GIT/baseline_summary.json",
+      "bytes": 289,
+      "sha256": "E783859B1F980FBFA2B2EBA3C8166D35019303F5D1B7E9FEBB2FBCDEFDAD2B37"
+    },
+    {
+      "path": "N_PROTECTION_GIT/formal_branch.txt",
+      "bytes": 19,
+      "sha256": "37C72AD6251D8A4F4B8DB61898085FD242550EF9F4212F10C379D3CDB3E8A083"
+    },
+    {
+      "path": "N_PROTECTION_GIT/formal_head.txt",
+      "bytes": 42,
+      "sha256": "5C44F411731298B9110C440F60589D27C477D8990CB7CA19DDB39A2EF0FD5D7F"
+    },
+    {
+      "path": "N_PROTECTION_GIT/git_commit_diffstat.txt",
+      "bytes": 11925,
+      "sha256": "BE9D478E11C17985838E98A69769E1FEED55D060C76A7BA1CE8343DBF88907D1"
+    },
+    {
+      "path": "N_PROTECTION_GIT/git_report.json",
+      "bytes": 8534,
+      "sha256": "6EFA598128F313D5D4593EE6D3377A1CEE5FA7A57A0376834461B6BDFD935FDC"
+    },
+    {
+      "path": "N_PROTECTION_GIT/protection_verification.json",
+      "bytes": 1248,
+      "sha256": "4A842554F12E9EB3429177EEC79FE01163E218F114278A7C14641348199EDB17"
+    }
+  ]
+}

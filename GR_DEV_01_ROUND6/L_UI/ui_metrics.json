@@ -1,0 +1,2615 @@
+{
+  "pc_1920": [
+    {
+      "file": "ui_layout_pc_initial.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 24,
+      "controls": 4,
+      "hud_union_px": 84519.99999999999,
+      "hud_pct": 4.08,
+      "hud_union_steady_px": 84519.99999999999,
+      "hud_pct_steady": 4.08,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1989080.0,
+      "visible_battle_pct": 95.92,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 5.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        44,
+        "pc_menu",
+        44,
+        44
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_initial",
+      "label": "P0 default"
+    },
+    {
+      "file": "ui_layout_pc_unit.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 48,
+      "controls": 9,
+      "hud_union_px": 201399.99999999985,
+      "hud_pct": 9.71,
+      "hud_union_steady_px": 201399.99999999985,
+      "hud_pct_steady": 9.71,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1872200.0000000002,
+      "visible_battle_pct": 90.29,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 10.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        44,
+        "pc_menu",
+        44,
+        44
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_unit_selected",
+      "label": "P1 unit selected"
+    },
+    {
+      "file": "ui_layout_pc_building.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 48,
+      "controls": 9,
+      "hud_union_px": 198759.99999999988,
+      "hud_pct": 9.59,
+      "hud_union_steady_px": 198759.99999999988,
+      "hud_pct_steady": 9.59,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1874840.0,
+      "visible_battle_pct": 90.41,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 10.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        44,
+        "pc_menu",
+        44,
+        44
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_building_selected",
+      "label": "P2 building selected"
+    },
+    {
+      "file": "ui_layout_pc_production.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 100,
+      "controls": 20,
+      "hud_union_px": 501992.0,
+      "hud_pct": 24.21,
+      "hud_union_steady_px": 501992.0,
+      "hud_pct_steady": 24.21,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1571608.0,
+      "visible_battle_pct": 75.79,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 30.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        36,
+        "pc_panel_close",
+        36,
+        36
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_production_panel",
+      "label": "P3 production panel"
+    },
+    {
+      "file": "ui_layout_pc_queue_toast.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 100,
+      "controls": 20,
+      "hud_union_px": 473192.0,
+      "hud_pct": 22.82,
+      "hud_union_steady_px": 473192.0,
+      "hud_pct_steady": 22.82,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1600408.0,
+      "visible_battle_pct": 77.18,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 30.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        36,
+        "pc_panel_close",
+        36,
+        36
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_queue_feedback",
+      "label": "P3 queue feedback (toast)"
+    },
+    {
+      "file": "ui_layout_pc_placement.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 92,
+      "controls": 18,
+      "hud_union_px": 457512.0,
+      "hud_pct": 22.06,
+      "hud_union_steady_px": 457512.0,
+      "hud_pct_steady": 22.06,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1616088.0,
+      "visible_battle_pct": 77.94,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 30.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        36,
+        "pc_panel_close",
+        36,
+        36
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_placement_mode",
+      "label": "P4 placement mode"
+    },
+    {
+      "file": "ui_layout_pc_placed.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 101,
+      "controls": 20,
+      "hud_union_px": 501992.0000000002,
+      "hud_pct": 24.21,
+      "hud_union_steady_px": 501992.0000000002,
+      "hud_pct_steady": 24.21,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1571607.9999999998,
+      "visible_battle_pct": 75.79,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 30.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        36,
+        "pc_panel_close",
+        36,
+        36
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_placed_blueprint",
+      "label": "P4 placed blueprint"
+    },
+    {
+      "file": "ui_layout_pc_tech.json",
+      "folder": "round6_ui_pc",
+      "platform": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "screen_area_px": 2073600,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "1920x1080",
+        "scaleFactor": 1.0,
+        "match": 0.5
+      },
+      "hud_elements": 90,
+      "controls": 17,
+      "hud_union_px": 501992.0,
+      "hud_pct": 24.21,
+      "hud_union_steady_px": 501992.0,
+      "hud_pct_steady": 24.21,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1571608.0,
+      "visible_battle_pct": 75.79,
+      "core_rect_px": [
+        384.0,
+        216.0,
+        1152.0,
+        648.0
+      ],
+      "core_area_px": 746496.0,
+      "core_occlusion_px": 0,
+      "core_occlusion_pct": 0.0,
+      "core_occlusion_steady_pct": 0.0,
+      "threshold_pct": 30.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": true,
+      "min_control_px": [
+        36,
+        "pc_panel_close",
+        36,
+        36
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "pass_pc": true,
+      "state": "pc_tech_panel",
+      "label": "P5 tech panel"
+    }
+  ],
+  "pc_multires": {
+    "pc_1920": {
+      "resolution": "1920x1080",
+      "states": [
+        {
+          "file": "ui_layout_pc_initial.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 24,
+          "controls": 4,
+          "hud_union_px": 84519.99999999999,
+          "hud_pct": 4.08,
+          "hud_union_steady_px": 84519.99999999999,
+          "hud_pct_steady": 4.08,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1989080.0,
+          "visible_battle_pct": 95.92,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 5.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            44,
+            "pc_menu",
+            44,
+            44
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_initial",
+          "label": "P0 default"
+        },
+        {
+          "file": "ui_layout_pc_unit.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 201399.99999999985,
+          "hud_pct": 9.71,
+          "hud_union_steady_px": 201399.99999999985,
+          "hud_pct_steady": 9.71,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1872200.0000000002,
+          "visible_battle_pct": 90.29,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            44,
+            "pc_menu",
+            44,
+            44
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_unit_selected",
+          "label": "P1 unit selected"
+        },
+        {
+          "file": "ui_layout_pc_building.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 198759.99999999988,
+          "hud_pct": 9.59,
+          "hud_union_steady_px": 198759.99999999988,
+          "hud_pct_steady": 9.59,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1874840.0,
+          "visible_battle_pct": 90.41,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            44,
+            "pc_menu",
+            44,
+            44
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_building_selected",
+          "label": "P2 building selected"
+        },
+        {
+          "file": "ui_layout_pc_production.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 100,
+          "controls": 20,
+          "hud_union_px": 501992.0,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 501992.0,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1571608.0,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36,
+            "pc_panel_close",
+            36,
+            36
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_production_panel",
+          "label": "P3 production panel"
+        },
+        {
+          "file": "ui_layout_pc_queue_toast.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 100,
+          "controls": 20,
+          "hud_union_px": 473192.0,
+          "hud_pct": 22.82,
+          "hud_union_steady_px": 473192.0,
+          "hud_pct_steady": 22.82,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1600408.0,
+          "visible_battle_pct": 77.18,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36,
+            "pc_panel_close",
+            36,
+            36
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_queue_feedback",
+          "label": "P3 queue feedback (toast)"
+        },
+        {
+          "file": "ui_layout_pc_placement.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 92,
+          "controls": 18,
+          "hud_union_px": 457512.0,
+          "hud_pct": 22.06,
+          "hud_union_steady_px": 457512.0,
+          "hud_pct_steady": 22.06,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1616088.0,
+          "visible_battle_pct": 77.94,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36,
+            "pc_panel_close",
+            36,
+            36
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placement_mode",
+          "label": "P4 placement mode"
+        },
+        {
+          "file": "ui_layout_pc_placed.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 501992.0000000002,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 501992.0000000002,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1571607.9999999998,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36,
+            "pc_panel_close",
+            36,
+            36
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placed_blueprint",
+          "label": "P4 placed blueprint"
+        },
+        {
+          "file": "ui_layout_pc_tech.json",
+          "folder": "round6_ui_pc",
+          "platform": "pc",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "screen_area_px": 2073600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.0,
+            "match": 0.5
+          },
+          "hud_elements": 90,
+          "controls": 17,
+          "hud_union_px": 501992.0,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 501992.0,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1571608.0,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            384.0,
+            216.0,
+            1152.0,
+            648.0
+          ],
+          "core_area_px": 746496.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36,
+            "pc_panel_close",
+            36,
+            36
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_tech_panel",
+          "label": "P5 tech panel"
+        }
+      ]
+    },
+    "pc_1600": {
+      "resolution": "1600x900",
+      "states": [
+        {
+          "file": "ui_layout_pc_initial.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 24,
+          "controls": 4,
+          "hud_union_px": 58696.20559999999,
+          "hud_pct": 4.08,
+          "hud_union_steady_px": 58696.20559999999,
+          "hud_pct_steady": 4.08,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1381303.7944,
+          "visible_battle_pct": 95.92,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 5.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36.67,
+            "pc_menu",
+            36.67,
+            36.67
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_initial",
+          "label": "P0 default"
+        },
+        {
+          "file": "ui_layout_pc_unit.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 139858.70560000025,
+          "hud_pct": 9.71,
+          "hud_union_steady_px": 139858.70560000025,
+          "hud_pct_steady": 9.71,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1300141.2943999998,
+          "visible_battle_pct": 90.29,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36.67,
+            "pc_menu",
+            36.67,
+            36.67
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_unit_selected",
+          "label": "P1 unit selected"
+        },
+        {
+          "file": "ui_layout_pc_building.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 138027.60560000007,
+          "hud_pct": 9.59,
+          "hud_union_steady_px": 138027.60560000007,
+          "hud_pct_steady": 9.59,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1301972.3943999999,
+          "visible_battle_pct": 90.41,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            36.67,
+            "pc_menu",
+            36.67,
+            36.67
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_building_selected",
+          "label": "P2 building selected"
+        },
+        {
+          "file": "ui_layout_pc_production.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 100,
+          "controls": 20,
+          "hud_union_px": 348608.6944999988,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 348608.6944999988,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1091391.3055000012,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            30,
+            "pc_panel_close",
+            30,
+            30
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_production_panel",
+          "label": "P3 production panel"
+        },
+        {
+          "file": "ui_layout_pc_queue_toast.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 348608.6944999988,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 348608.6944999988,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1091391.3055000012,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            30,
+            "pc_panel_close",
+            30,
+            30
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_queue_feedback",
+          "label": "P3 queue feedback (toast)"
+        },
+        {
+          "file": "ui_layout_pc_placement.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 92,
+          "controls": 18,
+          "hud_union_px": 317717.7834000005,
+          "hud_pct": 22.06,
+          "hud_union_steady_px": 317717.7834000005,
+          "hud_pct_steady": 22.06,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1122282.2165999995,
+          "visible_battle_pct": 77.94,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            30,
+            "pc_panel_close",
+            30,
+            30
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placement_mode",
+          "label": "P4 placement mode"
+        },
+        {
+          "file": "ui_layout_pc_placed.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 348608.6944999986,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 348608.6944999986,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1091391.3055000014,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            30,
+            "pc_panel_close",
+            30,
+            30
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placed_blueprint",
+          "label": "P4 placed blueprint"
+        },
+        {
+          "file": "ui_layout_pc_tech.json",
+          "folder": "round6_ui_pc_1600",
+          "platform": "pc",
+          "viewport": [
+            1600,
+            900
+          ],
+          "screen_area_px": 1440000,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.833,
+            "match": 0.5
+          },
+          "hud_elements": 90,
+          "controls": 17,
+          "hud_union_px": 348608.6944999966,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 348608.6944999966,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 1091391.3055000035,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            320.0,
+            180.0,
+            960.0,
+            540.0
+          ],
+          "core_area_px": 518400.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            30,
+            "pc_panel_close",
+            30,
+            30
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_tech_panel",
+          "label": "P5 tech panel"
+        }
+      ]
+    },
+    "pc_2560": {
+      "resolution": "2560x1440",
+      "states": [
+        {
+          "file": "ui_layout_pc_initial.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 24,
+          "controls": 4,
+          "hud_union_px": 150260.59560000003,
+          "hud_pct": 4.08,
+          "hud_union_steady_px": 150260.59560000003,
+          "hud_pct_steady": 4.08,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 3536139.4044,
+          "visible_battle_pct": 95.92,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 5.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            58.67,
+            "pc_menu",
+            58.67,
+            58.67
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_initial",
+          "label": "P0 default"
+        },
+        {
+          "file": "ui_layout_pc_unit.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 358040.5955999991,
+          "hud_pct": 9.71,
+          "hud_union_steady_px": 358040.5955999991,
+          "hud_pct_steady": 9.71,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 3328359.404400001,
+          "visible_battle_pct": 90.29,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            58.67,
+            "pc_menu",
+            58.67,
+            58.67
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_unit_selected",
+          "label": "P1 unit selected"
+        },
+        {
+          "file": "ui_layout_pc_building.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 353350.8355999995,
+          "hud_pct": 9.59,
+          "hud_union_steady_px": 353350.8355999995,
+          "hud_pct_steady": 9.59,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 3333049.1644000006,
+          "visible_battle_pct": 90.41,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            58.67,
+            "pc_menu",
+            58.67,
+            58.67
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_building_selected",
+          "label": "P2 building selected"
+        },
+        {
+          "file": "ui_layout_pc_production.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 100,
+          "controls": 20,
+          "hud_union_px": 892435.2444999996,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 892435.2444999996,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 2793964.7555000004,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            48,
+            "pc_panel_close",
+            48,
+            48
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_production_panel",
+          "label": "P3 production panel"
+        },
+        {
+          "file": "ui_layout_pc_queue_toast.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 892435.2444999996,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 892435.2444999996,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 2793964.7555000004,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            48,
+            "pc_panel_close",
+            48,
+            48
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_queue_feedback",
+          "label": "P3 queue feedback (toast)"
+        },
+        {
+          "file": "ui_layout_pc_placement.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 92,
+          "controls": 18,
+          "hud_union_px": 813356.4534000002,
+          "hud_pct": 22.06,
+          "hud_union_steady_px": 813356.4534000002,
+          "hud_pct_steady": 22.06,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 2873043.5466,
+          "visible_battle_pct": 77.94,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            48,
+            "pc_panel_close",
+            48,
+            48
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placement_mode",
+          "label": "P4 placement mode"
+        },
+        {
+          "file": "ui_layout_pc_placed.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 892435.2444999993,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 892435.2444999993,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 2793964.755500001,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            48,
+            "pc_panel_close",
+            48,
+            48
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placed_blueprint",
+          "label": "P4 placed blueprint"
+        },
+        {
+          "file": "ui_layout_pc_tech.json",
+          "folder": "round6_ui_pc_2560",
+          "platform": "pc",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "screen_area_px": 3686400,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 1.333,
+            "match": 0.5
+          },
+          "hud_elements": 90,
+          "controls": 17,
+          "hud_union_px": 892435.2445000003,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 892435.2445000003,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 2793964.7555,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            512.0,
+            288.0,
+            1536.0,
+            864.0
+          ],
+          "core_area_px": 1327104.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            48,
+            "pc_panel_close",
+            48,
+            48
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_tech_panel",
+          "label": "P5 tech panel"
+        }
+      ]
+    },
+    "pc_1280": {
+      "resolution": "1280x720",
+      "states": [
+        {
+          "file": "ui_layout_pc_initial.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 24,
+          "controls": 4,
+          "hud_union_px": 37563.03560000001,
+          "hud_pct": 4.08,
+          "hud_union_steady_px": 37563.03560000001,
+          "hud_pct_steady": 4.08,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 884036.9643999999,
+          "visible_battle_pct": 95.92,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 5.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            29.33,
+            "pc_menu",
+            29.33,
+            29.33
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_initial",
+          "label": "P0 default"
+        },
+        {
+          "file": "ui_layout_pc_unit.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 89513.03559999993,
+          "hud_pct": 9.71,
+          "hud_union_steady_px": 89513.03559999993,
+          "hud_pct_steady": 9.71,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 832086.9644,
+          "visible_battle_pct": 90.29,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            29.33,
+            "pc_menu",
+            29.33,
+            29.33
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_unit_selected",
+          "label": "P1 unit selected"
+        },
+        {
+          "file": "ui_layout_pc_building.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 48,
+          "controls": 9,
+          "hud_union_px": 88337.91560000005,
+          "hud_pct": 9.59,
+          "hud_union_steady_px": 88337.91560000005,
+          "hud_pct_steady": 9.59,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 833262.0843999999,
+          "visible_battle_pct": 90.41,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 10.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            29.33,
+            "pc_menu",
+            29.33,
+            29.33
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_building_selected",
+          "label": "P2 building selected"
+        },
+        {
+          "file": "ui_layout_pc_production.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 100,
+          "controls": 20,
+          "hud_union_px": 223105.0445000004,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 223105.0445000004,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 698494.9554999996,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            24,
+            "pc_panel_close",
+            24,
+            24
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_production_panel",
+          "label": "P3 production panel"
+        },
+        {
+          "file": "ui_layout_pc_queue_toast.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 223105.0445000004,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 223105.0445000004,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 698494.9554999996,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            24,
+            "pc_panel_close",
+            24,
+            24
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_queue_feedback",
+          "label": "P3 queue feedback (toast)"
+        },
+        {
+          "file": "ui_layout_pc_placement.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 92,
+          "controls": 18,
+          "hud_union_px": 203337.77340000015,
+          "hud_pct": 22.06,
+          "hud_union_steady_px": 203337.77340000015,
+          "hud_pct_steady": 22.06,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 718262.2265999998,
+          "visible_battle_pct": 77.94,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            24,
+            "pc_panel_close",
+            24,
+            24
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placement_mode",
+          "label": "P4 placement mode"
+        },
+        {
+          "file": "ui_layout_pc_placed.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 101,
+          "controls": 20,
+          "hud_union_px": 223105.04450000045,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 223105.04450000045,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 698494.9554999996,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            24,
+            "pc_panel_close",
+            24,
+            24
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_placed_blueprint",
+          "label": "P4 placed blueprint"
+        },
+        {
+          "file": "ui_layout_pc_tech.json",
+          "folder": "round6_ui_pc_1280",
+          "platform": "pc",
+          "viewport": [
+            1280,
+            720
+          ],
+          "screen_area_px": 921600,
+          "canvas": {
+            "renderMode": "ScreenSpaceCamera",
+            "referenceResolution": "1920x1080",
+            "scaleFactor": 0.667,
+            "match": 0.5
+          },
+          "hud_elements": 90,
+          "controls": 17,
+          "hud_union_px": 223105.04450000104,
+          "hud_pct": 24.21,
+          "hud_union_steady_px": 223105.04450000104,
+          "hud_pct_steady": 24.21,
+          "transient_toast_present": false,
+          "toast_rects_px": [],
+          "visible_battle_px": 698494.955499999,
+          "visible_battle_pct": 75.79,
+          "core_rect_px": [
+            256.0,
+            144.0,
+            768.0,
+            432.0
+          ],
+          "core_area_px": 331776.0,
+          "core_occlusion_px": 0,
+          "core_occlusion_pct": 0.0,
+          "core_occlusion_steady_pct": 0.0,
+          "threshold_pct": 30.0,
+          "pass_area": true,
+          "pass_area_steady": true,
+          "pass_core_zero": true,
+          "min_control_px": [
+            24,
+            "pc_panel_close",
+            24,
+            24
+          ],
+          "bad_size_controls": [],
+          "out_of_viewport_controls": [],
+          "pass_pc": true,
+          "state": "pc_tech_panel",
+          "label": "P5 tech panel"
+        }
+      ]
+    }
+  },
+  "android": [
+    {
+      "file": "ui_layout_android_initial.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 23,
+      "controls": 4,
+      "hud_union_px": 129663.99999999997,
+      "hud_pct": 11.26,
+      "hud_union_steady_px": 129663.99999999997,
+      "hud_pct_steady": 11.26,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 1022336.0,
+      "visible_battle_pct": 88.74,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 12544.0,
+      "core_occlusion_pct": 3.025,
+      "core_occlusion_steady_pct": 3.025,
+      "threshold_pct": 12.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        112,
+        "a_fab_squad",
+        112,
+        112
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 32416.0,
+      "dp_area_pct": 11.26,
+      "dp_area_union_steady": 32416.0,
+      "dp_area_pct_steady": 11.26,
+      "bottom_max_y_px": 672,
+      "bottom_buffer_dp": 24.0,
+      "margin_left_px": 16,
+      "margin_right_px": 16,
+      "min_control_dp": 56.0,
+      "minimap_toggle_control": null,
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_initial",
+      "label": "A0 idle"
+    },
+    {
+      "file": "ui_layout_android_unit.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 36,
+      "controls": 7,
+      "hud_union_px": 225536.0,
+      "hud_pct": 19.58,
+      "hud_union_steady_px": 212864.0,
+      "hud_pct_steady": 18.48,
+      "transient_toast_present": true,
+      "toast_rects_px": [
+        [
+          16,
+          492,
+          352,
+          36
+        ],
+        [
+          24,
+          492,
+          336,
+          36
+        ]
+      ],
+      "visible_battle_px": 926464.0,
+      "visible_battle_pct": 80.42,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 174464.00000000003,
+      "core_occlusion_pct": 42.068,
+      "core_occlusion_steady_pct": 39.012,
+      "threshold_pct": 20.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        112,
+        "a_sq_0",
+        112,
+        112
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 56384.0,
+      "dp_area_pct": 19.58,
+      "dp_area_union_steady": 53216.0,
+      "dp_area_pct_steady": 18.48,
+      "bottom_max_y_px": 664,
+      "bottom_buffer_dp": 28.0,
+      "margin_left_px": 504,
+      "margin_right_px": 16,
+      "min_control_dp": 56.0,
+      "minimap_toggle_control": {
+        "key": "a_mm_toggle",
+        "rect": {
+          "x": 1472,
+          "y": 16,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_unit_selection",
+      "label": "A1 unit selected"
+    },
+    {
+      "file": "ui_layout_android_building.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 28,
+      "controls": 5,
+      "hud_union_px": 211200.0,
+      "hud_pct": 18.33,
+      "hud_union_steady_px": 198528.0,
+      "hud_pct_steady": 17.23,
+      "transient_toast_present": true,
+      "toast_rects_px": [
+        [
+          16,
+          492,
+          352,
+          36
+        ],
+        [
+          24,
+          492,
+          336,
+          36
+        ]
+      ],
+      "visible_battle_px": 940800.0,
+      "visible_battle_pct": 81.67,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 160127.99999999997,
+      "core_occlusion_pct": 38.611,
+      "core_occlusion_steady_pct": 35.556,
+      "threshold_pct": 20.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        112,
+        "a_bld_cycle",
+        112,
+        112
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 52800.0,
+      "dp_area_pct": 18.33,
+      "dp_area_union_steady": 49632.0,
+      "dp_area_pct_steady": 17.23,
+      "bottom_max_y_px": 664,
+      "bottom_buffer_dp": 28.0,
+      "margin_left_px": 472,
+      "margin_right_px": 16,
+      "min_control_dp": 56.0,
+      "minimap_toggle_control": {
+        "key": "a_mm_toggle",
+        "rect": {
+          "x": 1472,
+          "y": 16,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_building_selection",
+      "label": "A2 building selected"
+    },
+    {
+      "file": "ui_layout_android_production.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 47,
+      "controls": 10,
+      "hud_union_px": 416640.0,
+      "hud_pct": 36.17,
+      "hud_union_steady_px": 416640.0,
+      "hud_pct_steady": 36.17,
+      "transient_toast_present": false,
+      "toast_rects_px": [],
+      "visible_battle_px": 735360.0,
+      "visible_battle_pct": 63.83,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 365568,
+      "core_occlusion_pct": 88.148,
+      "core_occlusion_steady_pct": 88.148,
+      "threshold_pct": 40.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        96,
+        "a_tab_build",
+        168,
+        96
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 104160.0,
+      "dp_area_pct": 36.17,
+      "dp_area_union_steady": 104160.0,
+      "dp_area_pct_steady": 36.17,
+      "bottom_max_y_px": 472,
+      "bottom_buffer_dp": 124.0,
+      "margin_left_px": 928,
+      "margin_right_px": 16,
+      "min_control_dp": 48.0,
+      "minimap_toggle_control": {
+        "key": "a_mm_toggle",
+        "rect": {
+          "x": 1472,
+          "y": 16,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_production_panel",
+      "label": "A3 production sheet"
+    },
+    {
+      "file": "ui_layout_android_queue_toast.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 50,
+      "controls": 10,
+      "hud_union_px": 429312.0,
+      "hud_pct": 37.27,
+      "hud_union_steady_px": 416640.0,
+      "hud_pct_steady": 36.17,
+      "transient_toast_present": true,
+      "toast_rects_px": [
+        [
+          16,
+          492,
+          352,
+          36
+        ],
+        [
+          24,
+          492,
+          336,
+          36
+        ]
+      ],
+      "visible_battle_px": 722688.0,
+      "visible_battle_pct": 62.73,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 378240,
+      "core_occlusion_pct": 91.204,
+      "core_occlusion_steady_pct": 88.148,
+      "threshold_pct": 40.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        96,
+        "a_tab_build",
+        168,
+        96
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 107328.0,
+      "dp_area_pct": 37.27,
+      "dp_area_union_steady": 104160.0,
+      "dp_area_pct_steady": 36.17,
+      "bottom_max_y_px": 472,
+      "bottom_buffer_dp": 124.0,
+      "margin_left_px": 928,
+      "margin_right_px": 16,
+      "min_control_dp": 48.0,
+      "minimap_toggle_control": {
+        "key": "a_mm_toggle",
+        "rect": {
+          "x": 1472,
+          "y": 16,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_production_queue_toast",
+      "label": "A3 queue feedback (toast)"
+    },
+    {
+      "file": "ui_layout_android_placement.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 24,
+      "controls": 4,
+      "hud_union_px": 225536.0,
+      "hud_pct": 19.58,
+      "hud_union_steady_px": 212864.0,
+      "hud_pct_steady": 18.48,
+      "transient_toast_present": true,
+      "toast_rects_px": [
+        [
+          16,
+          492,
+          352,
+          36
+        ],
+        [
+          24,
+          492,
+          336,
+          36
+        ]
+      ],
+      "visible_battle_px": 926464.0,
+      "visible_battle_pct": 80.42,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 174464,
+      "core_occlusion_pct": 42.068,
+      "core_occlusion_steady_pct": 39.012,
+      "threshold_pct": 20.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        112,
+        "a_mm_toggle",
+        112,
+        112
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 56384.0,
+      "dp_area_pct": 19.58,
+      "dp_area_union_steady": 53216.0,
+      "dp_area_pct_steady": 18.48,
+      "bottom_max_y_px": 672,
+      "bottom_buffer_dp": 24.0,
+      "margin_left_px": 424,
+      "margin_right_px": 16,
+      "min_control_dp": 56.0,
+      "minimap_toggle_control": {
+        "key": "a_mm_toggle",
+        "rect": {
+          "x": 1472,
+          "y": 16,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_placement_mode",
+      "label": "A2-P placement"
+    },
+    {
+      "file": "ui_layout_android_after_cancel_toast.json",
+      "folder": "round6_ui_android",
+      "platform": "android",
+      "viewport": [
+        1600,
+        720
+      ],
+      "screen_area_px": 1152000,
+      "canvas": {
+        "renderMode": "ScreenSpaceCamera",
+        "referenceResolution": "800x360",
+        "scaleFactor": 2.0,
+        "match": 1.0
+      },
+      "hud_elements": 49,
+      "controls": 10,
+      "hud_union_px": 429312.0,
+      "hud_pct": 37.27,
+      "hud_union_steady_px": 416640.0,
+      "hud_pct_steady": 36.17,
+      "transient_toast_present": true,
+      "toast_rects_px": [
+        [
+          16,
+          492,
+          352,
+          36
+        ],
+        [
+          24,
+          492,
+          336,
+          36
+        ]
+      ],
+      "visible_battle_px": 722688.0,
+      "visible_battle_pct": 62.73,
+      "core_rect_px": [
+        320.0,
+        144.0,
+        960.0,
+        432.0
+      ],
+      "core_area_px": 414720.0,
+      "core_occlusion_px": 378240,
+      "core_occlusion_pct": 91.204,
+      "core_occlusion_steady_pct": 88.148,
+      "threshold_pct": 40.0,
+      "pass_area": true,
+      "pass_area_steady": true,
+      "pass_core_zero": false,
+      "min_control_px": [
+        96,
+        "a_tab_build",
+        168,
+        96
+      ],
+      "bad_size_controls": [],
+      "out_of_viewport_controls": [],
+      "dp_area_union": 107328.0,
+      "dp_area_pct": 37.27,
+      "dp_area_union_steady": 104160.0,
+      "dp_area_pct_steady": 36.17,
+      "bottom_max_y_px": 588,
+      "bottom_buffer_dp": 66.0,
+      "margin_left_px": 928,
+      "margin_right_px": 16,
+      "min_control_dp": 48.0,
+      "minimap_toggle_control": {
+        "key": "a_mm_toggle",
+        "rect": {
+          "x": 1472,
+          "y": 16,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "pass_android": true,
+      "pass_android_steady": true,
+      "state": "a_after_cancel_toast",
+      "label": "A3 placement cancelled (toast)"
+    }
+  ]
+}

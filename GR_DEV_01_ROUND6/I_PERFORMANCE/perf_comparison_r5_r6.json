@@ -1,0 +1,186 @@
+{
+  "generatedAtUtc": "2026-12-29T23:28:59.608450+00:00",
+  "target": "Production, Sustained Combat, Combat each max frame time < 50 ms across 3 consecutive rounds; raw CSV required; avg FPS not used as substitute",
+  "r5Baseline": {
+    "production": [
+      84.88,
+      55.78,
+      43.72
+    ],
+    "sustained_combat": [
+      24.88,
+      33.34,
+      28.96
+    ]
+  },
+  "rounds": {
+    "r1": {
+      "allOk": true,
+      "developmentBuild": false,
+      "graphicsDevice": "NVIDIA Quadro K4100M",
+      "graphicsApi": "Direct3D11",
+      "quality": "PC",
+      "scenarios": {
+        "idle_base": {
+          "fps": 58.7881,
+          "frameAvgMs": 17.0102,
+          "frameMaxMs": 91.8645,
+          "maxFrameIndex": 0,
+          "wallSec": 15.02,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_idle_base.csv"
+        },
+        "multi_building": {
+          "fps": 59.3823,
+          "frameAvgMs": 16.84,
+          "frameMaxMs": 31.7325,
+          "maxFrameIndex": 685,
+          "wallSec": 12.007,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_multi_building.csv"
+        },
+        "production": {
+          "fps": 59.1741,
+          "frameAvgMs": 16.8993,
+          "frameMaxMs": 30.8568,
+          "maxFrameIndex": 626,
+          "wallSec": 16.0205,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_production.csv"
+        },
+        "combat": {
+          "fps": 59.2611,
+          "frameAvgMs": 16.8745,
+          "frameMaxMs": 28.6088,
+          "maxFrameIndex": 703,
+          "wallSec": 12.0146,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_combat.csv"
+        },
+        "sustained_combat": {
+          "fps": 59.5719,
+          "frameAvgMs": 16.7864,
+          "frameMaxMs": 29.3238,
+          "maxFrameIndex": 496,
+          "wallSec": 30.0142,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_sustained_combat.csv"
+        }
+      }
+    },
+    "r2": {
+      "allOk": true,
+      "developmentBuild": false,
+      "graphicsDevice": "NVIDIA Quadro K4100M",
+      "graphicsApi": "Direct3D11",
+      "quality": "PC",
+      "scenarios": {
+        "idle_base": {
+          "fps": 59.4939,
+          "frameAvgMs": 16.8085,
+          "frameMaxMs": 31.4925,
+          "maxFrameIndex": 146,
+          "wallSec": 15.0268,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_idle_base.csv"
+        },
+        "multi_building": {
+          "fps": 59.4826,
+          "frameAvgMs": 16.8116,
+          "frameMaxMs": 26.5906,
+          "maxFrameIndex": 593,
+          "wallSec": 12.0035,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_multi_building.csv"
+        },
+        "production": {
+          "fps": 59.3534,
+          "frameAvgMs": 16.8482,
+          "frameMaxMs": 28.467,
+          "maxFrameIndex": 420,
+          "wallSec": 16.0227,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_production.csv"
+        },
+        "combat": {
+          "fps": 59.4961,
+          "frameAvgMs": 16.8078,
+          "frameMaxMs": 25.0885,
+          "maxFrameIndex": 317,
+          "wallSec": 12.0176,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_combat.csv"
+        },
+        "sustained_combat": {
+          "fps": 59.583,
+          "frameAvgMs": 16.7833,
+          "frameMaxMs": 29.8292,
+          "maxFrameIndex": 1384,
+          "wallSec": 30.0253,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_sustained_combat.csv"
+        }
+      }
+    },
+    "r3": {
+      "allOk": true,
+      "developmentBuild": false,
+      "graphicsDevice": "NVIDIA Quadro K4100M",
+      "graphicsApi": "Direct3D11",
+      "quality": "PC",
+      "scenarios": {
+        "idle_base": {
+          "fps": 59.507,
+          "frameAvgMs": 16.8047,
+          "frameMaxMs": 36.9662,
+          "maxFrameIndex": 1,
+          "wallSec": 15.0234,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_idle_base.csv"
+        },
+        "multi_building": {
+          "fps": 59.5873,
+          "frameAvgMs": 16.7821,
+          "frameMaxMs": 25.1203,
+          "maxFrameIndex": 140,
+          "wallSec": 12.016,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_multi_building.csv"
+        },
+        "production": {
+          "fps": 59.4265,
+          "frameAvgMs": 16.8275,
+          "frameMaxMs": 44.3056,
+          "maxFrameIndex": 556,
+          "wallSec": 16.003,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_production.csv"
+        },
+        "combat": {
+          "fps": 59.5082,
+          "frameAvgMs": 16.8044,
+          "frameMaxMs": 52.1012,
+          "maxFrameIndex": 391,
+          "wallSec": 12.0152,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_combat.csv"
+        },
+        "sustained_combat": {
+          "fps": 59.5577,
+          "frameAvgMs": 16.7904,
+          "frameMaxMs": 32.182,
+          "maxFrameIndex": 568,
+          "wallSec": 30.0045,
+          "textureMemoryMaxBytes": -1,
+          "rawCsv": "raw_csv/perf_raw_sustained_combat.csv"
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "windows_production": "PASS",
+    "windows_sustained_combat": "PASS",
+    "windows_combat": "PARTIAL",
+    "note": "Verdicts computed strictly from 3-round max frame time (not average FPS); empty/missing rounds count as fail."
+  }
+}

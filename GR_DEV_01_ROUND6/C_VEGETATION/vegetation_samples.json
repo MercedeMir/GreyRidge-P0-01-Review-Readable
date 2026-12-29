@@ -1,0 +1,91 @@
+{
+  "track": "C_VEGETATION",
+  "samples": [
+    "high-quality broadleaf",
+    "high-quality conifer",
+    "dead tree",
+    "natural shrub group"
+  ],
+  "retainedR5Layer": {
+    "trees": 77,
+    "broadleaf": 12,
+    "dead": 5,
+    "branches": 1146,
+    "canopyCards": 1614
+  },
+  "sampleMetrics": [
+    {
+      "name": "R6_Broadleaf",
+      "renderers": 2,
+      "draws": 2,
+      "triangles": 1388,
+      "vertices": 1634,
+      "shadow_casters": 2,
+      "bounds_size": "(6.50, 7.17, 6.68)",
+      "materials": [
+        "R6M_BarkOak",
+        "R6M_LeafBroadleaf"
+      ]
+    },
+    {
+      "name": "R6_Conifer",
+      "renderers": 2,
+      "draws": 2,
+      "triangles": 2106,
+      "vertices": 3334,
+      "shadow_casters": 2,
+      "bounds_size": "(5.38, 9.34, 5.20)",
+      "materials": [
+        "R6M_BarkOak",
+        "R6M_Needle"
+      ]
+    },
+    {
+      "name": "R6_DeadTree",
+      "renderers": 1,
+      "draws": 1,
+      "triangles": 566,
+      "vertices": 424,
+      "shadow_casters": 1,
+      "bounds_size": "(3.83, 4.69, 4.02)",
+      "materials": [
+        "R6M_BarkOak"
+      ]
+    },
+    {
+      "name": "R6_ShrubCluster",
+      "renderers": 2,
+      "draws": 2,
+      "triangles": 500,
+      "vertices": 800,
+      "shadow_casters": 2,
+      "bounds_size": "(3.92, 1.70, 3.55)",
+      "materials": [
+        "R6M_BarkOak",
+        "R6M_LeafBroadleaf"
+      ]
+    },
+    {
+      "name": "R6_ShrubCluster",
+      "renderers": 2,
+      "draws": 2,
+      "triangles": 500,
+      "vertices": 800,
+      "shadow_casters": 2,
+      "bounds_size": "(3.45, 1.41, 3.36)",
+      "materials": [
+        "R6M_BarkOak",
+        "R6M_LeafBroadleaf"
+      ]
+    }
+  ],
+  "checks": [
+    "near + RTS mid/far captures in H_INTEGRATION",
+    "trunk thickness/branching",
+    "canopy silhouette/internal structure",
+    "leaf light/shadow",
+    "canopy:trunk ratio",
+    "LOD/DrawCalls/overdraw/texture memory/shadow noted from showcase metrics; not a substitute for art pass"
+  ],
+  "verdict": "PARTIAL (self-assessment; foliage still reads stylized/card-like at close range; not art PASS)"
+}

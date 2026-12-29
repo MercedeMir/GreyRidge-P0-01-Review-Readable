@@ -1,0 +1,181 @@
+DEV HEAD: 85eca1c944b894749c5a226c69a52797d4e4b160
+Branch: dev/gr-dev-01-production
+
+commit 85eca1c944b894749c5a226c69a52797d4e4b160
+Author:     MercedeMir <263287523+MercedeMir@users.noreply.github.com>
+AuthorDate: Tue Dec 29 19:05:34 2026 +0800
+Commit:     MercedeMir <263287523+MercedeMir@users.noreply.github.com>
+CommitDate: Tue Dec 29 19:05:34 2026 +0800
+
+    GR-DEV-01 R6: V8 ground, R6 vegetation/rock/house/ruin samples, R5.3 refinement, warmup/tests/build scripts and evidence
+    
+    Round 6 visual sample rebuild + environment unification + stability hardening. All visual items self-assessed PARTIAL; no formal project changes.
+
+ .../Editor/VisualProduction/GRDev01Round6Build.cs  |  423 ++++++++
+ .../VisualProduction/GRDev01Round6Build.cs.meta    |    2 +
+ .../VisualProduction/GRDev01Round6Capture.cs       |  368 +++++++
+ .../VisualProduction/GRDev01Round6Capture.cs.meta  |    2 +
+ .../Editor/VisualProduction/GRDev01Round6Import.cs |   68 ++
+ .../VisualProduction/GRDev01Round6Import.cs.meta   |    2 +
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V8.png        |  Bin 0 -> 2327596 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V8.png.meta   |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V8.png      |  Bin 0 -> 6003401 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V8.png.meta |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V8.png        |  Bin 0 -> 4300026 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V8.png.meta   |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Normal_V8.png    |  Bin 0 -> 8762368 bytes
+ .../Tex_P1GroundPBR_Normal_V8.png.meta             |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Rough_V8.png     |  Bin 0 -> 1710138 bytes
+ .../Tex_P1GroundPBR_Rough_V8.png.meta              |  133 +++
+ .../P1Battlefield/Tex_R6_BarkOak_Base.png          |  Bin 0 -> 346575 bytes
+ .../P1Battlefield/Tex_R6_BarkOak_Base.png.meta     |  133 +++
+ .../P1Battlefield/Tex_R6_BarkOak_Normal.png        |  Bin 0 -> 726138 bytes
+ .../P1Battlefield/Tex_R6_BarkOak_Normal.png.meta   |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Brick_Base.png  |  Bin 0 -> 349518 bytes
+ .../P1Battlefield/Tex_R6_Brick_Base.png.meta       |  133 +++
+ .../P1Battlefield/Tex_R6_Brick_CharBase.png        |  Bin 0 -> 437389 bytes
+ .../P1Battlefield/Tex_R6_Brick_CharBase.png.meta   |  133 +++
+ .../P1Battlefield/Tex_R6_Brick_Normal.png          |  Bin 0 -> 640587 bytes
+ .../P1Battlefield/Tex_R6_Brick_Normal.png.meta     |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Brick_Rough.png |  Bin 0 -> 11823 bytes
+ .../P1Battlefield/Tex_R6_Brick_Rough.png.meta      |  133 +++
+ .../P1Battlefield/Tex_R6_LeafBroadleaf.png         |  Bin 0 -> 132745 bytes
+ .../P1Battlefield/Tex_R6_LeafBroadleaf.png.meta    |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_NeedleCard.png  |  Bin 0 -> 24393 bytes
+ .../P1Battlefield/Tex_R6_NeedleCard.png.meta       |  133 +++
+ .../P1Battlefield/Tex_R6_Plaster_Base.png          |  Bin 0 -> 339037 bytes
+ .../P1Battlefield/Tex_R6_Plaster_Base.png.meta     |  133 +++
+ .../P1Battlefield/Tex_R6_Plaster_Normal.png        |  Bin 0 -> 557433 bytes
+ .../P1Battlefield/Tex_R6_Plaster_Normal.png.meta   |  133 +++
+ .../P1Battlefield/Tex_R6_Plaster_Rough.png         |  Bin 0 -> 194451 bytes
+ .../P1Battlefield/Tex_R6_Plaster_Rough.png.meta    |  133 +++
+ .../Art/Resources/P1Battlefield/Tex_R6_Rock_AO.png |  Bin 0 -> 201762 bytes
+ .../P1Battlefield/Tex_R6_Rock_AO.png.meta          |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rock_Base.png   |  Bin 0 -> 413980 bytes
+ .../P1Battlefield/Tex_R6_Rock_Base.png.meta        |  133 +++
+ .../Art/Resources/P1Battlefield/Tex_R6_Rock_MS.png |  Bin 0 -> 432574 bytes
+ .../P1Battlefield/Tex_R6_Rock_MS.png.meta          |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rock_Normal.png |  Bin 0 -> 856974 bytes
+ .../P1Battlefield/Tex_R6_Rock_Normal.png.meta      |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rock_Rough.png  |  Bin 0 -> 237620 bytes
+ .../P1Battlefield/Tex_R6_Rock_Rough.png.meta       |  133 +++
+ .../P1Battlefield/Tex_R6_RoofTile_Base.png         |  Bin 0 -> 360996 bytes
+ .../P1Battlefield/Tex_R6_RoofTile_Base.png.meta    |  133 +++
+ .../P1Battlefield/Tex_R6_RoofTile_Normal.png       |  Bin 0 -> 236672 bytes
+ .../P1Battlefield/Tex_R6_RoofTile_Normal.png.meta  |  133 +++
+ .../P1Battlefield/Tex_R6_RoofTile_Rough.png        |  Bin 0 -> 66178 bytes
+ .../P1Battlefield/Tex_R6_RoofTile_Rough.png.meta   |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rubble_Base.png |  Bin 0 -> 294799 bytes
+ .../P1Battlefield/Tex_R6_Rubble_Base.png.meta      |  133 +++
+ .../P1Battlefield/Tex_R6_Rubble_Normal.png         |  Bin 0 -> 785932 bytes
+ .../P1Battlefield/Tex_R6_Rubble_Normal.png.meta    |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Wood_Base.png   |  Bin 0 -> 253373 bytes
+ .../P1Battlefield/Tex_R6_Wood_Base.png.meta        |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Wood_Normal.png |  Bin 0 -> 686230 bytes
+ .../P1Battlefield/Tex_R6_Wood_Normal.png.meta      |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Wood_Rough.png  |  Bin 0 -> 119313 bytes
+ .../P1Battlefield/Tex_R6_Wood_Rough.png.meta       |  133 +++
+ Assets/Settings/PC_RPAsset.asset                   |    2 +-
+ Assets/Tests/EditMode/P1Round6EditModeTests.cs     |  227 ++++
+ .../Tests/EditMode/P1Round6EditModeTests.cs.meta   |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1Base.cs       |    4 +-
+ Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs    |  163 ++-
+ .../_Project/Scripts/Runtime/P1/P1BattleManager.cs |   88 +-
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         |   20 +-
+ .../Scripts/Runtime/P1/P1CombatFeedback.cs         |   26 +-
+ Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs   |   46 +-
+ .../_Project/Scripts/Runtime/P1/P1R6R53Refine.cs   |  216 ++++
+ .../Scripts/Runtime/P1/P1R6R53Refine.cs.meta       |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs  | 1090 ++++++++++++++++++++
+ .../Scripts/Runtime/P1/P1Round6Art.cs.meta         |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs  |   45 +
+ .../_Project/Scripts/Runtime/P1/P1UnitVisuals.cs   |   10 +
+ .../_Project/Scripts/Runtime/P1/P1WeaponSystem.cs  |    7 +
+ .../Scripts/Runtime/QA/GRDev01Round4Verify.cs      |   20 +-
+ ProjectSettings/ProjectSettings.asset              |    4 +-
+ 82 files changed, 6642 insertions(+), 54 deletions(-)
+
+Diff stat base..HEAD:
+.../Editor/VisualProduction/GRDev01Round6Build.cs  |  423 ++++++++
+ .../VisualProduction/GRDev01Round6Build.cs.meta    |    2 +
+ .../VisualProduction/GRDev01Round6Capture.cs       |  368 +++++++
+ .../VisualProduction/GRDev01Round6Capture.cs.meta  |    2 +
+ .../Editor/VisualProduction/GRDev01Round6Import.cs |   68 ++
+ .../VisualProduction/GRDev01Round6Import.cs.meta   |    2 +
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V8.png        |  Bin 0 -> 2327596 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_AO_V8.png.meta   |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V8.png      |  Bin 0 -> 6003401 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_Base_V8.png.meta |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V8.png        |  Bin 0 -> 4300026 bytes
+ .../P1Battlefield/Tex_P1GroundPBR_MS_V8.png.meta   |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Normal_V8.png    |  Bin 0 -> 8762368 bytes
+ .../Tex_P1GroundPBR_Normal_V8.png.meta             |  133 +++
+ .../P1Battlefield/Tex_P1GroundPBR_Rough_V8.png     |  Bin 0 -> 1710138 bytes
+ .../Tex_P1GroundPBR_Rough_V8.png.meta              |  133 +++
+ .../P1Battlefield/Tex_R6_BarkOak_Base.png          |  Bin 0 -> 346575 bytes
+ .../P1Battlefield/Tex_R6_BarkOak_Base.png.meta     |  133 +++
+ .../P1Battlefield/Tex_R6_BarkOak_Normal.png        |  Bin 0 -> 726138 bytes
+ .../P1Battlefield/Tex_R6_BarkOak_Normal.png.meta   |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Brick_Base.png  |  Bin 0 -> 349518 bytes
+ .../P1Battlefield/Tex_R6_Brick_Base.png.meta       |  133 +++
+ .../P1Battlefield/Tex_R6_Brick_CharBase.png        |  Bin 0 -> 437389 bytes
+ .../P1Battlefield/Tex_R6_Brick_CharBase.png.meta   |  133 +++
+ .../P1Battlefield/Tex_R6_Brick_Normal.png          |  Bin 0 -> 640587 bytes
+ .../P1Battlefield/Tex_R6_Brick_Normal.png.meta     |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Brick_Rough.png |  Bin 0 -> 11823 bytes
+ .../P1Battlefield/Tex_R6_Brick_Rough.png.meta      |  133 +++
+ .../P1Battlefield/Tex_R6_LeafBroadleaf.png         |  Bin 0 -> 132745 bytes
+ .../P1Battlefield/Tex_R6_LeafBroadleaf.png.meta    |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_NeedleCard.png  |  Bin 0 -> 24393 bytes
+ .../P1Battlefield/Tex_R6_NeedleCard.png.meta       |  133 +++
+ .../P1Battlefield/Tex_R6_Plaster_Base.png          |  Bin 0 -> 339037 bytes
+ .../P1Battlefield/Tex_R6_Plaster_Base.png.meta     |  133 +++
+ .../P1Battlefield/Tex_R6_Plaster_Normal.png        |  Bin 0 -> 557433 bytes
+ .../P1Battlefield/Tex_R6_Plaster_Normal.png.meta   |  133 +++
+ .../P1Battlefield/Tex_R6_Plaster_Rough.png         |  Bin 0 -> 194451 bytes
+ .../P1Battlefield/Tex_R6_Plaster_Rough.png.meta    |  133 +++
+ .../Art/Resources/P1Battlefield/Tex_R6_Rock_AO.png |  Bin 0 -> 201762 bytes
+ .../P1Battlefield/Tex_R6_Rock_AO.png.meta          |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rock_Base.png   |  Bin 0 -> 413980 bytes
+ .../P1Battlefield/Tex_R6_Rock_Base.png.meta        |  133 +++
+ .../Art/Resources/P1Battlefield/Tex_R6_Rock_MS.png |  Bin 0 -> 432574 bytes
+ .../P1Battlefield/Tex_R6_Rock_MS.png.meta          |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rock_Normal.png |  Bin 0 -> 856974 bytes
+ .../P1Battlefield/Tex_R6_Rock_Normal.png.meta      |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rock_Rough.png  |  Bin 0 -> 237620 bytes
+ .../P1Battlefield/Tex_R6_Rock_Rough.png.meta       |  133 +++
+ .../P1Battlefield/Tex_R6_RoofTile_Base.png         |  Bin 0 -> 360996 bytes
+ .../P1Battlefield/Tex_R6_RoofTile_Base.png.meta    |  133 +++
+ .../P1Battlefield/Tex_R6_RoofTile_Normal.png       |  Bin 0 -> 236672 bytes
+ .../P1Battlefield/Tex_R6_RoofTile_Normal.png.meta  |  133 +++
+ .../P1Battlefield/Tex_R6_RoofTile_Rough.png        |  Bin 0 -> 66178 bytes
+ .../P1Battlefield/Tex_R6_RoofTile_Rough.png.meta   |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Rubble_Base.png |  Bin 0 -> 294799 bytes
+ .../P1Battlefield/Tex_R6_Rubble_Base.png.meta      |  133 +++
+ .../P1Battlefield/Tex_R6_Rubble_Normal.png         |  Bin 0 -> 785932 bytes
+ .../P1Battlefield/Tex_R6_Rubble_Normal.png.meta    |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Wood_Base.png   |  Bin 0 -> 253373 bytes
+ .../P1Battlefield/Tex_R6_Wood_Base.png.meta        |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Wood_Normal.png |  Bin 0 -> 686230 bytes
+ .../P1Battlefield/Tex_R6_Wood_Normal.png.meta      |  133 +++
+ .../Resources/P1Battlefield/Tex_R6_Wood_Rough.png  |  Bin 0 -> 119313 bytes
+ .../P1Battlefield/Tex_R6_Wood_Rough.png.meta       |  133 +++
+ Assets/Settings/PC_RPAsset.asset                   |    2 +-
+ Assets/Tests/EditMode/P1Round6EditModeTests.cs     |  227 ++++
+ .../Tests/EditMode/P1Round6EditModeTests.cs.meta   |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1Base.cs       |    4 +-
+ Assets/_Project/Scripts/Runtime/P1/P1BaseArt.cs    |  163 ++-
+ .../_Project/Scripts/Runtime/P1/P1BattleManager.cs |   88 +-
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         |   20 +-
+ .../Scripts/Runtime/P1/P1CombatFeedback.cs         |   26 +-
+ Assets/_Project/Scripts/Runtime/P1/P1R5Warmup.cs   |   46 +-
+ .../_Project/Scripts/Runtime/P1/P1R6R53Refine.cs   |  216 ++++
+ .../Scripts/Runtime/P1/P1R6R53Refine.cs.meta       |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs  | 1090 ++++++++++++++++++++
+ .../Scripts/Runtime/P1/P1Round6Art.cs.meta         |    2 +
+ Assets/_Project/Scripts/Runtime/P1/P1UgUiLayer.cs  |   45 +
+ .../_Project/Scripts/Runtime/P1/P1UnitVisuals.cs   |   10 +
+ .../_Project/Scripts/Runtime/P1/P1WeaponSystem.cs  |    7 +
+ .../Scripts/Runtime/QA/GRDev01Round4Verify.cs      |   20 +-
+ ProjectSettings/ProjectSettings.asset              |    4 +-
+ 82 files changed, 6642 insertions(+), 54 deletions(-)
