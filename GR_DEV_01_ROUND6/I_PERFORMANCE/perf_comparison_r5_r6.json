@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-29T23:28:59.608450+00:00",
+  "generatedAtUtc": "2026-12-29T23:32:16.494426+00:00",
   "target": "Production, Sustained Combat, Combat each max frame time < 50 ms across 3 consecutive rounds; raw CSV required; avg FPS not used as substitute",
   "r5Baseline": {
     "production": [

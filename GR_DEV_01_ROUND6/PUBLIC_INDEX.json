@@ -3,7 +3,7 @@
   "branch": "gr-dev-01-round6",
   "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
   "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
-  "generatedAtUtc": "2026-12-29T23:29:20.095265+00:00",
+  "generatedAtUtc": "2026-12-29T23:32:35.948614+00:00",
   "verdicts": {
     "ground": "PARTIAL",
     "vegetation": "PARTIAL",
@@ -26,7 +26,7 @@
     {
       "path": "A_VISUAL_STANDARD/existing_asset_audit.json",
       "bytes": 2987,
-      "sha256": "E0970B68CAE3A7758F29005071E2F780775E9E55FFB38F06CC6229FAC46FEB7A"
+      "sha256": "D62DC32A015477C6FDE76C74236C2059498CC69343F0EC6269739C40FAC66648"
     },
     {
       "path": "A_VISUAL_STANDARD/visual_standard.md",
@@ -265,8 +265,8 @@
     },
     {
       "path": "GR-DEV-01-ROUND6-FINAL-REPORT.md",
-      "bytes": 24622,
-      "sha256": "00451F66DB0A83F1963EDC207F4E51C1BF9DF6089EF7A90C73BB4279E4B05B42"
+      "bytes": 25573,
+      "sha256": "788CB9F94D7853E60A8D05D707BD34DC9576477D8AEDB5D5DF0D8C2BB62A8B8F"
     },
     {
       "path": "GR-DEV-01-ROUND6-VISUAL-STANDARD.md",
@@ -496,7 +496,7 @@
     {
       "path": "I_PERFORMANCE/perf_comparison_r5_r6.json",
       "bytes": 5512,
-      "sha256": "84B19D344A0791D9F84EC4755717F33447C689A20FDC37757D4DDC34EC466A84"
+      "sha256": "A63E04E00509E6014080095C272C37A73FC0EFD8C1AF5756774749D1D69D9EFC"
     },
     {
       "path": "I_PERFORMANCE/perf_methodology.md",
@@ -691,7 +691,7 @@
     {
       "path": "J_PLAYMODESTABILITY/stability_summary.json",
       "bytes": 3319,
-      "sha256": "A314966274ADDBBDE0C74E750633FA4FBACB5C925915C7444D0C053FDCD1D39A"
+      "sha256": "F7E85FEF524C2B2EFD8DD04C48747FAA551D89234A22CA30A632E16E00B558B4"
     },
     {
       "path": "K_ANDROID_SHADER/android_build_real.log",
@@ -1071,7 +1071,7 @@
     {
       "path": "MANIFEST.json",
       "bytes": 1245,
-      "sha256": "F74E8BCC1A91AE7A92068C847CC5386682F92D6C0D00AF551FEDE9D01F2C1DFC"
+      "sha256": "89CDD6621CC09B9EE6C023D373CB3CD4E6032D36296D5276810ED6C2BC66EBC7"
     },
     {
       "path": "M_BUILD_TESTS/build_notes.json",
@@ -1096,7 +1096,7 @@
     {
       "path": "M_BUILD_TESTS/test_summary.json",
       "bytes": 1387,
-      "sha256": "087E491FC680DE0D2528D15C27D4C72A414655349705D3961E665C45FA85A479"
+      "sha256": "5720838CDFC9E1E0347DFCD235004C7F9CB0BCEBFDC1B5F6EA18577DEAEE2E55"
     },
     {
       "path": "N_PROTECTION_GIT/baseline_summary.json",
@@ -1121,7 +1121,7 @@
     {
       "path": "N_PROTECTION_GIT/git_report.json",
       "bytes": 8534,
-      "sha256": "6EFA598128F313D5D4593EE6D3377A1CEE5FA7A57A0376834461B6BDFD935FDC"
+      "sha256": "8EE9B5D2066CF1455CAF50C5CA001937173002110522315623A4B1ADC2E0A9A7"
     },
     {
       "path": "N_PROTECTION_GIT/protection_verification.json",
