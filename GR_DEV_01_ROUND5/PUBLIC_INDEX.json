@@ -6,7 +6,7 @@
   "localDevCommit": "8b9da51115d91a766d64972834d8b10d7339a159",
   "round4Baseline": "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa",
   "formalHeadProtected": "90dde4078dbe311ead4e6c92a214cd12d2270012",
-  "incompleteStatus": "PENDING_PUSH_AND_ANONYMOUS_READBACK",
+  "incompleteStatus": "VERIFIED_ANONYMOUS_READBACK",
   "keyEntries": [
     {
       "path": "README.md",
@@ -128,5 +128,49 @@
     "playmode_isolated_by_class": "74/74",
     "playmode_single_process_full_run": "HUNG_4_ATTEMPTS"
   },
-  "disclaimer": "MainAgent自评，不构成ChatGPT独立审查结论；不签署美术/UI/产品整体PASS。"
+  "disclaimer": "MainAgent自评，不构成ChatGPT独立审查结论；不签署美术/UI/产品整体PASS。",
+  "anonymousReadback": {
+    "verifiedBranchSha": "c4c66f2bf9a1839e42b564c5dd71c676a27affef",
+    "anonymousClone": "git clone --depth 1 --branch gr-dev-01-round5",
+    "remoteMatchesClone": true,
+    "filesCompared": 228,
+    "bytesCompared": 163006593,
+    "mismatches": 0,
+    "missingInRemote": 0,
+    "extraInRemote": 0,
+    "rawGithubChecks": [
+      {
+        "path": "FINAL_REPORT.md",
+        "http": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "PUBLIC_INDEX.json",
+        "http": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "F_PERFORMANCE/perf_comparison_r4_r5.json",
+        "http": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "F_PERFORMANCE/final2_r1/raw_csv/perf_raw_production.csv",
+        "http": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "A_ENVIRONMENT/playmode_r5/01_playmode_r51_blue_cluster_overview.png",
+        "http": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "G_BUILD_TESTS/r5_editmode_final.xml",
+        "http": 200,
+        "matchesLocal": true
+      }
+    ],
+    "protectedBranchesUnchanged": true,
+    "note": "MainAgent self-verification, not ChatGPT independent acceptance."
+  }
 }
