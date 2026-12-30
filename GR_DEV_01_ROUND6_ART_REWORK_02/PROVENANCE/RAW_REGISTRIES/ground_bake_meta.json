@@ -1,0 +1,167 @@
+{
+  "generated_by": "bake_ground_r2.py",
+  "source_policy": "CC0 Poly Haven 2K photo textures, offline composited into one 88m x 74m terrain material; no AI imagery",
+  "world_rect": {
+    "x0": -16.0,
+    "z0": -22.0,
+    "width_m": 88.0,
+    "height_m": 74.0
+  },
+  "bake_resolution": {
+    "albedo": [
+      4096,
+      3444
+    ],
+    "normal": [
+      2048,
+      1722
+    ],
+    "arm": [
+      2048,
+      1722
+    ]
+  },
+  "layout": {
+    "house": {
+      "x": 15.5,
+      "z": 11.0,
+      "yaw": 8.0
+    },
+    "ruin": {
+      "x": 29.2,
+      "z": 11.8,
+      "yaw": 172.0
+    },
+    "rocks": {
+      "x": 42.0,
+      "z": 8.8
+    },
+    "trees_cluster": {
+      "x": 46.8,
+      "z": 15.8
+    },
+    "factory": {
+      "x": 37.8,
+      "z": 31.0,
+      "yaw": 180.0
+    },
+    "crater": {
+      "x": 32.85,
+      "z": 16.35,
+      "radius": 1.75,
+      "depth_m": 0.34
+    },
+    "road_polyline": [
+      [
+        -18.0,
+        21.2
+      ],
+      [
+        -6.0,
+        20.6
+      ],
+      [
+        5.0,
+        21.4
+      ],
+      [
+        15.5,
+        22.5
+      ],
+      [
+        24.5,
+        22.0
+      ],
+      [
+        33.5,
+        21.0
+      ],
+      [
+        43.0,
+        22.2
+      ],
+      [
+        53.0,
+        23.4
+      ],
+      [
+        63.0,
+        22.8
+      ],
+      [
+        74.0,
+        23.8
+      ]
+    ],
+    "road_width_m": 4.3,
+    "driveway_polyline": [
+      [
+        37.8,
+        21.4
+      ],
+      [
+        38.1,
+        25.0
+      ],
+      [
+        37.6,
+        28.6
+      ],
+      [
+        37.9,
+        34.0
+      ]
+    ],
+    "house_path": [
+      [
+        15.35,
+        16.1
+      ],
+      [
+        15.55,
+        18.3
+      ],
+      [
+        16.1,
+        20.2
+      ],
+      [
+        16.25,
+        21.8
+      ]
+    ],
+    "ruin_path": [
+      [
+        29.0,
+        15.4
+      ],
+      [
+        28.5,
+        18.0
+      ],
+      [
+        26.5,
+        20.2
+      ],
+      [
+        25.0,
+        21.9
+      ]
+    ]
+  },
+  "layers": {
+    "meadow": "grass_ground / grass_path_2 / aerial_grass_rock / sparse_grass (softmax 4-way mosaic + scattered soil patches)",
+    "forest_floor": "forest_floor / brown_mud_leaves_01 / grass_path_3",
+    "worn_soil": "dry_ground_01 / dry_mud_field_001 / brown_mud_leaves_01 / farm_soil / stony_dirt_path",
+    "road": "dry_mud_field_001 / dry_ground_01 / gravel_road / stony_dirt_path + muddy_tracks/farm_soil ruts + wet puddles + centre grass strip",
+    "yard": "gravel_road / dry_mud_field_001 / stony_dirt_path / dry_ground_01 + concrete_floor_worn_001 apron + oil stains + driveway ruts",
+    "ruin_blast": "soot, ash, brick dust, crater, ejecta ring (baked masks + geometry displacement)"
+  },
+  "stats": {
+    "albedo_mean_srgb": [
+      100.4821548461914,
+      93.57144927978516,
+      55.054229736328125
+    ]
+  }
+}

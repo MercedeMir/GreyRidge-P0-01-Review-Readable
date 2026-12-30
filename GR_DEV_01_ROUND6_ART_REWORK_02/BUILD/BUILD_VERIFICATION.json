@@ -1,0 +1,27 @@
+{
+  "task": "GR-DEV-01-R6-ART-REWORK-02",
+  "generatedAtUtc": "2026-12-30T09:47:35Z",
+  "record": {
+    "target": "StandaloneWindows64",
+    "unityVersion": "6000.7.0f1",
+    "builtAtUtc": "2026-12-30T09:43:46.9353950Z",
+    "buildOptions": "None (Release, non-Development)",
+    "enableFrameTimingStats": true,
+    "scriptingBackend": "Mono2x",
+    "graphicsApi": "Direct3D11",
+    "scriptingDefines": "GR_CLOSEOUT_VERIFY;GR_DEV01_ROUND3_VERIFY",
+    "scenes": "Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity",
+    "exe": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/PC/GreyRidgeFrontline_R6_Win64.exe",
+    "exeBytes": 575488,
+    "exeSha256": "7f9c820919ec26686c2eb043e2c920a0c045c5fe78350df93638f22f1b745f54",
+    "buildDirFiles": 197,
+    "buildDirTotalBytes": 797102625,
+    "result": "Succeeded",
+    "totalErrors": 0,
+    "totalWarnings": 30,
+    "buildSeconds": 83.5
+  },
+  "scope": "Windows StandaloneWindows64 Release build check reusing isolated DEV01 GRDev01Round6Build.Run -grr6build pc",
+  "note": "Build verifies the DEV01 project (including the new REWORK-02 scripts/assets/compiled code) still builds and the original build entry completes. The gold-sample bench P1GoldSampleR2.Build is invoked by the capture Editor entry in batchmode for visual inspection; this production Windows build is not a playable gold-sample level and does not integrate the sample into gameplay flow. REWORK-01 PC build folder was backed up to Builds/Round6_PC_REWORK01 before this build.",
+  "androidBuild": "NOT RUN this round (no Android build requested/performed in REWORK-02); historical Android Shader Unsupported not marked resolved."
+}

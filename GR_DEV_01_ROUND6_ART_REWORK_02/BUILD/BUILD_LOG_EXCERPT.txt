@@ -1,0 +1,13 @@
+[GRR6Build] RUN_START what=pc at=17:42:21
+[GRR6Build] STEP 1 scenes_enumerated
+[GRR6Build] STEP 2 scenes=2
+[GRR6Build] STEP 3 settings_basic_start
+[GRR6Build] STEP 4 appid
+[GRR6Build] STEP 5 backend
+[GRR6Build] STEP 6 gfx
+[GRR6Build] STEP 7 window
+[GRR6Build] STEP 8 defines
+[GRR6Build] STEP 9 buildplayer_prepare frameTimingStats=True
+[GRR6Build] PC_BUILD_START exe=E:\Game_AI_Agent\GreyRidgeGame_DEV01\Builds\Round6\PC\GreyRidgeFrontline_R6_Win64.exe scenes=Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity unity=6000.7.0f1 backend=Mono2x gfx=D3D11 defines=GR_CLOSEOUT_VERIFY;GR_DEV01_ROUND3_VERIFY options=None(Release)
+[GRR6Build] PC_BUILD_REPORT result=Succeeded errors=0 warnings=30 bytes=797101812 sec=83.5
+[GRR6Build] PC_BUILD_OK bytes=575488 sha256=7f9c820919ec26686c2eb043e2c920a0c045c5fe78350df93638f22f1b745f54

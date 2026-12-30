@@ -1,0 +1,69 @@
+{
+  "schema": "GR-DEV-01 R6 ART-REWORK-02 test summary v1",
+  "generatedAtUtc": "2026-12-30T09:47:35Z",
+  "task": "GR-DEV-01-R6-ART-REWORK-02",
+  "unityVersion": "6000.7.0f1",
+  "buildTarget": "StandaloneWindows64",
+  "editMode": {
+    "sourceXml": "TESTS/editmode_results_PASS_399of399.xml",
+    "log": "TESTS/LOGS/editmode.log",
+    "testcasecount": "399",
+    "result": "Passed",
+    "total": 399,
+    "passed": 399,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0,
+    "duration": "20.8466766",
+    "start-time": "2026-12-30 09:20:19Z",
+    "end-time": "2026-12-30 09:20:40Z",
+    "durationSeconds": 20.8466766,
+    "failedTests": []
+  },
+  "playModeFirstAttempt": {
+    "sourceXml": "TESTS/playmode_results_first_attempt_73of74.xml",
+    "log": "TESTS/LOGS/playmode_first_attempt.log",
+    "testcasecount": "74",
+    "result": "Failed(Child)",
+    "total": 74,
+    "passed": 73,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0,
+    "duration": "334.7732805",
+    "start-time": "2026-12-30 09:22:13Z",
+    "end-time": "2026-12-30 09:27:48Z",
+    "durationSeconds": 334.7732805,
+    "failedTests": [
+      {
+        "fullname": "GreyRidge.P1.Tests.PlayMode.P1Round5PlayModeTests.R5_LoadWarmup_Completes_With_TankVisuals_And_FxPool_Items",
+        "result": "Failed",
+        "duration": "15.878884",
+        "message": "P1R5Warmup 必须在加载阶段完成（不得卡死/跳过）\n  Expected: True\n  But was:  False",
+        "stack": "at GreyRidge.P1.Tests.PlayMode.P1Round5PlayModeTests+<R5_LoadWarmup_Completes_With_TankVisuals_And_FxPool_Items>d__4.MoveNext () [0x00076] in E:\\Game_AI_Agent\\GreyRidgeGame_DEV01\\Assets\\Tests\\PlayMode\\P1Round5PlayModeTests.cs:44\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@952f6b43970a\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:52"
+      }
+    ]
+  },
+  "playModeRetry1": {
+    "sourceXml": "TESTS/playmode_results_retry1_PASS_74of74.xml",
+    "log": "TESTS/LOGS/playmode_retry1.log",
+    "testcasecount": "74",
+    "result": "Passed",
+    "total": 74,
+    "passed": 74,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0,
+    "duration": "337.902674",
+    "start-time": "2026-12-30 09:30:14Z",
+    "end-time": "2026-12-30 09:35:52Z",
+    "durationSeconds": 337.902674,
+    "failedTests": []
+  },
+  "conclusion": "EditMode 399/399 PASS. PlayMode first attempt 73/74: only P1Round5PlayModeTests.R5_LoadWarmup_Completes_With_TankVisuals_And_FxPool_Items failed with 'P1R5Warmup 必须在加载阶段完成' after 15.88s (a load-warmup timing timeout in cold batchmode). Immediate rerun without any code change passed 74/74 (337.9s). The flaky warmup failure is recorded honestly; this round does not claim to have fixed PlayMode warmup stability or historical PlayMode hang issues.",
+  "notRun": [
+    "Android EditMode/PlayMode on device",
+    "Android build (NOT RUN this round)",
+    "Performance profiling / FPS measurement (NOT RUN)"
+  ]
+}

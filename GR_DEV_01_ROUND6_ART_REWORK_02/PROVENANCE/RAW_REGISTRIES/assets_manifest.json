@@ -1,0 +1,1182 @@
+{
+  "tree_acacia": {
+    "name": "tree_acacia",
+    "fbx": "tree_acacia.fbx",
+    "source_asset": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.045,
+    "tris_before": 2062487,
+    "tris_after": 92811,
+    "height_scale": 1.3569030473414636,
+    "dimensions_m": [
+      3.959,
+      5.829,
+      6.2
+    ],
+    "material_order_blender": [
+      "tree_small_02_branches",
+      "tree_small_02_leaves",
+      "tree_small_02_trunk"
+    ],
+    "slots": [
+      {
+        "slot": "tree_small_02_leaves",
+        "kind": "foliage",
+        "diff": "tree_small_02_leaves_diff",
+        "nor": "tree_small_02_leaves_nor_gl",
+        "arm": "tree_small_02_leaves_arm"
+      },
+      {
+        "slot": "tree_small_02_branches",
+        "kind": "surface",
+        "diff": "tree_small_02_branch_diff",
+        "nor": "tree_small_02_branch_nor_gl",
+        "arm": "tree_small_02_branch_arm"
+      },
+      {
+        "slot": "tree_small_02_trunk",
+        "kind": "surface",
+        "diff": "tree_small_02_diff",
+        "nor": "tree_small_02_nor_gl",
+        "arm": "tree_small_02_arm"
+      }
+    ],
+    "fbx_bytes": 9589052,
+    "fbx_sha256": "b4d659d617414b0c77b1bd28eb38c9e5fe21c0c663fe257dabd43850cbdd18a7"
+  },
+  "tree_oak_a": {
+    "name": "tree_oak_a",
+    "fbx": "tree_oak_a.fbx",
+    "source_asset": "island_tree_01",
+    "source_object": "island_tree_01_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.07,
+    "tris_before": 1599403,
+    "tris_after": 111958,
+    "height_scale": 1.7107522816331993,
+    "dimensions_m": [
+      8.135,
+      8.244,
+      8.6
+    ],
+    "material_order_blender": [
+      "island_tree_01",
+      "island_tree_01_leaves",
+      "island_tree_01_branches"
+    ],
+    "slots": [
+      {
+        "slot": "island_tree_01_leaves",
+        "kind": "foliage",
+        "diff": "island_tree_01_leaves_diff",
+        "nor": "island_tree_01_leaves_nor_gl",
+        "arm": "island_tree_01_leaves_arm"
+      },
+      {
+        "slot": "island_tree_01_branches",
+        "kind": "surface",
+        "diff": "island_tree_01_branches_diff",
+        "nor": "island_tree_01_branches_nor_gl",
+        "arm": "island_tree_01_branches_arm"
+      },
+      {
+        "slot": "island_tree_01",
+        "kind": "surface",
+        "diff": "island_tree_01_diff",
+        "nor": "island_tree_01_nor_gl",
+        "arm": "island_tree_01_arm"
+      }
+    ],
+    "fbx_bytes": 8593948,
+    "fbx_sha256": "f9e55ef5219daddcefba833082834fe2f09d31b10892454c78f956b022582ffa"
+  },
+  "tree_oak_b": {
+    "name": "tree_oak_b",
+    "fbx": "tree_oak_b.fbx",
+    "source_asset": "island_tree_02",
+    "source_object": "island_tree_02_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.09,
+    "tris_before": 1072212,
+    "tris_after": 96499,
+    "height_scale": 2.113298956945981,
+    "dimensions_m": [
+      8.715,
+      8.604,
+      7.2
+    ],
+    "material_order_blender": [
+      "island_tree_02",
+      "island_tree_02_leaves",
+      "island_tree_02_branches"
+    ],
+    "slots": [
+      {
+        "slot": "island_tree_02_leaves",
+        "kind": "foliage",
+        "diff": "island_tree_02_leaves_diff",
+        "nor": "island_tree_02_leaves_nor_gl",
+        "arm": "island_tree_02_leaves_arm"
+      },
+      {
+        "slot": "island_tree_02_branches",
+        "kind": "surface",
+        "diff": "island_tree_02_branches_diff",
+        "nor": "island_tree_02_branches_nor_gl",
+        "arm": "island_tree_02_branches_arm"
+      },
+      {
+        "slot": "island_tree_02",
+        "kind": "surface",
+        "diff": "island_tree_02_diff",
+        "nor": "island_tree_02_nor_gl",
+        "arm": "island_tree_02_arm"
+      }
+    ],
+    "fbx_bytes": 6725276,
+    "fbx_sha256": "730f78ec068cc92a28aaaf6ed8bb9dad7cc8a366795b8f0a8c352867fcdc249a"
+  },
+  "tree_jacaranda": {
+    "name": "tree_jacaranda",
+    "fbx": "tree_jacaranda.fbx",
+    "source_asset": "jacaranda_tree",
+    "source_object": "jacaranda_tree_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.033,
+    "tris_before": 3863832,
+    "tris_after": 127506,
+    "height_scale": 0.5247132677251451,
+    "dimensions_m": [
+      12.794,
+      10.068,
+      10.2
+    ],
+    "material_order_blender": [
+      "jacaranda_tree_branches",
+      "jacaranda_tree_trunk",
+      "jacaranda_tree_leaves"
+    ],
+    "slots": [
+      {
+        "slot": "jacaranda_tree_leaves",
+        "kind": "foliage",
+        "diff": "jacaranda_tree_leaves_diff",
+        "nor": "jacaranda_tree_leaves_nor_gl",
+        "arm": "jacaranda_tree_leaves_arm"
+      },
+      {
+        "slot": "jacaranda_tree_branches",
+        "kind": "surface",
+        "diff": "jacaranda_tree_branches_diff",
+        "nor": "jacaranda_tree_branches_nor_gl",
+        "arm": "jacaranda_tree_branches_arm"
+      },
+      {
+        "slot": "jacaranda_tree_trunk",
+        "kind": "surface",
+        "diff": "jacaranda_tree_trunk_diff",
+        "nor": "jacaranda_tree_trunk_nor_gl",
+        "arm": "jacaranda_tree_trunk_arm"
+      }
+    ],
+    "fbx_bytes": 15719148,
+    "fbx_sha256": "ab69e7cc650fe4ceff3f06162111017f362cea726d49f94b5603e4e17a76faf8"
+  },
+  "tree_fir_a": {
+    "name": "tree_fir_a",
+    "fbx": "tree_fir_a.fbx",
+    "source_asset": "fir_tree_01",
+    "source_object": "fir_tree_01_a_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.026,
+    "tris_before": 4176819,
+    "tris_after": 108597,
+    "height_scale": 0.8190174161873383,
+    "dimensions_m": [
+      5.349,
+      5.26,
+      15.5
+    ],
+    "material_order_blender": [
+      "fir_tree_01_bark",
+      "fir_tree_01_trunk_a",
+      "fir_tree_01_twig",
+      "fir_tree_01_dead_branches"
+    ],
+    "slots": [
+      {
+        "slot": "fir_tree_01_twig",
+        "kind": "foliage",
+        "diff": "fir_tree_01_twig_diff",
+        "nor": "fir_tree_01_twig_nor_gl",
+        "arm": "fir_tree_01_twig_arm"
+      },
+      {
+        "slot": "fir_tree_01_bark",
+        "kind": "surface",
+        "diff": "fir_tree_01_bark_diff",
+        "nor": "fir_tree_01_bark_nor_gl",
+        "arm": "fir_tree_01_bark_arm"
+      },
+      {
+        "slot": "fir_tree_01_trunk_a",
+        "kind": "surface",
+        "diff": "fir_tree_01_trunk_a_diff",
+        "nor": "fir_tree_01_trunk_a_nor_gl",
+        "arm": "fir_tree_01_trunk_a_arm"
+      },
+      {
+        "slot": "fir_tree_01_dead_branches",
+        "kind": "surface",
+        "diff": "fir_tree_01_bark_diff",
+        "nor": "fir_tree_01_bark_nor_gl",
+        "arm": "fir_tree_01_bark_arm"
+      }
+    ],
+    "fbx_bytes": 27415980,
+    "fbx_sha256": "663c1820d87aacdd2dfcdbefed8e2b4d626cc9cbb8e65e3ce2e1350413eb42f6"
+  },
+  "tree_fir_c": {
+    "name": "tree_fir_c",
+    "fbx": "tree_fir_c.fbx",
+    "source_asset": "fir_tree_01",
+    "source_object": "fir_tree_01_c_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.22,
+    "tris_before": 505494,
+    "tris_after": 111208,
+    "height_scale": 0.8815078732862601,
+    "dimensions_m": [
+      5.557,
+      5.257,
+      12.8
+    ],
+    "material_order_blender": [
+      "fir_tree_01_bark",
+      "fir_tree_01_twig",
+      "fir_tree_01_dead_branches",
+      "fir_tree_01_trunk_c"
+    ],
+    "slots": [
+      {
+        "slot": "fir_tree_01_twig",
+        "kind": "foliage",
+        "diff": "fir_tree_01_twig_diff",
+        "nor": "fir_tree_01_twig_nor_gl",
+        "arm": "fir_tree_01_twig_arm"
+      },
+      {
+        "slot": "fir_tree_01_bark",
+        "kind": "surface",
+        "diff": "fir_tree_01_bark_diff",
+        "nor": "fir_tree_01_bark_nor_gl",
+        "arm": "fir_tree_01_bark_arm"
+      },
+      {
+        "slot": "fir_tree_01_dead_branches",
+        "kind": "surface",
+        "diff": "fir_tree_01_bark_diff",
+        "nor": "fir_tree_01_bark_nor_gl",
+        "arm": "fir_tree_01_bark_arm"
+      },
+      {
+        "slot": "fir_tree_01_trunk_c",
+        "kind": "surface",
+        "diff": "fir_tree_01_trunk_b_diff",
+        "nor": "fir_tree_01_trunk_b_nor_gl",
+        "arm": "fir_tree_01_trunk_b_arm"
+      }
+    ],
+    "fbx_bytes": 10345276,
+    "fbx_sha256": "06b8cb88a603adad9fc3ff2c2cd1bd07e1d550d22c502f7a7064083cb0c2d9ec"
+  },
+  "dead_log": {
+    "name": "dead_log",
+    "fbx": "dead_log.fbx",
+    "source_asset": "dead_tree_trunk_02",
+    "source_object": "dead_tree_trunk_02",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.45,
+    "tris_before": 83128,
+    "tris_after": 37407,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      4.052,
+      1.056,
+      1.057
+    ],
+    "material_order_blender": [
+      "dead_tree_trunk_02"
+    ],
+    "slots": [
+      {
+        "slot": "dead_tree_trunk_02",
+        "kind": "surface",
+        "diff": "dead_tree_trunk_02_diff",
+        "nor": "dead_tree_trunk_02_nor_gl",
+        "arm": "dead_tree_trunk_02_arm"
+      }
+    ],
+    "fbx_bytes": 1419020,
+    "fbx_sha256": "d6624408933a5cc6740d4fa099ce7b491860f071f2f3c36a977a5ef8c9833788"
+  },
+  "boulder_hero": {
+    "name": "boulder_hero",
+    "fbx": "boulder_hero.fbx",
+    "source_asset": "boulder_01",
+    "source_object": "boulder_01",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 66122,
+    "tris_after": 66122,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.272,
+      1.83,
+      1.004
+    ],
+    "material_order_blender": [
+      "boulder_01"
+    ],
+    "slots": [
+      {
+        "slot": "boulder_01",
+        "kind": "surface",
+        "diff": "boulder_01_diff",
+        "nor": "boulder_01_nor_gl",
+        "arm": "boulder_01_arm"
+      }
+    ],
+    "fbx_bytes": 3666972,
+    "fbx_sha256": "048c6d52afe95d95e21618901d93e69137ca67bbfe544697578b886b1510b383"
+  },
+  "boulder_nama_a": {
+    "name": "boulder_nama_a",
+    "fbx": "boulder_nama_a.fbx",
+    "source_asset": "namaqualand_boulder_02",
+    "source_object": "boulder_02",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.35,
+    "tris_before": 97964,
+    "tris_after": 34286,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.533,
+      1.234,
+      0.883
+    ],
+    "material_order_blender": [
+      "boulder_02"
+    ],
+    "slots": [
+      {
+        "slot": "boulder_02",
+        "kind": "surface",
+        "diff": "namaqualand_boulder_02_diff",
+        "nor": "namaqualand_boulder_02_nor_gl",
+        "arm": "namaqualand_boulder_02_arm"
+      }
+    ],
+    "fbx_bytes": 1333420,
+    "fbx_sha256": "8de231fb8fd9f9de02888d81dce732b26f1db134d930839fdee1251666cc366f"
+  },
+  "boulder_nama_b": {
+    "name": "boulder_nama_b",
+    "fbx": "boulder_nama_b.fbx",
+    "source_asset": "namaqualand_boulder_03",
+    "source_object": "boulder_03_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.4,
+    "tris_before": 64826,
+    "tris_after": 25929,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.407,
+      3.065,
+      1.473
+    ],
+    "material_order_blender": [
+      "boulder_03"
+    ],
+    "slots": [
+      {
+        "slot": "boulder_03",
+        "kind": "surface",
+        "diff": "namaqualand_boulder_03_diff",
+        "nor": "namaqualand_boulder_03_nor_gl",
+        "arm": "namaqualand_boulder_03_arm"
+      }
+    ],
+    "fbx_bytes": 929068,
+    "fbx_sha256": "f85df74d15e068cf6a7842b8bfb53c54c46cfd9ad163c63b9403d44c2c78c797"
+  },
+  "rock_face": {
+    "name": "rock_face",
+    "fbx": "rock_face.fbx",
+    "source_asset": "rock_face_01",
+    "source_object": "rock_face_01",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 20174,
+    "tris_after": 20174,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      4.954,
+      3.827,
+      3.564
+    ],
+    "material_order_blender": [
+      "rock_face_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_face_01",
+        "kind": "surface",
+        "diff": "rock_face_01_diff",
+        "nor": "rock_face_01_nor_gl",
+        "arm": "rock_face_01_arm"
+      }
+    ],
+    "fbx_bytes": 709068,
+    "fbx_sha256": "bae621842d0c81d1094b548a9ec7999ef9b2736140394e2087506fd6312141bc"
+  },
+  "bush_rooibos_a": {
+    "name": "bush_rooibos_a",
+    "fbx": "bush_rooibos_a.fbx",
+    "source_asset": "wild_rooibos_bush",
+    "source_object": "wild_rooibos_bush_a",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.8,
+    "tris_before": 13151,
+    "tris_after": 10520,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.697,
+      0.843,
+      0.539
+    ],
+    "material_order_blender": [
+      "wild_rooibos_bush_twigs",
+      "wild_rooibos_bush_leaves",
+      "wild_rooibos_bush"
+    ],
+    "slots": [
+      {
+        "slot": "wild_rooibos_bush_twigs",
+        "kind": "foliage",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      },
+      {
+        "slot": "wild_rooibos_bush_leaves",
+        "kind": "foliage",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      },
+      {
+        "slot": "wild_rooibos_bush",
+        "kind": "surface",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      }
+    ],
+    "fbx_bytes": 524332,
+    "fbx_sha256": "035a0df5cdaf836a6eb52678f575c1c7247136ceb0abe3f4c8c42035eee7aa61"
+  },
+  "bush_rooibos_b": {
+    "name": "bush_rooibos_b",
+    "fbx": "bush_rooibos_b.fbx",
+    "source_asset": "wild_rooibos_bush",
+    "source_object": "wild_rooibos_bush_b",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.8,
+    "tris_before": 6287,
+    "tris_after": 5029,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.524,
+      0.475,
+      0.541
+    ],
+    "material_order_blender": [
+      "wild_rooibos_bush_twigs",
+      "wild_rooibos_bush_leaves",
+      "wild_rooibos_bush"
+    ],
+    "slots": [
+      {
+        "slot": "wild_rooibos_bush_twigs",
+        "kind": "foliage",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      },
+      {
+        "slot": "wild_rooibos_bush_leaves",
+        "kind": "foliage",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      },
+      {
+        "slot": "wild_rooibos_bush",
+        "kind": "surface",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      }
+    ],
+    "fbx_bytes": 263516,
+    "fbx_sha256": "0e79f689f6f4ed6be409a213d0e937b4160154085e7182aff85b5301688e7103"
+  },
+  "bush_rooibos_c": {
+    "name": "bush_rooibos_c",
+    "fbx": "bush_rooibos_c.fbx",
+    "source_asset": "wild_rooibos_bush",
+    "source_object": "wild_rooibos_bush_c",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.8,
+    "tris_before": 4204,
+    "tris_after": 3363,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.425,
+      0.472,
+      0.448
+    ],
+    "material_order_blender": [
+      "wild_rooibos_bush_twigs",
+      "wild_rooibos_bush_leaves",
+      "wild_rooibos_bush"
+    ],
+    "slots": [
+      {
+        "slot": "wild_rooibos_bush_twigs",
+        "kind": "foliage",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      },
+      {
+        "slot": "wild_rooibos_bush_leaves",
+        "kind": "foliage",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      },
+      {
+        "slot": "wild_rooibos_bush",
+        "kind": "surface",
+        "diff": "wild_rooibos_bush_diff",
+        "nor": "wild_rooibos_bush_nor_gl",
+        "arm": "wild_rooibos_bush_arm"
+      }
+    ],
+    "fbx_bytes": 188332,
+    "fbx_sha256": "95216bf84de9cf2d55abc8f7619ed755f8a88114e1777134d71cbae454ae18b4"
+  },
+  "shrub02_a": {
+    "name": "shrub02_a",
+    "fbx": "shrub02_a.fbx",
+    "source_asset": "shrub_02",
+    "source_object": "shrub_02_a",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.7,
+    "tris_before": 7590,
+    "tris_after": 5313,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.312,
+      1.641,
+      1.689
+    ],
+    "material_order_blender": [
+      "shrub_02"
+    ],
+    "slots": [
+      {
+        "slot": "shrub_02",
+        "kind": "foliage",
+        "diff": "shrub_02_diff",
+        "nor": "shrub_02_nor_gl",
+        "arm": "shrub_02_arm"
+      }
+    ],
+    "fbx_bytes": 208652,
+    "fbx_sha256": "7e44c7e8878c949081e442ef20ed084bf0def81651267ab09f383d2bd50d4997"
+  },
+  "shrub02_b": {
+    "name": "shrub02_b",
+    "fbx": "shrub02_b.fbx",
+    "source_asset": "shrub_02",
+    "source_object": "shrub_02_b",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.7,
+    "tris_before": 5242,
+    "tris_after": 3669,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.11,
+      1.28,
+      1.506
+    ],
+    "material_order_blender": [
+      "shrub_02"
+    ],
+    "slots": [
+      {
+        "slot": "shrub_02",
+        "kind": "foliage",
+        "diff": "shrub_02_diff",
+        "nor": "shrub_02_nor_gl",
+        "arm": "shrub_02_arm"
+      }
+    ],
+    "fbx_bytes": 153052,
+    "fbx_sha256": "2670510ad6ec947ae10611bd24f7c485d20fee1940b90d77dc8c82e46e2f4717"
+  },
+  "shrub02_c": {
+    "name": "shrub02_c",
+    "fbx": "shrub02_c.fbx",
+    "source_asset": "shrub_02",
+    "source_object": "shrub_02_c",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.7,
+    "tris_before": 9234,
+    "tris_after": 6462,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.767,
+      2.285,
+      1.315
+    ],
+    "material_order_blender": [
+      "shrub_02"
+    ],
+    "slots": [
+      {
+        "slot": "shrub_02",
+        "kind": "foliage",
+        "diff": "shrub_02_diff",
+        "nor": "shrub_02_nor_gl",
+        "arm": "shrub_02_arm"
+      }
+    ],
+    "fbx_bytes": 252028,
+    "fbx_sha256": "04856951adf92fbd99d179f67c3739e3554822d74eeb5acf3751d18b21a8b0ad"
+  },
+  "shrub03_a": {
+    "name": "shrub03_a",
+    "fbx": "shrub03_a.fbx",
+    "source_asset": "shrub_03",
+    "source_object": "shrub_03_a",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 0.7,
+    "tris_before": 2385,
+    "tris_after": 1669,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.201,
+      0.151,
+      0.403
+    ],
+    "material_order_blender": [
+      "shrub_03"
+    ],
+    "slots": [
+      {
+        "slot": "shrub_03",
+        "kind": "foliage",
+        "diff": "shrub_03_diff",
+        "nor": "shrub_03_nor_gl",
+        "arm": "shrub_03_arm"
+      }
+    ],
+    "fbx_bytes": 85180,
+    "fbx_sha256": "e19e1dd9e59c57b010125297525d329bf571bb75ff3a3a1eb5508c4b8bbac760"
+  },
+  "fern_a": {
+    "name": "fern_a",
+    "fbx": "fern_a.fbx",
+    "source_asset": "fern_02",
+    "source_object": "fern_02_a",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 784,
+    "tris_after": 784,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.552,
+      0.613,
+      0.287
+    ],
+    "material_order_blender": [
+      "fern_02"
+    ],
+    "slots": [
+      {
+        "slot": "fern_02",
+        "kind": "foliage",
+        "diff": "fern_02_diff",
+        "nor": "fern_02_nor_gl",
+        "arm": "fern_02_arm"
+      }
+    ],
+    "fbx_bytes": 47868,
+    "fbx_sha256": "b9f5ef91be28a40b6cf69f77b60f1caf87801a706deb25ead7a2f832a59a25c2"
+  },
+  "fern_b": {
+    "name": "fern_b",
+    "fbx": "fern_b.fbx",
+    "source_asset": "fern_02",
+    "source_object": "fern_02_b",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 2384,
+    "tris_after": 2384,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.99,
+      0.894,
+      0.428
+    ],
+    "material_order_blender": [
+      "fern_02"
+    ],
+    "slots": [
+      {
+        "slot": "fern_02",
+        "kind": "foliage",
+        "diff": "fern_02_diff",
+        "nor": "fern_02_nor_gl",
+        "arm": "fern_02_arm"
+      }
+    ],
+    "fbx_bytes": 102188,
+    "fbx_sha256": "e55cdf0aca97bac288b2eeed7747814e2d81f1b34bc4a892328054c907c293a3"
+  },
+  "weed_a": {
+    "name": "weed_a",
+    "fbx": "weed_a.fbx",
+    "source_asset": "weed_plant_02",
+    "source_object": "weed_plant_02_a_LOD0",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 2967,
+    "tris_after": 2967,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      0.219,
+      0.291,
+      0.072
+    ],
+    "material_order_blender": [
+      "weed_plant_02"
+    ],
+    "slots": [
+      {
+        "slot": "weed_plant_02",
+        "kind": "foliage",
+        "diff": "weed_plant_02_diff",
+        "nor": "weed_plant_02_nor_gl",
+        "arm": "weed_plant_02_arm"
+      }
+    ],
+    "fbx_bytes": 127548,
+    "fbx_sha256": "47ba550fbcbf122c1c94e40a60490561754c07b424d7916a70297bf3b23358eb"
+  },
+  "rock_m01_01": {
+    "name": "rock_m01_01",
+    "fbx": "rock_m01_01.fbx",
+    "source_asset": "rock_moss_set_01",
+    "source_object": "rock_moss_set_01_rock01",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 11000,
+    "tris_after": 11000,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.238,
+      3.369,
+      1.473
+    ],
+    "material_order_blender": [
+      "rock_moss_set_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_01",
+        "kind": "surface",
+        "diff": "rock_moss_set_01_diff",
+        "nor": "rock_moss_set_01_nor_gl",
+        "arm": "rock_moss_set_01_arm"
+      }
+    ],
+    "fbx_bytes": 393052,
+    "fbx_sha256": "dd06f66ae2c0c6eeb192926c9861a9519e39533b9eb2b6b8e29ab02f10d292cf"
+  },
+  "rock_m01_02": {
+    "name": "rock_m01_02",
+    "fbx": "rock_m01_02.fbx",
+    "source_asset": "rock_moss_set_01",
+    "source_object": "rock_moss_set_01_rock02",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 10996,
+    "tris_after": 10996,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.655,
+      3.264,
+      1.262
+    ],
+    "material_order_blender": [
+      "rock_moss_set_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_01",
+        "kind": "surface",
+        "diff": "rock_moss_set_01_diff",
+        "nor": "rock_moss_set_01_nor_gl",
+        "arm": "rock_moss_set_01_arm"
+      }
+    ],
+    "fbx_bytes": 394972,
+    "fbx_sha256": "76f804f0354f1415d19a655d206e94474a9074c404d1a7397c3260cc2c1bb5fc"
+  },
+  "rock_m01_03": {
+    "name": "rock_m01_03",
+    "fbx": "rock_m01_03.fbx",
+    "source_asset": "rock_moss_set_01",
+    "source_object": "rock_moss_set_01_rock03",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 5000,
+    "tris_after": 5000,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.109,
+      2.08,
+      1.1
+    ],
+    "material_order_blender": [
+      "rock_moss_set_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_01",
+        "kind": "surface",
+        "diff": "rock_moss_set_01_diff",
+        "nor": "rock_moss_set_01_nor_gl",
+        "arm": "rock_moss_set_01_arm"
+      }
+    ],
+    "fbx_bytes": 187980,
+    "fbx_sha256": "faef1f48eb2b52c6030e7cf4f7d57a8b8be9d1b5d535941a47af85f6f32f3a17"
+  },
+  "rock_m01_04": {
+    "name": "rock_m01_04",
+    "fbx": "rock_m01_04.fbx",
+    "source_asset": "rock_moss_set_01",
+    "source_object": "rock_moss_set_01_rock04",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 10589,
+    "tris_after": 10589,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.128,
+      1.965,
+      1.768
+    ],
+    "material_order_blender": [
+      "rock_moss_set_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_01",
+        "kind": "surface",
+        "diff": "rock_moss_set_01_diff",
+        "nor": "rock_moss_set_01_nor_gl",
+        "arm": "rock_moss_set_01_arm"
+      }
+    ],
+    "fbx_bytes": 417932,
+    "fbx_sha256": "c37467a04f29453f19487bd2fdcf7ee38f762af5a33bb9a0a15e6866713f1ba3"
+  },
+  "rock_m01_05": {
+    "name": "rock_m01_05",
+    "fbx": "rock_m01_05.fbx",
+    "source_asset": "rock_moss_set_01",
+    "source_object": "rock_moss_set_01_rock05",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 16548,
+    "tris_after": 16548,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.817,
+      2.999,
+      1.205
+    ],
+    "material_order_blender": [
+      "rock_moss_set_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_01",
+        "kind": "surface",
+        "diff": "rock_moss_set_01_diff",
+        "nor": "rock_moss_set_01_nor_gl",
+        "arm": "rock_moss_set_01_arm"
+      }
+    ],
+    "fbx_bytes": 633052,
+    "fbx_sha256": "79c926a4f7752fe451f55ba9f763348e7df734028d3e5ef9275223f2194d24be"
+  },
+  "rock_m01_06": {
+    "name": "rock_m01_06",
+    "fbx": "rock_m01_06.fbx",
+    "source_asset": "rock_moss_set_01",
+    "source_object": "rock_moss_set_01_rock06",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 8994,
+    "tris_after": 8994,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.126,
+      2.757,
+      1.262
+    ],
+    "material_order_blender": [
+      "rock_moss_set_01"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_01",
+        "kind": "surface",
+        "diff": "rock_moss_set_01_diff",
+        "nor": "rock_moss_set_01_nor_gl",
+        "arm": "rock_moss_set_01_arm"
+      }
+    ],
+    "fbx_bytes": 306556,
+    "fbx_sha256": "504e6b2235d579a8ce3457a00e81c71a86cf1aefc0a7e46f5bf32936acb1c53d"
+  },
+  "rock_m02_07": {
+    "name": "rock_m02_07",
+    "fbx": "rock_m02_07.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock07",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 9826,
+    "tris_after": 9826,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.693,
+      1.215,
+      0.745
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 334172,
+    "fbx_sha256": "275bd838ab4db9813e82682dc6c91f7aba35036e5a32c14decbd1f18f731f510"
+  },
+  "rock_m02_08": {
+    "name": "rock_m02_08",
+    "fbx": "rock_m02_08.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock08",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 8000,
+    "tris_after": 8000,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.206,
+      0.984,
+      0.529
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 274172,
+    "fbx_sha256": "f4da0a8bf8d3f67283cb9255f822e5d2a567c32e6495d1c47cc91291c78e9e15"
+  },
+  "rock_m02_09": {
+    "name": "rock_m02_09",
+    "fbx": "rock_m02_09.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock09",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 7894,
+    "tris_after": 7894,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.629,
+      1.011,
+      0.61
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 270988,
+    "fbx_sha256": "be9320265b1d3ce6a180430b95b9ed14cfe37618d4902aaa403c0dcf1e009fe5"
+  },
+  "rock_m02_10": {
+    "name": "rock_m02_10",
+    "fbx": "rock_m02_10.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock10",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 8000,
+    "tris_after": 8000,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.203,
+      1.552,
+      0.768
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 275756,
+    "fbx_sha256": "6f8fa9de45bfe48e954452367691e01cedffbf5a0cc66f92fecaae247da2e827"
+  },
+  "rock_m02_11": {
+    "name": "rock_m02_11",
+    "fbx": "rock_m02_11.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock11",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 8000,
+    "tris_after": 8000,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.954,
+      1.529,
+      1.311
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 277948,
+    "fbx_sha256": "bcc6608fc6bbdbd7e396be08ba1ecbf8068cf65c0f735d6cd6d531af70f647a3"
+  },
+  "rock_m02_12": {
+    "name": "rock_m02_12",
+    "fbx": "rock_m02_12.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock12",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 7999,
+    "tris_after": 7999,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      1.58,
+      1.443,
+      0.736
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 280668,
+    "fbx_sha256": "07e8cc38fdfdba8693a0348b94edad9bafde1db614e5378a360eee9dec74c36b"
+  },
+  "rock_m02_13": {
+    "name": "rock_m02_13",
+    "fbx": "rock_m02_13.fbx",
+    "source_asset": "rock_moss_set_02",
+    "source_object": "rock_moss_set_02_rock13",
+    "source_license": "CC0 1.0 Universal (Poly Haven)",
+    "decimate_ratio": 1.0,
+    "tris_before": 7928,
+    "tris_after": 7928,
+    "height_scale": 1.0,
+    "dimensions_m": [
+      2.091,
+      1.138,
+      1.256
+    ],
+    "material_order_blender": [
+      "rock_moss_set_02"
+    ],
+    "slots": [
+      {
+        "slot": "rock_moss_set_02",
+        "kind": "surface",
+        "diff": "rock_moss_set_02_diff",
+        "nor": "rock_moss_set_02_nor_gl",
+        "arm": "rock_moss_set_02_arm"
+      }
+    ],
+    "fbx_bytes": 276556,
+    "fbx_sha256": "71dc4245f3c8758c1470977a0ad47cc5d756a53abc32d94c094f8e04aa57596c"
+  }
+}

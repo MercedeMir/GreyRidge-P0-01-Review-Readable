@@ -1,0 +1,229 @@
+{
+  "task": "GR-DEV-01-R6-ART-REWORK-02",
+  "scene": "Assets/_Project/Scenes/01_GreyboxBattle.unity",
+  "unity_version": "6000.7.0f1",
+  "lighting_manifest": "pcPipeline=PC_RPAsset hdr=True msaa=4 shadows=All shadowDist=72 cascades=4 sunEuler=(43.0, 324.0, 0.0) sunIntensity=1.36 shadowStrength=0.74 ambient=RGBA(0.550, 0.565, 0.560, 1.000) postFx=installed",
+  "camera_sequence": "Capture editor creates camera with fixed settings and steps through cases 0..21; SetPose(target, pitch, yaw, orthoSize, dist), SetPosePersp(target, pitch, yaw, fov, dist).",
+  "shots": [
+    {
+      "index": "A_rts_top_gold",
+      "group": "A",
+      "file": "A_rts_top_gold.png",
+      "resolution": "1920x1080",
+      "projection": "orthographic",
+      "pose_call": "SetPose(new Vector3(29.5f, 0.3f, 14.5f), 82f, 180f, 25.0f, 96f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "FD45B53A0874221D7EDC03F121F9ED55D3BD1F1B73F949E7F45C8E5551E6CD3D"
+    },
+    {
+      "index": "B_rts_oblique_gold",
+      "group": "B",
+      "file": "B_rts_oblique_gold.png",
+      "resolution": "1920x1080",
+      "projection": "orthographic",
+      "pose_call": "SetPose(new Vector3(29.5f, 0.8f, 15.5f), 47f, 192f, 23.0f, 86f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "6B779501F18170B44488EE98012355FD6D15C6FAF17CD3C60584BCA86578317B"
+    },
+    {
+      "index": "C1_ground_close",
+      "group": "C",
+      "file": "C1_ground_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(24.3f, G(24.3f, 18.6f) + 0.25f, 18.6f), 18f, 200f, 36f, 4.2f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "B64010014B4779B9072C1ED2E38F807EE0558254EC1E6E45EA362BC3239F89C6"
+    },
+    {
+      "index": "C2_ground_transition_mid",
+      "group": "C",
+      "file": "C2_ground_transition_mid.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(25.0f, G(25.0f, 16.5f) + 0.55f, 16.5f), 24f, 195f, 40f, 12f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "232C4FA3044A1F9EDCAF2ECE3DDBE8EA954BD87B8E5228F45AF015F92A615241"
+    },
+    {
+      "index": "C3_house_front_close",
+      "group": "C",
+      "file": "C3_house_front_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(h.x, hy + 2.20f, h.z), 12f, 181f, 38f, 15.5f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "0333CC4A1B8732D49ED11E998A29579841BC55B2D874ABEF0AB1D694BA0DA56B"
+    },
+    {
+      "index": "C4_house_corner_close",
+      "group": "C",
+      "file": "C4_house_corner_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(h.x + 0.5f, hy + 2.05f, h.z + 0.1f), 15f, 221f, 38f, 16.5f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "137D91186A0EE2C53273AAE1D8948051E3AFB5540482E052E242B33925DD6071"
+    },
+    {
+      "index": "C5_ruin_front_close",
+      "group": "C",
+      "file": "C5_ruin_front_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(r.x, ry + 1.55f, r.z), 16f, 187f, 40f, 16.5f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "C3B4B2902B9B403ED0C6BC3B5F599E9DC652A86C9775720529514673D1D18E8C"
+    },
+    {
+      "index": "C6_ruin_oblique",
+      "group": "C",
+      "file": "C6_ruin_oblique.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(r.x, ry + 1.55f, r.z), 25f, 226f, 40f, 19f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "D0D275E2E9B367E18AAEA9DE97693DAFF1ED5A7213A7B77084E515679E0CAE2D"
+    },
+    {
+      "index": "C7_rocks_close",
+      "group": "C",
+      "file": "C7_rocks_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(k.x, ky + 0.75f, k.z + 0.2f), 10f, 25f, 38f, 10.5f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "C180618493C1C131A59B295CF18C602190EFCB005CA26F27739BC760CF80F401"
+    },
+    {
+      "index": "C8_broadleaf_close",
+      "group": "C",
+      "file": "C8_broadleaf_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(46.8f, P1GoldSampleR2.HeightAt(46.8f, 15.0f) + 5.0f, 15.0f), 4f, 200f, 46f, 20f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "DAD9EBC8672D010F5745A2D882C3DB4CEC7EB8260CE55D00950DAACF84650806"
+    },
+    {
+      "index": "C9_conifer_close",
+      "group": "C",
+      "file": "C9_conifer_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(55.8f, P1GoldSampleR2.HeightAt(55.8f, 13.2f) + 6.0f, 13.2f), 5f, 202f, 42f, 18.5f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "C7F47C2B3BDAF4F62F66C9817647E23B97A5B280CED46A32DBF9F93746900100"
+    },
+    {
+      "index": "C10_deadwood_shrub_close",
+      "group": "C",
+      "file": "C10_deadwood_shrub_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(39.3f, P1GoldSampleR2.HeightAt(39.3f, 12.4f) + 1.25f, 12.4f), 8f, 172f, 38f, 11.5f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "280D151F920D9D3D4B1646BE831F760300F2EEC49F22BA10D2598AF6C10F3C91"
+    },
+    {
+      "index": "C11_shrub_close",
+      "group": "C",
+      "file": "C11_shrub_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(25.1f, P1GoldSampleR2.HeightAt(25.1f, 15.3f) + 0.35f, 15.3f), 20f, 4f, 36f, 2.9f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "0C2FEE93F331CD58FE6BBF48EE43E179084CB43DC6FE624ABCFE9C3F8E52C03B"
+    },
+    {
+      "index": "D1_environment_mid",
+      "group": "D",
+      "file": "D1_environment_mid.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(27.5f, 2.2f, 11.0f), 15f, 180f, 32f, 26f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "BF17E6DA2634910793F5A2AA2849B405B8D997986EC52758DC43C95DAF15952E"
+    },
+    {
+      "index": "D2_environment_oblique",
+      "group": "D",
+      "file": "D2_environment_oblique.png",
+      "resolution": "1920x1080",
+      "projection": "orthographic",
+      "pose_call": "SetPose(new Vector3(28.5f, 0.8f, 12.0f), 36f, 194f, 16.2f, 84f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "AD818DF4B2E868F1BA8576B9B42A38FE80D2146878BDDE62968F79A8CD246AFF"
+    },
+    {
+      "index": "D3_factory_environment_mid",
+      "group": "D",
+      "file": "D3_factory_environment_mid.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(34.5f, 2.4f, 24.0f), 11f, 0f, 38f, 25f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "A78C3426CE4362F5A92E16849567A73173252A7037AD6EC27624DB291707E519"
+    },
+    {
+      "index": "E1_gold_full_rts",
+      "group": "E",
+      "file": "E1_gold_full_rts.png",
+      "resolution": "1920x1080",
+      "projection": "orthographic",
+      "pose_call": "SetPose(new Vector3(29.0f, 0.8f, 14.5f), 55f, 188f, 26.0f, 92f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "A803D2390F3C965BAEB3818931FB602ED58E0458D5E53D483F38B658E3EFF31B"
+    },
+    {
+      "index": "F1_real_rts_distance",
+      "group": "F",
+      "file": "F1_real_rts_distance.png",
+      "resolution": "1920x1080",
+      "projection": "orthographic",
+      "pose_call": "SetPose(new Vector3(29.5f, 0.6f, 15.5f), 55f, 188f, 18.5f, 84f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "C4694C9A53E583C97CC5C8B9D7BB2A3BD1725142E1F2FED300EF70B2371ADFA1"
+    },
+    {
+      "index": "G1_factory_front",
+      "group": "G",
+      "file": "G1_factory_front.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(fpos.x, fy + 2.35f, fpos.z - 0.4f), 10f, 4f, 40f, 18f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "79E4C2103484D9F530D78016BBF1E6F28CC4B577798237D1219943D26FC481C1"
+    },
+    {
+      "index": "G2_factory_side",
+      "group": "G",
+      "file": "G2_factory_side.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(fpos.x, fy + 2.25f, fpos.z - 0.2f), 12f, 35f, 40f, 16f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "41CB3C11CBFDC8626320177C882F15ED42603BC9D207EAA884D2AB73B225A681"
+    },
+    {
+      "index": "G3_factory_rts",
+      "group": "G",
+      "file": "G3_factory_rts.png",
+      "resolution": "1920x1080",
+      "projection": "orthographic",
+      "pose_call": "SetPose(new Vector3(fpos.x, fy + 1.2f, fpos.z - 0.2f), 48f, 195f, 15.5f, 58f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "66F5AC2D330167910AAD4C219217ACBAF9F792028475352A1A508E45B074D0CA"
+    },
+    {
+      "index": "G4_factory_yard_close",
+      "group": "G",
+      "file": "G4_factory_yard_close.png",
+      "resolution": "1920x1080",
+      "projection": "perspective",
+      "pose_call": "SetPosePersp(new Vector3(fpos.x - 1.6f, fy + 0.7f, fpos.z - 3.7f), 12f, 12f, 42f, 8f)",
+      "camera_note": "All shots use the same PC_RPAsset, HDR, MSAA 4, sun (43,324,0) intensity 1.36, ambient (0.550,0.565,0.560), same post-processing stack, same scene 01_GreyboxBattle and R2_GOLD_SAMPLE_ZONE. Only the camera pose differs.",
+      "sha256": "D6D9341FC421D7F4F05E6AB0BEB18A26B389B86D8A38B9DA1E8943815FC865F0"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "generatedAtUtc": "2026-12-30T09:47:34Z",
+  "project": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "branch": "dev/gr-dev-01-production",
+  "commit": "a5bd29cd2b938a227779ac7ede932de5eed0b047",
+  "parent": "aea4c6f8ad244b128f8af1926dfb13880f7d4c8b",
+  "commit_subject": "GR-DEV-01-R6-ART-REWORK-02: add realistic military gold-sample assets, ground shader, capture and verification tools",
+  "files_added_in_commit": 537,
+  "tracked_modifications_before_commit": 0,
+  "history_rewritten": false,
+  "pushed_to_remote": false,
+  "note": "Local commit only in isolated DEV01 worktree. Formal project E:/Game_AI_Agent/GreyRidgeGame was not modified, pushed, merged or rebased. Existing DEV01 parent commit aea4c6f8ad244b128f8af1926dfb13880f7d4c8b preserved."
+}

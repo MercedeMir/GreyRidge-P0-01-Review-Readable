@@ -1,0 +1,31 @@
+{
+  "task": "GR-DEV-01-R6-ART-REWORK-02",
+  "generatedAtUtc": "2026-12-30T09:47:35Z",
+  "real_frame_rate_or_gpu_timing": "NOT RUN",
+  "note": "No runtime FPS, frame-time, draw-call profiler or GPU-pass benchmark was executed. Values below are static Renderer/Mesh/Texture counts collected by GRDev01R6Rework02Capture.WriteAssetMetrics in the Editor capture scene; they are NOT performance measurements.",
+  "capture_scene": "pcPipeline=PC_RPAsset hdr=True msaa=4 shadows=All shadowDist=72 cascades=4 sunEuler=(43.0, 324.0, 0.0) sunIntensity=1.36 shadowStrength=0.74 ambient=RGBA(0.550, 0.565, 0.560, 1.000) postFx=installed",
+  "gold_sample_instances": 132,
+  "spawn_failures": 0,
+  "legacy_hidden_renderers": 500,
+  "factory_styled_renderers": 9,
+  "zone_totals": {
+    "draws": 300,
+    "triangles": 4504195,
+    "vertices": 8830280,
+    "shadow_casters": 181
+  },
+  "factory_totals": {
+    "draws": 10,
+    "triangles": 14756,
+    "vertices": 25244,
+    "shadow_casters": 9
+  },
+  "active_scene_mesh_renderers": 193,
+  "active_scene_mesh_triangles": 4518951,
+  "texture_count": 164,
+  "texture_total_runtime_bytes": 2053038243,
+  "warnings": [
+    "Active scene triangles ~4,518,951 and runtime texture bytes ~1.91 GB are heavy for a gold-sample bench; they are static editor counts, not FPS, and clearly require LOD/streaming/mip/compression optimisation before any full-map rollout.",
+    "Ground uses one captured ground mesh + far apron; capture bench is not a full-map streaming scene."
+  ]
+}
