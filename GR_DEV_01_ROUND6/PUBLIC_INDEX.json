@@ -2,14 +2,14 @@
   "prefix": "GR_DEV_01_ROUND6",
   "branch": "gr-dev-01-round6",
   "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
-  "payloadFileCount": 252,
-  "payloadBytes": 272508167,
-  "indexEntryCount": 254,
-  "sha256sumsEntryCount": 254,
+  "payloadFileCount": 257,
+  "payloadBytes": 272595043,
+  "indexEntryCount": 259,
+  "sha256sumsEntryCount": 259,
   "indexMetadataFileCount": 5,
-  "indexMetadataBytes": 108748,
-  "repositoryTreeFileCount": 257,
-  "repositoryTreeBytes": 272616915,
+  "indexMetadataBytes": 110249,
+  "repositoryTreeFileCount": 262,
+  "repositoryTreeBytes": 272705292,
   "indexMetadataFiles": [
     "MANIFEST.json",
     "PUBLIC_INDEX.json",
@@ -34,7 +34,7 @@
     "equations": "repositoryTreeFileCount = payloadFileCount + indexMetadataFileCount; repositoryTreeBytes = payloadBytes + indexMetadataBytes; indexEntryCount = payloadFileCount + 2 = repositoryTreeFileCount - 3."
   },
   "generation": {
-    "generatedAtUtc": "2026-12-30T01:25:04.100365+00:00",
+    "generatedAtUtc": "2026-12-30T01:29:36.004061+00:00",
     "reconciliation": "GR-DEV-01-R6-INDEPENDENT-REVIEW-ACCESS-AND-EVIDENCE-RECONCILIATION",
     "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
     "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
@@ -43,7 +43,7 @@
   },
   "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
   "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
-  "generatedAtUtc": "2026-12-30T01:25:04.100365+00:00",
+  "generatedAtUtc": "2026-12-30T01:29:36.004061+00:00",
   "verdicts": {
     "ground": "PARTIAL",
     "vegetation": "PARTIAL",
@@ -302,6 +302,11 @@
       "path": "F_RUINS/textures/Tex_R6_Rubble_Normal.png",
       "bytes": 785932,
       "sha256": "88b2a229c37c61cf1e1d1476b1bb796bc9c70d9638cd3354399b4ce3c2b4f7a8"
+    },
+    {
+      "path": "GR-DEV-01-R6-INDEPENDENT-REVIEW-ACCESS-REPORT.md",
+      "bytes": 25975,
+      "sha256": "5ebc6db50900169596159bd334318e0c4c54956b0e885322ae50ead81c7bcfc7"
     },
     {
       "path": "GR-DEV-01-ROUND6-FINAL-REPORT.md",
@@ -1111,7 +1116,7 @@
     {
       "path": "MANIFEST.json",
       "bytes": 3114,
-      "sha256": "7e41114e70c483d9c5fb44dd87832ca5502921d7cbc3df42489f09aa8d910b80"
+      "sha256": "538ce5734daf4a5316402a207f9aa98fb168daea3275fedca6209360c879fd20"
     },
     {
       "path": "M_BUILD_TESTS/build_notes.json",
@@ -1174,6 +1179,11 @@
       "sha256": "7f7dbc1e23d94ebdd876171927a3f56f887230b7db7e4313f632de35871c2500"
     },
     {
+      "path": "REVIEW_ACCESS/AUDIT/anonymous_readback_C3.json",
+      "bytes": 28281,
+      "sha256": "e4c300849e1307da738489418d8f7d6b604ef1416a1cbad57bd508ac0d2c48f6"
+    },
+    {
       "path": "REVIEW_ACCESS/AUDIT/before/manifest.before.json",
       "bytes": 1245,
       "sha256": "89cdd6621cc09b9ee6c023d373cb3cd4e6032d36296d5276810ed6c2bc66ebc7"
@@ -1204,6 +1214,16 @@
       "sha256": "5720838cdfc9e1e0347dfcd235004c7f9cb0bcebfdc1b5f6ea18577deaee2e55"
     },
     {
+      "path": "REVIEW_ACCESS/AUDIT/local_verify_pre_push.json",
+      "bytes": 4734,
+      "sha256": "0a0969e6577d1b8c5de016a9ca00bea61a530ef81b5c09983a3ff3175a335625"
+    },
+    {
+      "path": "REVIEW_ACCESS/AUDIT/protection_verification_final.json",
+      "bytes": 1248,
+      "sha256": "1300eb30f39f908562dceae100baa2bfc4c59ac9641c8102cf0703a492060c9e"
+    },
+    {
       "path": "REVIEW_ACCESS/AUDIT/scripts/round6_independent_verify.py",
       "bytes": 21688,
       "sha256": "baac56501e8ddc09218468dbb6e3ee384863fb650c09236eb1b1ab38aff0f3ce"
@@ -1217,6 +1237,11 @@
       "path": "REVIEW_ACCESS/AUDIT/scripts/round6_reconcile_access.py",
       "bytes": 32047,
       "sha256": "9798a96688a758276f8f63b41bf0d828868b765b0bc4242b33b6b912d02fa6fe"
+    },
+    {
+      "path": "REVIEW_ACCESS/AUDIT/scripts/round6_write_report.py",
+      "bytes": 26638,
+      "sha256": "a905f8c0ed52843fb20d0e953eaeea854eb173ab2c192b4e40a381defa677a0b"
     },
     {
       "path": "REVIEW_ACCESS/AUDIT/tree_before_publish.json",

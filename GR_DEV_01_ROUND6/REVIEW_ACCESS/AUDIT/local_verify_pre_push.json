@@ -1,0 +1,165 @@
+{
+  "generatedAtUtc": "2026-12-30T01:25:14.553620+00:00",
+  "mode": "local",
+  "branch": "gr-dev-01-round6",
+  "prefix": "GR_DEV_01_ROUND6",
+  "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+  "local": {
+    "root": "E:\\Game_AI_Agent\\GreyRidge\\GR_DEV_01\\out\\round6_public\\GR_DEV_01_ROUND6",
+    "fileCount": 257,
+    "bytes": 272616915,
+    "statsComputed": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "manifestStats": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "indexStats": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "playmodeRows": [
+      {
+        "round": 1,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 145.5,
+        "xmlSha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e"
+      },
+      {
+        "round": 2,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 138.48,
+        "xmlSha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea"
+      },
+      {
+        "round": 3,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 136.23,
+        "xmlSha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21"
+      }
+    ],
+    "editmode": {
+      "result": "Passed",
+      "total": 399,
+      "passed": 399,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "durationSec": 4.03,
+      "xmlSha256": "c4be7ceb79f7bb48895da2c0e35bcfbccaa1a721a34bc619213ff3ebb7623e53"
+    },
+    "previews": [
+      {
+        "index": 1,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/16_h_showcase_mid.png"
+      },
+      {
+        "index": 2,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/17_h_showcase_rts_oblique.png"
+      },
+      {
+        "index": 3,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/18_h_showcase_rts_top.png"
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/20_h_battlefield_full_rts.png"
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "originalPath": "B_GROUND_V8/screenshots/04_b_ground_v8_close.png"
+      },
+      {
+        "index": 6,
+        "ok": true,
+        "originalPath": "C_VEGETATION/screenshots/12_c_broadleaf_close.png"
+      },
+      {
+        "index": 7,
+        "ok": true,
+        "originalPath": "D_ROCKS/screenshots/10_d_rocks_close.png"
+      },
+      {
+        "index": 8,
+        "ok": true,
+        "originalPath": "E_HOUSES/screenshots/05_e_house_front_close.png"
+      },
+      {
+        "index": 9,
+        "ok": true,
+        "originalPath": "F_RUINS/screenshots/08_f_ruin_front_close.png"
+      },
+      {
+        "index": 10,
+        "ok": true,
+        "originalPath": "G_V14_R53/screenshots/26_g_r53_refined_rts.png"
+      }
+    ],
+    "badIndex": [],
+    "badSums": [],
+    "badPreviews": [],
+    "checks": {
+      "manifest_stats_match_actual": true,
+      "index_stats_match_actual": true,
+      "manifest_index_stats_equal": true,
+      "stats_equations": true,
+      "metadata_files_exact": true,
+      "manifest_metadata_list_exact": true,
+      "index_metadata_list_exact": true,
+      "index_paths_exact": true,
+      "index_entries_hash_match": true,
+      "sha256sums_match_files": true,
+      "playmode_xml_3x_74_pass": true,
+      "consecutivePassCount_is_3": true,
+      "stability_verdict_still_PARTIAL": true,
+      "historical_hang_logs_retained": true,
+      "editmode_399_399_xml": true,
+      "editmode_399_399_summary": true,
+      "preview_manifest_count_10": true,
+      "previews_and_base64_verified": true
+    },
+    "allOk": true,
+    "note": "MainAgent self-verification; not ChatGPT independent acceptance."
+  },
+  "allOk": true
+}

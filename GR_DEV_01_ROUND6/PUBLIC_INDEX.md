@@ -6,14 +6,14 @@ Repository: `MercedeMir/GreyRidge-P0-01-Review-Readable` · Branch: `gr-dev-01-r
 
 | Metric | Value |
 |---|---|
-| payloadFileCount | 252 |
-| payloadBytes | 272508167 |
-| indexEntryCount | 254 |
-| sha256sumsEntryCount | 254 |
+| payloadFileCount | 257 |
+| payloadBytes | 272595043 |
+| indexEntryCount | 259 |
+| sha256sumsEntryCount | 259 |
 | indexMetadataFileCount | 5 |
-| indexMetadataBytes | 108748 |
-| repositoryTreeFileCount | 257 |
-| repositoryTreeBytes | 272616915 |
+| indexMetadataBytes | 110249 |
+| repositoryTreeFileCount | 262 |
+| repositoryTreeBytes | 272705292 |
 
 Metadata files (not payload): `MANIFEST.json`, `PUBLIC_INDEX.json`, `PUBLIC_INDEX.md`, `sha256sums.txt`, `REVIEW_ACCESS/PREVIEW_MANIFEST.json`.
 

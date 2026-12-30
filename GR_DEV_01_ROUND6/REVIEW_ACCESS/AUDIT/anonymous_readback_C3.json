@@ -1,0 +1,757 @@
+{
+  "generatedAtUtc": "2026-12-30T01:26:14.832001+00:00",
+  "mode": "remote",
+  "branch": "gr-dev-01-round6",
+  "prefix": "GR_DEV_01_ROUND6",
+  "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+  "remoteBranchSha": "ee5db36213e719a4189867e5c1cbf870ade718ad",
+  "cloneHeadSha": "ee5db36213e719a4189867e5c1cbf870ade718ad",
+  "remoteMatchesClone": true,
+  "anonymousCloneMethod": "git clone --depth 1 --filter=blob:none --sparse --branch gr-dev-01-round6 + sparse-checkout set GR_DEV_01_ROUND6; credential.helper cleared; no GitHub credentials; local system proxy only for connectivity",
+  "targetBranchBefore": "27b6844109e184202a71a657a0d7d16b9cf8f4a1",
+  "targetBranchAdvanced": true,
+  "preExistingHeadsCount": 12,
+  "preExistingOtherHeadsUnchanged": {
+    "refs/heads/gh-pages": true,
+    "refs/heads/gr-a-01": true,
+    "refs/heads/gr-dev-01-round1": true,
+    "refs/heads/gr-dev-01-round2": true,
+    "refs/heads/gr-dev-01-round3": true,
+    "refs/heads/gr-dev-01-round4": true,
+    "refs/heads/gr-dev-01-round5": true,
+    "refs/heads/gr-master-plan-01": true,
+    "refs/heads/gr-master-plan-01a": true,
+    "refs/heads/gr-p0-06w-readback": true,
+    "refs/heads/main": true
+  },
+  "newHeadsAfter": [],
+  "removedHeadsAfter": [],
+  "protectedBranchesUnchanged": {
+    "refs/heads/main": true,
+    "refs/heads/gr-a-01": true,
+    "refs/heads/gr-dev-01-round1": true,
+    "refs/heads/gr-dev-01-round2": true,
+    "refs/heads/gr-dev-01-round3": true,
+    "refs/heads/gr-dev-01-round4": true,
+    "refs/heads/gr-dev-01-round5": true
+  },
+  "historyAppendOnlyOk": true,
+  "fileCompare": {
+    "localFileCount": 257,
+    "remoteFileCount": 257,
+    "bytesCompared": 272616915,
+    "mismatches": [],
+    "missingInRemote": [],
+    "extraInRemote": [],
+    "allMatch": true
+  },
+  "remoteTreeVerification": {
+    "root": "C:\\Users\\kenan\\AppData\\Local\\Doubao\\User Data\\Default\\.doubao\\agent_mode\\workspace\\gr_dev01_r6_review_readback\\GR_DEV_01_ROUND6",
+    "fileCount": 257,
+    "bytes": 272616915,
+    "statsComputed": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "manifestStats": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "indexStats": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "playmodeRows": [
+      {
+        "round": 1,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 145.5,
+        "xmlSha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e"
+      },
+      {
+        "round": 2,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 138.48,
+        "xmlSha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea"
+      },
+      {
+        "round": 3,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 136.23,
+        "xmlSha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21"
+      }
+    ],
+    "editmode": {
+      "result": "Passed",
+      "total": 399,
+      "passed": 399,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "durationSec": 4.03,
+      "xmlSha256": "c4be7ceb79f7bb48895da2c0e35bcfbccaa1a721a34bc619213ff3ebb7623e53"
+    },
+    "previews": [
+      {
+        "index": 1,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/16_h_showcase_mid.png"
+      },
+      {
+        "index": 2,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/17_h_showcase_rts_oblique.png"
+      },
+      {
+        "index": 3,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/18_h_showcase_rts_top.png"
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/20_h_battlefield_full_rts.png"
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "originalPath": "B_GROUND_V8/screenshots/04_b_ground_v8_close.png"
+      },
+      {
+        "index": 6,
+        "ok": true,
+        "originalPath": "C_VEGETATION/screenshots/12_c_broadleaf_close.png"
+      },
+      {
+        "index": 7,
+        "ok": true,
+        "originalPath": "D_ROCKS/screenshots/10_d_rocks_close.png"
+      },
+      {
+        "index": 8,
+        "ok": true,
+        "originalPath": "E_HOUSES/screenshots/05_e_house_front_close.png"
+      },
+      {
+        "index": 9,
+        "ok": true,
+        "originalPath": "F_RUINS/screenshots/08_f_ruin_front_close.png"
+      },
+      {
+        "index": 10,
+        "ok": true,
+        "originalPath": "G_V14_R53/screenshots/26_g_r53_refined_rts.png"
+      }
+    ],
+    "badIndex": [],
+    "badSums": [],
+    "badPreviews": [],
+    "checks": {
+      "manifest_stats_match_actual": true,
+      "index_stats_match_actual": true,
+      "manifest_index_stats_equal": true,
+      "stats_equations": true,
+      "metadata_files_exact": true,
+      "manifest_metadata_list_exact": true,
+      "index_metadata_list_exact": true,
+      "index_paths_exact": true,
+      "index_entries_hash_match": true,
+      "sha256sums_match_files": true,
+      "playmode_xml_3x_74_pass": true,
+      "consecutivePassCount_is_3": true,
+      "stability_verdict_still_PARTIAL": true,
+      "historical_hang_logs_retained": true,
+      "editmode_399_399_xml": true,
+      "editmode_399_399_summary": true,
+      "preview_manifest_count_10": true,
+      "previews_and_base64_verified": true
+    },
+    "allOk": true,
+    "note": "MainAgent self-verification; not ChatGPT independent acceptance."
+  },
+  "localTreeVerification": {
+    "root": "E:\\Game_AI_Agent\\GreyRidge\\GR_DEV_01\\out\\round6_public\\GR_DEV_01_ROUND6",
+    "fileCount": 257,
+    "bytes": 272616915,
+    "statsComputed": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "manifestStats": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "indexStats": {
+      "payloadFileCount": 252,
+      "payloadBytes": 272508167,
+      "indexEntryCount": 254,
+      "sha256sumsEntryCount": 254,
+      "indexMetadataFileCount": 5,
+      "indexMetadataBytes": 108748,
+      "repositoryTreeFileCount": 257,
+      "repositoryTreeBytes": 272616915
+    },
+    "playmodeRows": [
+      {
+        "round": 1,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 145.5,
+        "xmlSha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e"
+      },
+      {
+        "round": 2,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 138.48,
+        "xmlSha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea"
+      },
+      {
+        "round": 3,
+        "result": "Passed",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "inconclusive": 0,
+        "skipped": 0,
+        "durationSec": 136.23,
+        "xmlSha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21"
+      }
+    ],
+    "editmode": {
+      "result": "Passed",
+      "total": 399,
+      "passed": 399,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "durationSec": 4.03,
+      "xmlSha256": "c4be7ceb79f7bb48895da2c0e35bcfbccaa1a721a34bc619213ff3ebb7623e53"
+    },
+    "previews": [
+      {
+        "index": 1,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/16_h_showcase_mid.png"
+      },
+      {
+        "index": 2,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/17_h_showcase_rts_oblique.png"
+      },
+      {
+        "index": 3,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/18_h_showcase_rts_top.png"
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "originalPath": "H_INTEGRATION/screenshots/20_h_battlefield_full_rts.png"
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "originalPath": "B_GROUND_V8/screenshots/04_b_ground_v8_close.png"
+      },
+      {
+        "index": 6,
+        "ok": true,
+        "originalPath": "C_VEGETATION/screenshots/12_c_broadleaf_close.png"
+      },
+      {
+        "index": 7,
+        "ok": true,
+        "originalPath": "D_ROCKS/screenshots/10_d_rocks_close.png"
+      },
+      {
+        "index": 8,
+        "ok": true,
+        "originalPath": "E_HOUSES/screenshots/05_e_house_front_close.png"
+      },
+      {
+        "index": 9,
+        "ok": true,
+        "originalPath": "F_RUINS/screenshots/08_f_ruin_front_close.png"
+      },
+      {
+        "index": 10,
+        "ok": true,
+        "originalPath": "G_V14_R53/screenshots/26_g_r53_refined_rts.png"
+      }
+    ],
+    "badIndex": [],
+    "badSums": [],
+    "badPreviews": [],
+    "checks": {
+      "manifest_stats_match_actual": true,
+      "index_stats_match_actual": true,
+      "manifest_index_stats_equal": true,
+      "stats_equations": true,
+      "metadata_files_exact": true,
+      "manifest_metadata_list_exact": true,
+      "index_metadata_list_exact": true,
+      "index_paths_exact": true,
+      "index_entries_hash_match": true,
+      "sha256sums_match_files": true,
+      "playmode_xml_3x_74_pass": true,
+      "consecutivePassCount_is_3": true,
+      "stability_verdict_still_PARTIAL": true,
+      "historical_hang_logs_retained": true,
+      "editmode_399_399_xml": true,
+      "editmode_399_399_summary": true,
+      "preview_manifest_count_10": true,
+      "previews_and_base64_verified": true
+    },
+    "allOk": true,
+    "note": "MainAgent self-verification; not ChatGPT independent acceptance."
+  },
+  "rawChecks": [
+    {
+      "label": "base64_01",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/01_16_h_showcase_mid_960x540.jpg.b64.txt",
+      "expectedSha256": "7183b6453c5e457c14bdcff134bec0376204cce0e9082e5462866c679e2b597e",
+      "expectedBytes": 132484,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 132484,
+      "sha256": "7183b6453c5e457c14bdcff134bec0376204cce0e9082e5462866c679e2b597e",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_01",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/01_16_h_showcase_mid_960x540.jpg",
+      "expectedSha256": "9c2fbf9f73f3c0f65938ead047395491d154a2a4930a7e7e57e5fc4a0c243a0d",
+      "expectedBytes": 99361,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 99361,
+      "sha256": "9c2fbf9f73f3c0f65938ead047395491d154a2a4930a7e7e57e5fc4a0c243a0d",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_02",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/02_17_h_showcase_rts_oblique_960x540.jpg.b64.txt",
+      "expectedSha256": "74f118778eb6a590d0ecfcc2a9a8b5697d098005f4f7b7f2a274a884206d36be",
+      "expectedBytes": 138708,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 138708,
+      "sha256": "74f118778eb6a590d0ecfcc2a9a8b5697d098005f4f7b7f2a274a884206d36be",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_02",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/02_17_h_showcase_rts_oblique_960x540.jpg",
+      "expectedSha256": "e3b81e2d7ebf94955d2a72b164b2bdaf7b7387063229177f43d056d858389f12",
+      "expectedBytes": 104029,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 104029,
+      "sha256": "e3b81e2d7ebf94955d2a72b164b2bdaf7b7387063229177f43d056d858389f12",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_03",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/03_18_h_showcase_rts_top_960x540.jpg.b64.txt",
+      "expectedSha256": "5cc3467a43241aead8f0032fc9bfc44d3b97d135f6a4b77f06eff6fea73f29e2",
+      "expectedBytes": 115148,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 115148,
+      "sha256": "5cc3467a43241aead8f0032fc9bfc44d3b97d135f6a4b77f06eff6fea73f29e2",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_03",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/03_18_h_showcase_rts_top_960x540.jpg",
+      "expectedSha256": "19d75d04a859eb6a82e7e975be36cd6f7268f6412e5fd6d02fefade73a584f8e",
+      "expectedBytes": 86359,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 86359,
+      "sha256": "19d75d04a859eb6a82e7e975be36cd6f7268f6412e5fd6d02fefade73a584f8e",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_04",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/04_20_h_battlefield_full_rts_960x540.jpg.b64.txt",
+      "expectedSha256": "71a3cf64af2570baf8fbf58ccf1db480f596cbbe82ea5c560fefa9c12e8cf720",
+      "expectedBytes": 145900,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 145900,
+      "sha256": "71a3cf64af2570baf8fbf58ccf1db480f596cbbe82ea5c560fefa9c12e8cf720",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_04",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/04_20_h_battlefield_full_rts_960x540.jpg",
+      "expectedSha256": "d2c75531d36c1c2b79173ec289d75b08f787cd20fd5af981d239c0b531db20ab",
+      "expectedBytes": 109424,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 109424,
+      "sha256": "d2c75531d36c1c2b79173ec289d75b08f787cd20fd5af981d239c0b531db20ab",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_05",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/05_04_b_ground_v8_close_960x540.jpg.b64.txt",
+      "expectedSha256": "05697c768f1e3091e0be7fedc0290c0fb81b8ad0129eaa8d9309b496a4e596de",
+      "expectedBytes": 121024,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 121024,
+      "sha256": "05697c768f1e3091e0be7fedc0290c0fb81b8ad0129eaa8d9309b496a4e596de",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_05",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/05_04_b_ground_v8_close_960x540.jpg",
+      "expectedSha256": "f4c30b699f411c24e635817995cdbace4d8ebc6116c8b1c1eebf4610fc1874da",
+      "expectedBytes": 90766,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 90766,
+      "sha256": "f4c30b699f411c24e635817995cdbace4d8ebc6116c8b1c1eebf4610fc1874da",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_06",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/06_12_c_broadleaf_close_960x540.jpg.b64.txt",
+      "expectedSha256": "26d24bbf2e711b1d891c0d5df146c0ae7839666b8ed8e4f7aeddb766fc9b6482",
+      "expectedBytes": 160636,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 160636,
+      "sha256": "26d24bbf2e711b1d891c0d5df146c0ae7839666b8ed8e4f7aeddb766fc9b6482",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_06",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/06_12_c_broadleaf_close_960x540.jpg",
+      "expectedSha256": "e611f674a9cd516927aff32de97e2994f893675f1903c92f3b661a5a12337df7",
+      "expectedBytes": 120476,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 120476,
+      "sha256": "e611f674a9cd516927aff32de97e2994f893675f1903c92f3b661a5a12337df7",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_07",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/07_10_d_rocks_close_960x540.jpg.b64.txt",
+      "expectedSha256": "9fc3cc2ed9eb1901bdba66ae9580ccbe265c7223d153e88d903ada8c4d906437",
+      "expectedBytes": 142676,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 142676,
+      "sha256": "9fc3cc2ed9eb1901bdba66ae9580ccbe265c7223d153e88d903ada8c4d906437",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_07",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/07_10_d_rocks_close_960x540.jpg",
+      "expectedSha256": "9178a6d18d38d02b9c5f0b4ff8f9c1f9d804c3b48f45613e889436d388b12bff",
+      "expectedBytes": 107007,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 107007,
+      "sha256": "9178a6d18d38d02b9c5f0b4ff8f9c1f9d804c3b48f45613e889436d388b12bff",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_08",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/08_05_e_house_front_close_960x540.jpg.b64.txt",
+      "expectedSha256": "efafd61170c6a48cad1249d4eef49af16bc052edef230db49b707850b3d3cf65",
+      "expectedBytes": 125936,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 125936,
+      "sha256": "efafd61170c6a48cad1249d4eef49af16bc052edef230db49b707850b3d3cf65",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_08",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/08_05_e_house_front_close_960x540.jpg",
+      "expectedSha256": "e5fb0ff4428183e034522a988c6772a2d83b69cc20a247176ce42eee9d42a59b",
+      "expectedBytes": 94452,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 94452,
+      "sha256": "e5fb0ff4428183e034522a988c6772a2d83b69cc20a247176ce42eee9d42a59b",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_09",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/09_08_f_ruin_front_close_960x540.jpg.b64.txt",
+      "expectedSha256": "8c94f53c7f35332970d8b6df2874d88b176cbd5f11ab58e097c559df0158b8eb",
+      "expectedBytes": 136108,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 136108,
+      "sha256": "8c94f53c7f35332970d8b6df2874d88b176cbd5f11ab58e097c559df0158b8eb",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_09",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/09_08_f_ruin_front_close_960x540.jpg",
+      "expectedSha256": "097d58ed6027fab5069b32045b77da17ce8090ef05dbe3b723414c5762b8401c",
+      "expectedBytes": 102080,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 102080,
+      "sha256": "097d58ed6027fab5069b32045b77da17ce8090ef05dbe3b723414c5762b8401c",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "base64_10",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_base64/10_26_g_r53_refined_rts_960x540.jpg.b64.txt",
+      "expectedSha256": "f8a1fb19aec83df9d88245765ac5bd3335da9c40b52e113e65ab8e7a564b9736",
+      "expectedBytes": 147968,
+      "kind": "base64_text",
+      "http": 200,
+      "bytes": 147968,
+      "sha256": "f8a1fb19aec83df9d88245765ac5bd3335da9c40b52e113e65ab8e7a564b9736",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "preview_10",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/REVIEW_ACCESS/previews_jpeg/10_26_g_r53_refined_rts_960x540.jpg",
+      "expectedSha256": "b6f06061509c1766eed92c94c802a8494abd945f18df0eb102ceaedd9e2c6811",
+      "expectedBytes": 110974,
+      "kind": "jpeg_preview",
+      "http": 200,
+      "bytes": 110974,
+      "sha256": "b6f06061509c1766eed92c94c802a8494abd945f18df0eb102ceaedd9e2c6811",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "J_PLAYMODESTABILITY/playmode_r1.xml",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/playmode_r1.xml",
+      "expectedSha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e",
+      "expectedBytes": 4267394,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 4267394,
+      "sha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "J_PLAYMODESTABILITY/playmode_r2.xml",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/playmode_r2.xml",
+      "expectedSha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea",
+      "expectedBytes": 4271369,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 4271369,
+      "sha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "J_PLAYMODESTABILITY/playmode_r3.xml",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/playmode_r3.xml",
+      "expectedSha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21",
+      "expectedBytes": 4292684,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 4292684,
+      "sha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "J_PLAYMODESTABILITY/stability_summary.json",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/stability_summary.json",
+      "expectedSha256": "e0d0e99bef140b993fbced0b19ee97772967dfe5914da45b090f5521fd8deaca",
+      "expectedBytes": 6378,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 6378,
+      "sha256": "e0d0e99bef140b993fbced0b19ee97772967dfe5914da45b090f5521fd8deaca",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "M_BUILD_TESTS/test_summary.json",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/M_BUILD_TESTS/test_summary.json",
+      "expectedSha256": "cf71c94c3f73385771206e17ed43dfef5ebed047e26924b61a9bcec11365f967",
+      "expectedBytes": 5143,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 5143,
+      "sha256": "cf71c94c3f73385771206e17ed43dfef5ebed047e26924b61a9bcec11365f967",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "M_BUILD_TESTS/editmode_results_final.xml",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/M_BUILD_TESTS/editmode_results_final.xml",
+      "expectedSha256": "c4be7ceb79f7bb48895da2c0e35bcfbccaa1a721a34bc619213ff3ebb7623e53",
+      "expectedBytes": 322848,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 322848,
+      "sha256": "c4be7ceb79f7bb48895da2c0e35bcfbccaa1a721a34bc619213ff3ebb7623e53",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "MANIFEST.json",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/MANIFEST.json",
+      "expectedSha256": "7e41114e70c483d9c5fb44dd87832ca5502921d7cbc3df42489f09aa8d910b80",
+      "expectedBytes": 3114,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 3114,
+      "sha256": "7e41114e70c483d9c5fb44dd87832ca5502921d7cbc3df42489f09aa8d910b80",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "PUBLIC_INDEX.json",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/PUBLIC_INDEX.json",
+      "expectedSha256": "80613bc8ebc05db99120b7a44ffb6404d778184cd4ad69851b02a8d0b931946c",
+      "expectedBytes": 50256,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 50256,
+      "sha256": "80613bc8ebc05db99120b7a44ffb6404d778184cd4ad69851b02a8d0b931946c",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "PUBLIC_INDEX.md",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/PUBLIC_INDEX.md",
+      "expectedSha256": "5002be79b520a8b28546e1aa4107dd3954e790fe43c0afa1dedc618a758f7029",
+      "expectedBytes": 2951,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 2951,
+      "sha256": "5002be79b520a8b28546e1aa4107dd3954e790fe43c0afa1dedc618a758f7029",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    },
+    {
+      "label": "sha256sums.txt",
+      "url": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6/sha256sums.txt",
+      "expectedSha256": "b622f5ee3b253d2e8b7ac91b89a4bbc1c8fdb78b8c6864780cbc187d7e10720f",
+      "expectedBytes": 29809,
+      "kind": "evidence",
+      "http": 200,
+      "bytes": 29809,
+      "sha256": "b622f5ee3b253d2e8b7ac91b89a4bbc1c8fdb78b8c6864780cbc187d7e10720f",
+      "matchesLocal": true,
+      "attempts": 1,
+      "error": null
+    }
+  ],
+  "rawCheckCount": 30,
+  "rawChecksAllOk": true,
+  "allOk": true
+}
