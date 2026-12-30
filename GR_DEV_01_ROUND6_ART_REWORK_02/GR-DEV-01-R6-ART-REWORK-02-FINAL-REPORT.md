@@ -223,7 +223,7 @@
 
 - 发布前分支 HEAD：`116d2ee43a9d2e37ae3e98826e99ed6d66bf10f9`。
 - 证据提交：`a49b3cf9e63e44b2f4689dcc9a9c768d4d65c03d`（只追加，未重写历史）。
-- 匿名回读结果：**PASS**（匿名访问，未携带任何 Authorization 头）。证据提交 `a49b3cf9e63e44b2f4689dcc9a9c768d4d65c03d` 经匿名 GitHub Git Tree API 逐文件校验：**125/125** 文件 Git blob SHA-1 与字节大小完全一致（truncated=false，任务子树与本地暂存树完全一致）。匿名回读关键/预览文件 **72/72** 通过（其中 raw.githubusercontent.com 匿名直读并交叉校验 **7** 个，其余 **65** 个由匿名 GitHub Git Blob API 按精确 blob SHA 解码校验）；Base64 预览 **22/22** 全部解码为 1280×720 JPEG 且解码字节 SHA-256 与 `previewSha256` 一致。
+- 匿名回读结果：**PASS**（匿名访问，未携带任何 Authorization 头）。证据提交 `a49b3cf9e63e44b2f4689dcc9a9c768d4d65c03d` 经匿名 git 部分克隆（`--filter=blob:none --depth 1 --single-branch`，公开 HTTPS，`credential.helper` 清空且 `GIT_ASKPASS=echo`，未发送 Authorization 头、未使用任何已存凭据）稀疏检出任务目录并逐文件校验：**125/125** 文件字节数、SHA-256 与 Git blob SHA-1 均与本地暂存树一致（107,271,154 bytes）。匿名回读关键/预览文件 **72/72** 通过（全部 72 个目标均经匿名克隆得到的字节 + SHA-256 + blob SHA 校验；其中 **7** 个小文本/JSON 文件另由 raw.githubusercontent.com 匿名 HTTPS 直读并 SHA-256 校验）；分支头经匿名 `git ls-remote` 返回 `a49b3cf9e63e44b2f4689dcc9a9c768d4d65c03d`，克隆 HEAD、稀疏树与本地暂存树一致；Base64 预览 **22/22** 全部解码为 1280×720 JPEG，解码字节与匿名克隆得到的同目录 JPEG 预览逐字节一致，且 SHA-256 与 `previewSha256` 一致。
 - 本报告与 `PUBLISH_AND_READBACK.json`、`README.md`、`MANIFEST.json`、`PUBLIC_INDEX.json/.md`、`sha256sums.txt` 随后由一条仅追加的元数据提交合入同一目录；最终分支 HEAD 为该元数据提交（用 GitHub API 或 `git ls-remote` 复核），`PUBLISH_AND_READBACK.json` 内的 `evidenceCommit` 为 `a49b3cf9e63e44b2f4689dcc9a9c768d4d65c03d`。
 - 逐文件预览 URL、HTTP 状态、SHA-256、回退方式与 Base64 解码结果见 `PUBLISH_AND_READBACK.json`。
 

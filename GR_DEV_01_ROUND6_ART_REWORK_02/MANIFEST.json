@@ -1,6 +1,6 @@
 {
   "schema": "GR-DEV-01 R6 ART-REWORK-02 public evidence manifest v1",
-  "generatedAtUtc": "2026-12-30T10:11:33Z",
+  "generatedAtUtc": "2026-12-30T10:12:31Z",
   "task": "GR-DEV-01-R6-ART-REWORK-02",
   "status": "PARTIAL - pending ChatGPT independent visual review",
   "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
@@ -8,7 +8,7 @@
   "prefix": "GR_DEV_01_ROUND6_ART_REWORK_02",
   "rawUrlBase": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_02/",
   "payloadFileCount": 122,
-  "payloadBytes": 107263295,
+  "payloadBytes": 107263801,
   "metadataFiles": [
     "MANIFEST.json",
     "PUBLIC_INDEX.json",
@@ -99,8 +99,8 @@
     },
     {
       "path": "GR-DEV-01-R6-ART-REWORK-02-FINAL-REPORT.md",
-      "bytes": 28490,
-      "sha256": "cdd3e3e978d00c05a523ff75cbcaf2c9b89b287f296f921f1c54ec7ce5b069ea"
+      "bytes": 28912,
+      "sha256": "95dc76b52761b523183f150539571e3679be2fc43f7b0a3a48b3d93fb47f3610"
     },
     {
       "path": "PERFORMANCE/ASSET_METRICS_SUMMARY.json",
@@ -224,8 +224,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5305,
-      "sha256": "865657622de10ace3f62e9dd9343e0693e72172501357227b3b689ca638d208f"
+      "bytes": 5389,
+      "sha256": "0b7394dde8db4e8854c8ab048b3ce58f5c6ff0518632be1606a0e43cf375498d"
     },
     {
       "path": "REVIEW_ACCESS/PREVIEW_MANIFEST.json",
