@@ -1,0 +1,20 @@
+{
+  "dev_worktree": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "dev_branch": "dev/gr-dev-01-production",
+  "dev_head": "b02160a7ab5f80fce59ce95b3739aa32b775ce68",
+  "dev_head_short": "b02160a",
+  "dev_head_subject": "GR-DEV-01-R6-ART-REWORK-03: R3 bespoke ruin/V14 factory/house FBX + 120x108 m GroundR3 bake + R3 gold-sample runtime builder, capture, import and editor verify",
+  "dev_head_time": "2026-12-31T07:25:05+08:00",
+  "dev_recent_commits": [
+    "b02160a7ab5f80fce59ce95b3739aa32b775ce68 2026-12-31T07:25:05+08:00 GR-DEV-01-R6-ART-REWORK-03: R3 bespoke ruin/V14 factory/house FBX + 120x108 m GroundR3 bake + R3 gold-sample runtime builder, capture, import and editor verify",
+    "a5bd29cd2b938a227779ac7ede932de5eed0b047 2026-12-30T17:46:15+08:00 GR-DEV-01-R6-ART-REWORK-02: add realistic military gold-sample assets, ground shader, capture and verification tools",
+    "aea4c6f8ad244b128f8af1926dfb13880f7d4c8b 2026-12-30T13:07:15+08:00 GR-DEV-01 R6 ART-REWORK-01: rework ground V8.1, vegetation, rocks, house, ruin and V14 industrial factory; add R6 rework capture",
+    "85eca1c944b894749c5a226c69a52797d4e4b160 2026-12-29T19:05:34+08:00 GR-DEV-01 R6: V8 ground, R6 vegetation/rock/house/ruin samples, R5.3 refinement, warmup/tests/build scripts and evidence",
+    "8b9da51115d91a766d64972834d8b10d7339a159 2026-12-29T11:52:00+08:00 GR-DEV-01 R5: V7 terrain, roads/vegetation/houses/ruins, R5.3 detail layer, warmup + A* heap, tests, builds and evidence",
+    "66b6d45592b01aed3076b1d5a3c6ee8325d58dfa 2026-12-29T08:17:30+08:00 GR-DEV-01 R4: environmental visual upgrade, V14 R5.3, dual-platform UI and perf fixes"
+  ],
+  "dev_remote": "origin\thttps://github.com/MercedeMir/GreyRidgeGame.git (fetch)\norigin\thttps://github.com/MercedeMir/GreyRidgeGame.git (push)",
+  "dev_pushed": false,
+  "formal_head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "formal_branch": "wp/integrate-v035"
+}

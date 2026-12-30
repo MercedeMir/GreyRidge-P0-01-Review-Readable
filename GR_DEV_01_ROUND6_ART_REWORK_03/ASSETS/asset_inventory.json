@@ -1,0 +1,1475 @@
+{
+  "generated_at_utc": "2026-12-30T23:28:02.670206+00:00",
+  "task": "GR-DEV-01-R6-ART-REWORK-03",
+  "models_r3": [
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Models/factory_r3.fbx",
+      "bytes": 417484,
+      "sha256": "256038F7AE20B91A093CD1BC983390BD9823A90670B4E1FB8D9FDB116DF73010"
+    },
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Models/house_r3.fbx",
+      "bytes": 268300,
+      "sha256": "6EA8704CE40EA10E0539F4D02BEAF074A5839D444A61CB849A8AF366257709C4"
+    },
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Models/ruin_r3.fbx",
+      "bytes": 740092,
+      "sha256": "01CFE549A1577786A48E8B3E8FF386009AA59BC3FD3C65C2D1566DA5B07AC6FB"
+    }
+  ],
+  "models_r3_from_unity_verify": {
+    "dir": "Assets/GreyRidge/Art/Rework03/Models",
+    "models": [
+      {
+        "model": "factory_r3",
+        "found": true,
+        "triangles": 16368,
+        "slots": 16,
+        "unmappedSlots": 0
+      },
+      {
+        "model": "house_r3",
+        "found": true,
+        "triangles": 9216,
+        "slots": 14,
+        "unmappedSlots": 0
+      },
+      {
+        "model": "ruin_r3",
+        "found": true,
+        "triangles": 15734,
+        "slots": 11,
+        "unmappedSlots": 0
+      }
+    ],
+    "totalTriangles": 41318,
+    "slotCount": 41,
+    "unmappedSlots": 0,
+    "slots": [
+      "M3_F_Brick,M3_F_Concrete,M3_F_Door,M3_F_Galv,M3_F_Glass,M3_F_GlassDark,M3_F_Louver,M3_F_Pipe,M3_F_Roof,M3_F_Rust,M3_F_Steel,M3_F_SteelDark,M3_F_TankShell,M3_F_WallSteel,M3_F_Wood,M3_F_Yellow,M3_H_Brick,M3_H_Concrete,M3_H_Glass,M3_H_GlassDark,M3_H_Interior,M3_H_Metal,M3_H_Plaster,M3_H_PlasterDamp,M3_H_Ridge,M3_H_Roof,M3_H_Shutter,M3_H_Stone,M3_H_Wood,M3_H_WoodDark,M3_R3_Brick,M3_R3_BrickChar,M3_R3_CharWood,M3_R3_Concrete,M3_R3_Metal,M3_R3_Plaster,M3_R3_PlasterDamp,M3_R3_RoofTile,M3_R3_Rubble,M3_R3_RubblePlaster,M3_R3_Wood"
+    ]
+  },
+  "ground_r3_files": [
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Ground/GroundR3_ARM.jpg",
+      "bytes": 923080,
+      "sha256": "04ABD5A68266C78CD036C1A2A8301C9BF497FAADED39CD0FE82154479B7A9FE2"
+    },
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Ground/GroundR3_Albedo.jpg",
+      "bytes": 4328450,
+      "sha256": "FD0E887940A27912FE8DA2BB823DAF5108920EB78A6D1B622B9ECB66FD6D39E6"
+    },
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Ground/GroundR3_Control.png",
+      "bytes": 1668765,
+      "sha256": "C57F7C9D948AC465AC2F3F30607C512A6F0A6B37EEFFF2DEA0F76DB8D8967FB0"
+    },
+    {
+      "file": "Assets/GreyRidge/Art/Rework03/Ground/GroundR3_NormalGL.jpg",
+      "bytes": 1399396,
+      "sha256": "378F5B7E7719FA8E4F777C053697A0FF6942763E76A488A23A94F3A67275F0C8"
+    }
+  ],
+  "ground_bake_meta": {
+    "generated_by": "round6_art_rework03_bake_ground.py",
+    "source_policy": "CC0 Poly Haven 2K photo textures, offline composited into one 88m x 74m terrain material; no AI imagery",
+    "world_rect": {
+      "x0": -32.0,
+      "z0": -40.0,
+      "width_m": 120.0,
+      "height_m": 108.0
+    },
+    "bake_resolution": {
+      "albedo": [
+        4096,
+        3686
+      ],
+      "normal": [
+        2048,
+        1843
+      ],
+      "arm": [
+        2048,
+        1843
+      ]
+    },
+    "layout": {
+      "house": {
+        "x": 15.5,
+        "z": 11.0,
+        "yaw": 8.0
+      },
+      "ruin": {
+        "x": 29.2,
+        "z": 11.8,
+        "yaw": 172.0
+      },
+      "rocks": {
+        "x": 42.0,
+        "z": 8.8
+      },
+      "trees_cluster": {
+        "x": 46.8,
+        "z": 15.8
+      },
+      "factory": {
+        "x": 37.8,
+        "z": 31.0,
+        "yaw": 180.0
+      },
+      "crater": {
+        "x": 32.85,
+        "z": 16.35,
+        "radius": 1.75,
+        "depth_m": 0.34
+      },
+      "road_polyline": [
+        [
+          -18.0,
+          21.2
+        ],
+        [
+          -6.0,
+          20.6
+        ],
+        [
+          5.0,
+          21.4
+        ],
+        [
+          15.5,
+          22.5
+        ],
+        [
+          24.5,
+          22.0
+        ],
+        [
+          33.5,
+          21.0
+        ],
+        [
+          43.0,
+          22.2
+        ],
+        [
+          53.0,
+          23.4
+        ],
+        [
+          63.0,
+          22.8
+        ],
+        [
+          74.0,
+          23.8
+        ]
+      ],
+      "road_width_m": 4.3,
+      "driveway_polyline": [
+        [
+          37.8,
+          21.4
+        ],
+        [
+          38.1,
+          25.0
+        ],
+        [
+          37.6,
+          28.6
+        ],
+        [
+          37.9,
+          34.0
+        ]
+      ],
+      "house_path": [
+        [
+          15.35,
+          16.1
+        ],
+        [
+          15.55,
+          18.3
+        ],
+        [
+          16.1,
+          20.2
+        ],
+        [
+          16.25,
+          21.8
+        ]
+      ],
+      "ruin_path": [
+        [
+          29.0,
+          15.4
+        ],
+        [
+          28.5,
+          18.0
+        ],
+        [
+          26.5,
+          20.2
+        ],
+        [
+          25.0,
+          21.9
+        ]
+      ]
+    },
+    "layers": {
+      "meadow": "grass_ground / grass_path_2 / aerial_grass_rock / sparse_grass (softmax 4-way mosaic + scattered soil patches)",
+      "forest_floor": "forest_floor / brown_mud_leaves_01 / grass_path_3",
+      "worn_soil": "dry_ground_01 / dry_mud_field_001 / brown_mud_leaves_01 / farm_soil / stony_dirt_path",
+      "road": "dry_mud_field_001 / dry_ground_01 / gravel_road / stony_dirt_path + muddy_tracks/farm_soil ruts + wet puddles + centre grass strip",
+      "yard": "gravel_road / dry_mud_field_001 / stony_dirt_path / dry_ground_01 + concrete_floor_worn_001 apron + oil stains + driveway ruts",
+      "ruin_blast": "soot, ash, brick dust, crater, ejecta ring (baked masks + geometry displacement)"
+    },
+    "stats": {
+      "albedo_mean_srgb": [
+        109.2538833618164,
+        98.21945190429688,
+        65.38165283203125
+      ]
+    }
+  },
+  "material_slots": [
+    {
+      "slot": "M3_F_Concrete",
+      "runtime_material": "R2_R3_F_Concrete",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_concrete_floor_worn_001_diff",
+      "normal": "PH_concrete_floor_worn_001_nor_gl",
+      "metallic_smoothness": "PH_concrete_floor_worn_001_ms",
+      "ao": "PH_concrete_floor_worn_001_ao",
+      "tint": "0.92f, 0.92f, 0.90f",
+      "smoothness": 0.5,
+      "tiling": 1.0,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_diff.jpg",
+        "bytes": 482906,
+        "sha256": "E29B45CDCD6D02FAE3C087C456196FFA750779A9B62E7071AA3831DC322A0CC4"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_nor_gl.jpg",
+        "bytes": 870609,
+        "sha256": "3B782137E34D63FD59B2E92B4E27B2EE4D082CAF9DD23F00DC7AB4DA5513DAEF"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ms.png",
+        "bytes": 4488868,
+        "sha256": "179728B19D56F3CBDB782DBA7EEEE752E4FE09491C677AEB38D91AF15B744A08"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ao.jpg",
+        "bytes": 667241,
+        "sha256": "430002693C2008334E6D311D3EF0BCC4973B5C644336DB1CCE3403F9FEC09862"
+      }
+    },
+    {
+      "slot": "M3_F_Brick",
+      "runtime_material": "R2_R3_F_Brick",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_brick_wall_diff",
+      "normal": "PH_worn_brick_wall_nor_gl",
+      "metallic_smoothness": "PH_worn_brick_wall_ms",
+      "ao": "PH_worn_brick_wall_ao",
+      "tint": "0.88f, 0.82f, 0.76f",
+      "smoothness": 0.52,
+      "tiling": 1.15,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_diff.jpg",
+        "bytes": 3758830,
+        "sha256": "CCD7B31C4860C4F86F6C0B7BB9773932624581A77B5C65805534F61DE9602A86"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_nor_gl.jpg",
+        "bytes": 4313870,
+        "sha256": "7B3DA38CD6717DD81CCDF4B2474D49DC62FB5F45ADD04146381B8FBAAD887316"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ms.png",
+        "bytes": 2937574,
+        "sha256": "3B24CE957E5EFDE2E2AB53C33A20265ACD65D666282553BDB9E271EC63E01226"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ao.jpg",
+        "bytes": 847443,
+        "sha256": "25AAD01324589FB91A03A2E74007BBDCFD79FAADC7C17395CB68041850885CC6"
+      }
+    },
+    {
+      "slot": "M3_F_WallSteel",
+      "runtime_material": "R2_R3_F_WallSteel",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_corrugated_iron_diff",
+      "normal": "PH_worn_corrugated_iron_nor_gl",
+      "metallic_smoothness": "PH_worn_corrugated_iron_ms",
+      "ao": "PH_worn_corrugated_iron_ao",
+      "tint": "0.92f, 0.96f, 0.98f",
+      "smoothness": 0.55,
+      "tiling": 1.25,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_diff.jpg",
+        "bytes": 3254293,
+        "sha256": "523A3D07E3D5B3AABAE8C8ED5F3E7DFB79DF7EA01BE5BC8B9826B12827F4FA0C"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_nor_gl.jpg",
+        "bytes": 4264832,
+        "sha256": "5A2AB6A4C4E117097D6D786E1B955B9C84D6D17A8C76B3F41538796F5FC1028F"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ms.png",
+        "bytes": 3083557,
+        "sha256": "499D02F94414629B8937F4C5BCAC53A0D7C5886C204D17C017557958C2A01A1F"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ao.jpg",
+        "bytes": 832620,
+        "sha256": "FA914448154B292162B40EFA7B0558578492D6295C0A4C5D2FD557A8F9925497"
+      }
+    },
+    {
+      "slot": "M3_F_Roof",
+      "runtime_material": "R2_R3_F_Roof",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_corrugated_iron_diff",
+      "normal": "PH_worn_corrugated_iron_nor_gl",
+      "metallic_smoothness": "PH_worn_corrugated_iron_ms",
+      "ao": "PH_worn_corrugated_iron_ao",
+      "tint": "0.70f, 0.75f, 0.79f",
+      "smoothness": 0.46,
+      "tiling": 1.2,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_diff.jpg",
+        "bytes": 3254293,
+        "sha256": "523A3D07E3D5B3AABAE8C8ED5F3E7DFB79DF7EA01BE5BC8B9826B12827F4FA0C"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_nor_gl.jpg",
+        "bytes": 4264832,
+        "sha256": "5A2AB6A4C4E117097D6D786E1B955B9C84D6D17A8C76B3F41538796F5FC1028F"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ms.png",
+        "bytes": 3083557,
+        "sha256": "499D02F94414629B8937F4C5BCAC53A0D7C5886C204D17C017557958C2A01A1F"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ao.jpg",
+        "bytes": 832620,
+        "sha256": "FA914448154B292162B40EFA7B0558578492D6295C0A4C5D2FD557A8F9925497"
+      }
+    },
+    {
+      "slot": "M3_F_Steel",
+      "runtime_material": "R2_R3_F_Steel",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_metal_plate_02_diff",
+      "normal": "PH_metal_plate_02_nor_gl",
+      "metallic_smoothness": "PH_metal_plate_02_ms",
+      "ao": "PH_metal_plate_02_ao",
+      "tint": "0.60f, 0.63f, 0.64f",
+      "smoothness": 0.55,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_diff.jpg",
+        "bytes": 2604239,
+        "sha256": "2BF77BBCF18C862BF1E1501D1953CE9D511E80DF6305B46E2F38B788BD37B581"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_nor_gl.jpg",
+        "bytes": 565185,
+        "sha256": "1DA6DDB0F455D53636754B3B629942E6AEC2F77FAFAF6A53CEE102EC107854C1"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ms.png",
+        "bytes": 7638189,
+        "sha256": "CDCA9A3739F0A0DC6E80A545EDE601B68FCE3B6ADB0BE56210D1931B2603A936"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ao.jpg",
+        "bytes": 1131740,
+        "sha256": "F2959F4F5B7CE58869A74B4B7747CC998E801D5A908595E2C77D85C8B75BD046"
+      }
+    },
+    {
+      "slot": "M3_F_SteelDark",
+      "runtime_material": "R2_R3_F_SteelDark",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_metal_plate_02_diff",
+      "normal": "PH_metal_plate_02_nor_gl",
+      "metallic_smoothness": "PH_metal_plate_02_ms",
+      "ao": "PH_metal_plate_02_ao",
+      "tint": "0.30f, 0.32f, 0.33f",
+      "smoothness": 0.55,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_diff.jpg",
+        "bytes": 2604239,
+        "sha256": "2BF77BBCF18C862BF1E1501D1953CE9D511E80DF6305B46E2F38B788BD37B581"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_nor_gl.jpg",
+        "bytes": 565185,
+        "sha256": "1DA6DDB0F455D53636754B3B629942E6AEC2F77FAFAF6A53CEE102EC107854C1"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ms.png",
+        "bytes": 7638189,
+        "sha256": "CDCA9A3739F0A0DC6E80A545EDE601B68FCE3B6ADB0BE56210D1931B2603A936"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ao.jpg",
+        "bytes": 1131740,
+        "sha256": "F2959F4F5B7CE58869A74B4B7747CC998E801D5A908595E2C77D85C8B75BD046"
+      }
+    },
+    {
+      "slot": "M3_F_Galv",
+      "runtime_material": "R2_R3_F_Galv",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_metal_plate_02_diff",
+      "normal": "PH_metal_plate_02_nor_gl",
+      "metallic_smoothness": "PH_metal_plate_02_ms",
+      "ao": "PH_metal_plate_02_ao",
+      "tint": "0.88f, 0.91f, 0.93f",
+      "smoothness": 0.55,
+      "tiling": 1.0,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_diff.jpg",
+        "bytes": 2604239,
+        "sha256": "2BF77BBCF18C862BF1E1501D1953CE9D511E80DF6305B46E2F38B788BD37B581"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_nor_gl.jpg",
+        "bytes": 565185,
+        "sha256": "1DA6DDB0F455D53636754B3B629942E6AEC2F77FAFAF6A53CEE102EC107854C1"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ms.png",
+        "bytes": 7638189,
+        "sha256": "CDCA9A3739F0A0DC6E80A545EDE601B68FCE3B6ADB0BE56210D1931B2603A936"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ao.jpg",
+        "bytes": 1131740,
+        "sha256": "F2959F4F5B7CE58869A74B4B7747CC998E801D5A908595E2C77D85C8B75BD046"
+      }
+    },
+    {
+      "slot": "M3_F_Door",
+      "runtime_material": "R2_R3_F_Door",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_metal_plate_02_diff",
+      "normal": "PH_metal_plate_02_nor_gl",
+      "metallic_smoothness": "PH_metal_plate_02_ms",
+      "ao": "PH_metal_plate_02_ao",
+      "tint": "0.34f, 0.40f, 0.41f",
+      "smoothness": 0.55,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_diff.jpg",
+        "bytes": 2604239,
+        "sha256": "2BF77BBCF18C862BF1E1501D1953CE9D511E80DF6305B46E2F38B788BD37B581"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_nor_gl.jpg",
+        "bytes": 565185,
+        "sha256": "1DA6DDB0F455D53636754B3B629942E6AEC2F77FAFAF6A53CEE102EC107854C1"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ms.png",
+        "bytes": 7638189,
+        "sha256": "CDCA9A3739F0A0DC6E80A545EDE601B68FCE3B6ADB0BE56210D1931B2603A936"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ao.jpg",
+        "bytes": 1131740,
+        "sha256": "F2959F4F5B7CE58869A74B4B7747CC998E801D5A908595E2C77D85C8B75BD046"
+      }
+    },
+    {
+      "slot": "M3_F_Rust",
+      "runtime_material": "R2_R3_F_Rust",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_rusty_metal_02_diff",
+      "normal": "PH_rusty_metal_02_nor_gl",
+      "metallic_smoothness": "PH_rusty_metal_02_ms",
+      "ao": "PH_rusty_metal_02_ao",
+      "tint": "0.62f, 0.45f, 0.35f",
+      "smoothness": 0.8,
+      "tiling": 1.0,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_diff.jpg",
+        "bytes": 1952454,
+        "sha256": "4C887DD400ED8A5964377C65E20654262307D6888443EAE85FEB80CC6E72287A"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_nor_gl.jpg",
+        "bytes": 1307478,
+        "sha256": "A7AA9C3E4B6859C723C8E9DC5B96D7ED6EED863271358A91641C727555DA75CE"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_ms.png",
+        "bytes": 2867221,
+        "sha256": "1191851AE8CEE8A6F68BB2408DC46F761524AAF8483B944B245C51355D54FABC"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_ao.jpg",
+        "bytes": 796260,
+        "sha256": "61278AD0345DF346A23B3C986D3D0D55FF6B489E723490DD119A691A72E38464"
+      }
+    },
+    {
+      "slot": "M3_F_TankShell",
+      "runtime_material": "R2_R3_F_TankShell",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_corrugated_iron_diff",
+      "normal": "PH_worn_corrugated_iron_nor_gl",
+      "metallic_smoothness": "PH_worn_corrugated_iron_ms",
+      "ao": "PH_worn_corrugated_iron_ao",
+      "tint": "0.80f, 0.82f, 0.78f",
+      "smoothness": 0.42,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_diff.jpg",
+        "bytes": 3254293,
+        "sha256": "523A3D07E3D5B3AABAE8C8ED5F3E7DFB79DF7EA01BE5BC8B9826B12827F4FA0C"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_nor_gl.jpg",
+        "bytes": 4264832,
+        "sha256": "5A2AB6A4C4E117097D6D786E1B955B9C84D6D17A8C76B3F41538796F5FC1028F"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ms.png",
+        "bytes": 3083557,
+        "sha256": "499D02F94414629B8937F4C5BCAC53A0D7C5886C204D17C017557958C2A01A1F"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ao.jpg",
+        "bytes": 832620,
+        "sha256": "FA914448154B292162B40EFA7B0558578492D6295C0A4C5D2FD557A8F9925497"
+      }
+    },
+    {
+      "slot": "M3_F_Pipe",
+      "runtime_material": "R2_R3_F_Pipe",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_rusty_metal_02_diff",
+      "normal": "PH_rusty_metal_02_nor_gl",
+      "metallic_smoothness": "PH_rusty_metal_02_ms",
+      "ao": "PH_rusty_metal_02_ao",
+      "tint": "0.68f, 0.66f, 0.62f",
+      "smoothness": 0.8,
+      "tiling": 1.0,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_diff.jpg",
+        "bytes": 1952454,
+        "sha256": "4C887DD400ED8A5964377C65E20654262307D6888443EAE85FEB80CC6E72287A"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_nor_gl.jpg",
+        "bytes": 1307478,
+        "sha256": "A7AA9C3E4B6859C723C8E9DC5B96D7ED6EED863271358A91641C727555DA75CE"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_ms.png",
+        "bytes": 2867221,
+        "sha256": "1191851AE8CEE8A6F68BB2408DC46F761524AAF8483B944B245C51355D54FABC"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_ao.jpg",
+        "bytes": 796260,
+        "sha256": "61278AD0345DF346A23B3C986D3D0D55FF6B489E723490DD119A691A72E38464"
+      }
+    },
+    {
+      "slot": "M3_F_Louver",
+      "runtime_material": "R2_R3_F_Louver",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_metal_plate_02_diff",
+      "normal": "PH_metal_plate_02_nor_gl",
+      "metallic_smoothness": "PH_metal_plate_02_ms",
+      "ao": "PH_metal_plate_02_ao",
+      "tint": "0.30f, 0.34f, 0.35f",
+      "smoothness": 0.6,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_diff.jpg",
+        "bytes": 2604239,
+        "sha256": "2BF77BBCF18C862BF1E1501D1953CE9D511E80DF6305B46E2F38B788BD37B581"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_nor_gl.jpg",
+        "bytes": 565185,
+        "sha256": "1DA6DDB0F455D53636754B3B629942E6AEC2F77FAFAF6A53CEE102EC107854C1"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ms.png",
+        "bytes": 7638189,
+        "sha256": "CDCA9A3739F0A0DC6E80A545EDE601B68FCE3B6ADB0BE56210D1931B2603A936"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_metal_plate_02_ao.jpg",
+        "bytes": 1131740,
+        "sha256": "F2959F4F5B7CE58869A74B4B7747CC998E801D5A908595E2C77D85C8B75BD046"
+      }
+    },
+    {
+      "slot": "M3_F_Wood",
+      "runtime_material": "R2_R3_F_Wood",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_weathered_brown_planks_diff",
+      "normal": "PH_weathered_brown_planks_nor_gl",
+      "metallic_smoothness": "PH_weathered_brown_planks_ms",
+      "ao": "PH_weathered_brown_planks_ao",
+      "tint": "0.72f, 0.66f, 0.54f",
+      "smoothness": 0.55,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_diff.jpg",
+        "bytes": 911358,
+        "sha256": "070EBC4C56A6729CA73A791F7CD3BAB7670EB03BFA9AC0218864A554228BCC30"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_nor_gl.jpg",
+        "bytes": 1029733,
+        "sha256": "1C4882AFD62DE8DA66B6E0730894E1A08DB1E0CDD2370BD8BCE77A6935D8812B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ms.png",
+        "bytes": 4803057,
+        "sha256": "7BB2C2C85A9D56B59A01A1D7A2D441810A534092AFEF0D358588F02A9753BB13"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ao.jpg",
+        "bytes": 786758,
+        "sha256": "50A67EA71196D9929D13DE94735CC661DCBF88FB120398D94D54D9B5910A0330"
+      }
+    },
+    {
+      "slot": "M3_H_Plaster",
+      "runtime_material": "R2_R3_H_Plaster",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_damaged_plaster_diff",
+      "normal": "PH_damaged_plaster_nor_gl",
+      "metallic_smoothness": "PH_damaged_plaster_ms",
+      "ao": "PH_damaged_plaster_ao",
+      "tint": "0.96f, 0.93f, 0.88f",
+      "smoothness": 0.46,
+      "tiling": 1.15,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_diff.jpg",
+        "bytes": 3392885,
+        "sha256": "7BB34E3829BAC09D9BC7D667998E7D02B19FFDA50B8BE3452F9EDFDFEDB3012F"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_nor_gl.jpg",
+        "bytes": 3665302,
+        "sha256": "75DDABEF98424D57D7B9AB44890532DBA886E3F3FCA10264B36DE0640386D9AB"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_ms.png",
+        "bytes": 2555715,
+        "sha256": "CF8D6AEB3915ECD42633DC8B415C1E29EE0A17E23FE537E270A0D0E4C685EAA6"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_ao.jpg",
+        "bytes": 525539,
+        "sha256": "96912EBE37603D5BF232FF9798B2E7ED1604C16474A7D85A438152BE28E76C68"
+      }
+    },
+    {
+      "slot": "M3_H_PlasterDamp",
+      "runtime_material": "R2_R3_H_PlasterDamp",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_cracked_plaster_diff",
+      "normal": "PH_worn_cracked_plaster_nor_gl",
+      "metallic_smoothness": "PH_worn_cracked_plaster_ms",
+      "ao": "PH_worn_cracked_plaster_ao",
+      "tint": "0.82f, 0.80f, 0.75f",
+      "smoothness": 0.48,
+      "tiling": 1.2,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_diff.jpg",
+        "bytes": 3773492,
+        "sha256": "26B3771611B553D87B8411D5DD20C64AEC79E295B87F4F5F1B94DCB04157988A"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_nor_gl.jpg",
+        "bytes": 3418770,
+        "sha256": "879136C54B32FA9029A5393D49B848F8A6039501A699C847F754388D69EAD70A"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_ms.png",
+        "bytes": 2769141,
+        "sha256": "3C0FBF5C2B333A3931AD9726D08475A9A96AB256551832BC0435DE2F242E0534"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_ao.jpg",
+        "bytes": 508165,
+        "sha256": "A80F15E373570B1C33AEC4F7F5350B4AA312DBF278CC15474BF1265244ED49FF"
+      }
+    },
+    {
+      "slot": "M3_H_Stone",
+      "runtime_material": "R2_R3_H_Stone",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_old_stone_wall_diff",
+      "normal": "PH_old_stone_wall_nor_gl",
+      "metallic_smoothness": "PH_old_stone_wall_ms",
+      "ao": "PH_old_stone_wall_ao",
+      "tint": "0.90f, 0.88f, 0.84f",
+      "smoothness": 0.46,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_diff.jpg",
+        "bytes": 3603324,
+        "sha256": "97B705F9F5ACB69890E734CD60D52294D926623DFF681572ACB37CC52B385801"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_nor_gl.jpg",
+        "bytes": 4329690,
+        "sha256": "962F9AB9966A8C2B077F348F95FB7DA6DA3BAEC9CF3D91B5B33C5E273D123E4B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_ms.png",
+        "bytes": 2205347,
+        "sha256": "43379BCF188AFECA5C0970F9B0424E51FE1776A02D25DBF55B58ADF3E80BABDE"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_ao.jpg",
+        "bytes": 609658,
+        "sha256": "6E4417F01BB63FF404782C877F2800A6C19D3F520DE54A3E063322560868F5F3"
+      }
+    },
+    {
+      "slot": "M3_H_Brick",
+      "runtime_material": "R2_R3_H_Brick",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_brick_wall_diff",
+      "normal": "PH_worn_brick_wall_nor_gl",
+      "metallic_smoothness": "PH_worn_brick_wall_ms",
+      "ao": "PH_worn_brick_wall_ao",
+      "tint": "0.90f, 0.85f, 0.80f",
+      "smoothness": 0.46,
+      "tiling": 1.15,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_diff.jpg",
+        "bytes": 3758830,
+        "sha256": "CCD7B31C4860C4F86F6C0B7BB9773932624581A77B5C65805534F61DE9602A86"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_nor_gl.jpg",
+        "bytes": 4313870,
+        "sha256": "7B3DA38CD6717DD81CCDF4B2474D49DC62FB5F45ADD04146381B8FBAAD887316"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ms.png",
+        "bytes": 2937574,
+        "sha256": "3B24CE957E5EFDE2E2AB53C33A20265ACD65D666282553BDB9E271EC63E01226"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ao.jpg",
+        "bytes": 847443,
+        "sha256": "25AAD01324589FB91A03A2E74007BBDCFD79FAADC7C17395CB68041850885CC6"
+      }
+    },
+    {
+      "slot": "M3_H_Wood",
+      "runtime_material": "R2_R3_H_Wood",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_weathered_brown_planks_diff",
+      "normal": "PH_weathered_brown_planks_nor_gl",
+      "metallic_smoothness": "PH_weathered_brown_planks_ms",
+      "ao": "PH_weathered_brown_planks_ao",
+      "tint": "0.84f, 0.80f, 0.73f",
+      "smoothness": 0.5,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_diff.jpg",
+        "bytes": 911358,
+        "sha256": "070EBC4C56A6729CA73A791F7CD3BAB7670EB03BFA9AC0218864A554228BCC30"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_nor_gl.jpg",
+        "bytes": 1029733,
+        "sha256": "1C4882AFD62DE8DA66B6E0730894E1A08DB1E0CDD2370BD8BCE77A6935D8812B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ms.png",
+        "bytes": 4803057,
+        "sha256": "7BB2C2C85A9D56B59A01A1D7A2D441810A534092AFEF0D358588F02A9753BB13"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ao.jpg",
+        "bytes": 786758,
+        "sha256": "50A67EA71196D9929D13DE94735CC661DCBF88FB120398D94D54D9B5910A0330"
+      }
+    },
+    {
+      "slot": "M3_H_WoodDark",
+      "runtime_material": "R2_R3_H_WoodDark",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_weathered_brown_planks_diff",
+      "normal": "PH_weathered_brown_planks_nor_gl",
+      "metallic_smoothness": "PH_weathered_brown_planks_ms",
+      "ao": "PH_weathered_brown_planks_ao",
+      "tint": "0.50f, 0.46f, 0.40f",
+      "smoothness": 0.52,
+      "tiling": 1.15,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_diff.jpg",
+        "bytes": 911358,
+        "sha256": "070EBC4C56A6729CA73A791F7CD3BAB7670EB03BFA9AC0218864A554228BCC30"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_nor_gl.jpg",
+        "bytes": 1029733,
+        "sha256": "1C4882AFD62DE8DA66B6E0730894E1A08DB1E0CDD2370BD8BCE77A6935D8812B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ms.png",
+        "bytes": 4803057,
+        "sha256": "7BB2C2C85A9D56B59A01A1D7A2D441810A534092AFEF0D358588F02A9753BB13"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ao.jpg",
+        "bytes": 786758,
+        "sha256": "50A67EA71196D9929D13DE94735CC661DCBF88FB120398D94D54D9B5910A0330"
+      }
+    },
+    {
+      "slot": "M3_H_Shutter",
+      "runtime_material": "R2_R3_H_Shutter",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_weathered_brown_planks_diff",
+      "normal": "PH_weathered_brown_planks_nor_gl",
+      "metallic_smoothness": "PH_weathered_brown_planks_ms",
+      "ao": "PH_weathered_brown_planks_ao",
+      "tint": "0.48f, 0.56f, 0.51f",
+      "smoothness": 0.52,
+      "tiling": 1.1,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_diff.jpg",
+        "bytes": 911358,
+        "sha256": "070EBC4C56A6729CA73A791F7CD3BAB7670EB03BFA9AC0218864A554228BCC30"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_nor_gl.jpg",
+        "bytes": 1029733,
+        "sha256": "1C4882AFD62DE8DA66B6E0730894E1A08DB1E0CDD2370BD8BCE77A6935D8812B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ms.png",
+        "bytes": 4803057,
+        "sha256": "7BB2C2C85A9D56B59A01A1D7A2D441810A534092AFEF0D358588F02A9753BB13"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ao.jpg",
+        "bytes": 786758,
+        "sha256": "50A67EA71196D9929D13DE94735CC661DCBF88FB120398D94D54D9B5910A0330"
+      }
+    },
+    {
+      "slot": "M3_H_Roof",
+      "runtime_material": "R2_R3_H_Roof",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_grey_roof_tiles_02_diff",
+      "normal": "PH_grey_roof_tiles_02_nor_gl",
+      "metallic_smoothness": "PH_grey_roof_tiles_02_ms",
+      "ao": "PH_grey_roof_tiles_02_ao",
+      "tint": "0.90f, 0.88f, 0.84f",
+      "smoothness": 0.3,
+      "tiling": 1.3,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_diff.jpg",
+        "bytes": 1530646,
+        "sha256": "6A95A3D95A8D8B96F02CAF9639F5CEAA814D0FAAE96F351D1E594B4D4FEEB6D7"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_nor_gl.jpg",
+        "bytes": 2553079,
+        "sha256": "95136D3C44C314838F3B62961986B64CDACFB54B6646302B1DAB671EAEFA5CCA"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_ms.png",
+        "bytes": 4535133,
+        "sha256": "7D0D6444C7B8306E446DA76DE13BCA9D374EB6FCC247AF9D309ECBA9BE29CF18"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_ao.jpg",
+        "bytes": 727169,
+        "sha256": "5FB37C6C295DB8B3267821D43E75E9A835B80A64B2F8CA70674A2CB6920E108D"
+      }
+    },
+    {
+      "slot": "M3_H_Ridge",
+      "runtime_material": "R2_R3_H_Ridge",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_grey_roof_tiles_02_diff",
+      "normal": "PH_grey_roof_tiles_02_nor_gl",
+      "metallic_smoothness": "PH_grey_roof_tiles_02_ms",
+      "ao": "PH_grey_roof_tiles_02_ao",
+      "tint": "0.74f, 0.72f, 0.68f",
+      "smoothness": 0.52,
+      "tiling": 1.2,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_diff.jpg",
+        "bytes": 1530646,
+        "sha256": "6A95A3D95A8D8B96F02CAF9639F5CEAA814D0FAAE96F351D1E594B4D4FEEB6D7"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_nor_gl.jpg",
+        "bytes": 2553079,
+        "sha256": "95136D3C44C314838F3B62961986B64CDACFB54B6646302B1DAB671EAEFA5CCA"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_ms.png",
+        "bytes": 4535133,
+        "sha256": "7D0D6444C7B8306E446DA76DE13BCA9D374EB6FCC247AF9D309ECBA9BE29CF18"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_ao.jpg",
+        "bytes": 727169,
+        "sha256": "5FB37C6C295DB8B3267821D43E75E9A835B80A64B2F8CA70674A2CB6920E108D"
+      }
+    },
+    {
+      "slot": "M3_H_Concrete",
+      "runtime_material": "R2_R3_H_Concrete",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_concrete_floor_worn_001_diff",
+      "normal": "PH_concrete_floor_worn_001_nor_gl",
+      "metallic_smoothness": "PH_concrete_floor_worn_001_ms",
+      "ao": "PH_concrete_floor_worn_001_ao",
+      "tint": "0.90f, 0.90f, 0.88f",
+      "smoothness": 0.46,
+      "tiling": 1.0,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_diff.jpg",
+        "bytes": 482906,
+        "sha256": "E29B45CDCD6D02FAE3C087C456196FFA750779A9B62E7071AA3831DC322A0CC4"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_nor_gl.jpg",
+        "bytes": 870609,
+        "sha256": "3B782137E34D63FD59B2E92B4E27B2EE4D082CAF9DD23F00DC7AB4DA5513DAEF"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ms.png",
+        "bytes": 4488868,
+        "sha256": "179728B19D56F3CBDB782DBA7EEEE752E4FE09491C677AEB38D91AF15B744A08"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ao.jpg",
+        "bytes": 667241,
+        "sha256": "430002693C2008334E6D311D3EF0BCC4973B5C644336DB1CCE3403F9FEC09862"
+      }
+    },
+    {
+      "slot": "M3_H_Metal",
+      "runtime_material": "R2_R3_H_Metal",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_rusty_metal_02_diff",
+      "normal": "PH_rusty_metal_02_nor_gl",
+      "metallic_smoothness": "PH_rusty_metal_02_ms",
+      "ao": "PH_rusty_metal_02_ao",
+      "tint": "0.74f, 0.74f, 0.72f",
+      "smoothness": 0.7,
+      "tiling": 1.0,
+      "two_sided": false,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_diff.jpg",
+        "bytes": 1952454,
+        "sha256": "4C887DD400ED8A5964377C65E20654262307D6888443EAE85FEB80CC6E72287A"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_nor_gl.jpg",
+        "bytes": 1307478,
+        "sha256": "A7AA9C3E4B6859C723C8E9DC5B96D7ED6EED863271358A91641C727555DA75CE"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_ms.png",
+        "bytes": 2867221,
+        "sha256": "1191851AE8CEE8A6F68BB2408DC46F761524AAF8483B944B245C51355D54FABC"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_rusty_metal_02_ao.jpg",
+        "bytes": 796260,
+        "sha256": "61278AD0345DF346A23B3C986D3D0D55FF6B489E723490DD119A691A72E38464"
+      }
+    },
+    {
+      "slot": "M3_R3_Plaster",
+      "runtime_material": "R2_R3_R_Plaster",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_damaged_plaster_diff",
+      "normal": "PH_damaged_plaster_nor_gl",
+      "metallic_smoothness": "PH_damaged_plaster_ms",
+      "ao": "PH_damaged_plaster_ao",
+      "tint": "0.88f, 0.85f, 0.80f",
+      "smoothness": 0.46,
+      "tiling": 1.2,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_diff.jpg",
+        "bytes": 3392885,
+        "sha256": "7BB34E3829BAC09D9BC7D667998E7D02B19FFDA50B8BE3452F9EDFDFEDB3012F"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_nor_gl.jpg",
+        "bytes": 3665302,
+        "sha256": "75DDABEF98424D57D7B9AB44890532DBA886E3F3FCA10264B36DE0640386D9AB"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_ms.png",
+        "bytes": 2555715,
+        "sha256": "CF8D6AEB3915ECD42633DC8B415C1E29EE0A17E23FE537E270A0D0E4C685EAA6"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_ao.jpg",
+        "bytes": 525539,
+        "sha256": "96912EBE37603D5BF232FF9798B2E7ED1604C16474A7D85A438152BE28E76C68"
+      }
+    },
+    {
+      "slot": "M3_R3_PlasterDamp",
+      "runtime_material": "R2_R3_R_PlasterDamp",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_cracked_plaster_diff",
+      "normal": "PH_worn_cracked_plaster_nor_gl",
+      "metallic_smoothness": "PH_worn_cracked_plaster_ms",
+      "ao": "PH_worn_cracked_plaster_ao",
+      "tint": "0.72f, 0.70f, 0.66f",
+      "smoothness": 0.48,
+      "tiling": 1.2,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_diff.jpg",
+        "bytes": 3773492,
+        "sha256": "26B3771611B553D87B8411D5DD20C64AEC79E295B87F4F5F1B94DCB04157988A"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_nor_gl.jpg",
+        "bytes": 3418770,
+        "sha256": "879136C54B32FA9029A5393D49B848F8A6039501A699C847F754388D69EAD70A"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_ms.png",
+        "bytes": 2769141,
+        "sha256": "3C0FBF5C2B333A3931AD9726D08475A9A96AB256551832BC0435DE2F242E0534"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_cracked_plaster_ao.jpg",
+        "bytes": 508165,
+        "sha256": "A80F15E373570B1C33AEC4F7F5350B4AA312DBF278CC15474BF1265244ED49FF"
+      }
+    },
+    {
+      "slot": "M3_R3_Brick",
+      "runtime_material": "R2_R3_R_Brick",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_brick_wall_diff",
+      "normal": "PH_worn_brick_wall_nor_gl",
+      "metallic_smoothness": "PH_worn_brick_wall_ms",
+      "ao": "PH_worn_brick_wall_ao",
+      "tint": "0.84f, 0.76f, 0.69f",
+      "smoothness": 0.52,
+      "tiling": 1.2,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_diff.jpg",
+        "bytes": 3758830,
+        "sha256": "CCD7B31C4860C4F86F6C0B7BB9773932624581A77B5C65805534F61DE9602A86"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_nor_gl.jpg",
+        "bytes": 4313870,
+        "sha256": "7B3DA38CD6717DD81CCDF4B2474D49DC62FB5F45ADD04146381B8FBAAD887316"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ms.png",
+        "bytes": 2937574,
+        "sha256": "3B24CE957E5EFDE2E2AB53C33A20265ACD65D666282553BDB9E271EC63E01226"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ao.jpg",
+        "bytes": 847443,
+        "sha256": "25AAD01324589FB91A03A2E74007BBDCFD79FAADC7C17395CB68041850885CC6"
+      }
+    },
+    {
+      "slot": "M3_R3_BrickChar",
+      "runtime_material": "R2_R3_R_BrickChar",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_brick_wall_diff",
+      "normal": "PH_worn_brick_wall_nor_gl",
+      "metallic_smoothness": "PH_worn_brick_wall_ms",
+      "ao": "PH_worn_brick_wall_ao",
+      "tint": "0.42f, 0.38f, 0.35f",
+      "smoothness": 0.52,
+      "tiling": 1.25,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_diff.jpg",
+        "bytes": 3758830,
+        "sha256": "CCD7B31C4860C4F86F6C0B7BB9773932624581A77B5C65805534F61DE9602A86"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_nor_gl.jpg",
+        "bytes": 4313870,
+        "sha256": "7B3DA38CD6717DD81CCDF4B2474D49DC62FB5F45ADD04146381B8FBAAD887316"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ms.png",
+        "bytes": 2937574,
+        "sha256": "3B24CE957E5EFDE2E2AB53C33A20265ACD65D666282553BDB9E271EC63E01226"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_brick_wall_ao.jpg",
+        "bytes": 847443,
+        "sha256": "25AAD01324589FB91A03A2E74007BBDCFD79FAADC7C17395CB68041850885CC6"
+      }
+    },
+    {
+      "slot": "M3_R3_CharWood",
+      "runtime_material": "R2_R3_R_CharWood",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_weathered_brown_planks_diff",
+      "normal": "PH_weathered_brown_planks_nor_gl",
+      "metallic_smoothness": "PH_weathered_brown_planks_ms",
+      "ao": "PH_weathered_brown_planks_ao",
+      "tint": "0.48f, 0.42f, 0.37f",
+      "smoothness": 0.72,
+      "tiling": 1.3,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_diff.jpg",
+        "bytes": 911358,
+        "sha256": "070EBC4C56A6729CA73A791F7CD3BAB7670EB03BFA9AC0218864A554228BCC30"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_nor_gl.jpg",
+        "bytes": 1029733,
+        "sha256": "1C4882AFD62DE8DA66B6E0730894E1A08DB1E0CDD2370BD8BCE77A6935D8812B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ms.png",
+        "bytes": 4803057,
+        "sha256": "7BB2C2C85A9D56B59A01A1D7A2D441810A534092AFEF0D358588F02A9753BB13"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ao.jpg",
+        "bytes": 786758,
+        "sha256": "50A67EA71196D9929D13DE94735CC661DCBF88FB120398D94D54D9B5910A0330"
+      }
+    },
+    {
+      "slot": "M3_R3_Wood",
+      "runtime_material": "R2_R3_R_Wood",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_weathered_brown_planks_diff",
+      "normal": "PH_weathered_brown_planks_nor_gl",
+      "metallic_smoothness": "PH_weathered_brown_planks_ms",
+      "ao": "PH_weathered_brown_planks_ao",
+      "tint": "0.78f, 0.72f, 0.64f",
+      "smoothness": 0.72,
+      "tiling": 1.25,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_diff.jpg",
+        "bytes": 911358,
+        "sha256": "070EBC4C56A6729CA73A791F7CD3BAB7670EB03BFA9AC0218864A554228BCC30"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_nor_gl.jpg",
+        "bytes": 1029733,
+        "sha256": "1C4882AFD62DE8DA66B6E0730894E1A08DB1E0CDD2370BD8BCE77A6935D8812B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ms.png",
+        "bytes": 4803057,
+        "sha256": "7BB2C2C85A9D56B59A01A1D7A2D441810A534092AFEF0D358588F02A9753BB13"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_weathered_brown_planks_ao.jpg",
+        "bytes": 786758,
+        "sha256": "50A67EA71196D9929D13DE94735CC661DCBF88FB120398D94D54D9B5910A0330"
+      }
+    },
+    {
+      "slot": "M3_R3_Concrete",
+      "runtime_material": "R2_R3_R_Concrete",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_concrete_floor_worn_001_diff",
+      "normal": "PH_concrete_floor_worn_001_nor_gl",
+      "metallic_smoothness": "PH_concrete_floor_worn_001_ms",
+      "ao": "PH_concrete_floor_worn_001_ms",
+      "tint": "0.84f, 0.84f, 0.82f",
+      "smoothness": 0.46,
+      "tiling": 1.0,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_diff.jpg",
+        "bytes": 482906,
+        "sha256": "E29B45CDCD6D02FAE3C087C456196FFA750779A9B62E7071AA3831DC322A0CC4"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_nor_gl.jpg",
+        "bytes": 870609,
+        "sha256": "3B782137E34D63FD59B2E92B4E27B2EE4D082CAF9DD23F00DC7AB4DA5513DAEF"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ms.png",
+        "bytes": 4488868,
+        "sha256": "179728B19D56F3CBDB782DBA7EEEE752E4FE09491C677AEB38D91AF15B744A08"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ms.png",
+        "bytes": 4488868,
+        "sha256": "179728B19D56F3CBDB782DBA7EEEE752E4FE09491C677AEB38D91AF15B744A08"
+      }
+    },
+    {
+      "slot": "M3_R3_Metal",
+      "runtime_material": "R2_R3_R_Metal",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_worn_corrugated_iron_diff",
+      "normal": "PH_worn_corrugated_iron_nor_gl",
+      "metallic_smoothness": "PH_worn_corrugated_iron_ms",
+      "ao": "PH_worn_corrugated_iron_ao",
+      "tint": "0.66f, 0.68f, 0.68f",
+      "smoothness": 0.5,
+      "tiling": 1.2,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_diff.jpg",
+        "bytes": 3254293,
+        "sha256": "523A3D07E3D5B3AABAE8C8ED5F3E7DFB79DF7EA01BE5BC8B9826B12827F4FA0C"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_nor_gl.jpg",
+        "bytes": 4264832,
+        "sha256": "5A2AB6A4C4E117097D6D786E1B955B9C84D6D17A8C76B3F41538796F5FC1028F"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ms.png",
+        "bytes": 3083557,
+        "sha256": "499D02F94414629B8937F4C5BCAC53A0D7C5886C204D17C017557958C2A01A1F"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_worn_corrugated_iron_ao.jpg",
+        "bytes": 832620,
+        "sha256": "FA914448154B292162B40EFA7B0558578492D6295C0A4C5D2FD557A8F9925497"
+      }
+    },
+    {
+      "slot": "M3_R3_RoofTile",
+      "runtime_material": "R2_R3_R_RoofTile",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_grey_roof_tiles_02_diff",
+      "normal": "PH_grey_roof_tiles_02_nor_gl",
+      "metallic_smoothness": "PH_grey_roof_tiles_02_ms",
+      "ao": "PH_grey_roof_tiles_02_ao",
+      "tint": "0.84f, 0.80f, 0.74f",
+      "smoothness": 0.34,
+      "tiling": 1.3,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_diff.jpg",
+        "bytes": 1530646,
+        "sha256": "6A95A3D95A8D8B96F02CAF9639F5CEAA814D0FAAE96F351D1E594B4D4FEEB6D7"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_nor_gl.jpg",
+        "bytes": 2553079,
+        "sha256": "95136D3C44C314838F3B62961986B64CDACFB54B6646302B1DAB671EAEFA5CCA"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_ms.png",
+        "bytes": 4535133,
+        "sha256": "7D0D6444C7B8306E446DA76DE13BCA9D374EB6FCC247AF9D309ECBA9BE29CF18"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_grey_roof_tiles_02_ao.jpg",
+        "bytes": 727169,
+        "sha256": "5FB37C6C295DB8B3267821D43E75E9A835B80A64B2F8CA70674A2CB6920E108D"
+      }
+    },
+    {
+      "slot": "M3_R3_Rubble",
+      "runtime_material": "R2_R3_R_Rubble",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_old_stone_wall_diff",
+      "normal": "PH_old_stone_wall_nor_gl",
+      "metallic_smoothness": "PH_old_stone_wall_ms",
+      "ao": "PH_old_stone_wall_ao",
+      "tint": "0.82f, 0.76f, 0.70f",
+      "smoothness": 0.72,
+      "tiling": 1.3,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_diff.jpg",
+        "bytes": 3603324,
+        "sha256": "97B705F9F5ACB69890E734CD60D52294D926623DFF681572ACB37CC52B385801"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_nor_gl.jpg",
+        "bytes": 4329690,
+        "sha256": "962F9AB9966A8C2B077F348F95FB7DA6DA3BAEC9CF3D91B5B33C5E273D123E4B"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_ms.png",
+        "bytes": 2205347,
+        "sha256": "43379BCF188AFECA5C0970F9B0424E51FE1776A02D25DBF55B58ADF3E80BABDE"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_old_stone_wall_ao.jpg",
+        "bytes": 609658,
+        "sha256": "6E4417F01BB63FF404782C877F2800A6C19D3F520DE54A3E063322560868F5F3"
+      }
+    },
+    {
+      "slot": "M3_R3_RubblePlaster",
+      "runtime_material": "R2_R3_R_RubblePlaster",
+      "kind": "MatFull(URP/Lit PBR)",
+      "diffuse": "PH_damaged_plaster_diff",
+      "normal": "PH_damaged_plaster_nor_gl",
+      "metallic_smoothness": "PH_concrete_floor_worn_001_ms",
+      "ao": "PH_damaged_plaster_ao",
+      "tint": "0.74f, 0.70f, 0.64f",
+      "smoothness": 0.8,
+      "tiling": 1.25,
+      "two_sided": true,
+      "diffuse_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_diff.jpg",
+        "bytes": 3392885,
+        "sha256": "7BB34E3829BAC09D9BC7D667998E7D02B19FFDA50B8BE3452F9EDFDFEDB3012F"
+      },
+      "normal_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_nor_gl.jpg",
+        "bytes": 3665302,
+        "sha256": "75DDABEF98424D57D7B9AB44890532DBA886E3F3FCA10264B36DE0640386D9AB"
+      },
+      "metallic_smoothness_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_concrete_floor_worn_001_ms.png",
+        "bytes": 4488868,
+        "sha256": "179728B19D56F3CBDB782DBA7EEEE752E4FE09491C677AEB38D91AF15B744A08"
+      },
+      "ao_file": {
+        "asset": "Assets/GreyRidge/Art/Rework02/Textures/PH_damaged_plaster_ao.jpg",
+        "bytes": 525539,
+        "sha256": "96912EBE37603D5BF232FF9798B2E7ED1604C16474A7D85A438152BE28E76C68"
+      }
+    },
+    {
+      "slot": "M3_F_Glass",
+      "runtime_material": "R2_R3_F_Glass",
+      "kind": "MatPlain(colour only)",
+      "color": "0.045f, 0.060f, 0.072f, 1f",
+      "smoothness": 0.93,
+      "metallic": 0.2,
+      "diffuse": null,
+      "normal": null
+    },
+    {
+      "slot": "M3_F_GlassDark",
+      "runtime_material": "R2_R3_F_GlassDark",
+      "kind": "MatPlain(colour only)",
+      "color": "0.022f, 0.030f, 0.036f, 1f",
+      "smoothness": 0.9,
+      "metallic": 0.15,
+      "diffuse": null,
+      "normal": null
+    },
+    {
+      "slot": "M3_F_Yellow",
+      "runtime_material": "R2_R3_F_Yellow",
+      "kind": "MatPlain(colour only)",
+      "color": "0.64f, 0.48f, 0.12f, 1f",
+      "smoothness": 0.42,
+      "metallic": 0.15,
+      "diffuse": null,
+      "normal": null
+    },
+    {
+      "slot": "M3_H_Glass",
+      "runtime_material": "R2_R3_H_Glass",
+      "kind": "MatPlain(colour only)",
+      "color": "0.04f, 0.055f, 0.068f, 1f",
+      "smoothness": 0.93,
+      "metallic": 0.18,
+      "diffuse": null,
+      "normal": null
+    },
+    {
+      "slot": "M3_H_GlassDark",
+      "runtime_material": "R2_R3_H_GlassDark",
+      "kind": "MatPlain(colour only)",
+      "color": "0.020f, 0.026f, 0.032f, 1f",
+      "smoothness": 0.9,
+      "metallic": 0.12,
+      "diffuse": null,
+      "normal": null
+    },
+    {
+      "slot": "M3_H_Interior",
+      "runtime_material": "R2_R3_H_Interior",
+      "kind": "MatPlain(colour only)",
+      "color": "0.035f, 0.032f, 0.028f, 1f",
+      "smoothness": 0.15,
+      "metallic": 0.0,
+      "diffuse": null,
+      "normal": null
+    },
+    {
+      "slot": "M3_R3_Interior",
+      "runtime_material": "R2_R3_R_Interior",
+      "kind": "MatPlain(colour only)",
+      "color": "0.035f, 0.032f, 0.028f, 1f",
+      "smoothness": 0.15,
+      "metallic": 0.0,
+      "diffuse": null,
+      "normal": null
+    }
+  ],
+  "slot_count": 42,
+  "texture_provenance": {
+    "PH_* textures": "CC0 1.0 (PolyHaven / ambientCG-style CC0 sets) already imported under Assets/GreyRidge/Art/Rework02/Textures by GR-DEV-01 R6 ART-REWORK-02 (see REWORK-02 PROVENANCE). No new third-party downloads were added in REWORK-03.",
+    "GroundR3_* maps": "Procedurally baked by E:\\Game_AI_Agent\\GreyRidge\\GR_DEV_01\\src\\round6_art_rework03_bake_ground.py from the same CC0 layers (grass/soil/gravel/rock/etc.) inside the project; derived work, no external licence beyond CC0 inputs.",
+    "runtime materials": "All R3 materials are created at runtime in P1GoldSampleR2R3.R3MatFor() (new Material(URP/Lit) or plain colour); no project material asset is modified or saved."
+  }
+}

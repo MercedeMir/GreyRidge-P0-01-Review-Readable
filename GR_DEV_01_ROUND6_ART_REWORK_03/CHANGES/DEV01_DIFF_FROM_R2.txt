@@ -1,0 +1,34 @@
+base commit (ART-REWORK-02): a5bd29c
+head commit (ART-REWORK-03): b02160a7ab5f80fce59ce95b3739aa32b775ce68
+
+b02160a7ab5f80fce59ce95b3739aa32b775ce68 2026-12-31T07:25:05+08:00 GR-DEV-01-R6-ART-REWORK-03: R3 bespoke ruin/V14 factory/house FBX + 120x108 m GroundR3 bake + R3 gold-sample runtime builder, capture, import and editor verify
+a5bd29cd2b938a227779ac7ede932de5eed0b047 2026-12-30T17:46:15+08:00 GR-DEV-01-R6-ART-REWORK-02: add realistic military gold-sample assets, ground shader, capture and verification tools
+
+ .../VisualProduction/GRDev01R6Rework03Capture.cs   | 640 +++++++++++++++++++++
+ .../GRDev01R6Rework03Capture.cs.meta               |   2 +
+ .../VisualProduction/GRDev01R6Rework03Import.cs    | 118 ++++
+ .../GRDev01R6Rework03Import.cs.meta                |   2 +
+ .../VisualProduction/GRDev01R6Rework03Verify.cs    | 305 ++++++++++
+ .../GRDev01R6Rework03Verify.cs.meta                |   2 +
+ Assets/GreyRidge/Art/Rework03.meta                 |   8 +
+ Assets/GreyRidge/Art/Rework03/Ground.meta          |   8 +
+ .../GreyRidge/Art/Rework03/Ground/GroundR3_ARM.jpg | Bin 0 -> 923080 bytes
+ .../Art/Rework03/Ground/GroundR3_ARM.jpg.meta      | 133 +++++
+ .../Art/Rework03/Ground/GroundR3_Albedo.jpg        | Bin 0 -> 4328450 bytes
+ .../Art/Rework03/Ground/GroundR3_Albedo.jpg.meta   | 133 +++++
+ .../Art/Rework03/Ground/GroundR3_Control.png       | Bin 0 -> 1668765 bytes
+ .../Art/Rework03/Ground/GroundR3_Control.png.meta  | 133 +++++
+ .../Art/Rework03/Ground/GroundR3_NormalGL.jpg      | Bin 0 -> 1399396 bytes
+ .../Art/Rework03/Ground/GroundR3_NormalGL.jpg.meta | 133 +++++
+ .../Art/Rework03/Ground/ground_bake_meta.json      | 167 ++++++
+ .../Art/Rework03/Ground/ground_bake_meta.json.meta |   7 +
+ Assets/GreyRidge/Art/Rework03/Models.meta          |   8 +
+ .../GreyRidge/Art/Rework03/Models/factory_r3.fbx   | Bin 0 -> 417484 bytes
+ .../Art/Rework03/Models/factory_r3.fbx.meta        | 117 ++++
+ Assets/GreyRidge/Art/Rework03/Models/house_r3.fbx  | Bin 0 -> 268300 bytes
+ .../Art/Rework03/Models/house_r3.fbx.meta          | 117 ++++
+ Assets/GreyRidge/Art/Rework03/Models/ruin_r3.fbx   | Bin 0 -> 740092 bytes
+ .../GreyRidge/Art/Rework03/Models/ruin_r3.fbx.meta | 117 ++++
+ .../Scripts/Runtime/P1/P1GoldSampleR2R3.cs         | 470 +++++++++++++++
+ .../Scripts/Runtime/P1/P1GoldSampleR2R3.cs.meta    |   2 +
+ 27 files changed, 2622 insertions(+)

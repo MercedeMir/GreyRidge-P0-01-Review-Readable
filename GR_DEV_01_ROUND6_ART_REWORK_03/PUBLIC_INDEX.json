@@ -1,0 +1,691 @@
+{
+  "package": "GR_DEV_01_ROUND6_ART_REWORK_03",
+  "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+  "branch": "gr-dev-01-round6",
+  "generated_at_utc": "2026-12-30T23:34:16.265414+00:00",
+  "raw_base": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/",
+  "blob_base": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/",
+  "file_count": 99,
+  "total_bytes_incl_index": 130664429,
+  "files": [
+    {
+      "path": "ASSETS/asset_inventory.json",
+      "bytes": 57669,
+      "sha256": "F7CE29C632D8AAA0DAA2F1B8C7D82CC60A1A5226CB0B808561CF57F01FE3F668",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/ASSETS/asset_inventory.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/ASSETS/asset_inventory.json"
+    },
+    {
+      "path": "BUILD/ANDROID_STATUS.md",
+      "bytes": 493,
+      "sha256": "65A5CBB009690B18E69AEB931E26ECA21FCB927DECEE53A033BDCD11A9C05DEF",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/BUILD/ANDROID_STATUS.md",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/BUILD/ANDROID_STATUS.md"
+    },
+    {
+      "path": "BUILD/pc_build.log",
+      "bytes": 98372,
+      "sha256": "5AA957997B1F0D1B8ADB1CE910BA809CF0BE848626005EAC4E947794173E9A6C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/BUILD/pc_build.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/BUILD/pc_build.log"
+    },
+    {
+      "path": "BUILD/pc_build_record.json",
+      "bytes": 811,
+      "sha256": "F360A8822E4D0E6D90FDD19D77E16BF4786A4BEE7158C0FD4E3D8469E937FD91",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/BUILD/pc_build_record.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/BUILD/pc_build_record.json"
+    },
+    {
+      "path": "CAPTURE/capture3.log",
+      "bytes": 846614,
+      "sha256": "53E1563F99808D33D7302AA271143AC7DC72D90884E1355BD6CFA9AF7392ADE7",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/capture3.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/capture3.log"
+    },
+    {
+      "path": "CAPTURE/import2.log",
+      "bytes": 679256,
+      "sha256": "B6CF3315E74600F1C9FC776536034B4E3149BBE2B7755F293098C3D7A571F9EF",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/import2.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/import2.log"
+    },
+    {
+      "path": "CAPTURE/rework03_asset_metrics.json",
+      "bytes": 36622,
+      "sha256": "7C8A10F4A1524124704B974FACFD178A8D16A579E6AA49629484ED9B9952E702",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/rework03_asset_metrics.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/rework03_asset_metrics.json"
+    },
+    {
+      "path": "CAPTURE/rework03_capture_manifest.json",
+      "bytes": 7130,
+      "sha256": "1A1261C41030CFD7924A5249AF8CEB4FB2036BBD9EA40E02320B33BEBF2EA218",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/rework03_capture_manifest.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CAPTURE/rework03_capture_manifest.json"
+    },
+    {
+      "path": "CHANGES/CAMERA_SPECS.md",
+      "bytes": 5123,
+      "sha256": "63804ECA0B54BE8617924AF5F963491ADAD861131B8A78CB741E9174D14BC4FE",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CHANGES/CAMERA_SPECS.md",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CHANGES/CAMERA_SPECS.md"
+    },
+    {
+      "path": "CHANGES/CHANGED_FILES_IN_DEV01.csv",
+      "bytes": 1706,
+      "sha256": "ED3B10873A6DF2246E95BA65E9356A306F050C40526D1ED82B1C83456AB17895",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CHANGES/CHANGED_FILES_IN_DEV01.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CHANGES/CHANGED_FILES_IN_DEV01.csv"
+    },
+    {
+      "path": "CHANGES/DEV01_DIFF_FROM_R2.txt",
+      "bytes": 2403,
+      "sha256": "39B7CE3CF146B8CF1DEB49A66FF2EC0A2E435168A109F4714EECF918D35B8F08",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CHANGES/DEV01_DIFF_FROM_R2.txt",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/CHANGES/DEV01_DIFF_FROM_R2.txt"
+    },
+    {
+      "path": "GIT/dev01_git_commit.json",
+      "bytes": 1926,
+      "sha256": "2FAEA9BAEBBA649860296C314E0F556B3F798F95219E1FD825E2E108821676BC",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/GIT/dev01_git_commit.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/GIT/dev01_git_commit.json"
+    },
+    {
+      "path": "GR-DEV-01-R6-ART-REWORK-03-FINAL-REPORT.md",
+      "bytes": 41963,
+      "sha256": "A2E5A4C1AE71C5A24B89CEFBC32866D63834D445876FA80E85AAE78F49241D69",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/GR-DEV-01-R6-ART-REWORK-03-FINAL-REPORT.md",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/GR-DEV-01-R6-ART-REWORK-03-FINAL-REPORT.md"
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 17174,
+      "sha256": "B3ECC9FB22344B01C4AA751A1DFDA11C9EBB8DFCA223442E8673C48BE5EE9050",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/MANIFEST.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/MANIFEST.json"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/pc_r4_01_mainmenu.png",
+      "bytes": 60921,
+      "sha256": "02BC07A0F4FB46FE7F811434A0F2AE5B4B8CA9B6CFB6289EC2409FDA87CB910C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_01_mainmenu.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_01_mainmenu.png"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/pc_r4_02_battle_initial.png",
+      "bytes": 2973716,
+      "sha256": "2DF80AA9C8F713FB752623FB904DD40BB3C4C4D7AC0C51931B6E02AC9A019454",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_02_battle_initial.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_02_battle_initial.png"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/pc_r4_03_multi_building.png",
+      "bytes": 3064485,
+      "sha256": "50392FA017E70F9C6BDEF7FAA939AF644DE26F7D6936D8777E98FE52A0FFA45C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_03_multi_building.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_03_multi_building.png"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/pc_r4_04_production_queue.png",
+      "bytes": 2892372,
+      "sha256": "919255AE1B2A4B43912B97F5EF3E5E0286A56B3728C419B1F3090B5771810226",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_04_production_queue.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_04_production_queue.png"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/pc_r4_05_tank_produced.png",
+      "bytes": 2893587,
+      "sha256": "28D73DC02180A2ABCF483EF5B268B1B63E5A2D22674F521CEB5881DA594BA832",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_05_tank_produced.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_05_tank_produced.png"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/pc_r4_06_combat.png",
+      "bytes": 2894704,
+      "sha256": "0E8FE06B7737A57DF12262D761A4039DB1F04EE4040DD311FF60033EBB04EA33",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_06_combat.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/pc_r4_06_combat.png"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/perf_raw_combat.csv",
+      "bytes": 73439,
+      "sha256": "BC89AA171D238FDCB8AA4880BD5A365B01C080312E84DA98E2EDD10A88D5AEDC",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_combat.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_combat.csv"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/perf_raw_idle_base.csv",
+      "bytes": 90232,
+      "sha256": "BE04980B43A8830A4912E55112EA06B476345B403CF2ADF87F48BFC5B7DBFEFB",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_idle_base.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_idle_base.csv"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/perf_raw_multi_building.csv",
+      "bytes": 73502,
+      "sha256": "884A83F71409F0045EA22FD85182299FA3E223F2D36E8DCEC560CCC62719E7B5",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_multi_building.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_multi_building.csv"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/perf_raw_production.csv",
+      "bytes": 97384,
+      "sha256": "E397C6331D6D8333AC5E7B8B8B84D5AFDBA1F3B654CA7C1376A1D22599D119AE",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_production.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_production.csv"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/perf_raw_sustained_combat.csv",
+      "bytes": 181439,
+      "sha256": "9E3C0ECBF4C7011018C0DE45FE1A9BC18B07F3CD73B0F0FCE6D14E823EE6672E",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_sustained_combat.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/perf_raw_sustained_combat.csv"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/player.log",
+      "bytes": 43583,
+      "sha256": "F0A54D9552ACC2D5AEB4F8CBB9BB424B38446FD677F1F9A95F57CF2368922E91",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/player.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/player.log"
+    },
+    {
+      "path": "PERFORMANCE/PLAYER_RUN/r4_pc_verify.log",
+      "bytes": 11576,
+      "sha256": "B6D0252F880EE9B01382DDC58C284F23DED41F04125149E563403179589A1517",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/r4_pc_verify.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/PLAYER_RUN/r4_pc_verify.log"
+    },
+    {
+      "path": "PERFORMANCE/perf_measured_windows_player.csv",
+      "bytes": 834,
+      "sha256": "54CF16B85D46ECD5A27E82FB4E0902A601D43115E3B8FF144474D7A2F368E5DF",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/perf_measured_windows_player.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/perf_measured_windows_player.csv"
+    },
+    {
+      "path": "PERFORMANCE/r4_pc_verify.json",
+      "bytes": 11645,
+      "sha256": "F316F57C83E4CC0BDBD2EB9B62F678CF1386597D42D1B181E3C745F0E0CB8309",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/r4_pc_verify.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PERFORMANCE/r4_pc_verify.json"
+    },
+    {
+      "path": "PREVIEWS/A_rts_top_gold.jpg",
+      "bytes": 171668,
+      "sha256": "CEB38517726C60A4F1867FCBE4C5CA482A2D337DD1A982ECF24074C4287320FB",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/A_rts_top_gold.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/A_rts_top_gold.jpg"
+    },
+    {
+      "path": "PREVIEWS/B_rts_oblique_gold.jpg",
+      "bytes": 182439,
+      "sha256": "A725CDBCDE817A185C9100291B76346D1A2EEB5B2F956508F46AEB1B431907EE",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/B_rts_oblique_gold.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/B_rts_oblique_gold.jpg"
+    },
+    {
+      "path": "PREVIEWS/C10_deadwood_shrub_close.jpg",
+      "bytes": 190918,
+      "sha256": "A3C74E8B19B2E766B212437C4EC91D6283AF2AC9761CD9E57629A96FA362C7DF",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C10_deadwood_shrub_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C10_deadwood_shrub_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C11_shrub_close.jpg",
+      "bytes": 149644,
+      "sha256": "862EFC936597EC46F201CE732351E79CB2C466FF75C1D089AF34662D7D9944C7",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C11_shrub_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C11_shrub_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C12_road_ruts_close.jpg",
+      "bytes": 149053,
+      "sha256": "6C5CD99FC84DA056207204FD9C5B5E8C79F9537DE690AB070C9B88C8047730A4",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C12_road_ruts_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C12_road_ruts_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C13_house_base_contact.jpg",
+      "bytes": 154630,
+      "sha256": "F1C79DB04DBE881061E3284E6B3EA3B710452645947EF8E8AF67B1751E429765",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C13_house_base_contact.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C13_house_base_contact.jpg"
+    },
+    {
+      "path": "PREVIEWS/C14_factory_base_contact.jpg",
+      "bytes": 155751,
+      "sha256": "C9DC72F990CC72ADCE93482C08DF25AF716FC5BB701FD2168D57B2520797EF71",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C14_factory_base_contact.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C14_factory_base_contact.jpg"
+    },
+    {
+      "path": "PREVIEWS/C1_ground_close.jpg",
+      "bytes": 182011,
+      "sha256": "2361E7EECABD6AE01063DA173BFD1A4089EAD3D040B205B3B17D9865D7D83E55",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C1_ground_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C1_ground_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C2_ground_transition_mid.jpg",
+      "bytes": 176394,
+      "sha256": "5A919915D925B30513B936D2EC642EA21EC10953C9DCF2C61EFA585E8D422514",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C2_ground_transition_mid.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C2_ground_transition_mid.jpg"
+    },
+    {
+      "path": "PREVIEWS/C3_house_front_close.jpg",
+      "bytes": 164287,
+      "sha256": "9994CBAB0946306647059402C828E81A4EE0ADE0CD1EB25CD549579DF8AD40C6",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C3_house_front_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C3_house_front_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C4_house_corner_close.jpg",
+      "bytes": 171804,
+      "sha256": "34A1F2ED5D9B3237C82B7E98D5A978AD8A1E70EFA64A9198339A367AD9FCAE1A",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C4_house_corner_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C4_house_corner_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C5_ruin_front_close.jpg",
+      "bytes": 180597,
+      "sha256": "879AB54028F71FE7ABCFD15077B8973564E6F2D79460B832A5D6A1E91D8DCC6B",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C5_ruin_front_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C5_ruin_front_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C6_ruin_oblique.jpg",
+      "bytes": 198166,
+      "sha256": "9165F28A55F0E6C6278F12367CF5B6BC100DA214EEDA99DA0805769A95F40373",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C6_ruin_oblique.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C6_ruin_oblique.jpg"
+    },
+    {
+      "path": "PREVIEWS/C7_rocks_close.jpg",
+      "bytes": 209281,
+      "sha256": "A1265531A081B15037212A473BD511DB5B997A00C66179D3852A0A069B01BE96",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C7_rocks_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C7_rocks_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C8_broadleaf_close.jpg",
+      "bytes": 183645,
+      "sha256": "9D93ADA5B00667925A1863959E2A7C51F0B981A0F097F9B3924F5481D5C6DDA5",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C8_broadleaf_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C8_broadleaf_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/C9_conifer_close.jpg",
+      "bytes": 215534,
+      "sha256": "304A005DAF67B13BD0097B6756CB22F836DA01B1499DBF35DA07A58BF3F6766C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C9_conifer_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/C9_conifer_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/D1_environment_mid.jpg",
+      "bytes": 176277,
+      "sha256": "26F456E5B41C8D86D94896EE6FBCC9796F6CF8E847D2195CA471DFE2B4DA8990",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/D1_environment_mid.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/D1_environment_mid.jpg"
+    },
+    {
+      "path": "PREVIEWS/D2_environment_oblique.jpg",
+      "bytes": 187111,
+      "sha256": "CD173184D132661E2696CB98F4FBBADEBDEC2F722D9FE71C047DC5C4FED2D427",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/D2_environment_oblique.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/D2_environment_oblique.jpg"
+    },
+    {
+      "path": "PREVIEWS/D3_factory_environment_mid.jpg",
+      "bytes": 158423,
+      "sha256": "4DF6DE7A63FFDCF852F04DF11113D15CDDA68F321E4EBCBD5FB5143DBA594977",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/D3_factory_environment_mid.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/D3_factory_environment_mid.jpg"
+    },
+    {
+      "path": "PREVIEWS/E1_gold_full_rts.jpg",
+      "bytes": 177306,
+      "sha256": "CA04FC3AFC65AD67862021B53532198698BA1C4FBE016671AAD393F7ECCCDAC1",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/E1_gold_full_rts.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/E1_gold_full_rts.jpg"
+    },
+    {
+      "path": "PREVIEWS/F1_real_rts_distance.jpg",
+      "bytes": 177569,
+      "sha256": "599822C4AC6C327DD8BD69E4F0006DA8D55BF6875BA1F2B0210A9E55AD679527",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/F1_real_rts_distance.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/F1_real_rts_distance.jpg"
+    },
+    {
+      "path": "PREVIEWS/G1_factory_front.jpg",
+      "bytes": 136865,
+      "sha256": "88AAF63166B5D357FBD3E3BF704BE3A2AB31FCA421E59347E0EE667A9B82000C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G1_factory_front.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G1_factory_front.jpg"
+    },
+    {
+      "path": "PREVIEWS/G2_factory_side.jpg",
+      "bytes": 136926,
+      "sha256": "8CE1794470487255454D341D34DBC04844AF8DD5B1CB74E34705D9EA0A420EE1",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G2_factory_side.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G2_factory_side.jpg"
+    },
+    {
+      "path": "PREVIEWS/G3_factory_rts.jpg",
+      "bytes": 192142,
+      "sha256": "05DFA383E8417CE8393BFD9C46D80271C12351054829D49DA4D16AB2D7413A0F",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G3_factory_rts.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G3_factory_rts.jpg"
+    },
+    {
+      "path": "PREVIEWS/G4_factory_yard_close.jpg",
+      "bytes": 156900,
+      "sha256": "D11D58430C0136F66BE36E808DA8B0844F43067AD3DACA3E19A04D525A5B6855",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G4_factory_yard_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G4_factory_yard_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/G5_factory_oblique_high.jpg",
+      "bytes": 193263,
+      "sha256": "84A1B10A0A303ECC75863EA96E17CEF50A3C7D1FA46647CCC09A54AA04C2FBA0",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G5_factory_oblique_high.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G5_factory_oblique_high.jpg"
+    },
+    {
+      "path": "PREVIEWS/G6_factory_door_close.jpg",
+      "bytes": 153210,
+      "sha256": "C7D0E577CAEBEAD451F656DBA5005B5EB46577C94CF4FE15714807EF452626EE",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G6_factory_door_close.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/G6_factory_door_close.jpg"
+    },
+    {
+      "path": "PREVIEWS/R1_real_gameplay_battlefield.jpg",
+      "bytes": 121355,
+      "sha256": "6661E87EC010D8E65C9F441BB4F99969770DDA6FF72E6EE8FA88B0466554D741",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/R1_real_gameplay_battlefield.jpg",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PREVIEWS/R1_real_gameplay_battlefield.jpg"
+    },
+    {
+      "path": "PROTECTION/protection_verification.json",
+      "bytes": 1731,
+      "sha256": "536BAC7FC54DF91401D697541F929A8A817DF5080D87FC491F237A9E368238C9",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PROTECTION/protection_verification.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PROTECTION/protection_verification.json"
+    },
+    {
+      "path": "PROVENANCE/PROVENANCE.md",
+      "bytes": 1822,
+      "sha256": "96A3BD105BC3248FAAD691D29FDA766F60E4B67B7AF4F16FCCE2751FB8E4230C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PROVENANCE/PROVENANCE.md",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PROVENANCE/PROVENANCE.md"
+    },
+    {
+      "path": "PROVENANCE/TEXTURES_SOURCE_LICENSE_R3_SUBSET.csv",
+      "bytes": 18297,
+      "sha256": "75CC171701D6F22E58CC44527D6D4FD96C6F624D393EE16B0529ECB67780949C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PROVENANCE/TEXTURES_SOURCE_LICENSE_R3_SUBSET.csv",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/PROVENANCE/TEXTURES_SOURCE_LICENSE_R3_SUBSET.csv"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7331,
+      "sha256": "4314CC1CD273040ECB76F75D1E8A611413A411EDE82E13859B0C574116BBFCE4",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/README.md",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/README.md"
+    },
+    {
+      "path": "SCREENSHOTS/A_rts_top_gold.png",
+      "bytes": 3924825,
+      "sha256": "F0195E9F3713E8D3D679688C82F9ACBC591EEB5556F6BDA2ABAB651C39107784",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/A_rts_top_gold.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/A_rts_top_gold.png"
+    },
+    {
+      "path": "SCREENSHOTS/B_rts_oblique_gold.png",
+      "bytes": 4061633,
+      "sha256": "D21F361FA5D434B5197138396013C1116D58F1DBC7B168814D37CF6636E5C223",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/B_rts_oblique_gold.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/B_rts_oblique_gold.png"
+    },
+    {
+      "path": "SCREENSHOTS/C10_deadwood_shrub_close.png",
+      "bytes": 3594729,
+      "sha256": "505F0E0757ADF87BE3D0999C80AC17FA4E54D45C721115EEFEB681815C21606B",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C10_deadwood_shrub_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C10_deadwood_shrub_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C11_shrub_close.png",
+      "bytes": 3405229,
+      "sha256": "6DFD4110867E524C6F4F5A2CAAC02850C2CAED4C37871554573DC9BBC652B963",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C11_shrub_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C11_shrub_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C12_road_ruts_close.png",
+      "bytes": 3198724,
+      "sha256": "313E155B55EA9534F594F65FCF5992B24FB7FD98DBD614300B72647935AB7AD0",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C12_road_ruts_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C12_road_ruts_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C13_house_base_contact.png",
+      "bytes": 3324761,
+      "sha256": "521A5D80A11BCDD8491A7ED3E6C5A5E4FD02D601D04F1C0A50C810477142AE9B",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C13_house_base_contact.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C13_house_base_contact.png"
+    },
+    {
+      "path": "SCREENSHOTS/C14_factory_base_contact.png",
+      "bytes": 3337034,
+      "sha256": "EFB52B115130B3DC164453E058BD01DF5981C87AEB99649727EF88929834FC23",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C14_factory_base_contact.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C14_factory_base_contact.png"
+    },
+    {
+      "path": "SCREENSHOTS/C1_ground_close.png",
+      "bytes": 3804209,
+      "sha256": "7CC3B47F4891875515CCB8E8220A36DE14D20BEF34CC9E3FE6BFB0720DD7048B",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C1_ground_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C1_ground_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C2_ground_transition_mid.png",
+      "bytes": 3768688,
+      "sha256": "61E7FBD1607B1F979BAEB748164834E8355D3C46E10A96B7B5D673531BC82703",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C2_ground_transition_mid.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C2_ground_transition_mid.png"
+    },
+    {
+      "path": "SCREENSHOTS/C3_house_front_close.png",
+      "bytes": 3184526,
+      "sha256": "5AACC4D1BF72AAAB7793C855EB756144D0B88F5834FB7B8A7B89DB10F501A47E",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C3_house_front_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C3_house_front_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C4_house_corner_close.png",
+      "bytes": 3409547,
+      "sha256": "8DE4F64BEE289AA304F08F78EC2D779D9638514320096A64A18E89DED2DC8387",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C4_house_corner_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C4_house_corner_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C5_ruin_front_close.png",
+      "bytes": 3531257,
+      "sha256": "11B0A67D22ABA535F34D73421B99F53C5FCB5A1AF0E95834C6A59BF3E06E92A0",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C5_ruin_front_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C5_ruin_front_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C6_ruin_oblique.png",
+      "bytes": 3964667,
+      "sha256": "94860943C56D101775AF92CD08D5E31B13676C2B39E126877FD88A8F2021FA18",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C6_ruin_oblique.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C6_ruin_oblique.png"
+    },
+    {
+      "path": "SCREENSHOTS/C7_rocks_close.png",
+      "bytes": 3917005,
+      "sha256": "4BF51E8222F48A63CDE493549698B07D529E2A7DDF107E4091AC84A6056394B6",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C7_rocks_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C7_rocks_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C8_broadleaf_close.png",
+      "bytes": 3102227,
+      "sha256": "F28170A320174FB3A71B0F3E9456BF725C3CF132ECCE5B2EB3D6923E06954CE7",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C8_broadleaf_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C8_broadleaf_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/C9_conifer_close.png",
+      "bytes": 3529114,
+      "sha256": "34B03FD6E2068E36852B0147D64644E2F252AD6D4C24D4FA03DBAF8D42B23152",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C9_conifer_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/C9_conifer_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/D1_environment_mid.png",
+      "bytes": 3499936,
+      "sha256": "BB84B2BA61E22C25F0BBC963EB855A17BD5FE7B9F20E8E326EFEF60C36649106",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/D1_environment_mid.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/D1_environment_mid.png"
+    },
+    {
+      "path": "SCREENSHOTS/D2_environment_oblique.png",
+      "bytes": 4070545,
+      "sha256": "40146F9179DBEB5377525D99EE0666279FF1A65A2F83D7B2283D3454FE1EC86C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/D2_environment_oblique.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/D2_environment_oblique.png"
+    },
+    {
+      "path": "SCREENSHOTS/D3_factory_environment_mid.png",
+      "bytes": 3010756,
+      "sha256": "649AC4F15EF35163F9375BD2999627EA36CDF41C6E03E47E8B7EC8433DEA7C4C",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/D3_factory_environment_mid.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/D3_factory_environment_mid.png"
+    },
+    {
+      "path": "SCREENSHOTS/E1_gold_full_rts.png",
+      "bytes": 4013204,
+      "sha256": "8D91DF57DB1B744CDAA9F3A21F76CE78898FCBCCC39764E26133DF0EE0719DBF",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/E1_gold_full_rts.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/E1_gold_full_rts.png"
+    },
+    {
+      "path": "SCREENSHOTS/F1_real_rts_distance.png",
+      "bytes": 3994258,
+      "sha256": "D60946742E1FF15BAB2698789BCB36E70ECA7C3CD361E4C9145A17FE1A47DF11",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/F1_real_rts_distance.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/F1_real_rts_distance.png"
+    },
+    {
+      "path": "SCREENSHOTS/G1_factory_front.png",
+      "bytes": 2606546,
+      "sha256": "1B48988DA1FEC1836851A8F44FCAB7CD080A0919EE23FA9F7E434BC727200D40",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G1_factory_front.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G1_factory_front.png"
+    },
+    {
+      "path": "SCREENSHOTS/G2_factory_side.png",
+      "bytes": 2821303,
+      "sha256": "8F03F3C5E8DC16292869C574AD20B13C8C924DD4F39C08F184D31E80E20F4D10",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G2_factory_side.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G2_factory_side.png"
+    },
+    {
+      "path": "SCREENSHOTS/G3_factory_rts.png",
+      "bytes": 4074337,
+      "sha256": "1B0B063B634AA4F4C9895330BB169E32879E9D51022ACCEE6D02FE57A90DDA3D",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G3_factory_rts.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G3_factory_rts.png"
+    },
+    {
+      "path": "SCREENSHOTS/G4_factory_yard_close.png",
+      "bytes": 3304263,
+      "sha256": "7A8CCFEA0ABDECEEF2F8EE35AAEBBC45EEEB49C87DA99C244F9A950F9227183F",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G4_factory_yard_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G4_factory_yard_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/G5_factory_oblique_high.png",
+      "bytes": 4095529,
+      "sha256": "B02F742974004DF5497E44C229302930FCBDB1D6B80A54FAEFF311F9648B3EBA",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G5_factory_oblique_high.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G5_factory_oblique_high.png"
+    },
+    {
+      "path": "SCREENSHOTS/G6_factory_door_close.png",
+      "bytes": 3153391,
+      "sha256": "B6D119A79799EF842CB306FC023C5245A7556077CDEF1F6735254A814E026D91",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G6_factory_door_close.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/G6_factory_door_close.png"
+    },
+    {
+      "path": "SCREENSHOTS/R1_real_gameplay_battlefield.png",
+      "bytes": 3033836,
+      "sha256": "F34E7FD94EB9AB4E85A45588E427C7A0A0522AFF7D4D5907F8385ED6506DE089",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/R1_real_gameplay_battlefield.png",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/SCREENSHOTS/R1_real_gameplay_battlefield.png"
+    },
+    {
+      "path": "TESTS/TEST_SUMMARY.json",
+      "bytes": 3964,
+      "sha256": "E63FF5C90AB2D827F750FE230203E44F1CB01780C0D36D206216F690449EB8FF",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/TEST_SUMMARY.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/TEST_SUMMARY.json"
+    },
+    {
+      "path": "TESTS/editmode.log",
+      "bytes": 202021,
+      "sha256": "65330AC853B3EFD0D58CC80CFF720880B08D5D439D01963155DAD11563A41C05",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/editmode.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/editmode.log"
+    },
+    {
+      "path": "TESTS/editmode_results.xml",
+      "bytes": 322915,
+      "sha256": "5A6D6D25A7F64C5AEC52D2C85D6A83CF103547E8365BEC5C38F6433BD404A2F5",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/editmode_results.xml",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/editmode_results.xml"
+    },
+    {
+      "path": "TESTS/playmode.log",
+      "bytes": 4978798,
+      "sha256": "CFE0BDC65E8BF66F380A20B8D657D702BCE0B633747D35F245D61368CCEFAA4D",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/playmode.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/playmode.log"
+    },
+    {
+      "path": "TESTS/playmode_results.xml",
+      "bytes": 4134543,
+      "sha256": "1A430159C396D290E49415E3F2A1E1AEE4E9CE207F5CE3E9968384F8B24527E4",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/playmode_results.xml",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/TESTS/playmode_results.xml"
+    },
+    {
+      "path": "VERIFY/rework03_verify.json",
+      "bytes": 4082,
+      "sha256": "69EC74012B333E307E7EA0A16C878220C0CABC97DCC5C4C94A56F698C034F4E1",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/VERIFY/rework03_verify.json",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/VERIFY/rework03_verify.json"
+    },
+    {
+      "path": "VERIFY/verify1.log",
+      "bytes": 279345,
+      "sha256": "B39160662FE73899EA975054E2B0609CB1770E6F8931EEC3150B233D1C3EB531",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/VERIFY/verify1.log",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/VERIFY/verify1.log"
+    },
+    {
+      "path": "sha256sums.txt",
+      "bytes": 9651,
+      "sha256": "60E8F418D7C4D93B352B9FBF2FE89BDE37E0F68ED5780B59AC17467D988EA317",
+      "raw": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/sha256sums.txt",
+      "blob": "https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_03/sha256sums.txt"
+    }
+  ]
+}

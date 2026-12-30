@@ -1,0 +1,9 @@
+# Provenance & licences — GR-DEV-01-R6-ART-REWORK-03
+
+- R3 material slots: 42 cases in `P1GoldSampleR2R3.R3MatFor`; 41 referenced by the three imported FBX models (factory 16 / house 14 / ruin 11), 0 unmapped; 1 extra case (`M3_R3_Interior`) is defined but not referenced by any imported mesh.
+- Distinct `PH_*` texture maps referenced by R3 slots: 40. All of them are pre-existing REWORK-02 imports from Poly Haven 2K CC0 sets; licences: CC0 1.0 Universal. Full per-file register (source page, author, sha256): `PROVENANCE/TEXTURES_SOURCE_LICENSE_R3_SUBSET.csv`; the complete 213-row REWORK-02 register lives in the REWORK-02 review package (`GR_DEV_01_ROUND6_ART_REWORK_02/PROVENANCE/`).
+- No new third-party download was made for REWORK-03.
+- `GroundR3_*` maps (Albedo 4096x3686, NormalGL/ARM/Control 2048x1843): baked offline by `GR_DEV_01/src/round6_art_rework03_bake_ground.py` from CC0 Poly Haven layers (grass / soil / gravel / road / yard sets already imported in REWORK-02); derived work, CC0 inputs only, no AI imagery.
+- `factory_r3.fbx` (417,484 B), `house_r3.fbx` (268,300 B), `ruin_r3.fbx` (740,092 B): original geometry authored procedurally by the project's own Blender Python scripts `round6_art_rework03_{factory,house,ruin}.py` + `r3_blender_lib.py` (run in the DEV01 prep workspace `E:\Game_AI_Agent\GreyRidge\GR_DEV_01`). No third-party mesh, kit, scan or texture-pack geometry was downloaded or imported for these three models. No Defilade / copyrighted game asset, name, logo or artwork is included; layout and look are original.
+- Runtime materials: created in code by `R3MatFor` (URP/Lit `MatFull` or plain colour `MatPlain`); no project material asset was created or modified.
+- Ground shader: `Assets/GreyRidge/Art/Shaders/GRGroundR2.shader` (project-owned, unchanged in REWORK-03).

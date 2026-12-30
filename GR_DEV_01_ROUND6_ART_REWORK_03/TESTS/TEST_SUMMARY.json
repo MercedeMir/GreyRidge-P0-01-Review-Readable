@@ -1,0 +1,147 @@
+{
+  "task": "GR-DEV-01-R6-ART-REWORK-03",
+  "generated_at_utc": "2026-12-30T23:31:19.098726+00:00",
+  "editmode": {
+    "result": "Passed",
+    "total": 399,
+    "passed": 399,
+    "failed": 0,
+    "skipped": 0,
+    "duration_s": 6.7793371,
+    "failed_tests": [],
+    "xml_sha256": "5A6D6D25A7F64C5AEC52D2C85D6A83CF103547E8365BEC5C38F6433BD404A2F5",
+    "xml_bytes": 322915,
+    "log_bytes": 202021,
+    "log_sha256": "65330AC853B3EFD0D58CC80CFF720880B08D5D439D01963155DAD11563A41C05"
+  },
+  "playmode": {
+    "result": "Passed",
+    "total": 74,
+    "passed": 74,
+    "failed": 0,
+    "skipped": 0,
+    "duration_s": 318.4346496,
+    "failed_tests": [],
+    "xml_sha256": "1A430159C396D290E49415E3F2A1E1AEE4E9CE207F5CE3E9968384F8B24527E4",
+    "xml_bytes": 4134543,
+    "log_bytes": 4978798,
+    "log_sha256": "CFE0BDC65E8BF66F380A20B8D657D702BCE0B633747D35F245D61368CCEFAA4D"
+  },
+  "player_verify": {
+    "allOk": true,
+    "developmentBuild": false,
+    "checks_passed": 13,
+    "checks_total": 13,
+    "checks": [
+      {
+        "key": "scene_loaded",
+        "ok": true,
+        "detail": "activeScene=01_GreyboxBattle"
+      },
+      {
+        "key": "ugui_active_default",
+        "ok": true,
+        "detail": "layout=pc screen=1920x1080 (no -p1ugui arg required)"
+      },
+      {
+        "key": "icon_set_14_required",
+        "ok": true,
+        "detail": "required=14 version=2"
+      },
+      {
+        "key": "pc_ui_default_without_p1ugui_arg",
+        "ok": true,
+        "detail": "commandLineHasP1ugui=False"
+      },
+      {
+        "key": "armor_factory_built",
+        "ok": true,
+        "detail": "Blue_ArmorFactory state=2"
+      },
+      {
+        "key": "armor_r53_variant",
+        "ok": true,
+        "detail": "variant=R5_3"
+      },
+      {
+        "key": "old_capture_spot_blocked",
+        "ok": true,
+        "detail": "40,64 valid=False reason=overlaps_env_prop"
+      },
+      {
+        "key": "ui_select_squad",
+        "ok": true,
+        "detail": "handled=True selectedSquad=0"
+      },
+      {
+        "key": "ui_select_armor_factory",
+        "ok": true,
+        "detail": "selected=Blue_ArmorFactory"
+      },
+      {
+        "key": "ui_production_panel_open",
+        "ok": true,
+        "detail": "handled=True pcPanelOpen=True"
+      },
+      {
+        "key": "ui_queue_tank",
+        "ok": true,
+        "detail": "handled=True queue=1 head=101 supply 1230->1080"
+      },
+      {
+        "key": "production_tank_rolled_out",
+        "ok": true,
+        "detail": "producedTanks 0->1 elapsed=0s queue=0"
+      },
+      {
+        "key": "basic_combat_damage_observed",
+        "ok": true,
+        "detail": "redTotalHp 500->271.0547 elapsed=5.9391s"
+      }
+    ],
+    "clicks": [
+      {
+        "button": "pc_squad_btn",
+        "handled": true
+      },
+      {
+        "button": "pc_cmd_4",
+        "handled": true
+      },
+      {
+        "button": "pc_bld_cycle",
+        "handled": true
+      },
+      {
+        "button": "pc_bld_cycle",
+        "handled": true
+      },
+      {
+        "button": "pc_bld_build",
+        "handled": true
+      },
+      {
+        "button": "pc_prod_tank",
+        "handled": true
+      }
+    ],
+    "events": [
+      {
+        "event": "production_window_start",
+        "tRelSec": 52.1535,
+        "detail": "tankQueued tick; producedTanks=0 queue=1"
+      },
+      {
+        "event": "production_tank_rollout",
+        "tRelSec": 68.5471,
+        "detail": "producedTanks 0->1 elapsedAfterSample=0s queue=0"
+      }
+    ],
+    "graphicsDevice": "NVIDIA Quadro K4100M",
+    "graphicsApi": "Direct3D11",
+    "quality": "PC",
+    "screen": "1920x1080",
+    "player_log_sha256": "F0A54D9552ACC2D5AEB4F8CBB9BB424B38446FD677F1F9A95F57CF2368922E91"
+  },
+  "android": "NOT RUN (no Android device attached; not executed in ART-REWORK-03)"
+}

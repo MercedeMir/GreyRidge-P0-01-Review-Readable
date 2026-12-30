@@ -1,0 +1,6 @@
+scenario,frames,fps,frame_avg_ms,frame_max_ms,max_frame_index,cpu_frame_ms,gpu_frame_ms,draw_calls,set_pass_calls,triangles,total_allocated_max_mb,total_reserved_max_mb,mono_used_max_mb,active_renderers,distinct_materials,raw_csv
+idle_base,885,58.93,16.97,15088.8,0,36.54,15.43,736.4,69.5,4304784,397.0,569.8,20.1,539,212,perf_raw_idle_base.csv
+multi_building,716,59.58,16.78,36.8,105,16.78,15.84,891.0,117.3,4495254,402.9,569.8,19.6,552,212,perf_raw_multi_building.csv
+production,954,59.57,16.79,30.76,735,16.79,15.82,873.5,112.7,4550171,404.3,569.8,20.3,631,277,perf_raw_production.csv
+combat,716,59.65,16.77,24.57,18,16.77,16.08,815.1,131.3,4534760,404.2,569.8,20.3,657,314,perf_raw_combat.csv
+sustained_combat,1774,59.11,16.92,46.51,204,16.92,16.11,782.8,124.7,4544613,404.6,569.8,20.9,580,222,perf_raw_sustained_combat.csv
