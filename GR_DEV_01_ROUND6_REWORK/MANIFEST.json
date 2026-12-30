@@ -1,6 +1,6 @@
 {
   "schema": "GR-DEV-01 R6 ART-REWORK-01 manifest v1",
-  "generatedAtUtc": "2026-12-30T05:13:47Z",
+  "generatedAtUtc": "2026-12-30T05:39:54Z",
   "task": "GR-DEV-01-R6-ART-REWORK-01",
   "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
   "branch": "gr-dev-01-round6",
@@ -8,10 +8,10 @@
   "rawUrlBase": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/",
   "status": "PARTIAL",
   "statisticsScope": "GR_DEV_01_ROUND6_REWORK/ task subtree on branch gr-dev-01-round6",
-  "payloadFileCount": 87,
-  "payloadBytes": 88352250,
+  "payloadFileCount": 88,
+  "payloadBytes": 88450754,
   "metadataFileCount": 5,
-  "metadataBytes": 108205,
+  "metadataBytes": 108729,
   "metadataFiles": [
     "MANIFEST.json",
     "PUBLIC_INDEX.json",
@@ -19,7 +19,7 @@
     "REVIEW_ACCESS/PREVIEW_MANIFEST.json",
     "sha256sums.txt"
   ],
-  "indexEntryCount": 89,
+  "indexEntryCount": 90,
   "indexIncludedMetadata": [
     "MANIFEST.json",
     "REVIEW_ACCESS/PREVIEW_MANIFEST.json"
@@ -29,8 +29,8 @@
     "PUBLIC_INDEX.md",
     "sha256sums.txt"
   ],
-  "repositoryTreeFileCount": 92,
-  "repositoryTreeBytes": 88460455,
+  "repositoryTreeFileCount": 93,
+  "repositoryTreeBytes": 88559483,
   "selfDescriptionPolicy": "MANIFEST.json and REVIEW_ACCESS/PREVIEW_MANIFEST.json are indexed and hashed in PUBLIC_INDEX.json.files / sha256sums.txt. PUBLIC_INDEX.json cannot hash itself, and PUBLIC_INDEX.md + sha256sums.txt are generated from index content, so those three are not listed as their own entries. metadataFileCount/Bytes and repositoryTreeFileCount/Bytes include all 5 metadata files, so repository tree totals equal payload + metadata.",
   "payloadFiles": [
     {
@@ -70,8 +70,8 @@
     },
     {
       "path": "GR-DEV-01-R6-ART-REWORK-01-FINAL-REPORT.md",
-      "bytes": 33182,
-      "sha256": "86690f04a0c1c71a7750eba33120d64ff18d74716315df3a334d837dc664abcd"
+      "bytes": 36691,
+      "sha256": "7f6fdf95d37cd0cb02676686b84fc57123db181fcd6abeebeea7274244dfe948"
     },
     {
       "path": "PERFORMANCE/PERFORMANCE_NOTES.md",
@@ -92,6 +92,11 @@
       "path": "PROTECTION/protection_verification.json",
       "bytes": 1731,
       "sha256": "a68bcdd7862996f6bcbb37740e9c6b29743ed1abc6549b5266b8774c8737fc17"
+    },
+    {
+      "path": "PUBLISH_AND_READBACK.json",
+      "bytes": 94995,
+      "sha256": "e6c97af7c7f4a5d90e88a7785573c7dcf6f696f434b4520508358ab6a7f3139d"
     },
     {
       "path": "README.md",

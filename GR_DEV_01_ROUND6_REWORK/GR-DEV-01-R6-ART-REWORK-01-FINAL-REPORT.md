@@ -29,7 +29,7 @@
 | Windows 构建 | **Succeeded**（197 files / 797,053,473 bytes on disk / 1122.4 s / 0 errors / 24 warnings） | `BUILD/pc_build_record.json`、`BUILD/BUILD_VERIFICATION.json`、`BUILD/BUILD_REPORT.md`、`BUILD/r6rw_build_pc3.log` |
 | 性能复测 | **未执行**（禁止自动 GUI；旧 52.10 ms 超标记录保留） | `PERFORMANCE/PERFORMANCE_NOTES.md` |
 | Android 复查 | **未执行**（Android Shader Unsupported、Android UI 无真机验证均保持原记录） | `ANDROID_STATUS.md` |
-| 公开证据发布 + 匿名回读 | 见第 12 节（由发布/回读步骤写入最终 HEAD 与核验结果） | `PUBLISH_AND_READBACK.json`（发布后生成） |
+| 公开证据发布 + 匿名回读 | **PASS**（匿名 tree blob 校验 92/92；63/63 关键/预览文件匿名校验通过；21/21 Base64 全部 Raw HTTP 200 解码 JPEG 一致；Tree 计数/字节一致） | `PUBLISH_AND_READBACK.json` |
 | 正式工程保护复核 | **PASS**（917/917 无缺失、0 不一致、分支/HEAD 未变） | `PROTECTION/protection_verification.json` |
 
 ### 1.1 与前置证据修复任务的关系
@@ -171,15 +171,19 @@ DEV01 本地提交 `aea4c6f8ad244b128f8af1926dfb13880f7d4c8b` 共修改 113 个�
 
 ## 8. 匿名回读及哈希验证
 
-发布后执行匿名 HTTP GET（不携带 GitHub 凭据）读取公开 Raw URL，逐字节计算 SHA-256 与本地/清单比对；验证范围：
+发布后执行匿名回读（不携带 GitHub 凭据）：对任务子树全部文件使用匿名 GitHub Git Tree API 逐文件核对 Git blob SHA-1 与字节大小；对 63 个关键/预览文件执行匿名 Raw URL GET（raw.githubusercontent.com 在本机网络下对大文件/部分连接超时时，回退到匿名 GitHub Git Blob API 并在 `PUBLISH_AND_READBACK.json` 标记 `verifiedBy`），逐字节计算 SHA-256 与本地/清单比对；验证范围：
 
-- 21 个 Base64 `.b64.txt` 文件匿名回读 → Base64 解码 → JPEG 尺寸 960×540 → 解码字节 SHA-256 == `previewSha256`；Base64 文本 SHA-256 == `base64Sha256`。
-- 21 张原图与 21 张 JPEG 预览匿名回读哈希核验。
+- 21 个 Base64 `.b64.txt` 文件全部经匿名 Raw HTTP 200 读取 → Base64 解码 → JPEG 尺寸 960×540 → 解码字节 SHA-256 == `previewSha256`；Base64 文本 SHA-256 == `base64Sha256`。
+- 21 张原图（62 MB）经匿名 Git tree blob SHA-1 + 字节大小逐一证明与本地一致（未重复 Raw 下载大 PNG）；21 张 JPEG 预览执行匿名 Raw（个别超时回退匿名 Git Blob API）哈希核验。
 - `GR_DEV_01_ROUND6_REWORK/PREVIEW_MANIFEST.json`、`MANIFEST.json`、`PUBLIC_INDEX.json`、`PUBLIC_INDEX.md`、`sha256sums.txt` 匿名回读并核验可解析。
-- 三份测试结果 XML 及汇总文件（`TESTS/editmode_results_PASS_399of399.xml`、`TESTS/playmode_results_PASS_74of74.xml`、`TESTS/playmode_results_attempt4_73of74.xml`、`TESTS/TEST_SUMMARY.json`）与构建/保护记录匿名回读可访问。
+- 三份测试结果 XML 及汇总文件（`TESTS/editmode_results_PASS_399of399.xml`、`TESTS/playmode_results_PASS_74of74.xml`、`TESTS/playmode_results_attempt4_73of74.xml`、`TESTS/TEST_SUMMARY.json`）与构建/保护记录匿名校验可读（超时的 XML 经匿名 Git Blob API 回退校验，哈希一致）。
 - 具体发布后 HEAD、每个 URL 的 HTTP 状态与哈希验证结果写入 `PUBLISH_AND_READBACK.json`（匿名回读完成时生成并随即再发布/固定在最终树中；详见公开目录该文件与 `README.md`）。
 
-> 发布后最终分支 HEAD 与匿名回读汇总以 `PUBLISH_AND_READBACK.json` 为准；本报告无法自包含其自身最终 Git blob 哈希（见第 12 节统计口径说明）。
+> 匿名回读结果：**PASS**（匿名、未携带任何 Authorization 头）。证据提交 `07108252835eea2e1a95baa6cdf80865376b9bb1` 的任务子树通过匿名 GitHub Git Tree API 逐文件核对 Git blob SHA-1 与字节大小：**92/92 完全一致**（树核验 **92 files / 88,460,455 bytes**，`truncated=False`，`taskSubtreeMatchesLocalStagedTree=True`，与当时 Manifest/Public Index 完全一致）。
+>
+> 对 63 个关键/预览文件执行匿名 Raw URL 回读：**63/63** 通过（其中 **58** 个 Raw HTTP 200 直接校验，**5** 个因 raw.githubusercontent.com 在本机网络下超时而回退到匿名 GitHub Git Blob API 校验，均标记 `verifiedBy`）。其中 **21/21** 个 Base64 `.b64.txt` 文件全部经匿名 Raw HTTP 200 读取并解码为 960×540 JPEG，解码字节 SHA-256 与 `previewSha256` 完全一致；21 个原图 PNG（62 MB）经匿名 Git tree blob SHA-1+size 逐一证明与本地字节一致（未重复下载大 PNG 原文件）。逐文件 URL、HTTP 状态、期望/实际 SHA-256、回退方式与 Base64 解码结果见 `PUBLISH_AND_READBACK.json`。
+>
+> 说明：本报告在回读完成后的元数据追加上传提交中被更新（同一提交加入 `PUBLISH_AND_READBACK.json` 并刷新 `MANIFEST.json` / `PUBLIC_INDEX.json` / `PUBLIC_INDEX.md` / `sha256sums.txt` 使统计口径覆盖最终任务树）；因此“证据提交”为 `07108252835eea2e1a95baa6cdf80865376b9bb1`，当前分支最终 HEAD 为紧随其后的该元数据提交（用 `git ls-remote` 或 GitHub API 核验）。报告无法包含自身在最终提交中的 Git blob 哈希。
 
 ---
 
@@ -197,17 +201,17 @@ DEV01 本地提交 `aea4c6f8ad244b128f8af1926dfb13880f7d4c8b` 共修改 113 个�
 
 ## 10. 公开 GitHub 地址
 
-- 仓库: `https://github.com/{REPO}`
+- 仓库: `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable`
 - 分支: `gr-dev-01-round6`
-- 任务目录: {PUBLIC_BRANCH_URL}
-- 本报告 Raw URL: `{RAW_BASE}GR-DEV-01-R6-ART-REWORK-01-FINAL-REPORT.md`
-- 预览清单: `{RAW_BASE}REVIEW_ACCESS/PREVIEW_MANIFEST.json`
-- 预览说明（含 21 个 Base64 Raw URL 表）: `{RAW_BASE}REVIEW_ACCESS/README.md`
-- 公开索引: `{RAW_BASE}PUBLIC_INDEX.json`
-- 证据清单: `{RAW_BASE}MANIFEST.json`
-- 哈希清单: `{RAW_BASE}sha256sums.txt`
-- 发布前分支 HEAD: `{PRIOR_HEAD}`；发布后最新 HEAD 与匿名回读结果见 `PUBLISH_AND_READBACK.json`。
-- 前置任务报告（Ten-image access 等）: `https://github.com/{REPO}/blob/{BRANCH}/GR_DEV_01_ROUND6/GR-DEV-01-R6-INDEPENDENT-REVIEW-ACCESS-REPORT.md`
+- 任务目录: https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/tree/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK
+- 本报告 Raw URL: `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/GR-DEV-01-R6-ART-REWORK-01-FINAL-REPORT.md`
+- 预览清单: `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/REVIEW_ACCESS/PREVIEW_MANIFEST.json`
+- 预览说明（含 21 个 Base64 Raw URL 表）: `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/REVIEW_ACCESS/README.md`
+- 公开索引: `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/PUBLIC_INDEX.json`
+- 证据清单: `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/MANIFEST.json`
+- 哈希清单: `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/sha256sums.txt`
+- 发布前分支 HEAD: `1f962d079f45412f1dda9a163d555df7a6466edd`；证据发布提交: `07108252835eea2e1a95baa6cdf80865376b9bb1`；匿名回读结果: **PASS**（匿名 Git tree blob 校验 92/92；63/63 关键/预览文件匿名校验通过，其中 Raw HTTP 200 直读 58 个 + 匿名 Git Blob API 回退 5 个；Base64 预览 21/21 全部 Raw HTTP 200 解码一致；Tree 92 files / 88,460,455 bytes）；回读记录见 `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_REWORK/PUBLISH_AND_READBACK.json`。随后仅追加一条元数据提交（加入回读记录并刷新索引/本报告），当前最终 HEAD 为公开分支 ref。
+- 前置任务报告（Ten-image access 等）: `https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/blob/gr-dev-01-round6/GR_DEV_01_ROUND6/GR-DEV-01-R6-INDEPENDENT-REVIEW-ACCESS-REPORT.md`
 
 ---
 
@@ -220,7 +224,7 @@ DEV01 本地提交 `aea4c6f8ad244b128f8af1926dfb13880f7d4c8b` 共修改 113 个�
 - 原有工作区修改：`status --short` 37 条（与基线 37 条一致），`-uall` 917 条
 - 917 个受保护条目：checked 917 / missing 0 / mismatches 0（逐文件大小与 SHA-256 全部与冻结基线一致）
 - `formal_matches_baseline`: **true**
-- DEV01 工作区：`E:\Game_AI_Agent\GreyRidgeGame_DEV01`，分支 `dev/gr-dev-01-production`，HEAD `{DEV_HEAD}`，提交后 worktree clean（dirty 0）；仅本地提交，未 push/merge/rebase
+- DEV01 工作区：`E:\Game_AI_Agent\GreyRidgeGame_DEV01`，分支 `dev/gr-dev-01-production`，HEAD `aea4c6f8ad244b128f8af1926dfb13880f7d4c8b`，提交后 worktree clean（dirty 0）；仅本地提交，未 push/merge/rebase
 - 工作区隔离：`worktrees_separated`: **true**（物理路径、toplevel、realpath 均分离；本任务所有写操作仅发生在 DEV01 与公开证据 staging）
 - 未发现任何保护异常，未对正式工程做任何修复或写入。
 
