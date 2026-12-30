@@ -1,0 +1,20 @@
+{
+  "target": "StandaloneWindows64",
+  "unityVersion": "6000.7.0f1",
+  "builtAtUtc": "2026-12-30T05:03:00.9486788Z",
+  "buildOptions": "None (Release, non-Development)",
+  "enableFrameTimingStats": true,
+  "scriptingBackend": "Mono2x",
+  "graphicsApi": "Direct3D11",
+  "scriptingDefines": "GR_CLOSEOUT_VERIFY;GR_DEV01_ROUND3_VERIFY",
+  "scenes": "Assets/_Project/Scenes/00_MainMenu.unity;Assets/_Project/Scenes/01_GreyboxBattle.unity",
+  "exe": "E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/PC/GreyRidgeFrontline_R6_Win64.exe",
+  "exeBytes": 575488,
+  "exeSha256": "7f9c820919ec26686c2eb043e2c920a0c045c5fe78350df93638f22f1b745f54",
+  "buildDirFiles": 197,
+  "buildDirTotalBytes": 797053472,
+  "result": "Succeeded",
+  "totalErrors": 0,
+  "totalWarnings": 24,
+  "buildSeconds": 1122.4
+}

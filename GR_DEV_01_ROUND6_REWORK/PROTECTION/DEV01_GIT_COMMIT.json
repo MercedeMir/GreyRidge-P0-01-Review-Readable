@@ -1,0 +1,701 @@
+{
+  "schema": "GR-DEV-01 R6 ART-REWORK-01 DEV01 commit v1",
+  "generatedAtUtc": "2026-12-30T05:13:46Z",
+  "devWorktree": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "branch": "dev/gr-dev-01-production",
+  "initialHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
+  "parentHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
+  "commit": "aea4c6f8ad244b128f8af1926dfb13880f7d4c8b",
+  "message": "GR-DEV-01 R6 ART-REWORK-01: rework ground V8.1, vegetation, rocks, house, ruin and V14 industrial factory; add R6 rework capture",
+  "pushed": false,
+  "changedFileCount": 113,
+  "addedLines": 9261,
+  "deletedLines": 602,
+  "changedFiles": [
+    {
+      "added": "453",
+      "deleted": "0",
+      "path": "Assets/Editor/VisualProduction/GRDev01R6ReworkCapture.cs"
+    },
+    {
+      "added": "2",
+      "deleted": "0",
+      "path": "Assets/Editor/VisualProduction/GRDev01R6ReworkCapture.cs.meta"
+    },
+    {
+      "added": "17",
+      "deleted": "12",
+      "path": "Assets/Editor/VisualProduction/GRDev01Round6Import.cs"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Displacement.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Displacement.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Displacement.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Displacement.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundMacro.png"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundMacro.png.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundSplat.png"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundSplat.png.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Displacement.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Displacement.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_AmbientOcclusion.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_AmbientOcclusion.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Roughness.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Color.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Color.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_NormalGL.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_NormalGL.jpg.meta"
+    },
+    {
+      "added": "-",
+      "deleted": "-",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Roughness.jpg"
+    },
+    {
+      "added": "133",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Roughness.jpg.meta"
+    },
+    {
+      "added": "170",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Shaders/GRGroundV81.shader"
+    },
+    {
+      "added": "10",
+      "deleted": "0",
+      "path": "Assets/GreyRidge/Art/Shaders/GRGroundV81.shader.meta"
+    },
+    {
+      "added": "2",
+      "deleted": "0",
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset"
+    },
+    {
+      "added": "68",
+      "deleted": "1",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs"
+    },
+    {
+      "added": "5",
+      "deleted": "3",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs"
+    },
+    {
+      "added": "11",
+      "deleted": "11",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1PostFx.cs"
+    },
+    {
+      "added": "593",
+      "deleted": "163",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1R6R53Refine.cs"
+    },
+    {
+      "added": "1147",
+      "deleted": "412",
+      "path": "Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs"
+    }
+  ],
+  "nameStatus": [
+    "A\tAssets/Editor/VisualProduction/GRDev01R6ReworkCapture.cs",
+    "A\tAssets/Editor/VisualProduction/GRDev01R6ReworkCapture.cs.meta",
+    "M\tAssets/Editor/VisualProduction/GRDev01Round6Import.cs",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Bark_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Brick_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Concrete_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Corrugated_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Displacement.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Displacement.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Grass_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Displacement.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Displacement.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Gravel_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundMacro.png",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundMacro.png.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundSplat.png",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_GroundSplat.png.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_MetalPlate_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Plaster_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Displacement.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Displacement.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Road_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Rock_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Roof_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_AmbientOcclusion.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_AmbientOcclusion.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Soil_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Color.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Color.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_NormalGL.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_NormalGL.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Roughness.jpg",
+    "A\tAssets/GreyRidge/Art/Resources/P1Battlefield/Tex_R6Rework_Wood_Roughness.jpg.meta",
+    "A\tAssets/GreyRidge/Art/Shaders/GRGroundV81.shader",
+    "A\tAssets/GreyRidge/Art/Shaders/GRGroundV81.shader.meta",
+    "M\tAssets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+    "M\tAssets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs",
+    "M\tAssets/_Project/Scripts/Runtime/P1/P1BattlefieldMap.cs",
+    "M\tAssets/_Project/Scripts/Runtime/P1/P1PostFx.cs",
+    "M\tAssets/_Project/Scripts/Runtime/P1/P1R6R53Refine.cs",
+    "M\tAssets/_Project/Scripts/Runtime/P1/P1Round6Art.cs"
+  ],
+  "notes": [
+    "DEV01 is the isolated worktree E:/Game_AI_Agent/GreyRidgeGame_DEV01; local commit only, no push/merge/rebase.",
+    "Formal project E:/Game_AI_Agent/GreyRidgeGame was not modified; see PROTECTION/protection_verification.json.",
+    "Unity-generated InitTestScene temporary files were deleted and not committed."
+  ]
+}

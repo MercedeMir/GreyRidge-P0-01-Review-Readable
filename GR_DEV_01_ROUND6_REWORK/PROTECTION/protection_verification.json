@@ -1,0 +1,45 @@
+{
+  "verified_at_utc": "2026-12-30T05:08:06.858918+00:00",
+  "formal_branch": "wp/integrate-v035",
+  "formal_head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "baseline_branch": "wp/integrate-v035",
+  "baseline_head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "formal_head_matches_baseline": true,
+  "formal_branch_matches_baseline": true,
+  "status_short_count": 37,
+  "status_uall_count": 917,
+  "baseline_status_short_count": 37,
+  "status_count_matches_baseline": true,
+  "status_lines_sample": [
+    "M Assets/Settings/Mobile_RPAsset.asset",
+    " M Assets/Settings/PC_RPAsset.asset",
+    " M README.md",
+    "?? Assets/Editor/P0Verification.meta",
+    "?? Assets/Editor/P0Verification/GreyRidgeP0Build.cs",
+    "?? Assets/Editor/P0Verification/GreyRidgeP0Build.cs.meta",
+    "?? Docs/Evidence/GR_P0_02/",
+    "?? Docs/Evidence/GR_P0_06R/build/"
+  ],
+  "baseline_hashed_entries": 917,
+  "checked_entries": 917,
+  "missing_entries": [],
+  "mismatches": 0,
+  "mismatch_details": [],
+  "formal_toplevel": "E:/Game_AI_Agent/GreyRidgeGame",
+  "formal_remote_line": [
+    "origin\thttps://github.com/MercedeMir/GreyRidgeGame.git (fetch)"
+  ],
+  "formal_matches_baseline": true,
+  "dev_worktree": {
+    "path": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+    "toplevel": "E:/Game_AI_Agent/GreyRidgeGame_DEV01",
+    "branches": "dev/gr-dev-01-production",
+    "head": "aea4c6f8ad244b128f8af1926dfb13880f7d4c8b",
+    "dirty_entries": 0,
+    "remote_line": [
+      "origin\thttps://github.com/MercedeMir/GreyRidgeGame.git (fetch)"
+    ],
+    "note": "GR-DEV-01 R6 ART-REWORK-01 developed and committed locally in isolated DEV01 worktree; not pushed."
+  },
+  "worktrees_separated": true
+}

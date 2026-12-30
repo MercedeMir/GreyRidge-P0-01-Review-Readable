@@ -1,0 +1,31 @@
+{
+  "capture": "GR-DEV-01 R6-ART-REWORK-01 fixed visual bench",
+  "scene": "Assets/_Project/Scenes/01_GreyboxBattle.unity",
+  "unity_version": "6000.7.0f1",
+  "lighting": "pcPipeline=PC_RPAsset hdr=True msaa=4 shadows=All shadowDist=72 cascades=4 sunEuler=(43.0, 324.0, 0.0) sunIntensity=1.36 shadowStrength=0.74 ambient=RGBA(0.550, 0.565, 0.560, 1.000) postFx=installed",
+  "showcase_renderers": 49,
+  "showcase_triangles": 81252,
+  "shots": [
+    {"name":"A_rts_top_fixed_bench","group":"A","hud":false,"file":"A_rts_top_fixed_bench.png","width":1920,"height":1080,"bytes":3113803,"meanRGB":[74.1,79.1,52.2],"sha256":"800C39080528F9845127FC62076E6BA435CB92618DDED996D393D9FB22571ADE"},
+    {"name":"B_rts_oblique_fixed_bench","group":"B","hud":false,"file":"B_rts_oblique_fixed_bench.png","width":1920,"height":1080,"bytes":3235517,"meanRGB":[69.1,71.8,48.8],"sha256":"BD8BEA307BDA8394AA856AFD73DB3BC92A8813202F52FEAC62C0E60E244A19CF"},
+    {"name":"C1_ground_v81_close","group":"C","hud":false,"file":"C1_ground_v81_close.png","width":1920,"height":1080,"bytes":3554105,"meanRGB":[71.2,69.9,46.9],"sha256":"40639BFFAC35BAABEECA3ACA442178A0EE33A60DE3A069FAB5E3E1C6C3766480"},
+    {"name":"C2_ground_v81_mid","group":"C","hud":false,"file":"C2_ground_v81_mid.png","width":1920,"height":1080,"bytes":3488282,"meanRGB":[69.1,65.6,45.6],"sha256":"C7D757ABABEE16E513D0261D1851CE3551E2FA855F92233C0BADAEECFA34C6D8"},
+    {"name":"C3_house_front_close","group":"C","hud":false,"file":"C3_house_front_close.png","width":1920,"height":1080,"bytes":2980443,"meanRGB":[56.1,60.0,51.7],"sha256":"22EE47EC88C3380A0EB7CDE1BA610FC37D549FEFA47D5F12E401A3B1CDC5BD4A"},
+    {"name":"C4_house_corner_close","group":"C","hud":false,"file":"C4_house_corner_close.png","width":1920,"height":1080,"bytes":3267659,"meanRGB":[60.9,63.6,50.6],"sha256":"BBC7009BFEC7FCB4F7947510325E2C04F55C6EF1B5B85384DD757F562D1B8DBF"},
+    {"name":"C5_ruin_front_close","group":"C","hud":false,"file":"C5_ruin_front_close.png","width":1920,"height":1080,"bytes":3157765,"meanRGB":[63.8,67.4,49.1],"sha256":"294BC22374A51E805EEB6C836734EBBC73B19875C33BD0C05F73D4A1EC524D2D"},
+    {"name":"C6_ruin_oblique","group":"C","hud":false,"file":"C6_ruin_oblique.png","width":1920,"height":1080,"bytes":3459981,"meanRGB":[60.6,63.0,40.4],"sha256":"2E53CA3F46BF67F129D5386F33DE8613F7A665DE1761334A287F0F0332D2A159"},
+    {"name":"C7_rocks_close","group":"C","hud":false,"file":"C7_rocks_close.png","width":1920,"height":1080,"bytes":3500852,"meanRGB":[71.8,78.0,51.5],"sha256":"16C89E991F6AD5C252D0A0691CEA001889D9B353A1830CB27E1AE5F86A51E27C"},
+    {"name":"C8_broadleaf_close","group":"C","hud":false,"file":"C8_broadleaf_close.png","width":1920,"height":1080,"bytes":2486902,"meanRGB":[77.8,87.3,78.2],"sha256":"F05C30B04781C6EE270FB13F447FC1DFFA63E2F010F1B6B4588123B72C31CA1B"},
+    {"name":"C9_conifer_close","group":"C","hud":false,"file":"C9_conifer_close.png","width":1920,"height":1080,"bytes":2322197,"meanRGB":[85.0,95.2,84.1],"sha256":"864A2F9E284685B1E5B2CC67069AA03F8831A401BB1C4288C686CBA9DA3C4426"},
+    {"name":"C10_dead_tree_close","group":"C","hud":false,"file":"C10_dead_tree_close.png","width":1920,"height":1080,"bytes":2803052,"meanRGB":[60.4,66.5,55.8],"sha256":"FEB8E6E97F066AB57B118068981CA701BA4EE1FD080ABF71C0827462A60D8F7F"},
+    {"name":"C11_shrub_close","group":"C","hud":false,"file":"C11_shrub_close.png","width":1920,"height":1080,"bytes":3279930,"meanRGB":[50.4,51.7,34.5],"sha256":"822A36AAC44E96FF21A8E7DCE0C7356D68CF072759D8BE23DF3BD9DC4B843FAF"},
+    {"name":"D1_environment_mid","group":"D","hud":false,"file":"D1_environment_mid.png","width":1920,"height":1080,"bytes":3206457,"meanRGB":[63.3,66.9,46.9],"sha256":"AACABB45F0F2506E5D39BB3057EFC3B921980D1AD53160626CD369AEBF41AE3E"},
+    {"name":"D2_environment_oblique","group":"D","hud":false,"file":"D2_environment_oblique.png","width":1920,"height":1080,"bytes":3258622,"meanRGB":[64.6,67.1,45.9],"sha256":"57910DBC50A8215349D039AFB48845DF212AEC85560D815AB7E25B6AC2B175ED"},
+    {"name":"E1_battlefield_full_rts","group":"E","hud":true,"file":"E1_battlefield_full_rts.png","width":1920,"height":1080,"bytes":3102189,"meanRGB":[70.7,73.1,50.2],"sha256":"CCA0E28D22DCC8DDD98CEE2FBFCE3118E46C3E83E68E710C319D624131ECE40F"},
+    {"name":"E2_battlefield_far_oblique","group":"E","hud":false,"file":"E2_battlefield_far_oblique.png","width":1920,"height":1080,"bytes":3066117,"meanRGB":[71.6,75.1,54.6],"sha256":"AD7F51E3206E163D1F28773DAD33D443E3673034E176973FB7F564942E023DD4"},
+    {"name":"F1_real_map_showcase_hud","group":"F","hud":true,"file":"F1_real_map_showcase_hud.png","width":1920,"height":1080,"bytes":3164110,"meanRGB":[68.0,72.4,48.4],"sha256":"9CB94349EF2E3BBEAE04D800D9337424DD4BFD8A64E67075C062506563A6EDEB"},
+    {"name":"G1_v14_front","group":"G","hud":false,"file":"G1_v14_front.png","width":1920,"height":1080,"bytes":2642571,"meanRGB":[67.5,72.6,63.3],"sha256":"AEA61D4E68AF64D4B89B8C99C1A9C4A15BA6D815DE2DB98DF80DAB2703EBA14C"},
+    {"name":"G2_v14_side","group":"G","hud":false,"file":"G2_v14_side.png","width":1920,"height":1080,"bytes":2887241,"meanRGB":[60.8,67.8,54.3],"sha256":"05835F8083B8937660A58A1EA43B2BCC7330EF590BB97E304143991044061363"},
+    {"name":"G3_v14_rts","group":"G","hud":true,"file":"G3_v14_rts.png","width":1920,"height":1080,"bytes":3163434,"meanRGB":[59.3,66.4,44.9],"sha256":"3C90988231421C810897E906623BF585D592CDA7C9C6539365E60412849A9842"}
+  ]
+}

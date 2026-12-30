@@ -1,0 +1,88 @@
+{
+  "schema": "GR-DEV-01 R6 ART-REWORK-01 test summary v1",
+  "generatedAtUtc": "2026-12-30T05:13:38Z",
+  "task": "GR-DEV-01-R6-ART-REWORK-01",
+  "unityVersion": "6000.7.0f1",
+  "buildTarget": "StandaloneWindows64",
+  "editMode": {
+    "sourceXml": "TESTS/editmode_results_PASS_399of399.xml",
+    "log": "TESTS/LOGS/editmode_win.log",
+    "result": "Passed",
+    "total": 399,
+    "passed": 399,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 23.9543362,
+    "startTime": "2026-12-30 03:53:52Z",
+    "endTime": "2026-12-30 03:54:16Z",
+    "baselineNote": "EditMode baseline is 399/399 PASS on StandaloneWindows64. An earlier run without -buildTarget produced 397/399 because two pre-existing texture size tests were affected by Android platform texture overrides; those old assets were not modified. See report / prior evidence for details."
+  },
+  "playMode": {
+    "sourceXml": "TESTS/playmode_results_PASS_74of74.xml",
+    "log": "TESTS/LOGS/playmode_run5.log",
+    "result": "Passed",
+    "total": 74,
+    "passed": 74,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 270.6006796,
+    "startTime": "2026-12-30 04:30:29Z",
+    "endTime": "2026-12-30 04:34:59Z",
+    "attempts": [
+      {
+        "attempt": 1,
+        "log": "local out/round6_rework_tests/playmode.log (not published full; log ends while AssetImportWorker connecting)",
+        "result": "HUNG_NO_XML_TERMINATED",
+        "note": "Unity batchmode PlayMode process ran ~13 min without producing XML; terminated. Main log ends with repeated 'worker timed out connecting with editor' and launching new AssetImportWorkerHW* workers. Worker UDS fatal errors were observed in Editor worker logs (same UDS class as prior Round6)."
+      },
+      {
+        "attempt": 2,
+        "log": "local out/round6_rework_tests/playmode_run2.log (not published full; log ends while AssetImportWorker connecting)",
+        "result": "HUNG_NO_XML_TERMINATED",
+        "note": "Same AssetImportWorker connect timeout / UDS failure class; terminated."
+      },
+      {
+        "attempt": 3,
+        "log": "local out/round6_rework_tests/playmode_run3.log (not published full; log ends while AssetImportWorker connecting)",
+        "result": "HUNG_NO_XML_TERMINATED",
+        "note": "Same AssetImportWorker connect timeout / UDS failure class; terminated."
+      },
+      {
+        "attempt": 4,
+        "log": "TESTS/LOGS/playmode_run4.log",
+        "xml": "TESTS/playmode_results_attempt4_73of74.xml",
+        "result": "COMPLETED_73_OF_74_FAILED",
+        "total": 74,
+        "passed": 73,
+        "failed": 1,
+        "durationSeconds": 304.7722379,
+        "failedTests": [
+          {
+            "fullname": "GreyRidge.P1.Tests.PlayMode.P1Round5PlayModeTests.R5_LoadWarmup_Completes_With_TankVisuals_And_FxPool_Items",
+            "result": "Failed",
+            "duration": "15.907465",
+            "message": "P1R5Warmup 必须在加载阶段完成（不得卡死/跳过）\n  Expected: True\n  But was:  False"
+          }
+        ]
+      },
+      {
+        "attempt": 5,
+        "log": "TESTS/LOGS/playmode_run5.log",
+        "xml": "TESTS/playmode_results_PASS_74of74.xml",
+        "result": "COMPLETED_74_OF_74_PASSED",
+        "total": 74,
+        "passed": 74,
+        "failed": 0,
+        "durationSeconds": 270.6006796,
+        "note": "XML written successfully; editor process remained alive after XML write and was terminated after evidence capture."
+      }
+    ],
+    "historicalHangRootCauseClosed": false,
+    "stabilityVerdict": "PARTIAL",
+    "stabilityNote": "The three earlier hang attempts confirm that the historical PlayMode/AssetImportWorker UDS hang root cause is NOT closed. A single clean 74/74 run does not approve PlayMode stability. Prior Round6 R1/R2/R3 XML (74/74 each) and summaries remain in GR_DEV_01_ROUND6/."
+  },
+  "knownHistoricalEventsRetained": {
+    "playModeHangEvents": "Attempts 1-3 hung before any XML; see local logs and excerpt. Root cause not closed.",
+    "editModeInitialRun": "397/399 without -buildTarget due to Android platform texture overrides affecting two legacy texture tests; not a new regression; rerun with -buildTarget StandaloneWindows64 = 399/399."
+  }
+}
