@@ -1,16 +1,16 @@
 {
   "schema": "GR-DEV-01 R6 ART-REWORK-02 public index v1",
-  "generatedAtUtc": "2026-12-30T09:49:54Z",
+  "generatedAtUtc": "2026-12-30T10:11:33Z",
   "task": "GR-DEV-01-R6-ART-REWORK-02",
   "status": "PARTIAL - pending ChatGPT independent visual review",
   "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
   "branch": "gr-dev-01-round6",
   "prefix": "GR_DEV_01_ROUND6_ART_REWORK_02",
   "rawUrlBase": "https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_02/",
-  "payloadFileCount": 121,
-  "payloadBytes": 107193609,
-  "indexEntryCount": 123,
-  "indexEntryBytes": 107262197,
+  "payloadFileCount": 122,
+  "payloadBytes": 107263295,
+  "indexEntryCount": 124,
+  "indexEntryBytes": 107332044,
   "note": "Index entries cover all payload files + MANIFEST.json + REVIEW_ACCESS/PREVIEW_MANIFEST.json. PUBLIC_INDEX.json, PUBLIC_INDEX.md and sha256sums.txt are self-excluded from hashing. PUBLISH_AND_READBACK.json is appended after publish/readback and folded into a follow-up metadata commit.",
   "files": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "path": "GR-DEV-01-R6-ART-REWORK-02-FINAL-REPORT.md",
-      "bytes": 27471,
-      "sha256": "caf1a1e19f33cbb3be9ae45a81581b15997d71c5a6c8315b3f68da8d0e4643b1"
+      "bytes": 28490,
+      "sha256": "cdd3e3e978d00c05a523ff75cbcaf2c9b89b287f296f921f1c54ec7ce5b069ea"
     },
     {
       "path": "MANIFEST.json",
-      "bytes": 23233,
-      "sha256": "87b280e326dcb4325655cd013e1ebe707067dc685b279dede9fe4c2b152d5acf"
+      "bytes": 23394,
+      "sha256": "d7ea785c31c2a99a305bb2260307aadde02e7b8ce76b50bba7b1e5142dcafa06"
     },
     {
       "path": "PERFORMANCE/ASSET_METRICS_SUMMARY.json",
@@ -219,9 +219,14 @@
       "sha256": "2bc76f5bac7a831beade96af7872dfe3ac086c50ca20c428fcaa1005ce1a20c1"
     },
     {
+      "path": "PUBLISH_AND_READBACK.json",
+      "bytes": 68467,
+      "sha256": "521c1a9fb7db6c70aad2c5081ae95a03d8c93ea033bd821ec7834014fc25db06"
+    },
+    {
       "path": "README.md",
-      "bytes": 5105,
-      "sha256": "eef50e76c9ecadf644fbb646ce83b263d429db5532d80891beacdc1777db39f2"
+      "bytes": 5305,
+      "sha256": "865657622de10ace3f62e9dd9343e0693e72172501357227b3b689ca638d208f"
     },
     {
       "path": "REVIEW_ACCESS/PREVIEW_MANIFEST.json",

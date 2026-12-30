@@ -5,6 +5,7 @@
 **Branch:** `gr-dev-01-round6` · **Repo:** `MercedeMir/GreyRidge-P0-01-Review-Readable`  
 **Folder:** `GR_DEV_01_ROUND6_ART_REWORK_02`  
 **Tree:** https://github.com/MercedeMir/GreyRidge-P0-01-Review-Readable/tree/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_02  
+**Evidence commit:** `a49b3cf9e63e44b2f4689dcc9a9c768d4d65c03d` · **Anonymous readback:** **PASS** (125/125 tree blobs; 72/72 raw/fallback key+preview files; 22/22 Base64 previews decoded to JPEG)  
 **Raw base:** `https://raw.githubusercontent.com/MercedeMir/GreyRidge-P0-01-Review-Readable/gr-dev-01-round6/GR_DEV_01_ROUND6_ART_REWORK_02/`
 
 ## Read first
