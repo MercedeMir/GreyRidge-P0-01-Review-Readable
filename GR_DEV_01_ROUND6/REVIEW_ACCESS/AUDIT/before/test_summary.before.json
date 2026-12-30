@@ -1,0 +1,50 @@
+{
+  "generatedAtUtc": "2026-12-29T23:32:17.788648+00:00",
+  "editmodeBaseline": {
+    "passed": 394,
+    "total": 394
+  },
+  "editmodeFinal": {
+    "error": "'NoneType' object has no attribute 'get'"
+  },
+  "playmodeFullSingleProcess": [
+    {
+      "round": 1,
+      "xml": "playmode_r1.xml",
+      "log": "logs/playmode_r1.log",
+      "xmlExists": true,
+      "parseError": "'NoneType' object has no attribute 'get'",
+      "logOnDemandCount": 0,
+      "logHasCleanupMono": true,
+      "logEndsCleanly": true,
+      "logBytes": 4259352
+    },
+    {
+      "round": 2,
+      "xml": "playmode_r2.xml",
+      "log": "logs/playmode_r2.log",
+      "xmlExists": true,
+      "parseError": "'NoneType' object has no attribute 'get'",
+      "logOnDemandCount": 0,
+      "logHasCleanupMono": true,
+      "logEndsCleanly": true,
+      "logBytes": 4263353
+    },
+    {
+      "round": 3,
+      "xml": "playmode_r3.xml",
+      "log": "logs/playmode_r3.log",
+      "xmlExists": true,
+      "parseError": "'NoneType' object has no attribute 'get'",
+      "logOnDemandCount": 0,
+      "logHasCleanupMono": true,
+      "logEndsCleanly": true,
+      "logBytes": 4283042
+    }
+  ],
+  "playmodeIsolationBaseline": {
+    "passed": 74,
+    "total": 74
+  },
+  "note": "R6 preserves all existing tests; no assertions deleted/skipped/weakened; new R6 EditMode regressions added (baseline 394 -> final count)."
+}

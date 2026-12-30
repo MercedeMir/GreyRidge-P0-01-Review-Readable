@@ -1,48 +1,124 @@
 {
-  "generatedAtUtc": "2026-12-29T23:32:17.235354+00:00",
+  "generatedAtUtc": "2026-12-30T01:23:45.685775+00:00",
+  "originalGeneratedAtUtc": "2026-12-29T23:32:17.235354+00:00",
+  "reconciledAtUtc": "2026-12-30T01:23:45.685775+00:00",
   "command": "Unity.exe -batchmode -projectPath <DEV01> -buildTarget StandaloneWindows64 -runTests -testPlatform PlayMode -testResults <xml> -logFile <log>",
   "rounds": [
     {
       "round": 1,
+      "run": "final4c",
       "xml": "playmode_r1.xml",
-      "log": "logs/playmode_r1.log",
+      "publicXmlPath": "J_PLAYMODESTABILITY/playmode_r1.xml",
+      "originalXmlPath": "out/round6_play_final4c/playmode.xml",
+      "xmlSha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e",
       "xmlExists": true,
-      "parseError": "'NoneType' object has no attribute 'get'",
+      "log": "logs/playmode_r1.log",
+      "logBytes": 4259352,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "asserts": 0,
+      "durationSec": 145.5,
+      "startTime": "2026-12-29 09:34:55Z",
+      "endTime": "2026-12-29 09:37:21Z",
+      "testcaseCount": 74,
       "logOnDemandCount": 0,
       "logHasCleanupMono": true,
-      "logEndsCleanly": true,
-      "logBytes": 4259352
+      "logEndsCleanly": true
     },
     {
       "round": 2,
+      "run": "final4d",
       "xml": "playmode_r2.xml",
-      "log": "logs/playmode_r2.log",
+      "publicXmlPath": "J_PLAYMODESTABILITY/playmode_r2.xml",
+      "originalXmlPath": "out/round6_play_final4d/playmode.xml",
+      "xmlSha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea",
       "xmlExists": true,
-      "parseError": "'NoneType' object has no attribute 'get'",
+      "log": "logs/playmode_r2.log",
+      "logBytes": 4263353,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "asserts": 0,
+      "durationSec": 138.48,
+      "startTime": "2026-12-29 09:38:22Z",
+      "endTime": "2026-12-29 09:40:40Z",
+      "testcaseCount": 74,
       "logOnDemandCount": 0,
       "logHasCleanupMono": true,
-      "logEndsCleanly": true,
-      "logBytes": 4263353
+      "logEndsCleanly": true
     },
     {
       "round": 3,
+      "run": "final4e",
       "xml": "playmode_r3.xml",
-      "log": "logs/playmode_r3.log",
+      "publicXmlPath": "J_PLAYMODESTABILITY/playmode_r3.xml",
+      "originalXmlPath": "out/round6_play_final4e/playmode.xml",
+      "xmlSha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21",
       "xmlExists": true,
-      "parseError": "'NoneType' object has no attribute 'get'",
+      "log": "logs/playmode_r3.log",
+      "logBytes": 4283042,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "asserts": 0,
+      "durationSec": 136.23,
+      "startTime": "2026-12-29 09:41:46Z",
+      "endTime": "2026-12-29 09:44:02Z",
+      "testcaseCount": 74,
       "logOnDemandCount": 0,
       "logHasCleanupMono": true,
-      "logEndsCleanly": true,
-      "logBytes": 4283042
+      "logEndsCleanly": true
     }
   ],
-  "consecutivePassCount": 0,
+  "consecutivePassCount": 3,
+  "consecutivePassRounds": [
+    1,
+    2,
+    3
+  ],
+  "consecutivePassDefinition": "Longest consecutive run among final R1..R3 where result=Passed, failed=0, skipped=0, passed=total=74; all three real NUnit XML files were re-parsed.",
+  "parserFix": {
+    "before": {
+      "playmode_code": "r = ET.parse(xmlp).getroot().find(\"test-run\")",
+      "editmode_code": "r = ET.parse(p).getroot().find(\"test-run\")",
+      "error": "'NoneType' object has no attribute 'get'",
+      "consecutivePassCount": 0
+    },
+    "cause": "Unity NUnit 3 XML places <test-run> as the document root element, not as a child; Element.find('test-run') returned None.",
+    "after": {
+      "playmode_code": "root = ET.parse(xmlp).getroot(); r = root if root.tag == 'test-run' else root.find('.//test-run')",
+      "editmode_code": "same shared nunit_testrun()/nunit_summary() helper",
+      "parseErrors": null,
+      "consecutivePassCount": 3
+    },
+    "sourceScript": "src/round6_package.py (functions nunit_testrun/nunit_summary/xml_summary)",
+    "rawXmlUntouched": true,
+    "verdictRemains": "PARTIAL"
+  },
   "rootCauseEvidence": {
     "symptom": "Earlier single-process batchmode PlayMode attempts intermittently stalled mid-suite (observed near P1TankBarrelElevationPlayModeTests / P1TouchUi / around scene 61-74). Main log stopped growing; Unity CPU kept spinning; working set grew to 2.3-5.4GB; no XML was produced for those attempts (logs kept under logs/historical_hang_*).",
     "logEvidence": "Earlier main logs showed no [OnDemand] worker timeout lines in the retained hang logs. Environment-level worker logs (AssetImportWorkerHW0/1) show: 'Failed to initialise UDS client in the Editor: the data store's shared state, created by another Unity process for this project, is unusable. Fatal Error!' (kept under logs/env_worker_*). A temporary DataStore cache reset was performed before the final three runs; the final three consecutive runs all completed with full XML and clean exit (code 0).",
     "workaround": "Not claimed as a proven fix. -refreshImportMode InProcess was tested and did NOT prevent the standby AssetImportWorker/UDS failure, so it is not part of the final run command. After a DataStore cache rebuild the final three consecutive single-process runs passed 74/74 with full XML; earlier intermittent stall root cause is NOT conclusively proven and remains a documented risk.",
     "mainThreadStack": "Not symbolized: no cdb/windbg on host; procdump dump captured for an earlier attempt (out/round6_logs/hang_final1_pid3672.dmp, local only, 5.47GB). Retained hang logs include exact last log lines for final1/final4/final4b.",
     "codeNote": "R6 runtime warmup/template optimizations are Player-side; Editor P1BaseArt path restored to R5 baseline behavior. No test removed/skipped/weakened; all 74 PlayMode tests ran in a single process in each final round."
+  },
+  "historicalHangEvidenceRetained": {
+    "files": [
+      "J_PLAYMODESTABILITY/logs/historical_hang_final1_attempt1.log",
+      "J_PLAYMODESTABILITY/logs/historical_hang_final4_attempt1.log",
+      "J_PLAYMODESTABILITY/logs/historical_hang_final4b_attempt1.log"
+    ],
+    "note": "Earlier intermittent hang events and their investigation records are retained unchanged; three passing rounds do NOT prove the historical hang root cause is solved."
   },
   "verdict": "PARTIAL",
   "verdictDetail": "3 consecutive final full single-process runs passed 74/74 with complete XML (criterion met); because earlier intermittent stalls occurred and the true root cause was not conclusively isolated, MainAgent self-assessment remains PARTIAL (technical pass on 3-run criterion, root-cause closure incomplete)."

@@ -1,50 +1,171 @@
 {
-  "generatedAtUtc": "2026-12-29T23:32:17.788648+00:00",
+  "generatedAtUtc": "2026-12-30T01:23:45.695758+00:00",
+  "originalGeneratedAtUtc": "2026-12-29T23:32:17.788648+00:00",
+  "reconciledAtUtc": "2026-12-30T01:23:45.695758+00:00",
   "editmodeBaseline": {
     "passed": 394,
     "total": 394
   },
   "editmodeFinal": {
-    "error": "'NoneType' object has no attribute 'get'"
+    "result": "Passed",
+    "total": 399,
+    "passed": 399,
+    "failed": 0,
+    "inconclusive": 0,
+    "skipped": 0,
+    "asserts": 0,
+    "durationSec": 4.03,
+    "startTime": "2026-12-29 09:45:05Z",
+    "endTime": "2026-12-29 09:45:09Z",
+    "testcaseCount": 399,
+    "rootTag": "test-run",
+    "xmlSha256": "c4be7ceb79f7bb48895da2c0e35bcfbccaa1a721a34bc619213ff3ebb7623e53",
+    "originalXmlPath": "out/round6_tests/editmode_results_final.xml",
+    "publicXmlPath": "M_BUILD_TESTS/editmode_results_final.xml"
+  },
+  "editmodeRegression": {
+    "baselinePassed": 394,
+    "finalPassed": 399,
+    "deltaPassed": 5,
+    "baselinePreserved": true
   },
   "playmodeFullSingleProcess": [
     {
       "round": 1,
+      "run": "final4c",
       "xml": "playmode_r1.xml",
-      "log": "logs/playmode_r1.log",
+      "publicXmlPath": "J_PLAYMODESTABILITY/playmode_r1.xml",
+      "originalXmlPath": "out/round6_play_final4c/playmode.xml",
+      "xmlSha256": "f07a300dac02387d3949e56c5620ef34ba302edbab489aa497c59ff9f0f3ab9e",
       "xmlExists": true,
-      "parseError": "'NoneType' object has no attribute 'get'",
+      "log": "logs/playmode_r1.log",
+      "logBytes": 4259352,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "asserts": 0,
+      "durationSec": 145.5,
+      "startTime": "2026-12-29 09:34:55Z",
+      "endTime": "2026-12-29 09:37:21Z",
+      "testcaseCount": 74,
       "logOnDemandCount": 0,
       "logHasCleanupMono": true,
-      "logEndsCleanly": true,
-      "logBytes": 4259352
+      "logEndsCleanly": true
     },
     {
       "round": 2,
+      "run": "final4d",
       "xml": "playmode_r2.xml",
-      "log": "logs/playmode_r2.log",
+      "publicXmlPath": "J_PLAYMODESTABILITY/playmode_r2.xml",
+      "originalXmlPath": "out/round6_play_final4d/playmode.xml",
+      "xmlSha256": "af591bfbbd41b27f7dcdb2e579ae9f2c0442241d85616f61d4c7754ec30832ea",
       "xmlExists": true,
-      "parseError": "'NoneType' object has no attribute 'get'",
+      "log": "logs/playmode_r2.log",
+      "logBytes": 4263353,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "asserts": 0,
+      "durationSec": 138.48,
+      "startTime": "2026-12-29 09:38:22Z",
+      "endTime": "2026-12-29 09:40:40Z",
+      "testcaseCount": 74,
       "logOnDemandCount": 0,
       "logHasCleanupMono": true,
-      "logEndsCleanly": true,
-      "logBytes": 4263353
+      "logEndsCleanly": true
     },
     {
       "round": 3,
+      "run": "final4e",
       "xml": "playmode_r3.xml",
-      "log": "logs/playmode_r3.log",
+      "publicXmlPath": "J_PLAYMODESTABILITY/playmode_r3.xml",
+      "originalXmlPath": "out/round6_play_final4e/playmode.xml",
+      "xmlSha256": "d4aadb9473f18ff5e000c77003c45061f54540af720c34dce872f6c356242d21",
       "xmlExists": true,
-      "parseError": "'NoneType' object has no attribute 'get'",
+      "log": "logs/playmode_r3.log",
+      "logBytes": 4283042,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "inconclusive": 0,
+      "skipped": 0,
+      "asserts": 0,
+      "durationSec": 136.23,
+      "startTime": "2026-12-29 09:41:46Z",
+      "endTime": "2026-12-29 09:44:02Z",
+      "testcaseCount": 74,
       "logOnDemandCount": 0,
       "logHasCleanupMono": true,
-      "logEndsCleanly": true,
-      "logBytes": 4283042
+      "logEndsCleanly": true
+    }
+  ],
+  "playmodeConsecutivePassCount": 3,
+  "playmodeConsecutivePassRounds": [
+    1,
+    2,
+    3
+  ],
+  "playmodeSummary": [
+    {
+      "round": 1,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0,
+      "durationSec": 145.5,
+      "xml": "playmode_r1.xml"
+    },
+    {
+      "round": 2,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0,
+      "durationSec": 138.48,
+      "xml": "playmode_r2.xml"
+    },
+    {
+      "round": 3,
+      "result": "Passed",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0,
+      "durationSec": 136.23,
+      "xml": "playmode_r3.xml"
     }
   ],
   "playmodeIsolationBaseline": {
     "passed": 74,
     "total": 74
   },
-  "note": "R6 preserves all existing tests; no assertions deleted/skipped/weakened; new R6 EditMode regressions added (baseline 394 -> final count)."
+  "parserFix": {
+    "before": {
+      "playmode_code": "r = ET.parse(xmlp).getroot().find(\"test-run\")",
+      "editmode_code": "r = ET.parse(p).getroot().find(\"test-run\")",
+      "error": "'NoneType' object has no attribute 'get'",
+      "consecutivePassCount": 0
+    },
+    "cause": "Unity NUnit 3 XML places <test-run> as the document root element, not as a child; Element.find('test-run') returned None.",
+    "after": {
+      "playmode_code": "root = ET.parse(xmlp).getroot(); r = root if root.tag == 'test-run' else root.find('.//test-run')",
+      "editmode_code": "same shared nunit_testrun()/nunit_summary() helper",
+      "parseErrors": null,
+      "consecutivePassCount": 3
+    },
+    "sourceScript": "src/round6_package.py (functions nunit_testrun/nunit_summary/xml_summary)",
+    "rawXmlUntouched": true,
+    "verdictRemains": "PARTIAL"
+  },
+  "note": "R6 preserves all existing tests; no assertions deleted/skipped/weakened; new R6 EditMode regressions added (baseline 394 -> final count).",
+  "stabilityVerdict": "PARTIAL (historical hang root cause not conclusively proven)"
 }

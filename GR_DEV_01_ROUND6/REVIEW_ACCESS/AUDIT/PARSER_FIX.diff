@@ -1,0 +1,67 @@
+--- a/src/round6_package.py (before)
++++ b/src/round6_package.py (after)
+@@ -1,6 +1,7 @@
+ #!/usr/bin/env python3
+ """GR-DEV-01 ROUND 6 — assemble public evidence tree from real outputs (no fabricated data)."""
+ import csv, glob, hashlib, json, os, re, shutil, subprocess, zipfile
++import xml.etree.ElementTree as ET
+ from datetime import datetime, timezone
+ 
+ GR = r"E:\Game_AI_Agent\GreyRidge\GR_DEV_01"
+@@ -82,6 +83,33 @@
+         return subprocess.check_output(cmd, text=True, env=env, stderr=subprocess.STDOUT).strip()
+     except Exception as e:
+         return "GIT_ERR " + str(e)
++
++
++def nunit_testrun(path):
++    """Return the NUnit <test-run> element. Unity writes it as the document root; older/other exporters nest it."""
++    root = ET.parse(path).getroot()
++    if root.tag == "test-run":
++        return root
++    node = root.find(".//test-run")
++    if node is None:
++        raise ValueError("No <test-run> element found (root=%r)" % (root.tag,))
++    return node
++
++
++def nunit_summary(path):
++    r = nunit_testrun(path)
++    return {
++        "result": r.get("result"),
++        "total": int(r.get("total")),
++        "passed": int(r.get("passed")),
++        "failed": int(r.get("failed")),
++        "inconclusive": int(r.get("inconclusive") or 0),
++        "skipped": int(r.get("skipped")),
++        "durationSec": round(float(r.get("duration")), 2),
++        "startTime": r.get("start-time"),
++        "endTime": r.get("end-time"),
++        "rootTag": "test-run",
++    }
+ 
+ 
+ if os.path.exists(PUB):
+@@ -265,9 +293,7 @@
+     rec = {"round": i, "xml": "playmode_r%d.xml" % i, "log": "logs/playmode_r%d.log" % i, "xmlExists": os.path.isfile(xmlp)}
+     if os.path.isfile(xmlp):
+         try:
+-            import xml.etree.ElementTree as ET
+-            r = ET.parse(xmlp).getroot().find("test-run")
+-            rec.update({"result": r.get("result"), "total": int(r.get("total")), "passed": int(r.get("passed")), "failed": int(r.get("failed")), "skipped": int(r.get("skipped")), "durationSec": round(float(r.get("duration")), 2)})
++            rec.update(nunit_summary(xmlp))
+         except Exception as e:
+             rec["parseError"] = str(e)
+     if os.path.isfile(logp):
+@@ -353,9 +379,8 @@
+ # test summary
+ def xml_summary(p):
+     try:
+-        import xml.etree.ElementTree as ET
+-        r = ET.parse(p).getroot().find("test-run")
+-        return {"result": r.get("result"), "total": int(r.get("total")), "passed": int(r.get("passed")), "failed": int(r.get("failed")), "skipped": int(r.get("skipped")), "durationSec": round(float(r.get("duration")), 2)}
++        s = nunit_summary(p)
++        return {k: s[k] for k in ("result", "total", "passed", "failed", "inconclusive", "skipped", "durationSec", "startTime", "endTime", "rootTag")}
+     except Exception as e:
+         return {"error": str(e)}
+ tests = {"generatedAtUtc": datetime.now(timezone.utc).isoformat(), "editmodeBaseline": {"passed": 394, "total": 394}, "editmodeFinal": xml_summary(os.path.join(M, "editmode_results_final.xml")), "playmodeFullSingleProcess": play_rows, "playmodeIsolationBaseline": {"passed": 74, "total": 74}, "note": "R6 preserves all existing tests; no assertions deleted/skipped/weakened; new R6 EditMode regressions added (baseline 394 -> final count)."}

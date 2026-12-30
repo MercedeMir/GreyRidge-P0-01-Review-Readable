@@ -3,14 +3,50 @@
   "prefix": "GR_DEV_01_ROUND6",
   "branch": "gr-dev-01-round6",
   "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
-  "generatedAtUtc": "2026-12-29T23:32:35.948614+00:00",
+  "payloadFileCount": 252,
+  "payloadBytes": 272508167,
+  "indexEntryCount": 254,
+  "sha256sumsEntryCount": 254,
+  "indexMetadataFileCount": 5,
+  "indexMetadataBytes": 108748,
+  "repositoryTreeFileCount": 257,
+  "repositoryTreeBytes": 272616915,
+  "indexMetadataFiles": [
+    "MANIFEST.json",
+    "PUBLIC_INDEX.json",
+    "PUBLIC_INDEX.md",
+    "sha256sums.txt",
+    "REVIEW_ACCESS/PREVIEW_MANIFEST.json"
+  ],
+  "indexIncludedMetadataFiles": [
+    "MANIFEST.json",
+    "REVIEW_ACCESS/PREVIEW_MANIFEST.json"
+  ],
+  "selfDescriptionExcludedFiles": [
+    "PUBLIC_INDEX.json",
+    "PUBLIC_INDEX.md",
+    "sha256sums.txt"
+  ],
+  "statisticsDefinition": {
+    "payload": "All files under GR_DEV_01_ROUND6/ except the 5 index/metadata files listed in indexMetadataFiles.",
+    "indexMetadataFiles": "MANIFEST.json, PUBLIC_INDEX.json, PUBLIC_INDEX.md, sha256sums.txt, REVIEW_ACCESS/PREVIEW_MANIFEST.json.",
+    "indexEntries": "PUBLIC_INDEX.json.files and sha256sums.txt cover all payload files plus MANIFEST.json plus REVIEW_ACCESS/PREVIEW_MANIFEST.json; they exclude PUBLIC_INDEX.json itself, PUBLIC_INDEX.md and sha256sums.txt because those are generated from/after the index (self-description).",
+    "repositoryTree": "Actual Git tree files/bytes under GR_DEV_01_ROUND6/ = payload + all 5 index metadata files; independently re-computable with git ls-tree.",
+    "equations": "repositoryTreeFileCount = payloadFileCount + indexMetadataFileCount; repositoryTreeBytes = payloadBytes + indexMetadataBytes; indexEntryCount = payloadFileCount + 2 = repositoryTreeFileCount - 3."
+  },
+  "generation": {
+    "generatedAtUtc": "2026-12-30T01:25:04.100365+00:00",
+    "reconciliation": "GR-DEV-01-R6-INDEPENDENT-REVIEW-ACCESS-AND-EVIDENCE-RECONCILIATION",
+    "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
+    "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+    "repository": "MercedeMir/GreyRidge-P0-01-Review-Readable",
+    "branch": "gr-dev-01-round6"
+  },
   "devRepo": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
   "devBranch": "dev/gr-dev-01-production",
   "devHead": "85eca1c944b894749c5a226c69a52797d4e4b160",
   "devBaseRound5": "8b9da51115d91a766d64972834d8b10d7339a159",
   "formalHead": "90dde4078dbe311ead4e6c92a214cd12d2270012",
-  "fileCount": 222,
-  "bytes": 269908633,
   "verdicts": {
     "ground": "PARTIAL",
     "vegetation": "PARTIAL",
@@ -29,5 +65,5 @@
     "android_ui": "BLOCKED",
     "formal_project_protection": "PASS"
   },
-  "note": "MainAgent evidence package. Art verdicts are self-assessments pending independent visual review; technical verdicts are supported by real logs/tests and are not art acceptance."
+  "note": "MainAgent evidence package. All 8 visual items remain PARTIAL pending independent visual review; technical verdicts are supported by real logs/tests and are not art acceptance."
 }

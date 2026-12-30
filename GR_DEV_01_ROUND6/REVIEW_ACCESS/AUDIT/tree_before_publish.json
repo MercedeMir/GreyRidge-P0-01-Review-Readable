@@ -1,0 +1,1576 @@
+{
+  "source": "git ls-tree -r -l 27b6844109e184202a71a657a0d7d16b9cf8f4a1 -- GR_DEV_01_ROUND6 (fetched public branch before reconcile)",
+  "commit": "27b6844109e184202a71a657a0d7d16b9cf8f4a1",
+  "repositoryTreeFileCount": 224,
+  "repositoryTreeBytes": 269978952,
+  "entries": [
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "14a2d61abd0f1af299ee471827b9b2a67acc8b87",
+      "bytes": 2987,
+      "path": "GR_DEV_01_ROUND6/A_VISUAL_STANDARD/existing_asset_audit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ead09510638b45beab567cdc97384897dafeff5e",
+      "bytes": 8188,
+      "path": "GR_DEV_01_ROUND6/A_VISUAL_STANDARD/visual_standard.md"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "dd1c35c4d6eb79462470ec7718b99359ee87fcf9",
+      "bytes": 5335152,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/compare_V7_V8/V7_1_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "6dc22621fb779fd811b5b4e70d5174591b5232c3",
+      "bytes": 6003401,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/compare_V7_V8/V8_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ab3bbdf8f289bb43605f9705398f8318dcbc7fba",
+      "bytes": 923,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/ground_v8_notes.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1bba74c6eb6bc8ae040a07375f9c4b0e74196426",
+      "bytes": 2437563,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/screenshots/01_b_ground_v8_rts_top.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b2c7d3d972dbfa024a7c94d8055aa353d762878d",
+      "bytes": 2786209,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/screenshots/02_b_ground_v8_rts_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b09a5a75ee72d755325932b50d15fe62d9fc980d",
+      "bytes": 2838739,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/screenshots/03_b_ground_v8_mid.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "eb4a4386e189552f82a47faa9635ab5c22939919",
+      "bytes": 2721127,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/screenshots/04_b_ground_v8_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bd0a9700b858c82696009a89f77c6a3aafb67d29",
+      "bytes": 2327596,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/textures/Tex_P1GroundPBR_AO_V8.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "6dc22621fb779fd811b5b4e70d5174591b5232c3",
+      "bytes": 6003401,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/textures/Tex_P1GroundPBR_Base_V8.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0519cc3391211a67bfb62d4fce58a319ed5bb7b3",
+      "bytes": 4300026,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/textures/Tex_P1GroundPBR_MS_V8.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e3717df2e00bef9b031a1194efb5b6ee192dc8ab",
+      "bytes": 8762368,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/textures/Tex_P1GroundPBR_Normal_V8.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "3073d3ab334b82927293212c3348f6faccb02472",
+      "bytes": 1710138,
+      "path": "GR_DEV_01_ROUND6/B_GROUND_V8/textures/Tex_P1GroundPBR_Rough_V8.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "54f31f1168382a6d34dbf6a3ea287c69b1382a25",
+      "bytes": 2852874,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/screenshots/12_c_broadleaf_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "829b2b4b152d1642ad76acee5d9468278651d5dc",
+      "bytes": 2744414,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/screenshots/13_c_conifer_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f584bf1c651a7e16094ce037e0c5a315acbfd77d",
+      "bytes": 2808592,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/screenshots/14_c_dead_tree_and_shrub_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2720c7e1ae761650dd6b5bbdf63105648b0f8616",
+      "bytes": 2888489,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/screenshots/15_c_shrub_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "5b3d09cb454011ece075ddb2c609167dd866c8dd",
+      "bytes": 346575,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/textures/Tex_R6_BarkOak_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ecd37c5506ca86a80c056a1d262b472820b77cd6",
+      "bytes": 726138,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/textures/Tex_R6_BarkOak_Normal.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bc3ec103349ef088c2e4917eec6a9301f033864b",
+      "bytes": 132745,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/textures/Tex_R6_LeafBroadleaf.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "45a660143de9e3745f3f428d268a410d91de7758",
+      "bytes": 24393,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/textures/Tex_R6_NeedleCard.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bb6f201d922b03c8f3139b96b17dd9ce9c32b061",
+      "bytes": 253373,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/textures/Tex_R6_Wood_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2b5ef56b98348b64440816f216e18fde7a134eee",
+      "bytes": 2094,
+      "path": "GR_DEV_01_ROUND6/C_VEGETATION/vegetation_samples.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "08bce223487889089885c6b03c0671c5fd0987f8",
+      "bytes": 823,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/rock_samples.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "85cec7bef3ef848abf91fa9d661d5418e298cafd",
+      "bytes": 2807579,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/screenshots/10_d_rocks_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c16488b752af9bfe8ea87a0d4b7d474157752d63",
+      "bytes": 2892400,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/screenshots/11_d_rocks_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "5058b787d8a9e162af29ead084f9725ab8c74ca9",
+      "bytes": 201762,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/textures/Tex_R6_Rock_AO.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "7e4ade944fc36ecdf44b02c556093e5b8de4523f",
+      "bytes": 413980,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/textures/Tex_R6_Rock_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "784807a30415782ae05cca78d198d887880c6169",
+      "bytes": 432574,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/textures/Tex_R6_Rock_MS.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "859223402a4e7afb90991c375af2626719b94f4d",
+      "bytes": 856974,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/textures/Tex_R6_Rock_Normal.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0e9e150e0ff3dbf07598bddc4914baa64b6a655a",
+      "bytes": 237620,
+      "path": "GR_DEV_01_ROUND6/D_ROCKS/textures/Tex_R6_Rock_Rough.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "6fbb84c1eb678150858f01ebcc92b0c8017054cd",
+      "bytes": 731,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/house_sample.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d6c7ec4d31ffd8668613c040bc417dead536a573",
+      "bytes": 2520098,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/screenshots/05_e_house_front_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "204b579433de82bb5274b5a2e9af7f0f3f070023",
+      "bytes": 2740235,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/screenshots/06_e_house_corner_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b8f4350010b105b67c6193f83df6d42428f80f16",
+      "bytes": 2645760,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/screenshots/07_e_house_back_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "7ce6d6b49063ca0cda0ea603db3c23a320732073",
+      "bytes": 349518,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/textures/Tex_R6_Brick_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f38f7e0af85d9653476a1420791fba95cd317ecc",
+      "bytes": 339037,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/textures/Tex_R6_Plaster_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d54150fc16ae0b94d0a283dad8cc9b0079060de0",
+      "bytes": 557433,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/textures/Tex_R6_Plaster_Normal.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "55ff45141e71743ca943902a48d4cd199ec9dec1",
+      "bytes": 360996,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/textures/Tex_R6_RoofTile_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0703f7e02de0cc9f074372c415cc0ab0bae9b0a1",
+      "bytes": 236672,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/textures/Tex_R6_RoofTile_Normal.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bb6f201d922b03c8f3139b96b17dd9ce9c32b061",
+      "bytes": 253373,
+      "path": "GR_DEV_01_ROUND6/E_HOUSES/textures/Tex_R6_Wood_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "24845769255857ac6800d71bce82cdd2859cd405",
+      "bytes": 731,
+      "path": "GR_DEV_01_ROUND6/F_RUINS/ruin_sample.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2b333edef4825c3627666a681047a2097f00a523",
+      "bytes": 2675414,
+      "path": "GR_DEV_01_ROUND6/F_RUINS/screenshots/08_f_ruin_front_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b7df08b251c3f402adf514fdc3bcbec62d20bd15",
+      "bytes": 2944900,
+      "path": "GR_DEV_01_ROUND6/F_RUINS/screenshots/09_f_ruin_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "daba135362601a339862ad6acdede608f2b1843b",
+      "bytes": 437389,
+      "path": "GR_DEV_01_ROUND6/F_RUINS/textures/Tex_R6_Brick_CharBase.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ecda5ef5410ec023016987a216bcc6706c31ab06",
+      "bytes": 294799,
+      "path": "GR_DEV_01_ROUND6/F_RUINS/textures/Tex_R6_Rubble_Base.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1ccb40369a00d7aa4d7d11bfde9e644d6dbc9850",
+      "bytes": 785932,
+      "path": "GR_DEV_01_ROUND6/F_RUINS/textures/Tex_R6_Rubble_Normal.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "064e24af905283763de23e4c3c4645d989a5c802",
+      "bytes": 25573,
+      "path": "GR_DEV_01_ROUND6/GR-DEV-01-ROUND6-FINAL-REPORT.md"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ead09510638b45beab567cdc97384897dafeff5e",
+      "bytes": 8188,
+      "path": "GR_DEV_01_ROUND6/GR-DEV-01-ROUND6-VISUAL-STANDARD.md"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d51d0eb7208c0f6b2589c68f7aa2f236a253e568",
+      "bytes": 1760474,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/screenshots/22_g_r53_refined_front.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "83cfef1e68b371ef47c18f54705e8231ce8533c7",
+      "bytes": 1943984,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/screenshots/23_g_r53_refined_right_buttress.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "dadc2c03701b05fcd9b997ee050df9194e52d1cb",
+      "bytes": 2210881,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/screenshots/24_g_r53_refined_left_stair.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "3893d6f93170dfe64618b5550278700a29683810",
+      "bytes": 1958245,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/screenshots/25_g_r53_refined_roof_sawtooth.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a9591296919ec045714d9d376c99d5373df91f55",
+      "bytes": 2664986,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/screenshots/26_g_r53_refined_rts.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "fe798e0f3a63ca0e7995a9c04d93d32290cf080c",
+      "bytes": 27860,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/source/P1R53R5Detail.cs"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2a9e16c30ab919c3f5c44afea2aabea5f3f0b419",
+      "bytes": 14535,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/source/P1R6R53Refine.cs"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "eee7002556e238969ee866c54307c4d44142dfa4",
+      "bytes": 553,
+      "path": "GR_DEV_01_ROUND6/G_V14_R53/v14_r53_refine.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1bba74c6eb6bc8ae040a07375f9c4b0e74196426",
+      "bytes": 2437563,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/01_b_ground_v8_rts_top.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b2c7d3d972dbfa024a7c94d8055aa353d762878d",
+      "bytes": 2786209,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/02_b_ground_v8_rts_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b09a5a75ee72d755325932b50d15fe62d9fc980d",
+      "bytes": 2838739,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/03_b_ground_v8_mid.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "eb4a4386e189552f82a47faa9635ab5c22939919",
+      "bytes": 2721127,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/04_b_ground_v8_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d6c7ec4d31ffd8668613c040bc417dead536a573",
+      "bytes": 2520098,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/05_e_house_front_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "204b579433de82bb5274b5a2e9af7f0f3f070023",
+      "bytes": 2740235,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/06_e_house_corner_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b8f4350010b105b67c6193f83df6d42428f80f16",
+      "bytes": 2645760,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/07_e_house_back_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2b333edef4825c3627666a681047a2097f00a523",
+      "bytes": 2675414,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/08_f_ruin_front_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b7df08b251c3f402adf514fdc3bcbec62d20bd15",
+      "bytes": 2944900,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/09_f_ruin_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "85cec7bef3ef848abf91fa9d661d5418e298cafd",
+      "bytes": 2807579,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/10_d_rocks_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c16488b752af9bfe8ea87a0d4b7d474157752d63",
+      "bytes": 2892400,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/11_d_rocks_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "54f31f1168382a6d34dbf6a3ea287c69b1382a25",
+      "bytes": 2852874,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/12_c_broadleaf_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "829b2b4b152d1642ad76acee5d9468278651d5dc",
+      "bytes": 2744414,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/13_c_conifer_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f584bf1c651a7e16094ce037e0c5a315acbfd77d",
+      "bytes": 2808592,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/14_c_dead_tree_and_shrub_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2720c7e1ae761650dd6b5bbdf63105648b0f8616",
+      "bytes": 2888489,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/15_c_shrub_close.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a521bd57135eb97d635bebb64e892a950d43f7f7",
+      "bytes": 2742435,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/16_h_showcase_mid.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2a9f03eccbb847b3ec9fc76a2e238bfcf32dfb55",
+      "bytes": 2794746,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/17_h_showcase_rts_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1b6af3a11bd9ee3f9006055a0023e7509a188b8a",
+      "bytes": 2518608,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/18_h_showcase_rts_top.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "67789129bac4a06f2f16c2749ad4f18aec8baefe",
+      "bytes": 2844585,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/19_h_showcase_near_mid.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b0f474533cfd1d349ba61854afb0bdfe269a41a6",
+      "bytes": 2948098,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/20_h_battlefield_full_rts.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f163cee25eaac61d5f3033b8bb9539320530024a",
+      "bytes": 2538315,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/21_h_battlefield_far_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d51d0eb7208c0f6b2589c68f7aa2f236a253e568",
+      "bytes": 1760474,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/22_g_r53_refined_front.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "83cfef1e68b371ef47c18f54705e8231ce8533c7",
+      "bytes": 1943984,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/23_g_r53_refined_right_buttress.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "dadc2c03701b05fcd9b997ee050df9194e52d1cb",
+      "bytes": 2210881,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/24_g_r53_refined_left_stair.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "3893d6f93170dfe64618b5550278700a29683810",
+      "bytes": 1958245,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/25_g_r53_refined_roof_sawtooth.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a9591296919ec045714d9d376c99d5373df91f55",
+      "bytes": 2664986,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/all_26_original_png/26_g_r53_refined_rts.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a79358031b5a18ca471d01544422184867557fde",
+      "bytes": 881,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/integration_notes.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b4c19031e128732f8ba728a28956f75dc1bc9f22",
+      "bytes": 5532,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/round6_asset_metrics.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bfb9366f46c49d314d4d34c7a946c1f2be961e76",
+      "bytes": 6355,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/round6_capture_manifest.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a521bd57135eb97d635bebb64e892a950d43f7f7",
+      "bytes": 2742435,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/screenshots/16_h_showcase_mid.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2a9f03eccbb847b3ec9fc76a2e238bfcf32dfb55",
+      "bytes": 2794746,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/screenshots/17_h_showcase_rts_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1b6af3a11bd9ee3f9006055a0023e7509a188b8a",
+      "bytes": 2518608,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/screenshots/18_h_showcase_rts_top.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "67789129bac4a06f2f16c2749ad4f18aec8baefe",
+      "bytes": 2844585,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/screenshots/19_h_showcase_near_mid.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b0f474533cfd1d349ba61854afb0bdfe269a41a6",
+      "bytes": 2948098,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/screenshots/20_h_battlefield_full_rts.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f163cee25eaac61d5f3033b8bb9539320530024a",
+      "bytes": 2538315,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/screenshots/21_h_battlefield_far_oblique.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1e730605408848ebc01a20bf2b5c723aee81f30f",
+      "bytes": 407,
+      "path": "GR_DEV_01_ROUND6/H_INTEGRATION/visual_self_assessment.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "88eb6c14c9f2b983d51540360b029613c8462a05",
+      "bytes": 5512,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/perf_comparison_r5_r6.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "5ae5303569ffcbc094f8ea0f167f524edc7b1d50",
+      "bytes": 478,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/perf_methodology.md"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2a5cd4d4074bfd0b18d4fa578940aeec9b561bd9",
+      "bytes": 11643,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round1/r4_pc_verify.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "8072ed1b4425d897cbb3b418c9d71d62112084a6",
+      "bytes": 72603,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round1/raw_csv/perf_raw_combat.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "262cd02425593161d154caa418d8d6bb81225a44",
+      "bytes": 90015,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round1/raw_csv/perf_raw_idle_base.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "eda23c367affc81e99f3d549c77eeaccf5a1757d",
+      "bytes": 72905,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round1/raw_csv/perf_raw_multi_building.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "92616fbd50169ad914829e2b508068eec17c4228",
+      "bytes": 96106,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round1/raw_csv/perf_raw_production.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "9d854d1f9e07b8b784ba819af3d2efbf2356ed86",
+      "bytes": 182624,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round1/raw_csv/perf_raw_sustained_combat.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bcf4656aef73fc824ddcdf1006947d7343d1c515",
+      "bytes": 11652,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round2/r4_pc_verify.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d57c16d894e73bf4df29617c1d9a95fedad5a618",
+      "bytes": 72920,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round2/raw_csv/perf_raw_combat.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "af68bbc495e44ba7051ab3b25cd90bd6960ce47f",
+      "bytes": 91132,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round2/raw_csv/perf_raw_idle_base.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1ff2049df5f3ecaaa18504d92d50827697b5ea37",
+      "bytes": 73079,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round2/raw_csv/perf_raw_multi_building.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2b7fe1dc89fd878b0717311ca7ea13e7e40388a9",
+      "bytes": 96340,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round2/raw_csv/perf_raw_production.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "69ce431e6e61fd05cf13e2034b73d4d92a0722b3",
+      "bytes": 182745,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round2/raw_csv/perf_raw_sustained_combat.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a6fafcbcd09386dce0c197e05a24e35f8fbc6731",
+      "bytes": 11634,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round3/r4_pc_verify.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "fff784a34947784382ce098207352bf636efc0f4",
+      "bytes": 72979,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round3/raw_csv/perf_raw_combat.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a87a7bd99182e66ea03c41f59a4f434a709f6cef",
+      "bytes": 91155,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round3/raw_csv/perf_raw_idle_base.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "33679b7eb427c8ec864c6f978860b50651cd1bf8",
+      "bytes": 72920,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round3/raw_csv/perf_raw_multi_building.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c9706e502fa387818755ad50f5de15c2b32fc673",
+      "bytes": 96542,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round3/raw_csv/perf_raw_production.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c84cf8998cfb272de990edf9559aa172a7fbd648",
+      "bytes": 183128,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round3/raw_csv/perf_raw_sustained_combat.csv"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "22d602973d89d5c56c95f704abb1f040f25e30dd",
+      "bytes": 2493,
+      "path": "GR_DEV_01_ROUND6/I_PERFORMANCE/round6_perf_run.ps1"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c289bf9fb3e7c465e9051531cea2fac88991b2c5",
+      "bytes": 4301581,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/earlier_pass_final2.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "613a4838f73c1b78ef14199b016b44a7e738080b",
+      "bytes": 4309733,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/earlier_pass_final2_playmode.xml"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e04bcd7a34ea6176eb0f618084732880199eca07",
+      "bytes": 4267664,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/earlier_pass_final3.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "10ccaf5bf07a0905eb6f059b133b5f4e9f356101",
+      "bytes": 4275245,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/earlier_pass_final3_playmode.xml"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ed751271495e26b4130584dba05a7f87da87399d",
+      "bytes": 3662,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW0-UDS.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1ebfaa34ec8906bfbd2909265be8eb7827d72102",
+      "bytes": 4704,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW0.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "607f3b049f7fbc8e407d16e980c48df17769e00f",
+      "bytes": 52,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW1-UDS.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f8ee008a715a7fefa68122db3adcc22a7cffc977",
+      "bytes": 4283,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/env_worker_AssetImportWorkerHW1.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ed6f2c0aa4975ba345d98cf2053d811b94ef3596",
+      "bytes": 4253133,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/historical_hang_final1_attempt1.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "9b7a7adce7ab8ef703105c4825b5741c990a788a",
+      "bytes": 3796462,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/historical_hang_final4_attempt1.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "38260b24d619be7006aed8e10b36624ed70a45d0",
+      "bytes": 4020587,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/historical_hang_final4b_attempt1.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2a372ad1b302d1de5f09a91008a87b2e51083386",
+      "bytes": 4259352,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/playmode_r1.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "494455245118d1cf577d4932ea2c358421697190",
+      "bytes": 4263353,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/playmode_r2.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1baa87e6adb694566140c8baaa27591b036a8bfe",
+      "bytes": 4283042,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/logs/playmode_r3.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ef34be1ffea8bed8366fee2d20d65f44a72a0310",
+      "bytes": 4267394,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/playmode_r1.xml"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "55ce84be562ff64dd5b2cfb128dc19e2ab16ac7a",
+      "bytes": 4271369,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/playmode_r2.xml"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "73dea6370d2b1d8ef86a59228374481fe94bc2a3",
+      "bytes": 4292684,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/playmode_r3.xml"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "aab40a8a6ae9c1a197452677f38097f3a2211334",
+      "bytes": 142,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/run_command.txt"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "7e21f3bf50b5bf4c472252e4af05a58ea00435ec",
+      "bytes": 3319,
+      "path": "GR_DEV_01_ROUND6/J_PLAYMODESTABILITY/stability_summary.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "dc2b2bedd61cee14f72d7959625d529349e92a26",
+      "bytes": 599207,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/android_build_real.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c9118582fb2b02f119b96320a9e2fb8b7562cd67",
+      "bytes": 841,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/android_build_record.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e1bf6c8860491a9b10cbdee668a83a53ba57fa39",
+      "bytes": 6820,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/android_shader_verification.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e0f95b451c269e922b7a7f49214883399ef903ca",
+      "bytes": 7413,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/android_verification_summary.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "34bc84fb7102621d2d5fdf1589c60bb5d5370a4f",
+      "bytes": 401,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/r6_android_shader_suppression.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d282a63956d113518dd56665fce6e9299c418097",
+      "bytes": 2137,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/r6_android_texture_trim.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "395557e7718044efbcb7a2b793d9b53f9db29cb1",
+      "bytes": 38,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/r6_apk_packed_assets.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1ddd7576034367bcbf2548d8a8492b82d81b5dcd",
+      "bytes": 39657,
+      "path": "GR_DEV_01_ROUND6/K_ANDROID_SHADER/r6_texture_importer_audit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c9a282f75b8066395c3d2e3f48fddf4221db59bf",
+      "bytes": 2966,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/round2_capture_ui_android.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "fcd210e70fa1a6795920ff1e1bab8f92460f4b58",
+      "bytes": 5355,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_events_android.jsonl"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f1264646545a3c4af1c60310a9c98773e800606b",
+      "bytes": 6125,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_after_cancel_toast.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "14999355e394e99b4830cdd78a0be7e118d46d77",
+      "bytes": 3635,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_building.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "692e819a2fd0fe6a38346bba88f99da163e68c3c",
+      "bytes": 2980,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_initial.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "13c8348f60f9cab381bdb745593ed29aaa702794",
+      "bytes": 3080,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_placement.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0a5b3743d20dc7dd18b1f53094ecad6a1cc6a12c",
+      "bytes": 5982,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_production.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "99c8831ab8ba7037b90ec5ee5d2ac9ba6adb6ca2",
+      "bytes": 6297,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_queue_toast.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b7abe2fd63d55eab992075b9ba9b6d30b346a44d",
+      "bytes": 4557,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_android/ui_layout_android_unit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e605874d339d0dfd59aa20e0ee7210fa11cce489",
+      "bytes": 3343,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/round2_capture_ui_pc.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "06bdb0d78da9e7779a16783bd243068a54ff0aa7",
+      "bytes": 3817,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_events_pc_1920x1080.jsonl"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c3050628c9245e5067a96fe1f78b81136cfd3803",
+      "bytes": 6081,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_building.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "17a202874a5caf7a20ba5df647a68748f9e4ea8f",
+      "bytes": 3081,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_initial.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "130d5f8d5532b19b1fc19af445f60014b2a63c6b",
+      "bytes": 12641,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_placed.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "43e58132ac678d287f39cf4fa3d4a5a8b16b1a2c",
+      "bytes": 11524,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_placement.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "37315b73f77ed2a015e2b0d6df6547fbc539131f",
+      "bytes": 12539,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_production.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e56aabf639d3bc7386f709da8774dc086f361779",
+      "bytes": 12534,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_queue_toast.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d16375e704a760097451396092d04cb9cd8e9409",
+      "bytes": 11208,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_tech.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "54ea3063d348b882913e87ef3f2a762013a215c4",
+      "bytes": 5956,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc/ui_layout_pc_unit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f0cc8515da050a83ad9c4b9ea7dbe56ab1d7e04e",
+      "bytes": 3347,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/round2_capture_ui_pc_1280.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f4dddc701ec9287df593951c6e0ced1bc2bea5fa",
+      "bytes": 3794,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_events_pc_1280x720.jsonl"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a3c486594b470202f88b715e2e1ec844b3eaabf9",
+      "bytes": 6387,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_building.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "183c671afac7d7e87620e387dae9ba7da88ad3cc",
+      "bytes": 3241,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_initial.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "87117444d755fc560747ae85fc33d8e8e7c4d6af",
+      "bytes": 13357,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_placed.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ef1e8a6475a47d9486964dc80e0a0db7e99a10dd",
+      "bytes": 12157,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_placement.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e6c748b8232371f5777d8f6f1ebc2fda683f9cf6",
+      "bytes": 13246,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_production.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e48b9a64bbeeb92df79632afde7f840cfad7caf4",
+      "bytes": 13356,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_queue_toast.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c22ab143c3ca746a7c1500529bdb84b75eaf3e36",
+      "bytes": 11849,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_tech.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "17080c8e538cd76986b1ceda5cd374b8f211ccb1",
+      "bytes": 6309,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1280/ui_layout_pc_unit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "8faccfda337f457778d34ae61bb78ab82404ed3b",
+      "bytes": 3347,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/round2_capture_ui_pc_1600.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "ea1ae7ce348051e9fc35e85d0440bccbd2871c56",
+      "bytes": 3792,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_events_pc_1600x900.jsonl"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "7aa16933bca048d00dea6f69933ae00c5016c909",
+      "bytes": 6414,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_building.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "00df884985a0eac4ca108a4c4ca3aea070a9be83",
+      "bytes": 3254,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_initial.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "c6963c958279502179376a97a3a6f8c47fcea877",
+      "bytes": 13391,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_placed.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0aa1548d967e3644015ebbc3f87f855e7b5f5fc8",
+      "bytes": 12181,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_placement.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0c0750a7ea569da702f33bc61cb8b76cae56b139",
+      "bytes": 13280,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_production.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "771e71c13738b5e2b589c68ecb0c59dc6965aaee",
+      "bytes": 13390,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_queue_toast.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d0b808a2f32de2807a8c7aa95a46b4d4432bc928",
+      "bytes": 11877,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_tech.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1c649f0cd0f36db9a676462efcb8d54257cd374c",
+      "bytes": 6337,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_1600/ui_layout_pc_unit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1cb5c912c8285eb7b174aa0a20bff3cf26545a1c",
+      "bytes": 3348,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/round2_capture_ui_pc_2560.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "413deb425ded1d285ade596ef690ffcf3d4c9e9c",
+      "bytes": 3806,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_events_pc_2560x1440.jsonl"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "d15b1562a166e99778cf09cdbb3ec8cceba9f969",
+      "bytes": 6480,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_building.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a41738f474592d94ab82c01cc3d1e0c7881492b4",
+      "bytes": 3269,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_initial.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "6a561d6376f6c5f2b0266290f42dd61e10a386ce",
+      "bytes": 13465,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_placed.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1bb74750f91543596aa94b61809335fdc6526bdc",
+      "bytes": 12243,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_placement.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "65fa799aea6e55581a254cc5e7608801b22c7be7",
+      "bytes": 13353,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_production.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "fc884d4a970d5446edfade1b45a4866371140b75",
+      "bytes": 13465,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_queue_toast.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "16b4c8aa4feede035ae7b8e3cfb51944bb4dd800",
+      "bytes": 11951,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_tech.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "0a5ccccda28c4e231ba56c2d7646cca10e0e8e76",
+      "bytes": 6406,
+      "path": "GR_DEV_01_ROUND6/L_UI/layouts/round6_ui_pc_2560/ui_layout_pc_unit.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "149de9a9dfb2de255d37c1472d81ba8d4a54b071",
+      "bytes": 1695009,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_01_initial.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "6a0e441973b68a7304d64708e3ae9c036434dd11",
+      "bytes": 1666571,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_02_unit_selection.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "457da02c228f68f2a3366d6d6a02d209c6b93fbc",
+      "bytes": 1696634,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_03_building_selection.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "9be804fb391b0669162be2d38e2a6064130ab9c0",
+      "bytes": 1448517,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_04_production_panel.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a29d62a5f1e33d6c3ca30232117b75175283473b",
+      "bytes": 1449939,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_05_production_queue_active.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "435fbaf67d8b29fc1b3f185b7143980eae19b5fb",
+      "bytes": 1610622,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_06_touch_placement_mode.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bc559607dedd3d6c1f23ccb51c3990a04c89fc3b",
+      "bytes": 1422577,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_android/a_07_touch_after_placement_cancel.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "dfd49f57022054af9a42ffc4cb48100dd97f73cd",
+      "bytes": 2916141,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_01_battle_initial.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "2b6d03f04c814ae1f56c81fea49ccd8f2910d845",
+      "bytes": 2868546,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_02_unit_selected.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f1903b5249946ae58ffcca57db64ca7386d33781",
+      "bytes": 2877428,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_03_building_selected.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "5dbdfaee92b37efaccd0bb759aae30fec6d62eb8",
+      "bytes": 2696887,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_04_production_panel.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "6f1d2cab75f206f52803fd765c5e565f791c7e2a",
+      "bytes": 2699366,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_05_production_queue_active.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a8e8f9e813cd5a3078f9c7e2d3cbe083facb8132",
+      "bytes": 2690662,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_06_placement_mode.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "4a8f1d94fc544055791f1f77683bd165e9221bc4",
+      "bytes": 2688536,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_07_placed_blueprint.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e0b4f8001e7674eaf6800297f7a880f61fd02df0",
+      "bytes": 2731755,
+      "path": "GR_DEV_01_ROUND6/L_UI/screenshots_pc_1920/pc_08_tech_panel.png"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "7c2129e0aa203ffdd69f7c26b3e9a518845e8a3e",
+      "bytes": 75089,
+      "path": "GR_DEV_01_ROUND6/L_UI/ui_metrics.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1e8739e8059e3695f466445710ece43598e8f339",
+      "bytes": 5344,
+      "path": "GR_DEV_01_ROUND6/L_UI/ui_metrics.md"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "47d3b2513d61e40b3a0a26a243141604dbbd7378",
+      "bytes": 470,
+      "path": "GR_DEV_01_ROUND6/L_UI/ui_notes.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "566e6167e06b107d587851e908f3277f064f851b",
+      "bytes": 1245,
+      "path": "GR_DEV_01_ROUND6/MANIFEST.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "e9ea120160c29832a8cb6a3df16d6ca04364177b",
+      "bytes": 1933,
+      "path": "GR_DEV_01_ROUND6/M_BUILD_TESTS/build_notes.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "95b1ba6ecd78ac683cbdd74ee0674d65450e29aa",
+      "bytes": 322848,
+      "path": "GR_DEV_01_ROUND6/M_BUILD_TESTS/editmode_results_final.xml"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "5b3820f7b333256971b256f506fb0cdbacd2a7ee",
+      "bytes": 559604,
+      "path": "GR_DEV_01_ROUND6/M_BUILD_TESTS/pc_build_real.log"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "b09ccaf39abe24feb6ea395bb8fc013c57971534",
+      "bytes": 812,
+      "path": "GR_DEV_01_ROUND6/M_BUILD_TESTS/pc_build_record.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "9e7f05195a0a4058bd706dc138e7309c9054b029",
+      "bytes": 1387,
+      "path": "GR_DEV_01_ROUND6/M_BUILD_TESTS/test_summary.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bfcb499250bb49e63f161c507c9545e68677ffa5",
+      "bytes": 289,
+      "path": "GR_DEV_01_ROUND6/N_PROTECTION_GIT/baseline_summary.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "332a5a3c92eb82cb2f72f020782695c1fed98c4f",
+      "bytes": 19,
+      "path": "GR_DEV_01_ROUND6/N_PROTECTION_GIT/formal_branch.txt"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "bfb055616d0f3092efa3fa4ee0b212745709267e",
+      "bytes": 42,
+      "path": "GR_DEV_01_ROUND6/N_PROTECTION_GIT/formal_head.txt"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "f0301706ca00b0251c8d994ad0bdbd8370dab0fb",
+      "bytes": 11925,
+      "path": "GR_DEV_01_ROUND6/N_PROTECTION_GIT/git_commit_diffstat.txt"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "3e22e17072b8fd0323360a864f477d630189c1b7",
+      "bytes": 8534,
+      "path": "GR_DEV_01_ROUND6/N_PROTECTION_GIT/git_report.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "1e93d6334f887d8ca1317c92a6357caa142eb5d7",
+      "bytes": 1248,
+      "path": "GR_DEV_01_ROUND6/N_PROTECTION_GIT/protection_verification.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "8a8cb6b5b2e161c7e3fa13d60697dc79a5fd4987",
+      "bytes": 41752,
+      "path": "GR_DEV_01_ROUND6/PUBLIC_INDEX.json"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "a6c679d0174e9e98fbccf1f1d2736c3691aca19f",
+      "bytes": 1702,
+      "path": "GR_DEV_01_ROUND6/PUBLIC_INDEX.md"
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlob": "787704101c516046e1de3a2a3e9d5ad668d39244",
+      "bytes": 25620,
+      "path": "GR_DEV_01_ROUND6/sha256sums.txt"
+    }
+  ]
+}
