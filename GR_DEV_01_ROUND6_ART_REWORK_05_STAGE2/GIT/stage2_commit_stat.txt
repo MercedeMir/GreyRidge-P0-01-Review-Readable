@@ -1,0 +1,5 @@
+8b18e208ba386f403c3586050335d5f0642e76d6
+GR-DEV-01-R6-ART-REWORK-05 Stage2: outer terrain relief + clustered border trees (trimmed to perf budget) + bushes 15->30/edge; EditMode 399/399 PlayMode 74/74 player 13/13
+
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         | 37 ++++++++++++++++++++--
+ 1 file changed, 34 insertions(+), 3 deletions(-)

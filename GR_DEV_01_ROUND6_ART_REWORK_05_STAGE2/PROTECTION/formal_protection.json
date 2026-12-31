@@ -1,0 +1,17 @@
+{
+ "formal": {
+  "path": "E:\\Game_AI_Agent\\GreyRidgeGame",
+  "head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "branch": "branch",
+  "statusLines": 37
+ },
+ "dev01": {
+  "path": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "head": "8b18e208ba386f403c3586050335d5f0642e76d6",
+  "branch": "branch",
+  "statusLines": 0
+ },
+ "baselineCommit": "3df71284703287c85ae0f9aef3fe2a4abd6feac5",
+ "stage2Commit": "8b18e208ba386f403c3586050335d5f0642e76d6",
+ "checkedAtUtc": "2026-12-31T10:05:32Z"
+}

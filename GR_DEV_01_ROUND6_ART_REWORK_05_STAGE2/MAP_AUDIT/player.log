@@ -1,0 +1,255 @@
+Mono path[0] = 'E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/PC/GreyRidgeFrontline_R6_Win64_Data/Managed'
+Mono config path = 'E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/PC/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path E:/Game_AI_Agent/GreyRidgeGame_DEV01/Builds/Round6/PC/GreyRidgeFrontline_R6_Win64_Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.0]
+    Renderer: NVIDIA Quadro K4100M (ID=0x11b7)
+    Vendor:   NVIDIA
+    VRAM:     4063 MB
+    Driver:   23.21.13.8908
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.089 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+Using Windows.Gaming.Input
+XInput1_3.dll not found. Trying XInput9_1_0.dll instead...
+<RI> Input initialized.
+UnloadTime: 1.535500 ms
+[P1] SETTINGS_LOAD master_volume=100 vibration=on
+[P1] GREYRIDGE_MAINMENU_READY version=0.45 master_volume=100 vibration=on
+[P1Perf] sampler armed draw=True setpass=True tris=True gcAlloc=False main=True
+[GRR4MAP] BOOT unity=6000.7.0f1 gfx=NVIDIA Quadro K4100M api=Direct3D11 screen=1920x1080
+[P1Perf] fps=0.5 frameAvgMs=2206.1 frameMaxMs=2206.1 mainThreadMs=0.00 draw=0 setpass=0 tris=0 gcAllocFrame=0 gcHeapKB=1540 gcDeltaKB=32 particles=-1
+[P1Perf] fps=0.9 frameAvgMs=1170.5 frameMaxMs=1170.5 mainThreadMs=1170.89 draw=0 setpass=0 tris=0 gcAllocFrame=0 gcHeapKB=2452 gcDeltaKB=912 particles=-1
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.073000 ms
+[P1PostFx] INSTALL source=P1PostFx_Profile runtime=P1PostFx_Profile_P005Runtime components=5 isGlobal=True priority=100 weight=1 renderPostProcessing=True enabled=True postExposure=0.38 contrast=11.0 saturation=2.0 bloomI=0.07 vignette=0.10 hdr=False msaa=False rpAsset=PC_RPAsset
+[P1] VFX_INIT atlas=True smokeFrames=16 fireFrames=16 flash=True ring=True scorch=True crater=True
+[P1] VFX_POOL_MEM smokePool=96 smokeBytes=78720 columnPool=64 columnBytes=52480 perPuffSmokeBytes=820 perPuffColumnBytes=820 (VISUAL-12 扩容增量：smoke 20→96 = +62320 B；column 16→64 = +39360 B)
+[P1Visuals] READY units=16 hiddenCapsules=16 prefabBlue=True prefabRed=True
+[P1Art] GROUND_DRESSED terrain=smoothP006_1m_plateaus_craterVisual renderers=1 hiddenTiles=96 verts=44585 tris=88320 terrainShadow=On_PC groundTex=Tex_P1GroundPBR_Base_V8
+[P1Art] TREES_REWORK trees=83 renderers=5 tris=443278 mode=merged_pbr_rework
+[R4_MAP] houses_prefab=6 prefab=HouseR3
+[R4_MAP] ruins_prefab=4 prefab=RuinR3
+[P1Art] R5_RUINS rework=1 sites=4
+[P1Art] BATCH EdgeRocks_PBR verts=1976 tris=3192
+[P1Art] BATCH Bushes_Green verts=18865 tris=29400
+[P1Art] BATCH Bushes_Frost verts=7700 tris=12000
+[P1Art] BATCH R5_BushLeafCards_Green verts=784 tris=392
+[P1Art] BATCH R5_BushLeafCards_Dry verts=320 tris=160
+[P1Art] BATCH Props_Wood verts=1688 tris=2544
+[P1Art] BATCH Props_Hay verts=924 tris=1440
+[P1Art] CLUTTER bushes=69 tufts=0 props=33
+[P1Art] BATCH Detail_DryPatch verts=1638 tris=1092
+[P1Art] BATCH Detail_WeedStalks verts=1620 tris=1080
+[P1Art] BATCH Detail_Debris verts=2304 tris=1152
+[P1Art] BATCH Detail_Pebbles verts=2880 tris=3600
+[P1Art] MICRO_DETAIL clusters=38 dryClumps=182 stalks=72 debris=96 pebbles=120 renderers=4 (no colliders, no shadows)
+[P1Art] LOD_BUDGET tier0 renderers=169 tris=698474 | tier1(>21.5,hide micro-detail) renderers=165 tris=691550 | tier2(>30,+hide grass) renderers=165 tris=691550 | tier3(>44,+hide bushes) renderers=163 tris=650150
+[P1Art] FIELD_PROPS placed=9 tris=8340 matsMapped=15 0@27.0,54.5 1@25.6,57.4 2@29.3,57.2 0@56.5,29.0 1@58.8,30.4 2@54.6,31.0 0@91.0,63.2 1@86.2,53.2 2@88.4,62.8 
+[P1Art] BATCH P006_SlopeRocks_A verts=2184 tris=3432
+[P1Art] BATCH P006_SlopeRocks_B verts=1596 tris=2508
+[P1Art] BATCH P006_Shrubs_Olive verts=53284 tris=83040
+[P1Art] BATCH P006_Shrubs_Dry verts=21560 tris=33600
+[P1Art] BATCH P006_ShrubLeafCards_Olive verts=3460 tris=1730
+[P1Art] BATCH P006_ShrubLeafCards_Dry verts=1400 tris=700
+[P1Art] BATCH P006_Grass_Green verts=2745 tris=1830
+[P1Art] BATCH P006_Grass_Dry verts=3555 tris=2370
+[P1Art] P006_DRESSING slopeRocks=45 shrubClusters=82 shrubsTotalDelta=243 grassClumps=420 addedRenderers=8 leafCards=1215 tris=129210
+[P1Art] ATMOSPHERE fog=linear start=62 end=190
+[P1Art] BATTLEFIELD_ART renderers=186 trees=83 windExcludedRenderers=0 ruins=4 rocks=64 craters=0 terrain=baked splat=bakedV2 groundPbr=cc0_3layer bushes=312 tufts=420 props=33
+[P1Map] P006_SETTLEMENT houses=8 pathSegments=40 courtyardWalls=8 fencesOrWalls=8 firewoodStacks=8 leanTos=2 addedBoxes=106
+[P1Map] BATTLEFIELD_MAP renderers=28 structures=38 buildings=8 roads=1 highlands=2 maxhill=2.6 groundMap=V5 craters=lowRelief+scorch
+[P1Env] ENV_ATMOSPHERE p0-05 fog=62..195 ambient=0.55,0.585,0.62 fill=0.38 dir=44,142 noshadow
+[P1Env] ENV_ART renderers=6 tris=3800 ruts=200 mud=13 puddles=16 grass=391 props=32 shoulder=101 ditch=53 soil=29 seed=2024 waterShader=custom procTex=1
+[P1Env] ENV_COVER ruts(main/ring/vert)=85/67/48 shoulder=39/42/20 mud=3/6/4 puddles=4/7/5 mudRoad=8 mudShoulder=5 pudRut=7 pudShoulder=9 grass(field/roadside/flat)=300/77/14 rutSkipPlaza=23
+[P1Env] ENV_SAMPLE candPud=44 rejPud[center=11,far=0,plaza=2,pad=5,high=0,bld=0,xroad=8,gate=1,spacing=1] candMud=29 rejMud[center=0,far=0,plaza=5,pad=5,high=0,bld=0,xroad=6,gate=0,spacing=0]
+[P1Env] ENV_PUDDLE i=0 road=Main type=rut x=30.0 z=38.5 rx=1.10 rz=0.33
+[P1Env] ENV_PUDDLE i=1 road=Main type=rut x=43.5 z=41.5 rx=1.12 rz=0.34
+[P1Env] ENV_PUDDLE i=2 road=Main type=rut x=73.8 z=41.5 rx=1.28 rz=0.42
+[P1Env] ENV_PUDDLE i=3 road=Main type=shoulder x=88.5 z=36.3 rx=1.26 rz=0.67
+[P1Env] ENV_PUDDLE i=4 road=Ring type=rut x=38.6 z=24.5 rx=1.36 rz=0.31
+[P1Env] ENV_PUDDLE i=5 road=Ring type=rut x=49.9 z=27.5 rx=1.19 rz=0.31
+[P1Env] ENV_PUDDLE i=6 road=Ring type=shoulder x=77.1 z=29.0 rx=1.19 rz=0.59
+[P1Env] ENV_PUDDLE i=7 road=Ring type=shoulder x=38.6 z=51.3 rx=0.85 rz=0.53
+[P1Env] ENV_PUDDLE i=8 road=Ring type=shoulder x=53.0 z=57.4 rx=0.73 rz=0.70
+[P1Env] ENV_PUDDLE i=9 road=Ring type=rut x=66.7 z=52.6 rx=1.43 rz=0.42
+[P1Env] ENV_PUDDLE i=10 road=Ring type=rut x=78.5 z=55.5 rx=1.29 rz=0.39
+[P1Env] ENV_PUDDLE i=11 road=Vertical type=shoulder x=30.9 z=43.7 rx=1.09 rz=0.56
+[P1Env] ENV_PUDDLE i=12 road=Vertical type=shoulder x=63.1 z=29.9 rx=1.06 rz=0.46
+[P1Env] ENV_PUDDLE i=13 road=Vertical type=shoulder x=88.9 z=27.5 rx=0.99 rz=0.68
+[P1Env] ENV_PUDDLE i=14 road=Vertical type=shoulder x=82.8 z=43.7 rx=0.79 rz=0.51
+[P1Env] ENV_PUDDLE i=15 road=Vertical type=shoulder x=89.3 z=51.4 rx=0.74 rz=0.77
+[P1Env] ENV_MUD i=0 road=Main type=road x=37.9 z=41.0 rx=2.58 rz=1.06
+[P1Env] ENV_MUD i=1 road=Main type=road x=76.9 z=41.1 rx=1.97 rz=0.88
+[P1Env] ENV_MUD i=2 road=Main type=shoulder x=95.5 z=37.3 rx=2.06 rz=0.94
+[P1Env] ENV_MUD i=3 road=Ring type=shoulder x=39.0 z=23.5 rx=2.58 rz=0.98
+[P1Env] ENV_MUD i=4 road=Ring type=road x=55.1 z=26.5 rx=1.95 rz=1.18
+[P1Env] ENV_MUD i=5 road=Ring type=shoulder x=74.2 z=23.5 rx=2.40 rz=0.95
+[P1Env] ENV_MUD i=6 road=Ring type=shoulder x=39.0 z=51.3 rx=1.95 rz=0.98
+[P1Env] ENV_MUD i=7 road=Ring type=road x=55.9 z=55.1 rx=1.84 rz=0.86
+[P1Env] ENV_MUD i=8 road=Ring type=road x=72.1 z=53.0 rx=1.76 rz=0.97
+[P1Env] ENV_MUD i=9 road=Vertical type=road x=35.4 z=31.3 rx=1.72 rz=1.23
+[P1Env] ENV_MUD i=10 road=Vertical type=road x=32.5 z=46.2 rx=1.70 rz=0.95
+[P1Env] ENV_MUD i=11 road=Vertical type=road x=87.7 z=28.9 rx=1.94 rz=0.86
+[P1Env] ENV_MUD i=12 road=Vertical type=shoulder x=82.9 z=44.8 rx=2.37 rz=1.02
+[P1Env] ENV_ART_BUILT shoulders=0 ditches=0 soils=0 puddles=0 (P0-05: V4 ground handles shoulders/scorch; flat strips/puddles suppressed)
+[P1BaseArt] BLD_REMAP team=0 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_HQ kind=HQ groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=2 tris=1028 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1LightV13] profile=P005_FINAL tuned=1 legacyAB=0 applied=1 sun=1 sunEuler=47/322 sunI=1.34 sunCol=1.00,0.96,0.88 fill=0.30 fillCol=0.94,0.94,0.92 amb=0.59/0.59/0.57 shadowDist=60 qShadows=All sunShadows=Soft shadowStrength=0.62 shadowExp=0
+Unloading 319 unused Assets to reduce memory usage. Loaded Objects now: 10239.
+Total: 16.456500 ms (FindLiveObjects: 1.730100 ms CreateObjectMapping: 0.581800 ms MarkObjects: 13.469500 ms  DeleteObjects: 0.504600 ms)
+
+[P1Art] LOD tier=0 ortho=20
+[GRR4MAP] SCENE 01_GreyboxBattle buildings=2 rig=True
+[P1Perf] fps=0.2 frameAvgMs=4309.7 frameMaxMs=8603.2 mainThreadMs=8609.23 draw=25 setpass=24 tris=130 gcAllocFrame=0 gcHeapKB=17308 gcDeltaKB=14856 particles=-1
+[P1BaseArt] BLD_REMAP team=0 sub=R5_3/V14/ slots=0 pbr=0 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_ArmorFactory kind=ArmorFactory groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=0 sub=R4/V15A/ slots=8 pbr=8 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_ArtilleryFactory kind=ArtilleryFactory groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=0 sub=R4/V15B/ slots=8 pbr=8 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Blue_ResearchCenter kind=ResearchCenter groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=R5_3/V14/ slots=0 pbr=0 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_ArmorFactory kind=ArmorFactory groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=R4/V15A/ slots=8 pbr=8 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_ArtilleryFactory kind=ArtilleryFactory groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BLD_REMAP team=1 sub=R4/V15B/ slots=8 pbr=8 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_ResearchCenter kind=ResearchCenter groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[R5_WARMUP] done tanks=2 fxItems=11 frames=2 visibleTankRenderers=10 frameCount=7 glyphs=944 glyphStyles=17 glyphDone=True warmResolve=hit_target warmBuildings=6
+[P1Perf] fps=47.5 frameAvgMs=21.1 frameMaxMs=195.1 mainThreadMs=16.67 draw=467 setpass=60 tris=4456651 gcAllocFrame=0 gcHeapKB=17780 gcDeltaKB=472 particles=-1
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_FOB kind=FOB groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=3 tris=1542 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.5 mainThreadMs=16.66 draw=639 setpass=62 tris=4498187 gcAllocFrame=0 gcHeapKB=17348 gcDeltaKB=-432 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=17.6 mainThreadMs=17.46 draw=679 setpass=62 tris=4519187 gcAllocFrame=0 gcHeapKB=17776 gcDeltaKB=428 particles=-1
+[GRR4MAP] AUDIT_BEGIN
+[GRR4MAP] GROUP R6_MapHouses children=6 expected=6 prefab=HouseR3
+[GRR4MAP]   ITEM R6_MapHouse_0 pos=80,0,9.5 groundY=0 yaw=185 scale=0.5652,0.5652,0.5652 renderers=14 tris=9216 nullMat=0 nonM4Mat=False mats=14 boundsMin=76.9412,-0.26,6.8545 boundsMax=83.2522,4.2052,12.5929
+[GRR4MAP]   ITEM R6_MapHouse_1 pos=100,0,9 groundY=0 yaw=171 scale=0.5,0.5,0.5 renderers=14 tris=9216 nullMat=0 nonM4Mat=False mats=14 boundsMin=97.1061,-0.23,6.5019 boundsMax=102.9653,3.72,11.9075
+[GRR4MAP]   ITEM R6_MapHouse_2 pos=30,0,71 groundY=0 yaw=355 scale=0.5833,0.5833,0.5833 renderers=14 tris=9216 nullMat=0 nonM4Mat=False mats=14 boundsMin=26.6849,-0.2683,67.7985 boundsMax=33.1972,4.34,73.7311
+[GRR4MAP]   ITEM R6_MapHouse_3 pos=52,0,72 groundY=0 yaw=6 scale=0.6111,0.6111,0.6111 renderers=14 tris=9216 nullMat=0 nonM4Mat=False mats=14 boundsMin=48.4356,-0.2811,68.6074 boundsMax=55.3472,4.5467,74.9106
+[GRR4MAP]   ITEM R6_MapHouse_4 pos=80,0,71 groundY=0 yaw=10 scale=0.5652,0.5652,0.5652 renderers=14 tris=9216 nullMat=0 nonM4Mat=False mats=14 boundsMin=76.5356,-0.26,67.6922 boundsMax=83.2344,4.2052,73.8772
+[GRR4MAP]   ITEM R6_MapHouse_5 pos=104,0,71.5 groundY=0 yaw=356 scale=0.5,0.5,0.5 renderers=14 tris=9216 nullMat=0 nonM4Mat=False mats=14 boundsMin=101.1917,-0.23,68.7988 boundsMax=106.7,3.72,73.7998
+[GRR4MAP] GROUP R6_MapRuins children=4 expected=4 prefab=RuinR3
+[GRR4MAP]   ITEM R6_MapRuin_0 pos=-15,0.9625,29 groundY=0.9625 yaw=12 scale=1.2857,1.2857,1.2857 renderers=11 tris=15734 nullMat=0 nonM4Mat=False mats=11 boundsMin=-24.8774,0.6925,19.6554 boundsMax=-4.6888,7.7161,36.6751
+[GRR4MAP]   ITEM R6_MapRuin_1 pos=135,0.8561,55 groundY=0.8561 yaw=342 scale=1.4286,1.4286,1.4286 renderers=11 tris=15734 nullMat=0 nonM4Mat=False mats=11 boundsMin=123.9581,0.5561,44.0704 boundsMax=147.3869,8.3601,64.5641
+[GRR4MAP]   ITEM R6_MapRuin_2 pos=42,0.9564,97 groundY=0.9564 yaw=6 scale=1.25,1.25,1.25 renderers=11 tris=15734 nullMat=0 nonM4Mat=False mats=11 boundsMin=33.0243,0.6939,88.7247 boundsMax=51.5648,7.5224,103.7052
+[GRR4MAP]   ITEM R6_MapRuin_3 pos=84,0.9279,-17 groundY=0.9279 yaw=352 scale=1.1429,1.1429,1.1429 renderers=11 tris=15734 nullMat=0 nonM4Mat=False mats=11 boundsMin=75.783,0.6879,-24.727 boundsMax=93.0869,6.9311,-10.5357
+[GRR4MAP] BLD name=Blue_HQ kind=总部 team=0 state=2 variant= modelMesh=ModelMesh renderers=1 tris=8776 nullMat=0 mats=[M_BldConcrete,M_BldBody_Blue,M_BldRoof_Blue,M_BldCanvas,M_BldMetal,M_BldStripe_Blue,M_BldDark,M_BldGlass,M_BldSandbag,M_BldWood] pos=32,0,58 boundsWorldMin=28.935,0,55.5625 boundsWorldMax=35.065,5.65,60.4375
+[GRR4MAP] BLD name=Red_HQ kind=总部 team=1 state=2 variant= modelMesh=ModelMesh renderers=1 tris=8776 nullMat=0 mats=[M_BldConcrete_Red,M_BldBody_Red,M_BldRoof_Red,M_BldCanvas,M_BldMetal,M_BldStripe_Red,M_BldDark,M_BldGlass,M_BldSandbag,M_BldWood] pos=88,0,58 boundsWorldMin=84.935,0,55.5625 boundsWorldMax=91.065,5.65,60.4375
+[GRR4MAP] BLD name=Red_FOB kind=前线基地 team=1 state=0 variant= modelMesh=ModelMesh renderers=1 tris=9904 nullMat=0 mats=[M_BldConcrete_Red,M_BldSandbag,M_BldDark,M_BldMetal,M_BldCanvas,M_BldWood,M_BldStripe_Red,M_BldBody_Red,M_BldRoof_Red,M_BldGlass] pos=68,0.78,58 boundsWorldMin=64.9,0.78,55.3225 boundsWorldMax=71.1,4.33,60.6775
+[GRR4MAP] RENDERER_CENSUS total=608 enabled=532 disabled=76 disabledActiveInHierarchy=76
+[GRR4MAP] DISABLED_RENDERERS Cube<Objective_B> | Cube<Objective_B> | Cube<Objective_B> | Puff_Dust_1<VfxPuffs> | Sandbag_0<Covers> | Cube<Objective_B> | Red_S1_U2<Units> | Puff_Smoke_14<VfxPuffs> | Sandbag_7<Covers> | Puff_Smoke_11<VfxPuffs> | Puff_Smoke_16<VfxPuffs> | Puff_Smoke_6<VfxPuffs> | Sandbag_8<Covers> | Beacon_B<ObjectiveBeacons> | Blue_S1_U0<Units> | Blue_S1_U3<Units> | Cube<Objective_B> | Red_S0_U0<Units> | Puff_Smoke_7<VfxPuffs> | Cube<Objective_B> | LowWall_11<Covers> | Blue_S1_U2<Units> | LowWall_1<Covers> | Red_S0_U1<Units> | Blue_S0_U1<Units> | Puff_Smoke_12<VfxPuffs> | LowWall_6<Covers> | Cube<Objective_B> | Puff_Smoke_9<VfxPuffs> | Cube<Objective_B> | Blue_S1_U1<Units> | Cube<Objective_B> | Blue_S0_U0<Units> | Cube<Objective_B> | Trench_2<Covers> | Cube<Objective_B> | LowWall_4<Covers> | Puff_Smoke_10<VfxPuffs> | Red_S1_U1<Units> | Sandbag_10<Covers>
+[GRR4MAP] LEGACY_NODE R6V14_R6Structure=absent
+[GRR4MAP] LEGACY_NODE R63_R6Structure=absent
+[GRR4MAP] LEGACY_NODE R6_MapHouse_proc=absent
+[GRR4MAP] LEGACY_NODE R6_SHOWCASE_ZONE=absent
+[GRR4MAP] LEGACY_NODE LegacyVillage=absent
+[GRR4MAP] LEGACY_NODE OldVillageHouses=absent
+[GRR4MAP] AUDIT_END
+[P1Perf] fps=58.3 frameAvgMs=17.2 frameMaxMs=27.8 mainThreadMs=17.88 draw=1427 setpass=96 tris=5237091 gcAllocFrame=0 gcHeapKB=18368 gcDeltaKB=592 particles=-1
+[P1Art] LOD tier=3 ortho=55
+[GRR4MAP] SHOT r4v_01_map_rts_topdown ok=True bytes=3461232
+[P1Perf] fps=42.6 frameAvgMs=23.5 frameMaxMs=267.6 mainThreadMs=17.44 draw=1338 setpass=90 tris=4887123 gcAllocFrame=0 gcHeapKB=20856 gcDeltaKB=2488 particles=-1
+[P1Art] LOD tier=2 ortho=38
+[GRR4MAP] SHOT r4v_02_map_rts_oblique ok=True bytes=3263322
+[P1Art] LOD tier=1 ortho=24
+[P1Perf] fps=43.3 frameAvgMs=23.1 frameMaxMs=273.7 mainThreadMs=17.93 draw=712 setpass=83 tris=4547339 gcAllocFrame=0 gcHeapKB=20708 gcDeltaKB=-148 particles=-1
+[GRR4MAP] SHOT r4v_03_industrial_area ok=True bytes=3052176
+[P1Art] LOD tier=0 ortho=11
+[P1Perf] fps=43.6 frameAvgMs=22.9 frameMaxMs=287.5 mainThreadMs=16.80 draw=337 setpass=57 tris=4334583 gcAllocFrame=0 gcHeapKB=23708 gcDeltaKB=3000 particles=-1
+[GRR4MAP] SHOT r4v_04_factory_close ok=True bytes=2481525
+[P1Perf] fps=45.8 frameAvgMs=21.8 frameMaxMs=249.0 mainThreadMs=16.65 draw=640 setpass=68 tris=4499367 gcAllocFrame=0 gcHeapKB=20044 gcDeltaKB=-3664 particles=-1
+[GRR4MAP] SHOT r4v_05_factory_gameplay_dist ok=True bytes=2915037
+[P1Art] LOD tier=1 ortho=30
+[GRR4MAP] SHOT r4v_06_village_overall ok=True bytes=3060542
+[P1Perf] fps=34.9 frameAvgMs=28.7 frameMaxMs=260.4 mainThreadMs=260.42 draw=1329 setpass=90 tris=5185095 gcAllocFrame=0 gcHeapKB=17368 gcDeltaKB=-2676 particles=-1
+[P1Art] LOD tier=0 ortho=10
+[GRR4MAP] SHOT r4v_07_house_close ok=True bytes=2355373
+[P1Perf] fps=46.0 frameAvgMs=21.8 frameMaxMs=247.3 mainThreadMs=16.65 draw=137 setpass=45 tris=3602719 gcAllocFrame=0 gcHeapKB=19752 gcDeltaKB=2384 particles=-1
+[GRR4MAP] SHOT r4v_08_ruin_close ok=True bytes=2618869
+[P1Perf] fps=46.0 frameAvgMs=21.7 frameMaxMs=243.6 mainThreadMs=16.89 draw=434 setpass=57 tris=4381485 gcAllocFrame=0 gcHeapKB=20052 gcDeltaKB=300 particles=-1
+[GRR4MAP] SHOT r4v_09_road_industrial ok=True bytes=2740301
+[P1Art] LOD tier=1 ortho=26
+[P1Perf] fps=45.4 frameAvgMs=22.0 frameMaxMs=257.7 mainThreadMs=16.70 draw=1176 setpass=76 tris=4961979 gcAllocFrame=0 gcHeapKB=22768 gcDeltaKB=2716 particles=-1
+[GRR4MAP] SHOT r4v_10_battlefield_environment ok=True bytes=3000950
+[P1Perf] fps=45.4 frameAvgMs=22.0 frameMaxMs=257.5 mainThreadMs=16.74 draw=707 setpass=67 tris=4548203 gcAllocFrame=0 gcHeapKB=20524 gcDeltaKB=-2244 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=18.9 mainThreadMs=16.66 draw=739 setpass=75 tris=4565211 gcAllocFrame=0 gcHeapKB=21068 gcDeltaKB=544 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.7 frameMaxMs=17.1 mainThreadMs=16.64 draw=768 setpass=96 tris=4566501 gcAllocFrame=0 gcHeapKB=20396 gcDeltaKB=-672 particles=-1
+[P1Perf] fps=58.3 frameAvgMs=17.1 frameMaxMs=27.4 mainThreadMs=16.66 draw=799 setpass=79 tris=4594765 gcAllocFrame=0 gcHeapKB=20904 gcDeltaKB=508 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=17.16 draw=828 setpass=72 tris=4615703 gcAllocFrame=0 gcHeapKB=20496 gcDeltaKB=-408 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.7 frameMaxMs=17.0 mainThreadMs=16.66 draw=820 setpass=80 tris=4602999 gcAllocFrame=0 gcHeapKB=20924 gcDeltaKB=428 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.98 draw=812 setpass=76 tris=4600279 gcAllocFrame=0 gcHeapKB=21460 gcDeltaKB=536 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.66 draw=813 setpass=79 tris=4600261 gcAllocFrame=0 gcHeapKB=20804 gcDeltaKB=-656 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.3 mainThreadMs=16.66 draw=793 setpass=79 tris=4600141 gcAllocFrame=0 gcHeapKB=21312 gcDeltaKB=508 particles=-1
+[GRR4MAP] PERF {"region":"r4v_region_base_factory","focusX":34.75,"focusZ":65.5,"orthoSize":22,"frames":477,"wallSec":8.0197,"fps":59.4784,"frameAvgMs":16.8128,"frameMaxMs":27.4496,"mainThreadMs":16.8092,"mainThreadSamples":477,"cpuFrameTimeMs":16.8139,"cpuFrameTimeSamples":477,"gpuFrameTimeMs":16.049,"gpuFrameTimeSamples":476,"drawCalls":802.1405,"setPassCalls":81.2746,"triangles":4594474.6813,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":399278438,"totalReservedBytesMax":597491712,"monoUsedBytesMax":21999616,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":529,"distinctMaterials":182,"unitsAlive":14,"gameState":"real 01_GreyboxBattle boot state, idle (no test placement), VerifyInputIsolation=true","screen":"1920x1080"}
+[P1Perf] fps=59.3 frameAvgMs=16.9 frameMaxMs=22.0 mainThreadMs=16.73 draw=1142 setpass=85 tris=4931170 gcAllocFrame=0 gcHeapKB=20772 gcDeltaKB=-540 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=21.9 mainThreadMs=16.73 draw=1144 setpass=97 tris=4931074 gcAllocFrame=0 gcHeapKB=21164 gcDeltaKB=392 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.98 draw=1123 setpass=96 tris=4930936 gcAllocFrame=0 gcHeapKB=20636 gcDeltaKB=-528 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.7 mainThreadMs=16.61 draw=1134 setpass=97 tris=4931060 gcAllocFrame=0 gcHeapKB=20924 gcDeltaKB=288 particles=-1
+[P1Perf] fps=58.6 frameAvgMs=17.1 frameMaxMs=34.0 mainThreadMs=16.70 draw=1116 setpass=97 tris=4931004 gcAllocFrame=0 gcHeapKB=21352 gcDeltaKB=428 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.5 mainThreadMs=16.65 draw=1114 setpass=97 tris=4930980 gcAllocFrame=0 gcHeapKB=20736 gcDeltaKB=-616 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.5 mainThreadMs=16.66 draw=1090 setpass=85 tris=4930812 gcAllocFrame=0 gcHeapKB=21036 gcDeltaKB=300 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.67 draw=1068 setpass=83 tris=4950484 gcAllocFrame=0 gcHeapKB=21444 gcDeltaKB=408 particles=-1
+[P1BaseArt] BLD_REMAP team=1 sub=- slots=10 pbr=10 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_Barracks kind=Barracks groups=0 detailTris=0 dmgChunks=5/12 dmgTris=192 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=4 tris=2056 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.4 mainThreadMs=16.66 draw=1184 setpass=89 tris=4951084 gcAllocFrame=0 gcHeapKB=20828 gcDeltaKB=-616 particles=-1
+[GRR4MAP] PERF {"region":"r4v_region_village","focusX":67,"focusZ":40,"orthoSize":28,"frames":477,"wallSec":8.0138,"fps":59.5226,"frameAvgMs":16.8003,"frameMaxMs":34.0461,"mainThreadMs":16.8008,"mainThreadSamples":477,"cpuFrameTimeMs":16.807,"cpuFrameTimeSamples":477,"gpuFrameTimeMs":15.9109,"gpuFrameTimeSamples":477,"drawCalls":1122.4277,"setPassCalls":90.7757,"triangles":4935829.7149,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":399909241,"totalReservedBytesMax":597491712,"monoUsedBytesMax":22102016,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":534,"distinctMaterials":180,"unitsAlive":10,"gameState":"real 01_GreyboxBattle boot state, idle (no test placement), VerifyInputIsolation=true","screen":"1920x1080"}
+[P1Art] LOD tier=0 ortho=20
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.6 mainThreadMs=16.89 draw=198 setpass=47 tris=3667775 gcAllocFrame=0 gcHeapKB=21220 gcDeltaKB=392 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.3 mainThreadMs=16.98 draw=198 setpass=47 tris=3667775 gcAllocFrame=0 gcHeapKB=20820 gcDeltaKB=-400 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=17.8 mainThreadMs=16.66 draw=198 setpass=47 tris=3667775 gcAllocFrame=0 gcHeapKB=21084 gcDeltaKB=264 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=18.3 mainThreadMs=16.65 draw=198 setpass=47 tris=3667775 gcAllocFrame=0 gcHeapKB=21468 gcDeltaKB=384 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=17.9 mainThreadMs=16.65 draw=198 setpass=47 tris=3667779 gcAllocFrame=0 gcHeapKB=20904 gcDeltaKB=-564 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=18.4 mainThreadMs=17.15 draw=198 setpass=47 tris=3667779 gcAllocFrame=0 gcHeapKB=21184 gcDeltaKB=280 particles=-1
+[P1Perf] fps=58.6 frameAvgMs=17.1 frameMaxMs=46.3 mainThreadMs=16.69 draw=198 setpass=47 tris=3667779 gcAllocFrame=0 gcHeapKB=21552 gcDeltaKB=368 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=17.3 mainThreadMs=16.64 draw=198 setpass=47 tris=3667779 gcAllocFrame=0 gcHeapKB=20944 gcDeltaKB=-608 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.1 mainThreadMs=17.03 draw=198 setpass=47 tris=3667779 gcAllocFrame=0 gcHeapKB=21204 gcDeltaKB=260 particles=-1
+[GRR4MAP] PERF {"region":"r4v_region_ruins","focusX":-15,"focusZ":29,"orthoSize":20,"frames":476,"wallSec":8.0071,"fps":59.4474,"frameAvgMs":16.8216,"frameMaxMs":46.3318,"mainThreadMs":16.8231,"mainThreadSamples":476,"cpuFrameTimeMs":16.8277,"cpuFrameTimeSamples":476,"gpuFrameTimeMs":13.7916,"gpuFrameTimeSamples":475,"drawCalls":198,"setPassCalls":47,"triangles":3667777.2941,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":399632322,"totalReservedBytesMax":597491712,"monoUsedBytesMax":22196224,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":537,"distinctMaterials":178,"unitsAlive":8,"gameState":"real 01_GreyboxBattle boot state, idle (no test placement), VerifyInputIsolation=true","screen":"1920x1080"}
+[P1Art] LOD tier=1 ortho=22
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.4 mainThreadMs=16.71 draw=573 setpass=69 tris=4452071 gcAllocFrame=0 gcHeapKB=21548 gcDeltaKB=344 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.6 mainThreadMs=17.26 draw=574 setpass=70 tris=4452073 gcAllocFrame=0 gcHeapKB=20960 gcDeltaKB=-588 particles=-1
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=17.9 mainThreadMs=16.65 draw=576 setpass=72 tris=4452077 gcAllocFrame=0 gcHeapKB=21208 gcDeltaKB=248 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.7 frameMaxMs=17.2 mainThreadMs=16.68 draw=568 setpass=64 tris=4452061 gcAllocFrame=0 gcHeapKB=21524 gcDeltaKB=316 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.4 mainThreadMs=16.67 draw=569 setpass=65 tris=4452063 gcAllocFrame=0 gcHeapKB=20980 gcDeltaKB=-544 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.65 draw=576 setpass=72 tris=4452077 gcAllocFrame=0 gcHeapKB=21188 gcDeltaKB=208 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.3 mainThreadMs=16.63 draw=575 setpass=71 tris=4452075 gcAllocFrame=0 gcHeapKB=21492 gcDeltaKB=304 particles=-1
+[P1BaseArt] BLD_REMAP team=1 sub=R5_3/V14/ slots=0 pbr=0 fallback=0
+[P1BaseArt] BASE_ART_BLD name=Red_ArmorFactory kind=ArmorFactory groups=0 detailTris=0 dmgChunks=0/0 dmgTris=0 siteTris=224 piles=4 rubbleChunks=7 rubbleTris=98 model=fbx
+[P1BaseArt] BASE_ART buildings=5 tris=2378 mats=9 teamAccent=2 tex=5+wood seed=2024 detailGroups(hq/fob/bar)=13/10/10 siteGroups=4 damageChunks(band1/2)=5/12 rubbleChunks=7
+[P1Perf] fps=59.5 frameAvgMs=16.8 frameMaxMs=17.7 mainThreadMs=16.86 draw=570 setpass=66 tris=4452065 gcAllocFrame=0 gcHeapKB=21020 gcDeltaKB=-472 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.67 draw=571 setpass=67 tris=4452067 gcAllocFrame=0 gcHeapKB=21244 gcDeltaKB=224 particles=-1
+[GRR4MAP] PERF {"region":"r4v_region_vegetation_dense","focusX":30,"focusZ":20,"orthoSize":22,"frames":478,"wallSec":8.016,"fps":59.6309,"frameAvgMs":16.7698,"frameMaxMs":17.8802,"mainThreadMs":16.7718,"mainThreadSamples":478,"cpuFrameTimeMs":16.7753,"cpuFrameTimeSamples":478,"gpuFrameTimeMs":15.4648,"gpuFrameTimeSamples":478,"drawCalls":571.5607,"setPassCalls":67.318,"triangles":4452070.5481,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":400326965,"totalReservedBytesMax":597491712,"monoUsedBytesMax":22142976,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":553,"distinctMaterials":186,"unitsAlive":10,"gameState":"real 01_GreyboxBattle boot state, idle (no test placement), VerifyInputIsolation=true","screen":"1920x1080"}
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.1 mainThreadMs=16.87 draw=1118 setpass=84 tris=5013295 gcAllocFrame=0 gcHeapKB=21560 gcDeltaKB=316 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.6 mainThreadMs=16.82 draw=1129 setpass=79 tris=5026797 gcAllocFrame=0 gcHeapKB=21048 gcDeltaKB=-512 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=17.1 mainThreadMs=16.86 draw=1073 setpass=85 tris=4981233 gcAllocFrame=0 gcHeapKB=21272 gcDeltaKB=224 particles=-1
+[P1Perf] fps=59.7 frameAvgMs=16.8 frameMaxMs=21.8 mainThreadMs=16.67 draw=1062 setpass=90 tris=4970779 gcAllocFrame=0 gcHeapKB=21576 gcDeltaKB=304 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.4 mainThreadMs=16.65 draw=1050 setpass=86 tris=4966003 gcAllocFrame=0 gcHeapKB=21080 gcDeltaKB=-496 particles=-1
+[P1Perf] fps=58.8 frameAvgMs=17.0 frameMaxMs=27.7 mainThreadMs=16.62 draw=1046 setpass=96 tris=4950199 gcAllocFrame=0 gcHeapKB=21292 gcDeltaKB=212 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.4 mainThreadMs=16.76 draw=977 setpass=83 tris=4917245 gcAllocFrame=0 gcHeapKB=21608 gcDeltaKB=316 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.2 mainThreadMs=16.41 draw=982 setpass=80 tris=4922007 gcAllocFrame=0 gcHeapKB=21108 gcDeltaKB=-500 particles=-1
+[P1Perf] fps=59.6 frameAvgMs=16.8 frameMaxMs=17.3 mainThreadMs=17.09 draw=964 setpass=80 tris=4906599 gcAllocFrame=0 gcHeapKB=21328 gcDeltaKB=220 particles=-1
+[GRR4MAP] PERF {"region":"r4v_region_battlefield_overview","focusX":56,"focusZ":34,"orthoSize":26,"frames":477,"wallSec":8.0112,"fps":59.5417,"frameAvgMs":16.795,"frameMaxMs":27.7168,"mainThreadMs":16.7938,"mainThreadSamples":477,"cpuFrameTimeMs":16.7992,"cpuFrameTimeSamples":477,"gpuFrameTimeMs":15.8966,"gpuFrameTimeSamples":477,"drawCalls":1038.5346,"setPassCalls":85.2432,"triangles":4957418.4591,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":401035405,"totalReservedBytesMax":597491712,"monoUsedBytesMax":22224896,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":534,"distinctMaterials":182,"unitsAlive":12,"gameState":"real 01_GreyboxBattle boot state, idle (no test placement), VerifyInputIsolation=true","screen":"1920x1080"}
+[GRR4MAP] DONE shots=10 perf=5
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed

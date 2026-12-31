@@ -1,0 +1,76 @@
+commit 8b18e208ba386f403c3586050335d5f0642e76d6
+Author: MercedeMir <263287523+MercedeMir@users.noreply.github.com>
+Date:   Thu Dec 31 18:03:57 2026 +0800
+
+    GR-DEV-01-R6-ART-REWORK-05 Stage2: outer terrain relief + clustered border trees (trimmed to perf budget) + bushes 15->30/edge; EditMode 399/399 PlayMode 74/74 player 13/13
+
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+index 9533a14..955b267 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+@@ -82,13 +82,39 @@ namespace GreyRidge.P1
+             for (int i = 0; i < 9; i++) TryAddTree(list, r, -44f + i * 25f + Rnd(r, -6f, 6f), -27f - Rnd(r, 0f, 19f), Rnd(r, 8f, 12f));
+             for (int i = 0; i < 6; i++) TryAddTree(list, r, -27f - Rnd(r, 0f, 22f), 4f + i * 14f + Rnd(r, -4f, 4f), Rnd(r, 8f, 12f));
+             for (int i = 0; i < 6; i++) TryAddTree(list, r, 147f + Rnd(r, 0f, 22f), 4f + i * 14f + Rnd(r, -4f, 4f), Rnd(r, 8f, 12f));
++            // GR-DEV-01-R6-ART-REWORK-05 Stage 2：林带群落化加密（全部在可玩区矩形 FlatX/FlatZ 之外，不参与玩法/寻路/射界）。
++            // 以“簇中心 + 簇内 4–5 棵”加密、簇间留空 → 疏密变化；并混入 3.2–5.4 m 幼树层打破等高重复。
++            // REWORK-05 Stage 2 性能门控回退：首版 30 个簇（新增 101 棵）实测 5 区域 fps 51.0–56.5、tris 6.63–7.95M（基线 59.4–59.6 / 3.40–4.66M）→ 判定超预算，回退为 4 个簇（约 +14 棵）。
++            var rc = new System.Random(20261227);
++            AddTreeClusters(list, rc, 1, 8f, 96f, 90.5f, 99.5f, 4.6f, 3, 8.0f, 12.0f);      // 北侧林带簇
++            AddTreeClusters(list, rc, 1, 8f, 110f, -18.5f, -10.5f, 4.6f, 3, 7.2f, 11.0f);      // 南侧林带簇
++            AddTreeClusters(list, rc, 1, -20f, -10f, 16f, 68f, 4.2f, 3, 7.0f, 10.6f);           // 西侧林带簇
++            AddTreeClusters(list, rc, 1, 128f, 139f, 16f, 68f, 4.2f, 3, 7.0f, 10.6f);            // 东侧林带簇
+             return list.ToArray();
+         }
+ 
++        /// <summary>REWORK-05 Stage 2：在矩形 [cx0,cx1]x[cz0,cz1] 内取 clusters 个簇中心，每簇 minPer..minPer+1 棵，半径 spread 内抖动。</summary>
++        private static void AddTreeClusters(List<Vector4> list, System.Random r, int clusters, float cx0, float cx1, float cz0, float cz1, float spread, int minPer, float hMin, float hMax)
++        {
++            for (int c = 0; c < clusters; c++)
++            {
++                float cx = Rnd(r, cx0, cx1), cz = Rnd(r, cz0, cz1);
++                int n = minPer + r.Next(0, 2);
++                for (int k = 0; k < n; k++)
++                {
++                    float a = Rnd(r, 0f, Mathf.PI * 2f);
++                    float d = Rnd(r, 0.7f, spread);
++                    TryAddTree(list, r, cx + Mathf.Cos(a) * d, cz + Mathf.Sin(a) * d, Rnd(r, hMin, hMax));
++                }
++            }
++        }
++
+         private static void TryAddTree(List<Vector4> list, System.Random r, float x, float z, float h)
+         {
+             x = Mathf.Clamp(x, TerrainX0 + 1.5f, TerrainX1 - 1.5f);
+             z = Mathf.Clamp(z, TerrainZ0 + 1.5f, TerrainZ1 - 1.5f);
++            // REWORK-05 Stage 2：树干不得落入可玩区矩形（Flat 核心）内，避免视觉遮挡单位/建筑与射界观感。
++            if (x > FlatX0 - 0.6f && x < FlatX1 + 0.6f && z > FlatZ0 - 0.6f && z < FlatZ1 + 0.6f) return;
+             for (int i = 0; i < RuinRects.Length; i++)
+             {
+                 float dx = x - RuinRects[i].x, dz = z - RuinRects[i].y;
+@@ -154,7 +180,11 @@ namespace GreyRidge.P1
+             float t = Sstep(0f, 1f, d / RiseWidth);
+             float n = Fbm(x * 0.030f + 31f, z * 0.030f + 17f, 5u, 4);
+             float n2 = Fbm(x * 0.090f + 3f, z * 0.090f + 8f, 9u, 3);
+-            return t * (2.8f + 9.5f * n) + t * 0.8f * n2;
++            // GR-DEV-01-R6-ART-REWORK-05 Stage 2：外围起伏增强（仅可玩区矩形之外，核心区仍严格 y=0；TerrainHeight 只被视觉系统调用）。
++            // 原式 2.8 + 9.5n + 0.8n2（最高约 12.3 m）；新式增加一道低频率脊状侵蚀项 + 提高基线与振幅（最高约 18–19 m）。
++            float n3 = Fbm(x * 0.018f + 57f, z * 0.018f + 91f, 13u, 2);
++            float ridge = 1f - Mathf.Abs(n3 * 2f - 1f);
++            return t * (3.6f + 12.5f * n + 2.4f * ridge) + t * 1.0f * n2;
+         }
+ 
+         // ---- 实例状态 ----
+@@ -2111,9 +2141,10 @@ namespace GreyRidge.P1
+             for (int bnd = 0; bnd < 4; bnd++)
+             {
+                 float x0 = bands[bnd, 0], x1 = bands[bnd, 1], z0 = bands[bnd, 2], z1 = bands[bnd, 3];
+-                for (int i = 0; i < 15; i++)
++                // REWORK-05 Stage 2：边缘灌丛带 15 → 30 个候选点/边（仍逐点经 Occupied / NearRuin 互斥，纯视觉无碰撞）。
++                for (int i = 0; i < 30; i++)
+                 {
+-                    float t = (i + 0.2f + 0.6f * Hash01(i, 1, 300 + bnd)) / 15f;
++                    float t = (i + 0.2f + 0.6f * Hash01(i, 1, 300 + bnd)) / 30f;
+                     float x = Mathf.Lerp(x0, x1, t) + (Hash01(i, 2, 310 + bnd) - 0.5f) * 3f;
+                     float z = Mathf.Lerp(z0, z1, Hash01(i, 3, 320 + bnd));
+                     float rad = 0.80f + 0.70f * Hash01(i, 4, 330 + bnd);
