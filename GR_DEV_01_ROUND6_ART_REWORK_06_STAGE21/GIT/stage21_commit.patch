@@ -1,0 +1,1040 @@
+commit 4effed35506050efc122db5b130668d19caf8863
+Author: MercedeMir <263287523+MercedeMir@users.noreply.github.com>
+Date:   Fri Jan 1 07:21:39 2027 +0800
+
+    GR-DEV-01-ROUND6-ART-REWORK-06-STAGE21 : GroundV9 layered terrain shader + R7 baked masks/textures (road halo, ditch, scorch, litter, yard, wet, bare, dry)
+
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/GRGroundV9.shader b/Assets/GreyRidge/Art/Resources/P1Battlefield/GRGroundV9.shader
+new file mode 100644
+index 0000000..b232554
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/GRGroundV9.shader
+@@ -0,0 +1,221 @@
++// GreyRidge R6-ART-REWORK-06-STAGE21 : GroundV9 layered terrain material
++// 6 ground layers (grass / dry grass / bare soil / gravel / forest litter / road dirt)
++// + masks: road dust halo, roadside ditch, scorch, litter, yard, damp mud, bare, dry.
++// World-space, noise-warped, multi-scale sampling breaks the visible tiling stripes of V8.1.
++Shader "GreyRidge/GroundV9"
++{
++    Properties
++    {
++        _BaseColor ("Tint", Color) = (1,1,1,1)
++        _GroundMask ("Ground Mask (R road halo, G ditch, B scorch, A litter)", 2D) = "black" {}
++        _ZoneMask ("Zone Mask (R yard, G wet, B bare, A dry)", 2D) = "black" {}
++        _NoiseTex ("Noise RGBA", 2D) = "gray" {}
++        _GrassTex ("Grass Albedo", 2D) = "white" {}
++        _GrassNormal ("Grass Normal", 2D) = "bump" {}
++        _DryTex ("Dry Grass Albedo", 2D) = "white" {}
++        _SoilTex ("Soil Albedo", 2D) = "white" {}
++        _SoilNormal ("Soil Normal", 2D) = "bump" {}
++        _GravelTex ("Gravel Albedo", 2D) = "white" {}
++        _RoadTex ("Road Albedo", 2D) = "white" {}
++        _LitterTex ("Litter Albedo", 2D) = "white" {}
++        _Tiles ("Tiles per m (X grass, Y soil, Z gravel, W road)", Vector) = (0.34, 0.27, 0.42, 0.24)
++        _NormalStrength ("Normal Strength", Range(0, 3)) = 0.55
++        _AmbientScale ("Ambient Scale", Range(0, 2)) = 0.95
++        _WorldMin ("World X0, Z0, SizeX, SizeZ", Vector) = (-60, -52, 240, 184)
++        _LayerStrength ("Layer Strength (halo, ditch, scorch, litter)", Vector) = (0.9, 1.5, 1.25, 1.1)
++    }
++    SubShader
++    {
++        Tags { "RenderType" = "Opaque" "RenderPipeline" = "UniversalPipeline" "Queue" = "Geometry" }
++
++        Pass
++        {
++            Name "ForwardLit"
++            Tags { "LightMode" = "UniversalForward" }
++            HLSLPROGRAM
++            #pragma target 3.5
++            #pragma vertex vert
++            #pragma fragment frag
++            #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE _MAIN_LIGHT_SHADOWS_SCREEN
++            #pragma multi_compile_fragment _ _SHADOWS_SOFT
++            #pragma multi_compile_fog
++
++            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
++            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
++
++            TEXTURE2D(_GroundMask);      SAMPLER(sampler_GroundMask);
++            TEXTURE2D(_ZoneMask);        SAMPLER(sampler_ZoneMask);
++            TEXTURE2D(_NoiseTex);        SAMPLER(sampler_NoiseTex);
++            TEXTURE2D(_GrassTex);        SAMPLER(sampler_GrassTex);
++            TEXTURE2D(_GrassNormal);     SAMPLER(sampler_GrassNormal);
++            TEXTURE2D(_DryTex);          SAMPLER(sampler_DryTex);
++            TEXTURE2D(_SoilTex);         SAMPLER(sampler_SoilTex);
++            TEXTURE2D(_SoilNormal);      SAMPLER(sampler_SoilNormal);
++            TEXTURE2D(_GravelTex);       SAMPLER(sampler_GravelTex);
++            TEXTURE2D(_RoadTex);         SAMPLER(sampler_RoadTex);
++            TEXTURE2D(_LitterTex);       SAMPLER(sampler_LitterTex);
++
++            CBUFFER_START(UnityPerMaterial)
++                half4 _BaseColor;
++                float4 _Tiles;
++                float4 _WorldMin;
++                float4 _LayerStrength;
++                float _NormalStrength;
++                float _AmbientScale;
++            CBUFFER_END
++
++            struct Attributes
++            {
++                float4 positionOS : POSITION;
++                float3 normalOS : NORMAL;
++                float2 uv : TEXCOORD0;
++            };
++
++            struct Varyings
++            {
++                float4 positionCS : SV_POSITION;
++                float2 uv : TEXCOORD0;
++                float3 positionWS : TEXCOORD1;
++                float3 normalWS : TEXCOORD2;
++                float fogFactor : TEXCOORD3;
++            };
++
++            Varyings vert(Attributes IN)
++            {
++                Varyings OUT;
++                VertexPositionInputs posIn = GetVertexPositionInputs(IN.positionOS.xyz);
++                OUT.positionCS = posIn.positionCS;
++                OUT.positionWS = posIn.positionWS;
++                OUT.normalWS = TransformObjectToWorldNormal(IN.normalOS);
++                OUT.uv = IN.uv;
++                OUT.fogFactor = ComputeFogFactor(posIn.positionCS.z);
++                return OUT;
++            }
++
++            half3 S(half3 c) { return c; }
++
++            half4 frag(Varyings IN) : SV_Target
++            {
++                float2 p = IN.positionWS.xz;
++                half4 gm = SAMPLE_TEXTURE2D(_GroundMask, sampler_GroundMask, IN.uv);
++                half4 zm = SAMPLE_TEXTURE2D(_ZoneMask, sampler_ZoneMask, IN.uv);
++
++                // three noise scales (world-space, texture is tileable)
++                half4 nA = SAMPLE_TEXTURE2D(_NoiseTex, sampler_NoiseTex, p * 0.043 + 0.13);   // ~23 m features
++                half4 nB = SAMPLE_TEXTURE2D(_NoiseTex, sampler_NoiseTex, p * 0.121 + 0.47);   // ~8 m
++                half4 nC = SAMPLE_TEXTURE2D(_NoiseTex, sampler_NoiseTex, p * 0.372 + 0.71);   // ~2.7 m
++
++                float2 wA = (nA.rg - 0.5);
++                float2 wB = (nB.rg - 0.5);
++                float2 wC = (nC.rg - 0.5);
++
++                // ---------- albedo layers (warped UVs, two scales each) ----------
++                float2 uvG1 = p * _Tiles.x + wA * 1.9;
++                float2 uvG2 = float2(p.x * 0.78 - p.y * 0.62, p.x * 0.62 + p.y * 0.78) * _Tiles.x * 0.57 + wB * 2.4 + 0.37;
++                half3 cGrass = lerp(SAMPLE_TEXTURE2D(_GrassTex, sampler_GrassTex, uvG1).rgb,
++                                    SAMPLE_TEXTURE2D(_GrassTex, sampler_GrassTex, uvG2).rgb, 0.5);
++                // low-frequency meadow colour drift: cool olive <-> sun-bleached straw-green (never saturated)
++                half drift = saturate(0.5 + (nA.r - 0.5) * 1.9 + (nB.a - 0.5) * 0.7);
++                cGrass *= lerp(half3(0.90, 0.98, 0.90), half3(1.24, 1.16, 0.92), drift);
++
++                float2 uvD1 = p * 0.31 + wB * 1.6 + 0.11;
++                half3 cDry = SAMPLE_TEXTURE2D(_DryTex, sampler_DryTex, uvD1).rgb;
++                cDry *= lerp(half3(0.86, 0.86, 0.84), half3(1.10, 1.06, 0.98), nB.r) * 1.10;
++
++                float2 uvS1 = p * _Tiles.y + wA * 1.7 + 0.53;
++                float2 uvS2 = float2(p.x * 0.64 + p.y * 0.77, -p.x * 0.77 + p.y * 0.64) * _Tiles.y * 0.49 + wC * 1.5;
++                half3 cSoil = lerp(SAMPLE_TEXTURE2D(_SoilTex, sampler_SoilTex, uvS1).rgb,
++                                   SAMPLE_TEXTURE2D(_SoilTex, sampler_SoilTex, uvS2).rgb, 0.45);
++                cSoil *= lerp(half3(0.86, 0.82, 0.76), half3(1.08, 1.04, 0.96), nB.g);
++
++                float2 uvV1 = p * _Tiles.z + wA * 1.4 + 0.29;
++                half3 cGravel = SAMPLE_TEXTURE2D(_GravelTex, sampler_GravelTex, uvV1).rgb;
++                cGravel *= lerp(half3(0.86, 0.84, 0.80), half3(1.06, 1.04, 1.00), nB.b);
++
++                float2 uvR1 = p * _Tiles.w + wA * 1.2 + 0.41;
++                half3 cRoad = SAMPLE_TEXTURE2D(_RoadTex, sampler_RoadTex, uvR1).rgb;
++                cRoad *= lerp(half3(0.90, 0.86, 0.80), half3(1.10, 1.04, 0.94), nB.r);
++
++                float2 uvL1 = p * 0.44 + wB * 1.3 + 0.19;
++                half3 cLitter = SAMPLE_TEXTURE2D(_LitterTex, sampler_LitterTex, uvL1).rgb;
++                cLitter *= lerp(half3(0.80, 0.80, 0.80), half3(1.14, 1.08, 1.00), nA.g) * 1.30;
++
++                // ---------- layer weights ----------
++                half aDry    = saturate((zm.a - 0.42) * 1.55 + (nB.r - 0.5) * 0.60);
++                half aSoil   = saturate(zm.b * 1.25 + (nC.g - 0.5) * 0.35);
++                half aYard   = saturate(zm.r * 1.10 + (nC.b - 0.5) * 0.30);
++                half aLitter = saturate(gm.a * _LayerStrength.w * (0.70 + 0.55 * nC.r));
++                half aWet    = saturate(zm.g * 1.15 * (0.65 + 0.6 * nC.g));
++                half aScorch = saturate(gm.b * _LayerStrength.z * (0.70 + 0.55 * nB.g));
++                half aDitch  = saturate(gm.g * _LayerStrength.y * (0.75 + 0.45 * nC.r));
++                half aHalo   = saturate(gm.r * _LayerStrength.x * (0.80 + 0.40 * nC.g));
++
++                half3 col = lerp(cGrass, cDry, aDry);
++                col = lerp(col, cSoil, aSoil);
++                col = lerp(col, cGravel, aYard);
++                col = lerp(col, cLitter, aLitter);
++                // damp mud: dark soil with a cooler brown cast
++                half3 cWet = cSoil * half3(0.52, 0.56, 0.58);
++                col = lerp(col, cWet, aWet);
++                // scorch: charred earth
++                half3 cScorch = cSoil * half3(0.26, 0.23, 0.21);
++                col = lerp(col, cScorch, aScorch);
++                // ditch: wet dark silt lining
++                half3 cDitch = cSoil * half3(0.34, 0.35, 0.34);
++                col = lerp(col, cDitch, aDitch);
++                // road dust halo: compacted earth fading out into grass
++                col = lerp(col, lerp(cSoil, cRoad, 0.5) * 0.98, aHalo);
++
++                col *= _BaseColor.rgb;
++
++                // ---------- normal ----------
++                half3 nG = UnpackNormalScale(SAMPLE_TEXTURE2D(_GrassNormal, sampler_GrassNormal, uvG1), _NormalStrength);
++                half3 nG2 = UnpackNormalScale(SAMPLE_TEXTURE2D(_GrassNormal, sampler_GrassNormal, uvG2), _NormalStrength);
++                half3 nS = UnpackNormalScale(SAMPLE_TEXTURE2D(_SoilNormal, sampler_SoilNormal, uvS1), _NormalStrength * 1.25);
++                half3 nMix = lerp(lerp(nG, nG2, 0.5), nS, saturate(aSoil + aWet + aScorch * 0.6 + aDitch + aHalo * 0.5));
++                nMix = normalize(nMix + half3(0, 0, 0.35));
++
++                half3 N = normalize(IN.normalWS);
++                half3 T = normalize(half3(1, 0, 0) - N * N.x + half3(1e-4, 0, 0));
++                half3 B = normalize(cross(N, T));
++                half3 nWS = normalize(nMix.x * T + nMix.y * B + nMix.z * N);
++
++                Light mainLight = GetMainLight(TransformWorldToShadowCoord(IN.positionWS));
++                half ndl = saturate(dot(nWS, mainLight.direction));
++                half atten = mainLight.shadowAttenuation * mainLight.distanceAttenuation;
++                half3 ambient = SampleSH(half3(0, 1, 0)) * _AmbientScale;
++
++                half3 lit = col * (mainLight.color * (ndl * atten * 0.95) + ambient);
++
++                // damp mud / ditch: slightly stronger rough sheen only where wet
++                half3 V = normalize(GetWorldSpaceViewDir(IN.positionWS));
++                half3 H = normalize(mainLight.direction + V);
++                half spec = pow(saturate(dot(nWS, H)), 22.0) * (0.02 + 0.10 * saturate(aWet + aDitch * 0.8));
++                lit += mainLight.color * spec * atten;
++
++                half4 outc = half4(lit, 1.0);
++                outc.rgb = MixFog(outc.rgb, IN.fogFactor);
++                return outc;
++            }
++            ENDHLSL
++        }
++
++        Pass
++        {
++            Name "DepthOnly"
++            Tags { "LightMode" = "DepthOnly" }
++            ZWrite On
++            ColorMask R
++            HLSLPROGRAM
++            #pragma vertex vert
++            #pragma fragment frag
++            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
++            struct Attributes { float4 positionOS : POSITION; };
++            struct Varyings { float4 positionCS : SV_POSITION; };
++            Varyings vert(Attributes IN) { Varyings OUT; OUT.positionCS = TransformObjectToHClip(IN.positionOS.xyz); return OUT; }
++            half4 frag(Varyings IN) : SV_Target { return 0; }
++            ENDHLSL
++        }
++    }
++    FallBack "Universal Render Pipeline/Lit"
++}
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/GRGroundV9.shader.meta b/Assets/GreyRidge/Art/Resources/P1Battlefield/GRGroundV9.shader.meta
+new file mode 100644
+index 0000000..2bdd402
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/GRGroundV9.shader.meta
+@@ -0,0 +1,10 @@
++fileFormatVersion: 2
++guid: 6de68c470fbc5ed4b9b0d37e1db89cb8
++ShaderImporter:
++  externalObjects: {}
++  defaultTextures: []
++  nonModifiableTextures: []
++  ignoreFastBuildMode: 0
++  userData: 
++  assetBundleName: 
++  assetBundleVariant: 
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_DryGrass_Color.jpg b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_DryGrass_Color.jpg
+new file mode 100644
+index 0000000..219eddb
+Binary files /dev/null and b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_DryGrass_Color.jpg differ
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_DryGrass_Color.jpg.meta b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_DryGrass_Color.jpg.meta
+new file mode 100644
+index 0000000..aa31dd1
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_DryGrass_Color.jpg.meta
+@@ -0,0 +1,133 @@
++fileFormatVersion: 2
++guid: 13da5d6ebd47d06489bb6ebc984262de
++TextureImporter:
++  internalIDToNameTable: []
++  externalObjects: {}
++  serializedVersion: 13
++  mipmaps:
++    mipMapMode: 0
++    enableMipMap: 1
++    sRGBTexture: 1
++    linearTexture: 0
++    fadeOut: 0
++    borderMipMap: 0
++    mipMapsPreserveCoverage: 0
++    alphaTestReferenceValue: 0.5
++    mipMapFadeDistanceStart: 1
++    mipMapFadeDistanceEnd: 3
++  bumpmap:
++    convertToNormalMap: 0
++    externalNormalMap: 0
++    heightScale: 0.25
++    normalMapFilter: 0
++    flipGreenChannel: 0
++  isReadable: 0
++  streamingMipmaps: 0
++  streamingMipmapsPriority: 0
++  vTOnly: 0
++  ignoreMipmapLimit: 0
++  grayScaleToAlpha: 0
++  generateCubemap: 6
++  cubemapConvolution: 0
++  seamlessCubemap: 0
++  textureFormat: 1
++  maxTextureSize: 2048
++  textureSettings:
++    serializedVersion: 2
++    filterMode: 1
++    aniso: 1
++    mipBias: 0
++    wrapU: 0
++    wrapV: 0
++    wrapW: 0
++  nPOTScale: 1
++  lightmap: 0
++  compressionQuality: 50
++  spriteMode: 0
++  spriteExtrude: 1
++  spriteMeshType: 1
++  alignment: 0
++  spritePivot: {x: 0.5, y: 0.5}
++  spritePixelsToUnits: 100
++  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
++  spriteGenerateFallbackPhysicsShape: 1
++  alphaUsage: 1
++  alphaIsTransparency: 0
++  spriteTessellationMethod: 0
++  spriteTessellationDetail: -1
++  spriteGeometrySubdivision: -1
++  textureType: 0
++  textureShape: 1
++  singleChannelComponent: 0
++  flipbookRows: 1
++  flipbookColumns: 1
++  maxTextureSizeSet: 0
++  compressionQualitySet: 0
++  textureFormatSet: 0
++  ignorePngGamma: 0
++  applyGammaDecoding: 0
++  swizzle: 50462976
++  cookieLightType: 0
++  platformSettings:
++  - serializedVersion: 4
++    buildTarget: DefaultTexturePlatform
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Standalone
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Android
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  spriteSheet:
++    serializedVersion: 2
++    sprites: []
++    outline: []
++    customData: 
++    physicsShape: []
++    bones: []
++    spriteID: 
++    internalID: 0
++    vertices: []
++    indices: 
++    edges: []
++    weights: []
++    secondaryTextures: []
++    spriteCustomMetadata:
++      entries: []
++    nameFileIdTable: {}
++  mipmapLimitGroupName: 
++  pSDRemoveMatte: 0
++  userData: 
++  assetBundleName: 
++  assetBundleVariant: 
++  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_GroundMask.png b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_GroundMask.png
+new file mode 100644
+index 0000000..9c360b7
+Binary files /dev/null and b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_GroundMask.png differ
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_GroundMask.png.meta b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_GroundMask.png.meta
+new file mode 100644
+index 0000000..d7f3521
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_GroundMask.png.meta
+@@ -0,0 +1,133 @@
++fileFormatVersion: 2
++guid: 940274249f5e1184e9461e63ab4ec1eb
++TextureImporter:
++  internalIDToNameTable: []
++  externalObjects: {}
++  serializedVersion: 13
++  mipmaps:
++    mipMapMode: 0
++    enableMipMap: 1
++    sRGBTexture: 1
++    linearTexture: 0
++    fadeOut: 0
++    borderMipMap: 0
++    mipMapsPreserveCoverage: 0
++    alphaTestReferenceValue: 0.5
++    mipMapFadeDistanceStart: 1
++    mipMapFadeDistanceEnd: 3
++  bumpmap:
++    convertToNormalMap: 0
++    externalNormalMap: 0
++    heightScale: 0.25
++    normalMapFilter: 0
++    flipGreenChannel: 0
++  isReadable: 0
++  streamingMipmaps: 0
++  streamingMipmapsPriority: 0
++  vTOnly: 0
++  ignoreMipmapLimit: 0
++  grayScaleToAlpha: 0
++  generateCubemap: 6
++  cubemapConvolution: 0
++  seamlessCubemap: 0
++  textureFormat: 1
++  maxTextureSize: 2048
++  textureSettings:
++    serializedVersion: 2
++    filterMode: 1
++    aniso: 1
++    mipBias: 0
++    wrapU: 0
++    wrapV: 0
++    wrapW: 0
++  nPOTScale: 1
++  lightmap: 0
++  compressionQuality: 50
++  spriteMode: 0
++  spriteExtrude: 1
++  spriteMeshType: 1
++  alignment: 0
++  spritePivot: {x: 0.5, y: 0.5}
++  spritePixelsToUnits: 100
++  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
++  spriteGenerateFallbackPhysicsShape: 1
++  alphaUsage: 1
++  alphaIsTransparency: 0
++  spriteTessellationMethod: 0
++  spriteTessellationDetail: -1
++  spriteGeometrySubdivision: -1
++  textureType: 0
++  textureShape: 1
++  singleChannelComponent: 0
++  flipbookRows: 1
++  flipbookColumns: 1
++  maxTextureSizeSet: 0
++  compressionQualitySet: 0
++  textureFormatSet: 0
++  ignorePngGamma: 0
++  applyGammaDecoding: 0
++  swizzle: 50462976
++  cookieLightType: 0
++  platformSettings:
++  - serializedVersion: 4
++    buildTarget: DefaultTexturePlatform
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Standalone
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Android
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  spriteSheet:
++    serializedVersion: 2
++    sprites: []
++    outline: []
++    customData: 
++    physicsShape: []
++    bones: []
++    spriteID: 
++    internalID: 0
++    vertices: []
++    indices: 
++    edges: []
++    weights: []
++    secondaryTextures: []
++    spriteCustomMetadata:
++      entries: []
++    nameFileIdTable: {}
++  mipmapLimitGroupName: 
++  pSDRemoveMatte: 0
++  userData: 
++  assetBundleName: 
++  assetBundleVariant: 
++  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Litter_Color.jpg b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Litter_Color.jpg
+new file mode 100644
+index 0000000..ef19aae
+Binary files /dev/null and b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Litter_Color.jpg differ
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Litter_Color.jpg.meta b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Litter_Color.jpg.meta
+new file mode 100644
+index 0000000..b0d436e
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Litter_Color.jpg.meta
+@@ -0,0 +1,133 @@
++fileFormatVersion: 2
++guid: 437dc18765b47b7428d31de24034fb56
++TextureImporter:
++  internalIDToNameTable: []
++  externalObjects: {}
++  serializedVersion: 13
++  mipmaps:
++    mipMapMode: 0
++    enableMipMap: 1
++    sRGBTexture: 1
++    linearTexture: 0
++    fadeOut: 0
++    borderMipMap: 0
++    mipMapsPreserveCoverage: 0
++    alphaTestReferenceValue: 0.5
++    mipMapFadeDistanceStart: 1
++    mipMapFadeDistanceEnd: 3
++  bumpmap:
++    convertToNormalMap: 0
++    externalNormalMap: 0
++    heightScale: 0.25
++    normalMapFilter: 0
++    flipGreenChannel: 0
++  isReadable: 0
++  streamingMipmaps: 0
++  streamingMipmapsPriority: 0
++  vTOnly: 0
++  ignoreMipmapLimit: 0
++  grayScaleToAlpha: 0
++  generateCubemap: 6
++  cubemapConvolution: 0
++  seamlessCubemap: 0
++  textureFormat: 1
++  maxTextureSize: 2048
++  textureSettings:
++    serializedVersion: 2
++    filterMode: 1
++    aniso: 1
++    mipBias: 0
++    wrapU: 0
++    wrapV: 0
++    wrapW: 0
++  nPOTScale: 1
++  lightmap: 0
++  compressionQuality: 50
++  spriteMode: 0
++  spriteExtrude: 1
++  spriteMeshType: 1
++  alignment: 0
++  spritePivot: {x: 0.5, y: 0.5}
++  spritePixelsToUnits: 100
++  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
++  spriteGenerateFallbackPhysicsShape: 1
++  alphaUsage: 1
++  alphaIsTransparency: 0
++  spriteTessellationMethod: 0
++  spriteTessellationDetail: -1
++  spriteGeometrySubdivision: -1
++  textureType: 0
++  textureShape: 1
++  singleChannelComponent: 0
++  flipbookRows: 1
++  flipbookColumns: 1
++  maxTextureSizeSet: 0
++  compressionQualitySet: 0
++  textureFormatSet: 0
++  ignorePngGamma: 0
++  applyGammaDecoding: 0
++  swizzle: 50462976
++  cookieLightType: 0
++  platformSettings:
++  - serializedVersion: 4
++    buildTarget: DefaultTexturePlatform
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Standalone
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Android
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  spriteSheet:
++    serializedVersion: 2
++    sprites: []
++    outline: []
++    customData: 
++    physicsShape: []
++    bones: []
++    spriteID: 
++    internalID: 0
++    vertices: []
++    indices: 
++    edges: []
++    weights: []
++    secondaryTextures: []
++    spriteCustomMetadata:
++      entries: []
++    nameFileIdTable: {}
++  mipmapLimitGroupName: 
++  pSDRemoveMatte: 0
++  userData: 
++  assetBundleName: 
++  assetBundleVariant: 
++  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Noise.png b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Noise.png
+new file mode 100644
+index 0000000..0c6ff7c
+Binary files /dev/null and b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Noise.png differ
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Noise.png.meta b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Noise.png.meta
+new file mode 100644
+index 0000000..49af1cd
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_Noise.png.meta
+@@ -0,0 +1,133 @@
++fileFormatVersion: 2
++guid: d5e70941043e3ee4094828ca5aa6082a
++TextureImporter:
++  internalIDToNameTable: []
++  externalObjects: {}
++  serializedVersion: 13
++  mipmaps:
++    mipMapMode: 0
++    enableMipMap: 1
++    sRGBTexture: 1
++    linearTexture: 0
++    fadeOut: 0
++    borderMipMap: 0
++    mipMapsPreserveCoverage: 0
++    alphaTestReferenceValue: 0.5
++    mipMapFadeDistanceStart: 1
++    mipMapFadeDistanceEnd: 3
++  bumpmap:
++    convertToNormalMap: 0
++    externalNormalMap: 0
++    heightScale: 0.25
++    normalMapFilter: 0
++    flipGreenChannel: 0
++  isReadable: 0
++  streamingMipmaps: 0
++  streamingMipmapsPriority: 0
++  vTOnly: 0
++  ignoreMipmapLimit: 0
++  grayScaleToAlpha: 0
++  generateCubemap: 6
++  cubemapConvolution: 0
++  seamlessCubemap: 0
++  textureFormat: 1
++  maxTextureSize: 2048
++  textureSettings:
++    serializedVersion: 2
++    filterMode: 1
++    aniso: 1
++    mipBias: 0
++    wrapU: 0
++    wrapV: 0
++    wrapW: 0
++  nPOTScale: 1
++  lightmap: 0
++  compressionQuality: 50
++  spriteMode: 0
++  spriteExtrude: 1
++  spriteMeshType: 1
++  alignment: 0
++  spritePivot: {x: 0.5, y: 0.5}
++  spritePixelsToUnits: 100
++  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
++  spriteGenerateFallbackPhysicsShape: 1
++  alphaUsage: 1
++  alphaIsTransparency: 0
++  spriteTessellationMethod: 0
++  spriteTessellationDetail: -1
++  spriteGeometrySubdivision: -1
++  textureType: 0
++  textureShape: 1
++  singleChannelComponent: 0
++  flipbookRows: 1
++  flipbookColumns: 1
++  maxTextureSizeSet: 0
++  compressionQualitySet: 0
++  textureFormatSet: 0
++  ignorePngGamma: 0
++  applyGammaDecoding: 0
++  swizzle: 50462976
++  cookieLightType: 0
++  platformSettings:
++  - serializedVersion: 4
++    buildTarget: DefaultTexturePlatform
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Standalone
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Android
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  spriteSheet:
++    serializedVersion: 2
++    sprites: []
++    outline: []
++    customData: 
++    physicsShape: []
++    bones: []
++    spriteID: 
++    internalID: 0
++    vertices: []
++    indices: 
++    edges: []
++    weights: []
++    secondaryTextures: []
++    spriteCustomMetadata:
++      entries: []
++    nameFileIdTable: {}
++  mipmapLimitGroupName: 
++  pSDRemoveMatte: 0
++  userData: 
++  assetBundleName: 
++  assetBundleVariant: 
++  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_ZoneMask.png b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_ZoneMask.png
+new file mode 100644
+index 0000000..e9191d7
+Binary files /dev/null and b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_ZoneMask.png differ
+diff --git a/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_ZoneMask.png.meta b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_ZoneMask.png.meta
+new file mode 100644
+index 0000000..d726cdf
+--- /dev/null
++++ b/Assets/GreyRidge/Art/Resources/P1Battlefield/Tex_R7_ZoneMask.png.meta
+@@ -0,0 +1,133 @@
++fileFormatVersion: 2
++guid: d5fd72c885a410142a26f7cbe03994a3
++TextureImporter:
++  internalIDToNameTable: []
++  externalObjects: {}
++  serializedVersion: 13
++  mipmaps:
++    mipMapMode: 0
++    enableMipMap: 1
++    sRGBTexture: 1
++    linearTexture: 0
++    fadeOut: 0
++    borderMipMap: 0
++    mipMapsPreserveCoverage: 0
++    alphaTestReferenceValue: 0.5
++    mipMapFadeDistanceStart: 1
++    mipMapFadeDistanceEnd: 3
++  bumpmap:
++    convertToNormalMap: 0
++    externalNormalMap: 0
++    heightScale: 0.25
++    normalMapFilter: 0
++    flipGreenChannel: 0
++  isReadable: 0
++  streamingMipmaps: 0
++  streamingMipmapsPriority: 0
++  vTOnly: 0
++  ignoreMipmapLimit: 0
++  grayScaleToAlpha: 0
++  generateCubemap: 6
++  cubemapConvolution: 0
++  seamlessCubemap: 0
++  textureFormat: 1
++  maxTextureSize: 2048
++  textureSettings:
++    serializedVersion: 2
++    filterMode: 1
++    aniso: 1
++    mipBias: 0
++    wrapU: 0
++    wrapV: 0
++    wrapW: 0
++  nPOTScale: 1
++  lightmap: 0
++  compressionQuality: 50
++  spriteMode: 0
++  spriteExtrude: 1
++  spriteMeshType: 1
++  alignment: 0
++  spritePivot: {x: 0.5, y: 0.5}
++  spritePixelsToUnits: 100
++  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
++  spriteGenerateFallbackPhysicsShape: 1
++  alphaUsage: 1
++  alphaIsTransparency: 0
++  spriteTessellationMethod: 0
++  spriteTessellationDetail: -1
++  spriteGeometrySubdivision: -1
++  textureType: 0
++  textureShape: 1
++  singleChannelComponent: 0
++  flipbookRows: 1
++  flipbookColumns: 1
++  maxTextureSizeSet: 0
++  compressionQualitySet: 0
++  textureFormatSet: 0
++  ignorePngGamma: 0
++  applyGammaDecoding: 0
++  swizzle: 50462976
++  cookieLightType: 0
++  platformSettings:
++  - serializedVersion: 4
++    buildTarget: DefaultTexturePlatform
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Standalone
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  - serializedVersion: 4
++    buildTarget: Android
++    maxTextureSize: 2048
++    resizeAlgorithm: 0
++    textureFormat: -1
++    textureCompression: 1
++    compressionQuality: 50
++    crunchedCompression: 0
++    allowsAlphaSplitting: 0
++    overridden: 0
++    ignorePlatformSupport: 0
++    androidETC2FallbackOverride: 0
++    forceMaximumCompressionQuality_BC6H_BC7: 0
++  spriteSheet:
++    serializedVersion: 2
++    sprites: []
++    outline: []
++    customData: 
++    physicsShape: []
++    bones: []
++    spriteID: 
++    internalID: 0
++    vertices: []
++    indices: 
++    edges: []
++    weights: []
++    secondaryTextures: []
++    spriteCustomMetadata:
++      entries: []
++    nameFileIdTable: {}
++  mipmapLimitGroupName: 
++  pSDRemoveMatte: 0
++  userData: 
++  assetBundleName: 
++  assetBundleVariant: 
++  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+index 955b267..176d7fa 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+@@ -250,6 +250,9 @@ namespace GreyRidge.P1
+                 // GR-DEV-01 R6-ART-REWORK-01：优先使用 V8.1 四层平铺 PBR 地表（草/土/砾石/道路 + V8 布局权重 + 主光阴影），
+                 // 上述 V8/V7/V6 资源与 ApplyGroundPbr 回退路径完整保留。
+                 TryApplyGroundV81(matGround);
++                // GR-DEV-01 R6-ART-REWORK-06-STAGE21：V9 多层地貌地表（草地/枯草/裸土/砾石/林下落叶/道路尘化 + 路肩晕/沟渠/焦土/院落权重），
++                // 在 V8.1 之后覆盖；资源或 shader 缺失时保持 V8.1（回退安全）。
++                TryApplyGroundV9(matGround);
+             }
+             else matGround = Lit("Art_Ground", Color.white, 0f, 0.05f, MakeGroundTexture(), 4f);
+             matCrater = Lit("Art_Crater", new Color(0.32f, 0.26f, 0.19f), 0f, 0.05f, null, 1f);
+@@ -477,6 +480,53 @@ namespace GreyRidge.P1
+             return true;
+         }
+ 
++        private static bool groundV9Applied;
++        public static bool GroundV9Applied { get { return groundV9Applied; } }
++
++        /// <summary>GR-DEV-01 R6-ART-REWORK-06-STAGE21：地表 V9 六层地貌材质。
++        /// 复用 V8.1 的四张 1K CC0 平铺贴图（草/土/砾石/路），叠加离线烘焙的 R7 掩码（路肩尘化晕 / 路侧沟渠 / 焦土 / 林下落叶 与 院落压实 / 潮湿泥地 / 裸土 / 枯草）
++        /// 与世界空间可平铺噪声（打破 V8.1 的规则条纹）。仅替换地表材质，不改地形网格/高度/碰撞/寻路。资源缺失返回 false 保持 V8.1。</summary>
++        private bool TryApplyGroundV9(Material m)
++        {
++            groundV9Applied = false;
++            if (m == null) return false;
++            // 与 EnvWater 相同做法：shader 放在 Resources/P1Battlefield 下随包加载（自定义 shader 未进 Always Included、Shader.Find 在 Player 中会被裁剪）。
++            Shader sh = Resources.Load<Shader>("P1Battlefield/GRGroundV9");
++            if (sh == null) sh = Shader.Find("GreyRidge/GroundV9");
++            if (sh == null) return false;
++            Texture2D gmask = Resources.Load<Texture2D>(ResDir + "Tex_R7_GroundMask");
++            Texture2D zmask = Resources.Load<Texture2D>(ResDir + "Tex_R7_ZoneMask");
++            Texture2D noise = Resources.Load<Texture2D>(ResDir + "Tex_R7_Noise");
++            Texture2D dry = Resources.Load<Texture2D>(ResDir + "Tex_R7_DryGrass_Color");
++            Texture2D litter = Resources.Load<Texture2D>(ResDir + "Tex_R7_Litter_Color");
++            Texture2D grassC = Resources.Load<Texture2D>(ResDir + "Tex_R6Rework_Grass_Color");
++            Texture2D grassN = Resources.Load<Texture2D>(ResDir + "Tex_R6Rework_Grass_NormalGL");
++            Texture2D soilC = Resources.Load<Texture2D>(ResDir + "Tex_R6Rework_Soil_Color");
++            Texture2D soilN = Resources.Load<Texture2D>(ResDir + "Tex_R6Rework_Soil_NormalGL");
++            Texture2D gravelC = Resources.Load<Texture2D>(ResDir + "Tex_R6Rework_Gravel_Color");
++            Texture2D roadC = Resources.Load<Texture2D>(ResDir + "Tex_R6Rework_Road_Color");
++            if (gmask == null || zmask == null || noise == null || dry == null || litter == null || grassC == null || soilC == null || gravelC == null || roadC == null) return false;
++            m.shader = sh;
++            m.name = "R6Rework_GroundV9";
++            m.SetTexture("_GroundMask", gmask);
++            m.SetTexture("_ZoneMask", zmask);
++            m.SetTexture("_NoiseTex", noise);
++            m.SetTexture("_GrassTex", grassC); m.SetTexture("_GrassNormal", grassN);
++            m.SetTexture("_DryTex", dry);
++            m.SetTexture("_SoilTex", soilC); m.SetTexture("_SoilNormal", soilN);
++            m.SetTexture("_GravelTex", gravelC);
++            m.SetTexture("_RoadTex", roadC);
++            m.SetTexture("_LitterTex", litter);
++            m.SetColor("_BaseColor", new Color(1.10f, 1.08f, 1.04f, 1f));
++            m.SetVector("_Tiles", new Vector4(0.34f, 0.27f, 0.42f, 0.24f));
++            m.SetVector("_WorldMin", new Vector4(TerrainX0, TerrainZ0, TerrainX1 - TerrainX0, TerrainZ1 - TerrainZ0));
++            m.SetVector("_LayerStrength", new Vector4(0.90f, 1.50f, 1.25f, 1.10f));
++            m.SetFloat("_NormalStrength", 0.55f);
++            m.SetFloat("_AmbientScale", 0.95f);
++            groundV9Applied = true;
++            return true;
++        }
++
+         // ------------------------------------------------------------------ materials / meshes
+ 
+         private Material Lit(string name, Color c, float metallic, float smooth, Texture2D tex, float tiling)
+@@ -853,6 +903,7 @@ namespace GreyRidge.P1
+         /// 纯渲染层：不写入任何碰撞体，单位移动/炮弹落点/建筑放置继续只读纯函数 P1Terrain.HeightAt，数值不变。</summary>
+         private string GroundTexTag()
+         {
++            if (matGround != null && groundV9Applied) return "GroundV9(" + matGround.name + ")";
+             Texture bt = (matGround != null && matGround.HasProperty("_BaseMap")) ? matGround.GetTexture("_BaseMap") : null;
+             if (bt == null && matGround != null && matGround.HasProperty("_MacroMap")) bt = matGround.GetTexture("_MacroMap");
+             return bt != null ? bt.name : "null";

@@ -1,0 +1,17 @@
+4effed35506050efc122db5b130668d19caf8863
+GR-DEV-01-ROUND6-ART-REWORK-06-STAGE21 : GroundV9 layered terrain shader + R7 baked masks/textures (road halo, ditch, scorch, litter, yard, wet, bare, dry)
+
+ .../Art/Resources/P1Battlefield/GRGroundV9.shader  | 221 +++++++++++++++++++++
+ .../Resources/P1Battlefield/GRGroundV9.shader.meta |  10 +
+ .../P1Battlefield/Tex_R7_DryGrass_Color.jpg        | Bin 0 -> 41194 bytes
+ .../P1Battlefield/Tex_R7_DryGrass_Color.jpg.meta   | 133 +++++++++++++
+ .../Resources/P1Battlefield/Tex_R7_GroundMask.png  | Bin 0 -> 286919 bytes
+ .../P1Battlefield/Tex_R7_GroundMask.png.meta       | 133 +++++++++++++
+ .../P1Battlefield/Tex_R7_Litter_Color.jpg          | Bin 0 -> 49657 bytes
+ .../P1Battlefield/Tex_R7_Litter_Color.jpg.meta     | 133 +++++++++++++
+ .../Art/Resources/P1Battlefield/Tex_R7_Noise.png   | Bin 0 -> 506481 bytes
+ .../Resources/P1Battlefield/Tex_R7_Noise.png.meta  | 133 +++++++++++++
+ .../Resources/P1Battlefield/Tex_R7_ZoneMask.png    | Bin 0 -> 518835 bytes
+ .../P1Battlefield/Tex_R7_ZoneMask.png.meta         | 133 +++++++++++++
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         |  51 +++++
+ 13 files changed, 947 insertions(+)
