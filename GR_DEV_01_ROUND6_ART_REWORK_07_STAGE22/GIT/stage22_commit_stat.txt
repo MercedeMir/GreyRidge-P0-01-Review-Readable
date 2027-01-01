@@ -1,0 +1,6 @@
+0db24969e2e53b0cac0e3f21acc8c8f64a388002
+GR-DEV-01-ROUND6-ART-REWORK-07-STAGE22 : 3 conifer crown variants (irregular spruce / umbrella pine / broad broken-top fir), grass clumps 420->760
+
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         |  3 ++-
+ Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs  | 27 ++++++++++++++++++++--
+ 2 files changed, 27 insertions(+), 3 deletions(-)
