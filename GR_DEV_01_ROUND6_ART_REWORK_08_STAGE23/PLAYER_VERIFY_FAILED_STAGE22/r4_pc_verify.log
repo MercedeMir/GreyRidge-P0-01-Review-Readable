@@ -1,0 +1,42 @@
+BOOT unity=6000.7.0f1 version=0.45 platform=WindowsPlayer gfx=NVIDIA Quadro K4100M api=Direct3D11 quality=PC rp=PC_RPAsset screen=1920x1080 scene=00_MainMenu
+SHOT pc_r4_01_mainmenu ok=True bytes=56047
+MAINMENU scene=00_MainMenu
+INPUT_ISOLATION enabled=true disabledInputModules=1 (real mouse/keyboard ignored; UI clicks use P1UgUiLayer.ClickButton direct dispatch)
+CHECK scene_loaded=ok activeScene=01_GreyboxBattle
+CHECK ugui_active_default=ok layout=pc screen=1920x1080 (no -p1ugui arg required)
+CHECK icon_set_14_required=ok required=14 version=2
+CHECK pc_ui_default_without_p1ugui_arg=ok commandLineHasP1ugui=False
+INITIAL_BUILDINGS Blue_HQ:总部:state=2:variant=@32,58 | Red_HQ:总部:state=2:variant=@88,58
+PERF {"scenario":"idle_base","frames":895,"wallSec":15.0111,"fps":59.6224,"frameAvgMs":16.7722,"frameMaxMs":18.1062,"frameMinMs":16.5617,"maxFrameIndex":877,"maxFrameRelSec":14.7064,"longestFrames":[{"frameIndex":877,"deltaMs":18.1062,"isMax":true,"tRelSec":14.7064},{"frameIndex":126,"deltaMs":18.0213},{"frameIndex":26,"deltaMs":17.8431},{"frameIndex":610,"deltaMs":17.7481},{"frameIndex":890,"deltaMs":17.6497}],"rawCsv":"perf_raw_idle_base.csv","mainThreadMs":16.7722,"mainThreadSamples":895,"mainThreadSource":"ProfilerRecorder:Internal/Main Thread (ns->ms)","cpuFrameTimeMs":16.777,"cpuFrameTimeSamples":895,"cpuFrameTimeSource":"FrameTimingManager.GetLatestTimings.cpuFrameTime[0] per frame","gpuFrameTimeMs":15.0077,"gpuFrameTimeSamples":895,"gpuFrameTimeSource":"FrameTimingManager.GetLatestTimings.gpuFrameTime[0] per frame","gcAllocBytesAvg":-1,"gcAllocBytesMax":0,"gcAllocSamples":0,"gcAllocSource":"ProfilerRecorder:Memory/GC Allocated In Frame","drawCalls":764.4223,"drawCallsSamples":895,"drawCallsSource":"ProfilerRecorder:Render/Draw Calls Count","setPassCalls":75.9363,"setPassCallsSamples":895,"setPassCallsSource":"ProfilerRecorder:Render/SetPass Calls Count","triangles":3616596.6939,"trianglesSamples":895,"trianglesSource":"ProfilerRecorder:Render/Triangles Count","textureMemoryBytes":-1,"textureMemoryMinBytes":-1,"textureMemoryMaxBytes":-1,"textureMemorySamples":0,"textureMemorySource":"ProfilerRecorder:Memory/Texture Memory","totalAllocatedBytesMax":383451494,"totalReservedBytesMax":597491712,"monoUsedBytesMax":19439616,"graphicsDriverAllocatedBytesMax":0,"memorySnapshotSource":"Profiler.GetTotalAllocatedMemoryLong/GetTotalReservedMemoryLong/GetMonoUsedSizeLong/GetAllocatedMemoryForGraphicsDriver (per-frame max)","activeRenderers":551,"distinctMaterials":198,"screen":"1920x1080","lodBias":2}
+SHOT pc_r4_02_battle_initial ok=True bytes=3308726
+TEST_SUPPLY_INJECTED blue=1500 red=1500 (test-only)
+PLACE fob at=48,47 target=48,47 ring=0 state=2
+PLACE armor_factory at=34.75,65.5 target=34.75,65.5 ring=0 state=2
+PLACE artillery_factory at=48,58 target=48,58 ring=0 state=2
+PLACE research_center at=25.87,52.86 target=25.87,52.86 ring=0 state=2
+CHECK armor_factory_built=ok Blue_ArmorFactory state=2
+CHECK armor_r53_variant=ok variant=R5_3
+CHECK old_capture_spot_blocked=ok 40,64 valid=False reason=overlaps_env_prop
+PERF {"scenario":"multi_building","frames":716,"wallSec":12.0111,"fps":59.6114,"frameAvgMs":16.7753,"frameMaxMs":19.3564,"frameMinMs":16.6495,"maxFrameIndex":391,"maxFrameRelSec":6.5588,"longestFrames":[{"frameIndex":391,"deltaMs":19.3564,"isMax":true,"tRelSec":6.5588},{"frameIndex":279,"deltaMs":17.5939},{"frameIndex":97,"deltaMs":17.5434},{"frameIndex":243,"deltaMs":17.5408},{"frameIndex":80,"deltaMs":17.462}],"rawCsv":"perf_raw_multi_building.csv","mainThreadMs":16.7687,"mainThreadSamples":716,"mainThreadSource":"ProfilerRecorder:Internal/Main Thread (ns->ms)","cpuFrameTimeMs":16.7734,"cpuFrameTimeSamples":716,"cpuFrameTimeSource":"FrameTimingManager.GetLatestTimings.cpuFrameTime[0] per frame","gpuFrameTimeMs":15.9747,"gpuFrameTimeSamples":716,"gpuFrameTimeSource":"FrameTimingManager.GetLatestTimings.gpuFrameTime[0] per frame","gcAllocBytesAvg":-1,"gcAllocBytesMax":0,"gcAllocSamples":0,"gcAllocSource":"ProfilerRecorder:Memory/GC Allocated In Frame","drawCalls":907.3128,"drawCallsSamples":716,"drawCallsSource":"ProfilerRecorder:Render/Draw Calls Count","setPassCalls":124.2109,"setPassCallsSamples":716,"setPassCallsSource":"ProfilerRecorder:Render/SetPass Calls Count","triangles":3797103.9832,"trianglesSamples":716,"trianglesSource":"ProfilerRecorder:Render/Triangles Count","textureMemoryBytes":-1,"textureMemoryMinBytes":-1,"textureMemoryMaxBytes":-1,"textureMemorySamples":0,"textureMemorySource":"ProfilerRecorder:Memory/Texture Memory","totalAllocatedBytesMax":385548725,"totalReservedBytesMax":597491712,"monoUsedBytesMax":19750912,"graphicsDriverAllocatedBytesMax":0,"memorySnapshotSource":"Profiler.GetTotalAllocatedMemoryLong/GetTotalReservedMemoryLong/GetMonoUsedSizeLong/GetAllocatedMemoryForGraphicsDriver (per-frame max)","activeRenderers":588,"distinctMaterials":227,"screen":"1920x1080","lodBias":2}
+SHOT pc_r4_03_multi_building ok=True bytes=3383868
+CLICK pc_squad_btn handled=True
+CHECK ui_select_squad=ok handled=True selectedSquad=0
+CLICK pc_cmd_4 handled=True
+UI_BUILDING_AFTER_CMD4 Blue_HQ
+CLICK pc_bld_cycle handled=True
+CLICK pc_bld_cycle handled=True
+CHECK ui_select_armor_factory=ok selected=Blue_ArmorFactory
+CLICK pc_bld_build handled=True
+CHECK ui_production_panel_open=ok handled=True pcPanelOpen=True
+CLICK pc_prod_tank handled=True
+CHECK ui_queue_tank=ok handled=True queue=1 head=101 supply 1230->1080
+EVENT production_window_start t=44.2653 tankQueued tick; producedTanks=0 queue=1
+PERF {"scenario":"production","frames":949,"wallSec":16.0119,"fps":59.2684,"frameAvgMs":16.8724,"frameMaxMs":37.4551,"frameMinMs":5.7147,"maxFrameIndex":9,"maxFrameRelSec":0.1835,"longestFrames":[{"frameIndex":9,"deltaMs":37.4551,"isMax":true,"tRelSec":0.1835},{"frameIndex":12,"deltaMs":32.5832},{"frameIndex":6,"deltaMs":32.0071},{"frameIndex":15,"deltaMs":26.9666},{"frameIndex":20,"deltaMs":26.2776}],"rawCsv":"perf_raw_production.csv","mainThreadMs":16.871,"mainThreadSamples":949,"mainThreadSource":"ProfilerRecorder:Internal/Main Thread (ns->ms)","cpuFrameTimeMs":16.8752,"cpuFrameTimeSamples":949,"cpuFrameTimeSource":"FrameTimingManager.GetLatestTimings.cpuFrameTime[0] per frame","gpuFrameTimeMs":15.8969,"gpuFrameTimeSamples":945,"gpuFrameTimeSource":"FrameTimingManager.GetLatestTimings.gpuFrameTime[0] per frame","gcAllocBytesAvg":-1,"gcAllocBytesMax":0,"gcAllocSamples":0,"gcAllocSource":"ProfilerRecorder:Memory/GC Allocated In Frame","drawCalls":899.2202,"drawCallsSamples":949,"drawCallsSource":"ProfilerRecorder:Render/Draw Calls Count","setPassCalls":129.3572,"setPassCallsSamples":949,"setPassCallsSource":"ProfilerRecorder:Render/SetPass Calls Count","triangles":3852160.0221,"trianglesSamples":949,"trianglesSource":"ProfilerRecorder:Render/Triangles Count","textureMemoryBytes":-1,"textureMemoryMinBytes":-1,"textureMemoryMaxBytes":-1,"textureMemorySamples":0,"textureMemorySource":"ProfilerRecorder:Memory/Texture Memory","totalAllocatedBytesMax":387342057,"totalReservedBytesMax":597491712,"monoUsedBytesMax":19972096,"graphicsDriverAllocatedBytesMax":0,"memorySnapshotSource":"Profiler.GetTotalAllocatedMemoryLong/GetTotalReservedMemoryLong/GetMonoUsedSizeLong/GetAllocatedMemoryForGraphicsDriver (per-frame max)","activeRenderers":631,"distinctMaterials":258,"screen":"1920x1080","lodBias":2}
+SHOT pc_r4_04_production_queue ok=True bytes=3142850
+EVENT production_tank_rollout t=60.5928 producedTanks 0->1 elapsedAfterSample=0s queue=0
+CHECK production_tank_rolled_out=ok producedTanks 0->1 elapsed=0s queue=0
+SHOT pc_r4_05_tank_produced ok=True bytes=3139738
+COMBAT_ORDER blueSquad0=0 target=Red_S0_U0 dist=72.9081 redTotalHp=664.8836 ordered=False
+COMBAT_RESULT engaged=False redTotalHp 664.8836->1331.598 elapsed=70.0167s
+CHECK basic_combat_damage_observed=FAIL redTotalHp 664.8836->1331.598 elapsed=70.0167s
+SHOT pc_r4_06_combat ok=True bytes=3142997

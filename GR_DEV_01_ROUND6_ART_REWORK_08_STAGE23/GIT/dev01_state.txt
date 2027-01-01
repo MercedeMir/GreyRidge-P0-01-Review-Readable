@@ -1,0 +1,3 @@
+0db2496 GR-DEV-01-ROUND6-ART-REWORK-07-STAGE22 : 3 conifer crown variants (irregular spruce / umbrella pine / broad broken-top fir), grass clumps 420->760
+4effed3 GR-DEV-01-ROUND6-ART-REWORK-06-STAGE21 : GroundV9 layered terrain shader + R7 baked masks/textures (road halo, ditch, scorch, litter, yard, wet, bare, dry)
+8b18e20 GR-DEV-01-R6-ART-REWORK-05 Stage2: outer terrain relief + clustered border trees (trimmed to perf budget) + bushes 15->30/edge; EditMode 399/399 PlayMode 74/74 player 13/13
