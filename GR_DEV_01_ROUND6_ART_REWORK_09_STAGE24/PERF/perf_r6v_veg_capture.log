@@ -1,0 +1,45 @@
+BOOT unity=6000.7.0f1 gfx=NVIDIA Quadro K4100M api=Direct3D11 screen=1920x1080 build=0.45
+SCENE 01_GreyboxBattle buildings=2 rig=True
+VEG_ZONE_LOG seed=20270101 zones=[ForestCore,ForestEdge,Roadside,RuinZone,OpenBattle,NonPlayable] shrubSpecies=[LowWide,MediumBranched,TallWild] shrubsBySpecies=[79,64,47] shrubsByZone=[30,16,73,0,19,52] grassByZone=[82,31,351,0,61,235] placementHash=538E7CD0
+VEG_HASH 538E7CD0
+VEG_SHRUBS speciesA=79 speciesB=64 speciesC=47 grass=760
+CONIFER_TRIO -11.3018,44.1983,v0 | -11.3168,47.0028,v1 | -10.5906,45.662,v2
+NODE P006_Shrubs_A_LowWide present=True renderers=3 tris=107026 mats=[R6M_BarkOak,R6M_LeafBroadleaf,R6M_LeafBroadleafB]
+NODE P006_Shrubs_B_MediumBranched present=True renderers=3 tris=95818 mats=[R6M_BarkOak,R6M_LeafBroadleaf,R6M_LeafBroadleafB]
+NODE P006_Shrubs_C_TallWild present=True renderers=3 tris=56310 mats=[R6M_BarkOak,R6M_LeafBroadleaf,R6M_LeafBroadleafB]
+NODE P006_Grass_Green present=True renderers=1 tris=69592 mats=[Art_P006Grass]
+NODE P006_Grass_Dry present=True renderers=1 tris=69592 mats=[Art_P006GrassDry]
+NODE R6_ReworkForest present=True renderers=5 tris=382496 mats=[R6M_BarkOak,R6M_LeafBroadleaf,R6M_LeafBroadleafB,R6M_Needle,R6M_NeedleB]
+GROUNDV9_CHECK see player log for GROUND_DRESSED/GroundV9 line (main boot log retained next to this capture)
+SHRUB_SHOWCASE pos=27,21 | 29,21 | 31.2,21
+UNITS_SHOT hasUnit=True focus=17.8,34
+SHOT r6v_01_rts_full_topdown ok=True bytes=3531941 focus=60,40 ortho=55
+SHOT r6v_02_rts_oblique_normal ok=True bytes=3534239 focus=60,40 ortho=38
+SHOT r6v_03_large_forest_area ok=True bytes=3514986 focus=60.3676,9.8612 ortho=26
+SHOT r6v_04_forest_open_battle_border ok=True bytes=3395606 focus=40.1707,17.5542 ortho=18
+SHOT r6v_05_three_tree_species ok=True bytes=3389176 focus=-11.0698,45.6211 ortho=15
+SHOT r6v_06_tree_v0_close ok=True bytes=2934141 focus=-11.3018,44.1983 ortho=5.2
+SHOT r6v_07_tree_v1_close ok=True bytes=2885891 focus=-11.3168,47.0028 ortho=5.2
+SHOT r6v_08_tree_v2_close ok=True bytes=2907417 focus=-10.5906,45.662 ortho=5.2
+SHOT r6v_09_tree_shrub_combo ok=True bytes=3375498 focus=29.1,19.4 ortho=8
+SHOT r6v_10_three_shrub_species ok=True bytes=3327739 focus=29.1,21 ortho=3.6
+SHOT r6v_11_shrub_A_lowwide_close ok=True bytes=3247781 focus=27,21 ortho=2
+SHOT r6v_12_shrub_B_medium_close ok=True bytes=3293820 focus=29,21 ortho=2.2
+SHOT r6v_13_shrub_C_tall_close ok=True bytes=3304206 focus=31.2,21 ortho=2.6
+SHOT r6v_14_shrub_branch_leaf_closeup ok=True bytes=2994270 focus=28.95,21.05 ortho=1.25
+SHOT r6v_15_map_shrub_A_insitu ok=True bytes=3281482 focus=60.3676,9.8612 ortho=1.9
+SHOT r6v_16_map_shrub_B_insitu ok=True bytes=2841045 focus=41.0023,56.917 ortho=2
+SHOT r6v_17_map_shrub_C_insitu ok=True bytes=3392342 focus=68.5046,34.0204 ortho=2.4
+SHOT r6v_18_grass_cluster_close ok=True bytes=3105023 focus=68.8186,13.0613 ortho=1.35
+SHOT r6v_19_grass_boundary_with_soil ok=True bytes=3054856 focus=26.3802,28.0858 ortho=3.2
+SHOT r6v_20_road_vegetation_edge ok=True bytes=2973845 focus=41.0023,56.917 ortho=6.5
+SHOT r6v_21_ruin_vegetation ok=True bytes=3500208 focus=31,11.5 ortho=10
+SHOT r6v_22_building_vegetation ok=True bytes=3352778 focus=15.5,11 ortho=11
+SHOT r6v_23_forest_edge_transition ok=True bytes=3498809 focus=40.1707,17.5542 ortho=12
+SHOT r6v_24_nonplayable_vegetation ok=True bytes=3320389 focus=119.1437,31.3207 ortho=20
+SHOT r6v_25_units_with_vegetation ok=True bytes=2851347 focus=17.8,34 ortho=9
+SHOT r6v_26_wild_area_overview ok=True bytes=3481460 focus=119.1437,31.3207 ortho=34
+PERF {"region":"r6v_perf_shrub_close","focusX":29.1,"focusZ":21,"orthoSize":3,"frames":358,"wallSec":6.0003,"fps":59.6639,"frameAvgMs":16.7606,"frameMaxMs":17.6869,"mainThreadMs":16.7669,"cpuFrameTimeMs":16.7725,"gpuFrameTimeMs":11.7125,"gpuFrameTimeSamples":358,"drawCalls":135,"setPassCalls":46,"triangles":2819637.0559,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":375456053,"totalReservedBytesMax":597491712,"monoUsedBytesMax":20598784,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":549,"distinctMaterials":181,"screen":"1920x1080"}
+PERF {"region":"r6v_perf_forest_dense","focusX":60.3676,"focusZ":9.8612,"orthoSize":24,"frames":478,"wallSec":8.0156,"fps":59.6341,"frameAvgMs":16.7689,"frameMaxMs":17.9831,"mainThreadMs":16.772,"cpuFrameTimeMs":16.7758,"gpuFrameTimeMs":15.2857,"gpuFrameTimeSamples":478,"drawCalls":504.4017,"setPassCalls":63.4854,"triangles":3608904.9665,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":375846140,"totalReservedBytesMax":597491712,"monoUsedBytesMax":14069760,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":544,"distinctMaterials":162,"screen":"1920x1080"}
+PERF {"region":"r6v_perf_overview","focusX":60,"focusZ":40,"orthoSize":55,"frames":470,"wallSec":8.0169,"fps":58.6261,"frameAvgMs":17.0572,"frameMaxMs":20.1374,"mainThreadMs":17.0582,"cpuFrameTimeMs":17.064,"gpuFrameTimeMs":16.056,"gpuFrameTimeSamples":470,"drawCalls":1551.483,"setPassCalls":105.2149,"triangles":4198530.6128,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":375840055,"totalReservedBytesMax":597491712,"monoUsedBytesMax":14151680,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":553,"distinctMaterials":182,"screen":"1920x1080"}
+PERF {"region":"r6v_perf_mid_oblique","focusX":60,"focusZ":40,"orthoSize":38,"frames":470,"wallSec":8.0061,"fps":58.7049,"frameAvgMs":17.0344,"frameMaxMs":55.7615,"mainThreadMs":17.0454,"cpuFrameTimeMs":17.052,"gpuFrameTimeMs":16.0012,"gpuFrameTimeSamples":468,"drawCalls":1350.8489,"setPassCalls":100.4298,"triangles":4319579.6723,"textureMemoryBytes":-1,"textureMemorySamples":0,"gcAllocBytesAvg":-1,"gcAllocSamples":0,"totalAllocatedBytesMax":376517515,"totalReservedBytesMax":597491712,"monoUsedBytesMax":14176256,"graphicsDriverAllocatedBytesMax":0,"activeRenderers":563,"distinctMaterials":190,"screen":"1920x1080"}

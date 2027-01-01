@@ -1,0 +1,11 @@
+commit 36950a995741ed4d0bd8ed513a8bfae639f95c07
+Author: MercedeMir <263287523+MercedeMir@users.noreply.github.com>
+Date:   Fri Jan 1 16:34:22 2027 +0800
+
+    GR-DEV-01-ROUND6-ART-REWORK-09-STAGE24
+
+ .../Scripts/Runtime/P1/P1BattlefieldArt.cs         | 181 ++++++++-----
+ Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs  | 189 +++++++++++++-
+ .../Scripts/Runtime/QA/GRDev01Round6VegCapture.cs  | 289 +++++++++++++++++++++
+ .../Runtime/QA/GRDev01Round6VegCapture.cs.meta     |   2 +
+ 4 files changed, 588 insertions(+), 73 deletions(-)

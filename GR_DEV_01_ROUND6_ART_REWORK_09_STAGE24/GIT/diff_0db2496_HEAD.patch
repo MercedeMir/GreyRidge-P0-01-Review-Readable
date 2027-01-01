@@ -1,0 +1,758 @@
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+index aabff2d..edb9382 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1BattlefieldArt.cs
+@@ -2587,6 +2587,35 @@ namespace GreyRidge.P1
+             StatRocks++;
+         }
+ 
++        // ================= REWORK-09 STAGE24：植被分区规则 =================
++        public enum VegZone { ForestCore = 0, ForestEdge = 1, Roadside = 2, RuinZone = 3, OpenBattle = 4, NonPlayable = 5 }
++        // 分区权重表（下标 = VegZone）：密度权重 / 尺寸区间 / 物种配比(A,B,C) / 草丛权重
++        private static readonly float[] ZoneShrubW = { 1.50f, 1.25f, 0.95f, 0.85f, 0.42f, 1.00f };
++        private static readonly float[] ZoneGrassW = { 0.70f, 1.25f, 1.50f, 0.55f, 0.55f, 1.15f };
++        private static readonly float[] ZoneScaleLo = { 0.95f, 0.85f, 0.78f, 0.72f, 0.62f, 1.05f };
++        private static readonly float[] ZoneScaleHi = { 1.30f, 1.15f, 1.05f, 1.00f, 0.88f, 1.40f };
++        private static readonly float[,] ZoneSpecW = { { 0.55f, 0.30f, 0.15f }, { 0.40f, 0.40f, 0.20f }, { 0.35f, 0.40f, 0.25f }, { 0.25f, 0.50f, 0.25f }, { 0.70f, 0.25f, 0.05f }, { 0.35f, 0.35f, 0.30f } };
++        public static Vector4[] VegShrubsA, VegShrubsB, VegShrubsC, VegGrass, VegZoneAnchors;
++        public static int[] VegShrubCounts, VegZoneShrub, VegZoneGrass;
++        public static int VegGrassCount;
++        public static uint VegPlacementHash;
++        public static string VegZoneLog = "";
++        public static Vector3[] VegShowcasePos = new Vector3[3];
++
++        private static uint Fnv(uint h, int v) { unchecked { h ^= (uint)v; h *= 16777619u; } return h; }
++
++        /// <summary>分区判定（纯几何 + 固定噪声，确定性）：不可玩区(相机可玩范围外) → 道路两侧(路缘 4.5 m 内) → 废墟周边(7 m 内) → 林地核心(Fbm>0.56) → 林地边缘(0.50~0.56) → 开阔战场。</summary>
++        public static VegZone VegZoneAt(float x, float z)
++        {
++            if (x < 8f || x > 112f || z < 8f || z > 72f) return VegZone.NonPlayable;
++            if (P006NearRuin(x, z, 7.0f)) return VegZone.RuinZone;
++            if (P006RoadMargin(x, z) < 4.5f) return VegZone.Roadside;
++            float f = Fbm(x * 0.032f + 41f, z * 0.032f + 11f, 2024u, 4);
++            if (f > 0.560f) return VegZone.ForestCore;
++            if (f > 0.500f) return VegZone.ForestEdge;
++            return VegZone.OpenBattle;
++        }
++
+         private void BuildP006Dressing()
+         {
+             bP006Grass = new MeshBatch(); bP006GrassDry = new MeshBatch();
+@@ -2631,90 +2660,104 @@ namespace GreyRidge.P1
+                 }
+             }
+ 
+-            // 2) 低矮灌木团：路肩外侧 / 草甸边缘 / 高地坡脚，成簇而非等距排列。
+-            int clusterTarget = 82, tries = 0, clusters = 0;
+-            while (clusters < clusterTarget && tries < 9000)
++            // 2) REWORK-09 STAGE24：分区驱动的三维灌木散点（A/B/C 三种立体灌木，固定种子 20270101）。
++            //    分区：森林核心 / 林地边缘 / 道路两侧 / 废墟周边 / 开阔战场 / 不可玩区域；各分区有独立密度、物种配比、尺寸区间与成簇噪声。
++            var rv = new System.Random(20270101);
++            var sp0 = new Vector4[400]; var sp1 = new Vector4[400]; var sp2 = new Vector4[400];
++            int[] sn = { 0, 0, 0 };
++            Vector4[][] spAll = { sp0, sp1, sp2 };
++            int[] zShrub = new int[6];
++            var zoneAnchor = new Vector4[6];
++            var gs = new Vector4[400];
++            uint vh = 2166136261u;
++            int targetShrubs = 190, tries = 0, accepted = 0;
++            while (accepted < targetShrubs && tries < 80000)
+             {
+                 tries++;
+-                float cx = 2f + (float)r.NextDouble() * 116f;
+-                float cz = 2f + (float)r.NextDouble() * 79f;
+-                float roadM = P006RoadMargin(cx, cz);
+-                if (roadM < 0.45f || P006InBasePad(cx, cz, 0.8f) || P006InHouseZone(cx, cz, 2.2f) || P006NearRuin(cx, cz, 1.4f) || P006NearCrater(cx, cz, 1.35f)) continue;
+-                bool edgeBand = roadM < 4.8f;
+-                bool meadowMask = Fbm(cx * 0.060f + 13f, cz * 0.060f + 7f, 977u, 3) > 0.50f;
+-                if (!edgeBand && !meadowMask) continue;
+-                if (Occupied(cx, cz, 1.1f)) continue;
+-                float dryBias = Fbm(cx * 0.050f + 3f, cz * 0.050f + 19f, 983u, 2);
+-                bool dry = dryBias > 0.62f;
+-                MeshBatch bb = dry ? bP006BushDry : bP006BushOlive;
+-                int parts = 2 + r.Next(3);
+-                for (int k = 0; k < parts; k++)
+-                {
+-                    float ang = (float)r.NextDouble() * Mathf.PI * 2f;
+-                    float off = k == 0 ? 0f : 0.45f + (float)r.NextDouble() * 1.25f;
+-                    float x = cx + Mathf.Cos(ang) * off, z = cz + Mathf.Sin(ang) * off;
+-                    if (P006RoadMargin(x, z) < 0.35f || P006NearCrater(x, z, 1.25f)) continue;
+-                    float rad = 0.38f + (float)r.NextDouble() * 0.48f;
+-                    float h = 0.40f + (float)r.NextDouble() * 0.48f;
+-                    AddP006Shrub(bb, x, z, rad, h, 12000 + clusters * 37 + k * 7);
+-                }
+-                clutterOccupied.Add(new Vector3(cx, cz, 1.25f));
+-                clusters++;
+-            }
+-            // 高地坡脚的灌木补点（沿坡面外缘，保持疏密有致）。
+-            for (int pi = 0; pi < P1Terrain.Plateaus.Length; pi++)
+-            {
+-                P1Terrain.Plateau p = P1Terrain.Plateaus[pi];
+-                for (int k = 0; k < 16; k++)
+-                {
+-                    if (Hash01(k, pi, 861) < 0.52f) continue;
+-                    float ang = Hash01(k, pi, 862) * Mathf.PI * 2f;
+-                    float ex = p.cx + Mathf.Clamp(Mathf.Cos(ang) * (p.hx + 3.0f), -p.hx - 4.4f, p.hx + 4.4f);
+-                    float ez = p.cz + Mathf.Clamp(Mathf.Sin(ang) * (p.hz + 2.2f), -p.hz - 4.2f, p.hz + 4.2f);
+-                    if (P1Terrain.PlateauHeight(p, ex, ez) > p.top - 0.25f) continue;
+-                    if (P006RoadMargin(ex, ez) < 0.9f || P006InHouseZone(ex, ez, 2.0f) || P006NearRuin(ex, ez, 1.4f) || P006NearCrater(ex, ez, 1.35f)) continue;
+-                    if (Occupied(ex, ez, 0.75f)) continue;
+-                    float rad = 0.42f + 0.36f * Hash01(k, pi, 863);
+-                    float h = 0.44f + 0.38f * Hash01(k, pi, 864);
+-                    MeshBatch bb = ((k + pi) & 1) == 0 ? bP006BushOlive : bP006BushDry;
+-                    AddP006Shrub(bb, ex, ez, rad, h, 15000 + pi * 100 + k * 5);
+-                    clutterOccupied.Add(new Vector3(ex, ez, rad + 0.15f));
+-                }
+-            }
+-
+-            // 3) 草甸草丛层：路肩不规则外扩带 + 低洼/草甸噪声片，适量（约 560 丛），避免铺满全图。
+-            // REWORK-07 STAGE22：草甸草丛层 420 → 760 丛（同一合并批次 P006_Grass_*，每丛仅约 10 tris，增量约 +3.4k tris）
++                float x = 0f + (float)rv.NextDouble() * 120f;
++                float z = 0f + (float)rv.NextDouble() * 80f;
++                if (x < TerrainX0 + 1.5f || x > TerrainX1 - 1.5f || z < TerrainZ0 + 1.5f || z > TerrainZ1 - 1.5f) continue;
++                float roadM = P006RoadMargin(x, z);
++                if (roadM < 0.55f) continue;                         // 道路主体禁植
++                if (P006InBasePad(x, z, 1.0f)) continue;             // 蓝/红基地与出生区
++                if (P006InHouseZone(x, z, 2.4f)) continue;           // 民房与院落
++                if (P006NearRuin(x, z, 1.6f)) continue;              // 废墟墙基
++                if (P006NearCrater(x, z, 1.30f)) continue;           // 弹坑
++                if (Occupied(x, z, 1.15f)) continue;                 // 岩石/道具/其它占用
++                int zi = (int)VegZoneAt(x, z);
++                float clump = Fbm(x * 0.085f + 61f, z * 0.085f + 29f, 4331u, 3);
++                float dens = Mathf.Clamp01((clump - 0.44f) * 3.2f);
++                if (zi == (int)VegZone.Roadside) dens = Mathf.Max(dens, 0.42f * Mathf.Clamp01(1f - (roadM - 0.55f) / 3.9f));
++                if ((float)rv.NextDouble() > ZoneShrubW[zi] * dens * 0.62f) continue;
++                float u = (float)rv.NextDouble();
++                float wa = ZoneSpecW[zi, 0], wb = ZoneSpecW[zi, 1], wc = ZoneSpecW[zi, 2];
++                int species = u < wa ? 0 : (u < wa + wb ? 1 : 2);
++                float sc = Mathf.Lerp(ZoneScaleLo[zi], ZoneScaleHi[zi], (float)rv.NextDouble());
++                float yaw = (float)rv.NextDouble() * 360f;
++                spAll[species][sn[species]++] = new Vector4(x, z, sc, yaw);
++                clutterOccupied.Add(new Vector3(x, z, 0.30f + 0.62f * sc));
++                zShrub[zi]++;
++                if (zShrub[zi] == 1) zoneAnchor[zi] = new Vector4(x, z, zi, 0f);
++                zoneAnchor[zi].w = zShrub[zi];
++                vh = Fnv(vh, species * 1000 + zi); vh = Fnv(vh, Mathf.RoundToInt(x * 100f)); vh = Fnv(vh, Mathf.RoundToInt(z * 100f)); vh = Fnv(vh, Mathf.RoundToInt(sc * 1000f));
++                accepted++;
++            }
++
++            // 3) 草甸草丛层（REWORK-09：760 丛数量不变，改为分区权重 + 成簇噪声分布；路肩外扩带为自然过渡）。
+             int clumpTarget = 760, ctries = 0;
+-            while (p006Clumps < clumpTarget && ctries < 30000)
++            int[] zGrass = new int[6];
++            while (p006Clumps < clumpTarget && ctries < 80000)
+             {
+                 ctries++;
+-                float x = 1f + (float)r.NextDouble() * 118f;
+-                float z = 1.5f + (float)r.NextDouble() * 79f;
++                float x = 0f + (float)rv.NextDouble() * 120f;
++                float z = 0f + (float)rv.NextDouble() * 80f;
++                if (x < TerrainX0 + 1f || x > TerrainX1 - 1f || z < TerrainZ0 + 1f || z > TerrainZ1 - 1f) continue;
+                 float roadM = P006RoadMargin(x, z);
+                 if (roadM < 0.30f || P006InBasePad(x, z, 0.5f) || P006InHouseZone(x, z, 1.5f) || P006NearRuin(x, z, 1.0f) || P006NearCrater(x, z, 1.20f)) continue;
++                if (Occupied(x, z, 0.35f)) continue;
++                if (Mathf.Abs(x - 60f) < 2.5f && Mathf.Abs(z - 40f) < 2.5f) continue;
+                 float meadow = Fbm(x * 0.075f + 5f, z * 0.075f + 23f, 991u, 3);
+                 bool shoulder = roadM > 0.30f && roadM < 3.6f;
+                 if (!shoulder && meadow < 0.56f) continue;
+-                if (Occupied(x, z, 0.35f)) continue;
+-                if (Mathf.Abs(x - 60f) < 2.5f && Mathf.Abs(z - 40f) < 2.5f) continue;
++                int zi = (int)VegZoneAt(x, z);
++                if ((float)rv.NextDouble() > ZoneGrassW[zi]) continue;
+                 bool dry = Fbm(x * 0.06f + 31f, z * 0.06f + 17f, 997u, 2) > 0.55f;
+-                float h = 0.14f + (float)r.NextDouble() * 0.16f;
+-                float spread = 0.14f + (float)r.NextDouble() * 0.09f;
++                float h = 0.14f + (float)rv.NextDouble() * 0.16f;
++                float spread = 0.14f + (float)rv.NextDouble() * 0.09f;
+                 AddP006GrassClump(x, z, h, spread, 20000 + p006Clumps * 13 + 7, dry);
++                if (p006Clumps < gs.Length) gs[p006Clumps] = new Vector4(x, z, h, spread);
++                zGrass[zi]++;
++                vh = Fnv(vh, 7 + zi); vh = Fnv(vh, Mathf.RoundToInt(x * 100f)); vh = Fnv(vh, Mathf.RoundToInt(z * 100f)); vh = Fnv(vh, Mathf.RoundToInt(h * 1000f));
+                 p006Clumps++;
+             }
+ 
++            // 地图内固定陈列的三株灌木样例（A/B/C 一排，位于展示区空地 (27–31.2, 21)，避开展示区树木与道路），用于 Player 同屏对比与近景验收
++            VegShowcasePos = new Vector3[] { new Vector3(27.0f, 0f, 21.0f), new Vector3(29.0f, 0f, 21.0f), new Vector3(31.2f, 0f, 21.0f) };
++            var svA = P1Round6Art.BuildShrubSample(root, VegShowcasePos[0], 1.0f, 9101, 0);
++            var svB = P1Round6Art.BuildShrubSample(root, VegShowcasePos[1], 1.0f, 9102, 1);
++            var svC = P1Round6Art.BuildShrubSample(root, VegShowcasePos[2], 0.96f, 9103, 2);
++            // 三种灌木合并字段（每物种 1 个 GO、3 个子网格，共享材质）
++            int trisA, trisB, trisC;
++            var goA = P1Round6Art.BuildShrubField(root, "P006_Shrubs_A_LowWide", sp0, sn[0], 0, out trisA);
++            var goB = P1Round6Art.BuildShrubField(root, "P006_Shrubs_B_MediumBranched", sp1, sn[1], 1, out trisB);
++            var goC = P1Round6Art.BuildShrubField(root, "P006_Shrubs_C_TallWild", sp2, sn[2], 2, out trisC);
++            VegShrubsA = sp0; VegShrubsB = sp1; VegShrubsC = sp2; VegGrass = gs; VegGrassCount = p006Clumps;
++            VegShrubCounts = new int[] { sn[0], sn[1], sn[2] }; VegZoneAnchors = zoneAnchor; VegZoneShrub = zShrub; VegZoneGrass = zGrass;
++            VegPlacementHash = vh;
++            VegZoneLog = "seed=20270101 zones=[ForestCore,ForestEdge,Roadside,RuinZone,OpenBattle,NonPlayable] shrubSpecies=[LowWide,MediumBranched,TallWild] shrubsBySpecies=[" + sn[0] + "," + sn[1] + "," + sn[2] + "] shrubsByZone=[" + string.Join(",", System.Array.ConvertAll(zShrub, v => v.ToString())) + "] grassByZone=[" + string.Join(",", System.Array.ConvertAll(zGrass, v => v.ToString())) + "] placementHash=" + vh.ToString("X8");
++            Debug.Log("[P1Art] VEGETATION_ZONES " + VegZoneLog);
++            Debug.Log("[P1Art] VEGETATION_SHRUB_TRIS A=" + trisA + " B=" + trisB + " C=" + trisC + " renderers=" + ((goA != null) ? 1 : 0) + ((goB != null) ? 1 : 0) + ((goC != null) ? 1 : 0));
++
+             var rA = SpawnBatch("P006_SlopeRocks_A", bP006RockA, matP006RockA);
+             var rB = SpawnBatch("P006_SlopeRocks_B", bP006RockB, matP006RockB);
+-            var bo = SpawnBatch("P006_Shrubs_Olive", bP006BushOlive, matP006BushOlive);
+-            var bd = SpawnBatch("P006_Shrubs_Dry", bP006BushDry, matP006BushDry);
+-            if (matLeafCardGreen != null)
+-            {
+-                var lco = SpawnBatch("P006_ShrubLeafCards_Olive", bP006LeafOlive, matLeafCardGreen, false);
+-                var lcd = SpawnBatch("P006_ShrubLeafCards_Dry", bP006LeafDry, matLeafCardDry, false);
+-                if (lco != null) { var mr = lco.GetComponent<Renderer>(); if (mr != null) mr.receiveShadows = false; }
+-                if (lcd != null) { var mr = lcd.GetComponent<Renderer>(); if (mr != null) mr.receiveShadows = false; }
+-            }
++            // REWORK-09 STAGE24：旧“球块 + 贴地叶卡”灌木路径（P006_Shrubs_Olive/Dry、P006_ShrubLeafCards_*）已停用，由上面三种立体灌木批次取代。
++            var p006ShrubRend = new List<Renderer>();
++            if (goA != null) p006ShrubRend.Add(goA.GetComponent<Renderer>());
++            if (goB != null) p006ShrubRend.Add(goB.GetComponent<Renderer>());
++            if (goC != null) p006ShrubRend.Add(goC.GetComponent<Renderer>());
++            foreach (var sg in new GameObject[] { svA, svB, svC }) if (sg != null) foreach (Renderer sr in sg.GetComponentsInChildren<Renderer>(true)) p006ShrubRend.Add(sr);
++            foreach (var r_ in p006ShrubRend) { if (r_ != null) { r_.receiveShadows = true; r_.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On; } }
++            { var bl = new List<Renderer>(); if (bushRenderers != null) bl.AddRange(bushRenderers); bl.AddRange(p006ShrubRend); bushRenderers = bl.ToArray(); }
+             var gg = SpawnBatch("P006_Grass_Green", bP006Grass, matP006Grass, false);
+             var gd = SpawnBatch("P006_Grass_Dry", bP006GrassDry, matP006GrassDry, false);
+             if (gg != null) { var mr = gg.GetComponent<Renderer>(); if (mr != null) mr.receiveShadows = false; }
+@@ -2724,8 +2767,8 @@ namespace GreyRidge.P1
+             gr.Add(gg != null ? gg.GetComponent<Renderer>() : null);
+             gr.Add(gd != null ? gd.GetComponent<Renderer>() : null);
+             grassRenderers = gr.ToArray();
+-            Debug.Log("[P1Art] P006_DRESSING slopeRocks=" + (StatRocks - rocksBefore) + " shrubClusters=" + clusters + " shrubsTotalDelta=" + (StatBushes - bushesBefore) +
+-                      " grassClumps=" + p006Clumps + " addedRenderers=8 leafCards=" + ((bP006LeafOlive.t.Count + bP006LeafDry.t.Count) / 6) + " tris=" + ((bP006RockA.t.Count + bP006RockB.t.Count + bP006BushOlive.t.Count + bP006BushDry.t.Count + bP006Grass.t.Count + bP006GrassDry.t.Count + bP006LeafOlive.t.Count + bP006LeafDry.t.Count) / 3));
++            Debug.Log("[P1Art] P006_DRESSING slopeRocks=" + (StatRocks - rocksBefore) + " shrubClusters=0(old-path-off) shrubsTotalDelta=" + (StatBushes - bushesBefore) + " volumetricShrubs=" + (sn[0] + sn[1] + sn[2]) +
++                      " grassClumps=" + p006Clumps + " addedRenderers=" + (2 + p006ShrubRend.Count + ((gg != null) ? 1 : 0) + ((gd != null) ? 1 : 0)) + " tris=" + ((bP006RockA.t.Count + bP006RockB.t.Count + bP006Grass.t.Count + bP006GrassDry.t.Count) / 3 + trisA + trisB + trisC));
+         }
+ 
+         /// <summary>第十三轮：统计三级 LOD 各档位的可见 Renderer 数与三角数（只做统计与日志，不改任何对象）。</summary>
+diff --git a/Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs b/Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs
+index 2b639b7..20eece8 100644
+--- a/Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs
++++ b/Assets/_Project/Scripts/Runtime/P1/P1Round6Art.cs
+@@ -26,6 +26,8 @@ namespace GreyRidge.P1
+         public static Vector3 TreesPos = new Vector3(45.5f, 0f, 14.8f);
+         public static Vector3 ShrubPos = new Vector3(36.8f, 0f, 16.0f);
+         public static Vector3 RefinedR53Pos = new Vector3(33.5f, 0f, 65.0f);
++        /// <summary>REWORK-09 STAGE24：地图中相距最近的三种针叶变体相邻三株 (x,z,scale,variant)，由 BuildReworkForest 填充。</summary>
++        public static Vector4[] ReworkConiferTrio = new Vector4[3];
+         public static bool ShowcaseBuilt { get; private set; }
+         public static int ShowcaseRenderers { get; private set; }
+         public static int ShowcaseTriangles { get; private set; }
+@@ -959,6 +961,154 @@ namespace GreyRidge.P1
+             return cnt > 0 ? parent.Find("R6_DeadTree").gameObject : null;
+         }
+ 
++        // ================= REWORK-09 STAGE24：三种真实立体灌木（枝干 + 叶簇团，非贴地球体/纸片） =================
++        public static string ShrubSpeciesName(int species)
++        {
++            return species == 0 ? "LowWide" : (species == 1 ? "MediumBranched" : "TallWild");
++        }
++
++        private static void ShrubLeafClump(Kit leafA, Kit leafB, System.Random rnd, Vector3 center, float size, int cards, float density, Vector3 crown)
++        {
++            for (int i = 0; i < cards; i++)
++            {
++                Vector3 cp = center + new Vector3(Rnd(rnd, -1f, 1f), Rnd(rnd, -1f, 1f), Rnd(rnd, -1f, 1f)) * (size * 0.52f);
++                Vector3 r = cp - crown; if (r.sqrMagnitude < 1e-4f) r = Vector3.up; r.Normalize();
++                Vector3 n = (r * 0.50f + Vector3.up * 0.62f + new Vector3(Rnd(rnd, -0.35f, 0.35f), Rnd(rnd, -0.2f, 0.2f), Rnd(rnd, -0.35f, 0.35f))).normalized;
++                Vector3 tip = (r * 0.75f + Vector3.up * Rnd(rnd, 0.05f, 0.55f) + new Vector3(Rnd(rnd, -0.45f, 0.45f), Rnd(rnd, -0.25f, 0.30f), Rnd(rnd, -0.45f, 0.45f))).normalized;
++                float sz = size * Rnd(rnd, 0.70f, 1.10f);
++                Color tint = Color.white * Rnd(rnd, 0.80f, 1.04f);
++                LeafSpray(leafA, leafB, rnd, cp, tip, n, sz, sz * Rnd(rnd, 0.86f, 1.10f), tint, r, true);
++                if (rnd.NextDouble() < 0.32 * density)
++                {
++                    Vector3 n2 = (n + new Vector3(Rnd(rnd, -0.8f, 0.8f), Rnd(rnd, -0.35f, 0.6f), Rnd(rnd, -0.8f, 0.8f))).normalized;
++                    LeafSpray(leafA, leafB, rnd, cp + r * (sz * 0.12f), (tip + r * 0.30f).normalized, n2, sz * 0.90f, sz * 0.92f, tint, r, true);
++                }
++            }
++        }
++
++        private static void ShrubBranch(Kit bark, Kit leafA, Kit leafB, System.Random rnd, Vector3 st, Vector3 dir, float len, float r0, float r1, float bend, float cluster, float density, Vector3 crown, bool subTwigs, int clumps, float subFrom)
++        {
++            Vector3 mid = st + dir * (len * 0.50f) + new Vector3(Rnd(rnd, -0.6f, 0.6f), bend * 0.50f, Rnd(rnd, -0.6f, 0.6f)) * (len * 0.13f);
++            Vector3 end = st + dir * len + new Vector3(Rnd(rnd, -0.7f, 0.7f), bend, Rnd(rnd, -0.7f, 0.7f)) * (len * 0.20f);
++            Color bc = new Color(0.80f, 0.76f, 0.70f);
++            int seg = r0 > 0.045f ? 5 : 4;
++            bark.Cylinder(st, mid, r0, Mathf.Lerp(r0, r1, 0.55f), seg, bc, 1.2f, false);
++            bark.Cylinder(mid, end, Mathf.Lerp(r0, r1, 0.55f), r1, seg, bc, 1.2f, false);
++            for (int c = 0; c < clumps; c++)
++            {
++                float t = clumps == 1 ? Rnd(rnd, 0.80f, 1.02f) : Mathf.Clamp01(Mathf.Lerp(0.58f, 1.0f, (c + Rnd(rnd, -0.25f, 0.35f)) / (clumps - 1)));
++                Vector3 sp = Vector3.Lerp(mid, end, t) + new Vector3(Rnd(rnd, -0.5f, 0.5f), Rnd(rnd, -0.3f, 0.5f), Rnd(rnd, -0.5f, 0.5f)) * (cluster * 0.42f);
++                ShrubLeafClump(leafA, leafB, rnd, sp, cluster * Mathf.Lerp(0.70f, 1.0f, t), Mathf.Max(3, Mathf.RoundToInt(4.6f * density)), density, crown);
++            }
++            if (subTwigs)
++            {
++                int n = 2 + (rnd.NextDouble() < 0.40 ? 1 : 0);
++                for (int i = 0; i < n; i++)
++                {
++                    float t = Mathf.Lerp(subFrom, 0.86f, (i + Rnd(rnd, 0.15f, 0.85f)) / n);
++                    Vector3 b0 = Vector3.Lerp(mid, end, t);
++                    Vector3 side = Vector3.Cross(Vector3.up, dir); if (side.sqrMagnitude < 1e-4f) side = Vector3.right; side.Normalize();
++                    side = Quaternion.AngleAxis(Rnd(rnd, -85f, 85f), dir) * side;
++                    Vector3 bd = (dir * 0.34f + side * Rnd(rnd, 0.60f, 0.95f) + Vector3.up * Rnd(rnd, -0.18f, 0.42f)).normalized;
++                    ShrubBranch(bark, leafA, leafB, rnd, b0, bd, len * Rnd(rnd, 0.34f, 0.52f), Mathf.Max(0.006f, r1 * 0.95f), Mathf.Max(0.003f, r1 * 0.32f), Rnd(rnd, -0.12f, 0.08f), cluster * 0.84f, density, crown, false, 1 + (rnd.NextDouble() < 0.40 ? 1 : 0), subFrom);
++                }
++            }
++        }
++
++        private static void GenShrubSpecies(Kit bark, Kit leafA, Kit leafB, float s, int seed, int species)
++        {
++            System.Random rnd = new System.Random(seed);
++            if (species == 0)
++            {
++                // A 低矮宽幅林下灌木：近水平外展低枝（9 主枝 + 次生小枝）+ 矮小中心枝；冠幅约 2.2–2.8 m × 高约 0.55–0.85 m，中心密、边缘参差。
++                int stems = 7;
++                for (int i = 0; i < stems; i++)
++                {
++                    float a = i * 2.39996f + Rnd(rnd, -0.35f, 0.35f);
++                    float tilt = Rnd(rnd, 0.16f, 0.50f);
++                    float len = Rnd(rnd, 0.86f, 1.38f) * s;
++                    float hx = Mathf.Sqrt(Mathf.Max(0.05f, 1f - tilt * tilt));
++                    Vector3 dir = new Vector3(Mathf.Cos(a) * hx, tilt, Mathf.Sin(a) * hx).normalized;
++                    Vector3 st = new Vector3(Mathf.Cos(a), 0f, Mathf.Sin(a)) * (Rnd(rnd, 0.02f, 0.18f) * s) + Vector3.down * (0.05f * s);
++                    ShrubBranch(bark, leafA, leafB, rnd, st, dir, len, Rnd(rnd, 0.026f, 0.036f) * s, 0.007f * s, Rnd(rnd, -0.22f, 0.04f) * s, Rnd(rnd, 0.30f, 0.40f) * s, 1.0f, new Vector3(0f, 0.26f * s, 0f), true, 2, 0.26f);
++                }
++                for (int i = 0; i < 4; i++)
++                {
++                    float a = i * 1.42f + Rnd(rnd, -0.3f, 0.3f);
++                    Vector3 dir = new Vector3(Mathf.Cos(a) * Rnd(rnd, 0.08f, 0.30f), 1f, Mathf.Sin(a) * Rnd(rnd, 0.08f, 0.30f)).normalized;
++                    Vector3 st = new Vector3(Mathf.Cos(a), 0f, Mathf.Sin(a)) * (0.07f * s) + Vector3.down * (0.04f * s);
++                    ShrubBranch(bark, leafA, leafB, rnd, st, dir, Rnd(rnd, 0.46f, 0.74f) * s, 0.024f * s, 0.007f * s, Rnd(rnd, -0.04f, 0.04f) * s, 0.34f * s, 1.05f, new Vector3(0f, 0.30f * s, 0f), false, 2, 0.4f);
++                }
++            }
++            else if (species == 1)
++            {
++                // B 中型自然分枝灌木：4 根不对称主枝自基部分出，每根主枝 0.15–0.86 段再分出 2–3 根次级枝；叶簇成团分布在枝端；高约 1.1–1.7 m。
++                int mains = 4;
++                for (int i = 0; i < mains; i++)
++                {
++                    float yaw = i * (Mathf.PI * 2f / mains) + Rnd(rnd, -0.55f, 0.55f);
++                    float lean = Rnd(rnd, 0.14f, 0.46f) * (i == 0 ? 0.55f : 1f);
++                    float len = Rnd(rnd, 1.05f, 1.62f) * s * (i == 0 ? 1.10f : 1f);
++                    Vector3 dir = new Vector3(Mathf.Cos(yaw) * lean, 1f, Mathf.Sin(yaw) * lean).normalized;
++                    Vector3 st = new Vector3(Mathf.Cos(yaw), 0f, Mathf.Sin(yaw)) * (0.10f * s) + Vector3.down * (0.06f * s);
++                    ShrubBranch(bark, leafA, leafB, rnd, st, dir, len, Rnd(rnd, 0.042f, 0.056f) * s, 0.010f * s, Rnd(rnd, -0.10f, 0.05f) * s, Rnd(rnd, 0.40f, 0.52f) * s, 1.0f, new Vector3(0f, len * 0.58f, 0f), true, 2, 0.15f);
++                }
++            }
++            else
++            {
++                // C 高型野生灌木：3 根高低错落主枝（1.95 / 1.40 / 0.98 m 量级）+ 一根斜向外伸长侧枝 + 一根低矮稀疏枝；上密下疏，轮廓不对称。
++                float[] hb = { 1.0f, 0.72f, 0.50f };
++                for (int i = 0; i < 3; i++)
++                {
++                    float yaw = i * 2.2f + Rnd(rnd, -0.5f, 0.5f);
++                    float lean = i == 0 ? Rnd(rnd, 0.07f, 0.20f) : (i == 1 ? Rnd(rnd, 0.34f, 0.56f) : Rnd(rnd, 0.28f, 0.52f));
++                    float len = 1.95f * hb[i] * Rnd(rnd, 0.92f, 1.08f) * s;
++                    Vector3 dir = new Vector3(Mathf.Cos(yaw) * lean, 1f, Mathf.Sin(yaw) * lean).normalized;
++                    Vector3 st = new Vector3(Mathf.Cos(yaw) * 0.15f, -0.06f, Mathf.Sin(yaw) * 0.15f) * s;
++                    ShrubBranch(bark, leafA, leafB, rnd, st, dir, len, (i == 0 ? 0.056f : 0.042f) * s, 0.010f * s, Rnd(rnd, -0.12f, 0.06f) * s, (i == 0 ? 0.44f : 0.36f) * s, i == 0 ? 0.78f : 1.05f, new Vector3(0f, len * 0.55f, 0f), true, i == 0 ? 3 : 2, 0.20f);
++                }
++                ShrubBranch(bark, leafA, leafB, rnd, new Vector3(0.04f, 0.55f, 0f) * s, new Vector3(0.82f, 0.55f, 0.18f).normalized, 0.98f * s, 0.030f * s, 0.008f * s, -0.20f * s, 0.38f * s, 1.15f, new Vector3(0f, 1.0f * s, 0f), true, 2, 0.30f);
++                ShrubBranch(bark, leafA, leafB, rnd, new Vector3(-0.06f, 0f, 0.05f) * s, new Vector3(-0.45f, 0.9f, 0.30f).normalized, 0.62f * s, 0.022f * s, 0.006f * s, 0.05f * s, 0.26f * s, 0.55f, new Vector3(0f, 0.40f * s, 0f), false, 2, 0.4f);
++            }
++        }
++
++        /// <summary>单株灌木样例（showcase 用，独立 GO，三子材质 Bark/Leaf/LeafB）。</summary>
++        public static GameObject BuildShrubSample(Transform parent, Vector3 pos, float scale, int seed, int species)
++        {
++            Dictionary<string, Kit> kits = new Dictionary<string, Kit>();
++            Kit bark = K(kits, "Bark"); Kit leafA = K(kits, "Leaf"); Kit leafB = K(kits, "LeafB");
++            GenShrubSpecies(bark, leafA, leafB, scale, seed, species);
++            Matrix4x4 xf = Matrix4x4.TRS(new Vector3(pos.x, GroundY(pos.x, pos.z) + pos.y, pos.z), Quaternion.Euler(0f, (seed * 53f) % 360f, 0f), Vector3.one);
++            Dictionary<string, Material> mats = new Dictionary<string, Material> { { "Bark", BarkOakMat() }, { "Leaf", LeafMat() }, { "LeafB", LeafBMat() } };
++            string nm = "R6_Shrub_" + ShrubSpeciesName(species);
++            int cnt = BuildRenderers(nm, parent, kits, mats, xf);
++            return cnt > 0 ? parent.Find(nm).gameObject : null;
++        }
++
++        /// <summary>地图灌木散点：全部同种灌木合并为 1 个 GO（3 子网格：Bark/Leaf/LeafB），共享材质，不生成每株独立 Renderer。
++        /// pts = (x, z, scale, yawDeg)。</summary>
++        public static GameObject BuildShrubField(Transform parent, string name, Vector4[] pts, int count, int species, out int tris)
++        {
++            Dictionary<string, Kit> kits = new Dictionary<string, Kit>();
++            Kit bark = K(kits, "Bark"), leafA = K(kits, "Leaf"), leafB = K(kits, "LeafB");
++            for (int i = 0; i < count; i++)
++            {
++                float x = pts[i].x, z = pts[i].y, sc = pts[i].z, yaw = pts[i].w;
++                Dictionary<string, Kit> tk = new Dictionary<string, Kit>();
++                Kit b = K(tk, "Bark"), la = K(tk, "Leaf"), lb = K(tk, "LeafB");
++                GenShrubSpecies(b, la, lb, sc, 50000 + species * 7919 + i * 31, species);
++                Matrix4x4 xf = Matrix4x4.TRS(new Vector3(x, GroundY(x, z) + 0.02f, z), Quaternion.Euler(0f, yaw, 0f), Vector3.one);
++                b.Transform(xf); la.Transform(xf); lb.Transform(xf);
++                bark.Append(b); leafA.Append(la); leafB.Append(lb);
++            }
++            Dictionary<string, Material> mats = new Dictionary<string, Material> { { "Bark", BarkOakMat() }, { "Leaf", LeafMat() }, { "LeafB", LeafBMat() } };
++            int before = ShowcaseTriangles;
++            int cnt = BuildRenderers(name, parent, kits, mats, Matrix4x4.identity, true);
++            tris = ShowcaseTriangles - before;
++            ShowcaseRenderers -= cnt; ShowcaseTriangles -= tris;
++            return cnt > 0 ? parent.Find(name).gameObject : null;
++        }
++
+         private static void GenShrubKits(Kit bark, Kit leafA, Kit leafB, float scale, int seed, float density)
+         {
+             System.Random rnd = new System.Random(seed);
+@@ -1014,6 +1164,8 @@ namespace GreyRidge.P1
+             Kit bark = K(kits, "Bark"), leafA = K(kits, "Leaf"), leafB = K(kits, "LeafB"), needleA = K(kits, "Needle"), needleB = K(kits, "NeedleB");
+             int n = layout != null ? layout.Length : 0;
+             treeCount = 0; triCount = 0;
++            // REWORK-09 STAGE24：记录相距最近的“三种针叶轮廓变体 0/1/2 相邻”三株，供 Player 专用机位取景（x,z,高度,变体号）
++            var cv = new List<Vector4>();
+             for (int i = 0; i < n; i++)
+             {
+                 float x = layout[i].x, z = layout[i].y, h = layout[i].z;
+@@ -1039,9 +1191,35 @@ namespace GreyRidge.P1
+                     GenConiferKits(b, na, nb, vsc, 3000 + i * 19, 0.72f, variant);
+                     b.Transform(xf); na.Transform(xf); nb.Transform(xf);
+                     bark.Append(b); needleA.Append(na); needleB.Append(nb);
++                    cv.Add(new Vector4(x, z, sc, variant));
+                 }
+                 treeCount++;
+             }
++            ReworkConiferTrio = new Vector4[3];
++            float bestSpread = 1e9f; int b0 = -1, b1 = -1, b2 = -1;
++            for (int pass = 0; pass < 2 && b0 < 0; pass++)
++                for (int k = 0; k < cv.Count; k++)
++                    for (int m = k + 1; m < cv.Count; m++)
++                    {
++                        if ((int)cv[k].w == (int)cv[m].w) continue;
++                        for (int q = m + 1; q < cv.Count; q++)
++                        {
++                            int v0 = (int)cv[k].w, v1 = (int)cv[m].w, v2 = (int)cv[q].w;
++                            if (v0 == v2 || v1 == v2) continue;
++                            float mx = (cv[k].x + cv[m].x + cv[q].x) / 3f, mz = (cv[k].y + cv[m].y + cv[q].y) / 3f;
++                            float d01 = Vector2.Distance(new Vector2(cv[k].x, cv[k].y), new Vector2(cv[m].x, cv[m].y));
++                            float d12 = Vector2.Distance(new Vector2(cv[m].x, cv[m].y), new Vector2(cv[q].x, cv[q].y));
++                            float d02 = Vector2.Distance(new Vector2(cv[k].x, cv[k].y), new Vector2(cv[q].x, cv[q].y));
++                            float sp = Mathf.Max(d01, Mathf.Max(d12, d02));
++                            if (pass == 0) { if (mx < 12f || mx > 110f || mz < 12f || mz > 70f) continue; if (sp > 30f) continue; }
++                            else { if (sp > 70f) continue; }
++                            if (sp < bestSpread) { bestSpread = sp; b0 = k; b1 = m; b2 = q; }
++                        }
++                    }
++            if (b0 >= 0) { ReworkConiferTrio[0] = cv[b0]; ReworkConiferTrio[1] = cv[b1]; ReworkConiferTrio[2] = cv[b2]; }
++            Debug.Log("[R6_TREE_TRIO] spread=" + bestSpread.ToString("F1") + " a=" + ReworkConiferTrio[0].x.ToString("F1") + "," + ReworkConiferTrio[0].y.ToString("F1") + " v=" + (int)ReworkConiferTrio[0].w +
++                      " b=" + ReworkConiferTrio[1].x.ToString("F1") + "," + ReworkConiferTrio[1].y.ToString("F1") + " v=" + (int)ReworkConiferTrio[1].w +
++                      " c=" + ReworkConiferTrio[2].x.ToString("F1") + "," + ReworkConiferTrio[2].y.ToString("F1") + " v=" + (int)ReworkConiferTrio[2].w);
+             Dictionary<string, Material> mats = new Dictionary<string, Material> {
+                 { "Bark", BarkOakMat() }, { "Leaf", LeafMat() }, { "LeafB", LeafBMat() }, { "Needle", NeedleMat() }, { "NeedleB", NeedleBMat() } };
+             int before = ShowcaseTriangles;
+@@ -1823,10 +2001,13 @@ namespace GreyRidge.P1
+             BuildConiferTree(showcaseRoot, TreesPos + new Vector3(2.7f, 0f, 2.6f), 0.96f, 62);
+             BuildBroadleafTree(showcaseRoot, TreesPos + new Vector3(5.0f, 0f, -3.6f), 0.84f, 66);
+             BuildDeadTree(showcaseRoot, TreesPos + new Vector3(-4.2f, 0f, 2.8f), 0.92f, 63);
+-            BuildShrubCluster(showcaseRoot, ShrubPos, 0.95f, 64);
+-            BuildShrubCluster(showcaseRoot, new Vector3(13.0f, 0f, 15.6f), 0.82f, 65);
+-            BuildShrubCluster(showcaseRoot, new Vector3(34.5f, 0f, 6.6f), 0.78f, 67);
+-            BuildShrubCluster(showcaseRoot, new Vector3(48.2f, 0f, 8.6f), 0.88f, 68);
++            // REWORK-09 STAGE24：三种立体灌木（A 低矮宽幅 / B 中型分枝 / C 高型野生）同屏陈列于 ShrubPos 一行（x 35.1 / 36.9 / 38.8, z=16）
++            BuildShrubSample(showcaseRoot, new Vector3(35.1f, 0f, 16.0f), 1.0f, 64, 0);
++            BuildShrubSample(showcaseRoot, new Vector3(36.9f, 0f, 16.0f), 1.0f, 65, 1);
++            BuildShrubSample(showcaseRoot, new Vector3(38.8f, 0f, 16.0f), 0.96f, 67, 2);
++            BuildShrubSample(showcaseRoot, new Vector3(13.0f, 0f, 15.6f), 0.90f, 68, 0);
++            BuildShrubSample(showcaseRoot, new Vector3(34.5f, 0f, 6.6f), 0.92f, 69, 1);
++            BuildShrubSample(showcaseRoot, new Vector3(48.2f, 0f, 8.6f), 0.88f, 70, 2);
+             // 民房门前碎石小径 + 田埂边散石（聚落地面融合；贴地碎石，不改地形）
+             for (int i = 0; i < 7; i++)
+             {
+diff --git a/Assets/_Project/Scripts/Runtime/QA/GRDev01Round6VegCapture.cs b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round6VegCapture.cs
+new file mode 100644
+index 0000000..6390eab
+--- /dev/null
++++ b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round6VegCapture.cs
+@@ -0,0 +1,289 @@
++#if GR_DEV01_ROUND3_VERIFY
++using System;
++using System.Collections;
++using System.Collections.Generic;
++using System.Globalization;
++using System.IO;
++using System.Text;
++using Unity.Profiling;
++using UnityEngine;
++using UnityEngine.Profiling;
++using UnityEngine.SceneManagement;
++using GreyRidge.P1;
++
++namespace GreyRidge.P1.Verify
++{
++    /// <summary>
++    /// GR-DEV-01-ROUND6-ART-REWORK-09-STAGE24 — real Windows Release Player vegetation acceptance capture.
++    /// Inert unless launched with "-grr4VegOut &lt;dir&gt;". Uses only the shipped game boot and the shipped RTS camera rig
++    /// (P1CameraRig field of view = fixed euler 55/45 orthographic; only focus + orthoSize change). No camera/postfx/material overrides,
++    /// no object placement or hiding, no image post-processing.
++    /// </summary>
++    public static class GRDev01Round6VegCapture
++    {
++        private static string s_out;
++        private static bool s_started;
++
++        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
++        private static void Boot()
++        {
++            if (s_started) return;
++            string[] args = Environment.GetCommandLineArgs();
++            for (int i = 0; i < args.Length - 1; i++) if (args[i] == "-grr4VegOut") s_out = args[i + 1];
++            if (string.IsNullOrEmpty(s_out)) return;
++            s_started = true;
++            try { Directory.CreateDirectory(s_out); } catch { }
++            GameObject host = new GameObject("GRR4_VegCaptureHost");
++            UnityEngine.Object.DontDestroyOnLoad(host);
++            host.AddComponent<Runner>();
++        }
++
++        private sealed class Runner : MonoBehaviour
++        {
++            private P1BattleManager _mgr;
++            private P1BaseSystem _sys;
++            private P1CameraRig _rig;
++            private readonly StringBuilder _log = new StringBuilder();
++            private readonly List<string> _perf = new List<string>();
++            private readonly List<string> _shots = new List<string>();
++            private ProfilerRecorder _draw, _setPass, _tris, _mainThread, _texMem, _gcAlloc;
++            private string F(float v) { return v.ToString("0.####", CultureInfo.InvariantCulture); }
++            private string D(double v) { return v.ToString("0.####", CultureInfo.InvariantCulture); }
++            private static string Esc(string s) { return (s ?? "").Replace("\\", "/").Replace("\"", "'").Replace("\n", " ").Replace("\r", " "); }
++            private void L(string s) { _log.AppendLine(s); Debug.Log("[GRR4VEG] " + s); }
++
++            private Vector2 Anchor(int zi, float fbX, float fbZ)
++            {
++                Vector4[] a = P1BattlefieldArt.VegZoneAnchors;
++                if (a != null && zi < a.Length && a[zi].w > 0.5f) return new Vector2(a[zi].x, a[zi].y);
++                return new Vector2(fbX, fbZ);
++            }
++
++            private IEnumerator Start()
++            {
++                P1BattleManager.VerifyInputIsolation = true;
++                int pcLevel = 0; string[] qn = QualitySettings.names;
++                for (int i = 0; i < qn.Length; i++) if (qn[i] == "PC") pcLevel = i;
++                if (qn.Length > 0) QualitySettings.SetQualityLevel(pcLevel);
++                L("BOOT unity=" + Application.unityVersion + " gfx=" + SystemInfo.graphicsDeviceName + " api=" + SystemInfo.graphicsDeviceType + " screen=" + Screen.width + "x" + Screen.height + " build=" + Application.version);
++                _draw = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Draw Calls Count");
++                _setPass = ProfilerRecorder.StartNew(ProfilerCategory.Render, "SetPass Calls Count");
++                _tris = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Triangles Count");
++                _mainThread = ProfilerRecorder.StartNew(ProfilerCategory.Internal, "Main Thread", 15);
++                _texMem = ProfilerRecorder.StartNew(ProfilerCategory.Memory, "Texture Memory");
++                _gcAlloc = ProfilerRecorder.StartNew(ProfilerCategory.Memory, "GC Allocated In Frame");
++
++                yield return new WaitForSecondsRealtime(0.5f);
++                SceneManager.LoadScene("01_GreyboxBattle", LoadSceneMode.Single);
++                float deadline = Time.realtimeSinceStartup + 20f;
++                while (Time.realtimeSinceStartup < deadline)
++                {
++                    _mgr = UnityEngine.Object.FindFirstObjectByType<P1BattleManager>();
++                    if (_mgr != null && _mgr.BaseSystem != null && Camera.main != null && _mgr.BaseSystem.Buildings != null && _mgr.BaseSystem.Buildings.Count > 0) break;
++                    yield return null;
++                }
++                if (_mgr == null || _mgr.BaseSystem == null) { L("FAIL scene_not_loaded"); Finish(2); yield break; }
++                _sys = _mgr.BaseSystem;
++                _rig = UnityEngine.Object.FindFirstObjectByType<P1CameraRig>();
++                L("SCENE " + SceneManager.GetActiveScene().name + " buildings=" + _sys.Buildings.Count + " rig=" + (_rig != null));
++                yield return new WaitForSecondsRealtime(4.0f);
++                if (_rig != null) _rig.enabled = false;
++
++                // ---- vegetation audit from the real boot
++                Vector4[] tri = P1Round6Art.ReworkConiferTrio ?? new Vector4[3];
++                L("VEG_ZONE_LOG " + P1BattlefieldArt.VegZoneLog);
++                L("VEG_HASH " + P1BattlefieldArt.VegPlacementHash.ToString("X8"));
++                int[] sc = P1BattlefieldArt.VegShrubCounts ?? new int[] { 0, 0, 0 };
++                L("VEG_SHRUBS speciesA=" + sc[0] + " speciesB=" + sc[1] + " speciesC=" + sc[2] + " grass=" + P1BattlefieldArt.VegGrassCount);
++                L("CONIFER_TRIO " + F(tri[0].x) + "," + F(tri[0].y) + ",v" + (int)tri[0].w + " | " + F(tri[1].x) + "," + F(tri[1].y) + ",v" + (int)tri[1].w + " | " + F(tri[2].x) + "," + F(tri[2].y) + ",v" + (int)tri[2].w);
++                foreach (string nm in new string[] { "P006_Shrubs_A_LowWide", "P006_Shrubs_B_MediumBranched", "P006_Shrubs_C_TallWild", "P006_Grass_Green", "P006_Grass_Dry", "R6_ReworkForest" })
++                {
++                    GameObject g = GameObject.Find(nm);
++                    long t = 0; int rs = 0; var mats = new List<string>();
++                    if (g != null) foreach (Renderer r in g.GetComponentsInChildren<Renderer>(true)) { if (r == null || !r.enabled) continue; rs++; MeshFilter mf = r.GetComponent<MeshFilter>(); if (mf != null && mf.sharedMesh != null) { Mesh m = mf.sharedMesh; for (int k = 0; k < m.subMeshCount; k++) t += m.GetIndexCount(k) / 3; } foreach (Material mm in r.sharedMaterials) if (mm != null && !mats.Contains(mm.name)) mats.Add(mm.name); }
++                    L("NODE " + nm + " present=" + (g != null) + " renderers=" + rs + " tris=" + t + " mats=[" + string.Join(",", mats.ToArray()) + "]");
++                }
++                bool gv9 = false;
++                GameObject gar = GameObject.Find("P1BattlefieldArt");
++                if (gar == null) gar = GameObject.Find("ArtRoot");
++                L("GROUNDV9_CHECK see player log for GROUND_DRESSED/GroundV9 line (main boot log retained next to this capture)");
++
++                Vector2 aForest = Anchor(0, 30f, 20f), aEdge = Anchor(1, 40f, 20f), aRoad = Anchor(2, 60f, 44f), aRuin = Anchor(3, 31f, 11.5f), aOpen = Anchor(4, 70f, 40f), aNon = Anchor(5, 2f, 2f);
++                Vector3[] scp = P1BattlefieldArt.VegShowcasePos;
++                Vector2 shRow = new Vector2(29.1f, 21.0f);
++                if (scp != null && scp.Length == 3 && scp[0].x > 1f) shRow = new Vector2((scp[0].x + scp[2].x) * 0.5f, scp[0].z);
++                float shA = shRow.x - 2.1f, shB = shRow.x, shC = shRow.x + 2.1f;
++                if (scp != null && scp.Length == 3 && scp[0].x > 1f) { shA = scp[0].x; shB = scp[1].x; shC = scp[2].x; }
++                L("SHRUB_SHOWCASE pos=" + F(shA) + "," + F(shRow.y) + " | " + F(shB) + "," + F(shRow.y) + " | " + F(shC) + "," + F(shRow.y));
++                Vector2 housePos = new Vector2(15.5f, 11.0f);
++                Vector4[] gs = P1BattlefieldArt.VegGrass; int gn = P1BattlefieldArt.VegGrassCount;
++                Vector4[] sA = P1BattlefieldArt.VegShrubsA ?? new Vector4[0], sB = P1BattlefieldArt.VegShrubsB ?? new Vector4[0], sC = P1BattlefieldArt.VegShrubsC ?? new Vector4[0];
++
++                var shots = new List<(string name, float x, float z, float o)>();
++                shots.Add(("r6v_01_rts_full_topdown", 60f, 40f, 55f));
++                shots.Add(("r6v_02_rts_oblique_normal", 60f, 40f, 38f));
++                shots.Add(("r6v_03_large_forest_area", aForest.x, aForest.y, 26f));
++                shots.Add(("r6v_04_forest_open_battle_border", aEdge.x, aEdge.y, 18f));
++                float tcx = (tri[0].x + tri[1].x + tri[2].x) / 3f, tcz = (tri[0].y + tri[1].y + tri[2].y) / 3f;
++                if (Mathf.Abs(tcx) + Mathf.Abs(tcz) < 0.01f) { tcx = 40f; tcz = 20f; }
++                shots.Add(("r6v_05_three_tree_species", tcx, tcz, 15f));
++                shots.Add(("r6v_06_tree_v0_close", tri[0].x, tri[0].y, 5.2f));
++                shots.Add(("r6v_07_tree_v1_close", tri[1].x, tri[1].y, 5.2f));
++                shots.Add(("r6v_08_tree_v2_close", tri[2].x, tri[2].y, 5.2f));
++                shots.Add(("r6v_09_tree_shrub_combo", shRow.x, shRow.y - 1.6f, 8.0f));
++                shots.Add(("r6v_10_three_shrub_species", shRow.x, shRow.y, 3.6f));
++                shots.Add(("r6v_11_shrub_A_lowwide_close", shA, shRow.y, 2.0f));
++                shots.Add(("r6v_12_shrub_B_medium_close", shB, shRow.y, 2.2f));
++                shots.Add(("r6v_13_shrub_C_tall_close", shC, shRow.y, 2.6f));
++                shots.Add(("r6v_14_shrub_branch_leaf_closeup", shB - 0.05f, shRow.y + 0.05f, 1.25f));
++                if (sA.Length > 0) shots.Add(("r6v_15_map_shrub_A_insitu", sA[0].x, sA[0].y, 1.9f));
++                if (sB.Length > 0) shots.Add(("r6v_16_map_shrub_B_insitu", sB[0].x, sB[0].y, 2.0f));
++                if (sC.Length > 0) shots.Add(("r6v_17_map_shrub_C_insitu", sC[0].x, sC[0].y, 2.4f));
++                if (gs != null && gn > 0) shots.Add(("r6v_18_grass_cluster_close", gs[0].x, gs[0].y, 1.35f));
++                if (gs != null && gn > 1) shots.Add(("r6v_19_grass_boundary_with_soil", gs[Mathf.Min(gn - 1, 379)].x, gs[Mathf.Min(gn - 1, 379)].y, 3.2f));
++                shots.Add(("r6v_20_road_vegetation_edge", aRoad.x, aRoad.y, 6.5f));
++                shots.Add(("r6v_21_ruin_vegetation", aRuin.x, aRuin.y, 10f));
++                shots.Add(("r6v_22_building_vegetation", housePos.x, housePos.y, 11f));
++                shots.Add(("r6v_23_forest_edge_transition", aEdge.x, aEdge.y, 12f));
++                shots.Add(("r6v_24_nonplayable_vegetation", aNon.x, aNon.y, 20f));
++                // units on screen together with vegetation: nearest alive unit to the vegetation showcase row
++                Vector3 up = new Vector3(shRow.x, 0f, shRow.y); bool hasUnit = false;
++                if (_mgr.Units != null)
++                {
++                    float best = 1e9f;
++                    for (int i = 0; i < _mgr.Units.Count; i++)
++                    {
++                        P1Unit u = _mgr.Units[i];
++                        if (u == null || !u.alive) continue;
++                        float d = (u.transform.position.x - shRow.x) * (u.transform.position.x - shRow.x) + (u.transform.position.z - shRow.y) * (u.transform.position.z - shRow.y);
++                        if (d < best) { best = d; up = u.transform.position; hasUnit = true; }
++                    }
++                }
++                shots.Add(("r6v_25_units_with_vegetation", hasUnit ? up.x : 60f, hasUnit ? up.z : 40f, 9f));
++                shots.Add(("r6v_26_wild_area_overview", aNon.x, aNon.y, 34f));
++                L("UNITS_SHOT hasUnit=" + hasUnit + " focus=" + F(up.x) + "," + F(up.z));
++
++                foreach (var s in shots)
++                {
++                    SetPose(s.x, s.z, s.o);
++                    yield return new WaitForSecondsRealtime(0.65f);
++                    yield return Capture(s.name, s.x, s.z, s.o);
++                }
++
++                yield return Sample("r6v_perf_shrub_close", 6.0f, shRow.x, shRow.y, 3.0f);
++                yield return Sample("r6v_perf_forest_dense", 8.0f, aForest.x, aForest.y, 24f);
++                yield return Sample("r6v_perf_overview", 8.0f, 60f, 40f, 55f);
++                yield return Sample("r6v_perf_mid_oblique", 8.0f, 60f, 40f, 38f);
++
++                WriteJson();
++                L("DONE shots=" + _shots.Count + " perf=" + _perf.Count);
++                Finish(0);
++            }
++
++            private void SetPose(float fx, float fz, float ortho)
++            {
++                if (_rig == null) return;
++                _rig.focus = new Vector3(fx, 0.3f, fz);
++                _rig.orthoSize = ortho;
++                _rig.ApplyTransform();
++            }
++
++            private IEnumerator Capture(string name, float fx, float fz, float ortho)
++            {
++                yield return new WaitForEndOfFrame();
++                int w = Screen.width, h = Screen.height;
++                Texture2D shot = new Texture2D(w, h, TextureFormat.RGB24, false);
++                shot.ReadPixels(new Rect(0, 0, w, h), 0, 0);
++                shot.Apply();
++                byte[] png = shot.EncodeToPNG();
++                UnityEngine.Object.Destroy(shot);
++                string path = Path.Combine(s_out, name + ".png");
++                File.WriteAllBytes(path, png);
++                bool ok = File.Exists(path) && new FileInfo(path).Length > 5000;
++                _shots.Add("{\"name\":\"" + name + "\",\"file\":\"" + name + ".png\",\"ok\":" + (ok ? "true" : "false") + ",\"bytes\":" + (ok ? new FileInfo(path).Length : 0) +
++                           ",\"width\":" + w + ",\"height\":" + h + ",\"camera\":\"P1CameraRig orthographic (in-game RTS camera, euler 55/45, dist 65), only focus+orthoSize set\",\"focusX\":" + F(fx) + ",\"focusZ\":" + F(fz) + ",\"orthoSize\":" + F(ortho) +
++                           ",\"scene\":\"01_GreyboxBattle\",\"build\":\"" + Esc(Application.version) + "\",\"tRelSec\":" + D(Time.realtimeSinceStartup) + "}");
++                L("SHOT " + name + " ok=" + ok + " bytes=" + (ok ? new FileInfo(path).Length : 0) + " focus=" + F(fx) + "," + F(fz) + " ortho=" + F(ortho));
++                yield return null; yield return null;
++            }
++
++            private IEnumerator Sample(string name, float seconds, float fx, float fz, float ortho)
++            {
++                SetPose(fx, fz, ortho);
++                yield return new WaitForSecondsRealtime(1.0f);
++                yield return new WaitForEndOfFrame();
++                int frames = 0; float t0 = Time.realtimeSinceStartup; float maxMs = 0f;
++                double draw = 0, setPass = 0, tris = 0, main = 0, gpuSum = 0, cpuSum = 0, texSum = 0, gcSum = 0;
++                int vDraw = 0, vSet = 0, vTris = 0, vMain = 0, gpuN = 0, cpuN = 0, texN = 0, gcN = 0;
++                long memAllocMax = 0, memReservedMax = 0, monoMax = 0, gfxMax = 0;
++                FrameTiming[] timings = new FrameTiming[8];
++                while (Time.realtimeSinceStartup - t0 < seconds)
++                {
++                    float ms = Time.unscaledDeltaTime * 1000f;
++                    if (ms > maxMs) maxMs = ms;
++                    if (_draw.Valid) { draw += _draw.LastValue; vDraw++; }
++                    if (_setPass.Valid) { setPass += _setPass.LastValue; vSet++; }
++                    if (_tris.Valid) { tris += _tris.LastValue; vTris++; }
++                    if (_mainThread.Valid && _mainThread.LastValue > 0) { main += _mainThread.LastValue * 1e-6; vMain++; }
++                    if (_texMem.Valid && _texMem.LastValue > 0) { texSum += _texMem.LastValue; texN++; }
++                    if (_gcAlloc.Valid && _gcAlloc.LastValue > 0) { gcSum += _gcAlloc.LastValue; gcN++; }
++                    long ma = Profiler.GetTotalAllocatedMemoryLong(); if (ma > memAllocMax) memAllocMax = ma;
++                    long mr = Profiler.GetTotalReservedMemoryLong(); if (mr > memReservedMax) memReservedMax = mr;
++                    long mm = Profiler.GetMonoUsedSizeLong(); if (mm > monoMax) monoMax = mm;
++                    long mg = Profiler.GetAllocatedMemoryForGraphicsDriver(); if (mg > gfxMax) gfxMax = mg;
++                    FrameTimingManager.CaptureFrameTimings();
++                    uint n = FrameTimingManager.GetLatestTimings((uint)timings.Length, timings);
++                    if (n > 0)
++                    {
++                        if (timings[0].gpuFrameTime > 0.0001f) { gpuSum += timings[0].gpuFrameTime; gpuN++; }
++                        if (timings[0].cpuFrameTime > 0.0001f) { cpuSum += timings[0].cpuFrameTime; cpuN++; }
++                    }
++                    frames++;
++                    yield return null;
++                }
++                float wall = Mathf.Max(0.001f, Time.realtimeSinceStartup - t0);
++                int rendCount = 0, matCount = 0; var seen = new HashSet<int>();
++                foreach (Renderer r in UnityEngine.Object.FindObjectsByType<Renderer>(FindObjectsSortMode.None))
++                {
++                    if (r == null || !r.enabled || !r.gameObject.activeInHierarchy) continue;
++                    rendCount++;
++                    foreach (Material m in r.sharedMaterials) if (m != null && seen.Add(m.GetHashCode())) matCount++;
++                }
++                string json = "{\"region\":\"" + name + "\",\"focusX\":" + F(fx) + ",\"focusZ\":" + F(fz) + ",\"orthoSize\":" + F(ortho) +
++                              ",\"frames\":" + frames + ",\"wallSec\":" + F(wall) + ",\"fps\":" + D(frames / wall) + ",\"frameAvgMs\":" + D(wall / Mathf.Max(1, frames) * 1000f) + ",\"frameMaxMs\":" + D(maxMs) +
++                              ",\"mainThreadMs\":" + D(vMain > 0 ? main / vMain : -1) + ",\"cpuFrameTimeMs\":" + D(cpuN > 0 ? cpuSum / cpuN : -1) +
++                              ",\"gpuFrameTimeMs\":" + D(gpuN > 0 ? gpuSum / gpuN : -1) + ",\"gpuFrameTimeSamples\":" + gpuN +
++                              ",\"drawCalls\":" + (vDraw > 0 ? D(draw / vDraw) : "-1") + ",\"setPassCalls\":" + (vSet > 0 ? D(setPass / vSet) : "-1") + ",\"triangles\":" + (vTris > 0 ? D(tris / vTris) : "-1") +
++                              ",\"textureMemoryBytes\":" + (texN > 0 ? D(texSum / texN) : "-1") + ",\"textureMemorySamples\":" + texN +
++                              ",\"gcAllocBytesAvg\":" + D(gcN > 0 ? gcSum / gcN : -1) + ",\"gcAllocSamples\":" + gcN +
++                              ",\"totalAllocatedBytesMax\":" + memAllocMax + ",\"totalReservedBytesMax\":" + memReservedMax + ",\"monoUsedBytesMax\":" + monoMax + ",\"graphicsDriverAllocatedBytesMax\":" + gfxMax +
++                              ",\"activeRenderers\":" + rendCount + ",\"distinctMaterials\":" + matCount + ",\"screen\":\"" + Screen.width + "x" + Screen.height + "\"}";
++                _perf.Add(json);
++                L("PERF " + json);
++            }
++
++            private void WriteJson()
++            {
++                try
++                {
++                    var sb = new StringBuilder();
++                    sb.Append("{\"unity\":\"" + Application.unityVersion + "\",\"build\":\"" + Esc(Application.version) + "\",\"gfx\":\"" + Esc(SystemInfo.graphicsDeviceName) + "\",\"api\":\"" + SystemInfo.graphicsDeviceType + "\",\"screen\":\"" + Screen.width + "x" + Screen.height + "\",");
++                    sb.Append("\"vegZoneLog\":\"" + Esc(P1BattlefieldArt.VegZoneLog) + "\",\"placementHash\":\"" + P1BattlefieldArt.VegPlacementHash.ToString("X8") + "\",");
++                    sb.Append("\"perf\":[" + string.Join(",", _perf.ToArray()) + "],");
++                    sb.Append("\"shots\":[" + string.Join(",", _shots.ToArray()) + "]}");
++                    File.WriteAllText(Path.Combine(s_out, "r6v_veg_capture.json"), sb.ToString(), new UTF8Encoding(false));
++                    File.WriteAllText(Path.Combine(s_out, "r6v_veg_capture.log"), _log.ToString(), new UTF8Encoding(false));
++                    File.WriteAllText(Path.Combine(s_out, "r6v_veg_zones.txt"), P1BattlefieldArt.VegZoneLog + "\n", new UTF8Encoding(false));
++                }
++                catch (Exception e) { Debug.LogError("[GRR4VEG] write failed " + e); }
++            }
++
++            private void Finish(int code)
++            {
++                if (!File.Exists(Path.Combine(s_out, "r6v_veg_capture.log"))) { try { File.WriteAllText(Path.Combine(s_out, "r6v_veg_capture.log"), _log.ToString(), new UTF8Encoding(false)); } catch { } }
++                Application.Quit(code);
++            }
++        }
++    }
++}
++#endif
+diff --git a/Assets/_Project/Scripts/Runtime/QA/GRDev01Round6VegCapture.cs.meta b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round6VegCapture.cs.meta
+new file mode 100644
+index 0000000..89a11ad
+--- /dev/null
++++ b/Assets/_Project/Scripts/Runtime/QA/GRDev01Round6VegCapture.cs.meta
+@@ -0,0 +1,2 @@
++fileFormatVersion: 2
++guid: 56973b281cd9fec4f987e3e713268a1f
+\ No newline at end of file

@@ -1,0 +1,17 @@
+{
+ "formal": {
+  "path": "E:\\Game_AI_Agent\\GreyRidgeGame",
+  "head": "90dde4078dbe311ead4e6c92a214cd12d2270012",
+  "branch": "branch",
+  "statusLines": 37
+ },
+ "dev01": {
+  "path": "E:\\Game_AI_Agent\\GreyRidgeGame_DEV01",
+  "head": "36950a995741ed4d0bd8ed513a8bfae639f95c07",
+  "branch": "branch",
+  "statusLines": 0,
+  "newCommit": "36950a995741ed4d0bd8ed513a8bfae639f95c07 GR-DEV-01-ROUND6-ART-REWORK-09-STAGE24"
+ },
+ "baselineDev01Head": "0db24969e2e53b0cac0e3f21acc8c8f64a388002",
+ "checkedAtUtc": "2027-01-01T08:35:20Z"
+}
